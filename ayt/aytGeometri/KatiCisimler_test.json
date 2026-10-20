@@ -1,0 +1,30 @@
+{
+  "id": "ayt-geometri-kati-cisimler",
+  "title": "Katı Cisimler",
+  "lesson": "AYT Geometri",
+  "description": "Prizma, piramit, silindir, koni, küre ve katı cisimlerin alan-hacim ilişkileri.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {"id":1,"difficulty":"orta","category":"Prizma","question":"Dikdörtgenler prizmasının hacmi nasıl hesaplanır?","options":["Uzunluk·genişlik·yükseklik","Taban çevresi·yükseklik","4πr^2","1/3·taban alanı·yükseklik","πr^2h"],"answer":0,"answerLetter":"A","solution":"Dikdörtgenler prizmasının hacmi üç boyutunun çarpımıdır: a·b·c."},
+    {"id":2,"difficulty":"orta","category":"Prizma","question":"Ayrıtları 2, 3 ve 5 cm olan dikdörtgenler prizmasının hacmi kaç cm³’tür?","options":["30","10","25","60","15"],"answer":0,"answerLetter":"A","solution":"Hacim 2·3·5=30 cm³’tür."},
+    {"id":3,"difficulty":"orta","category":"Küp","question":"Ayrıtı 4 cm olan küpün yüzey alanı kaç cm²’dir?","options":["96","64","16","48","24"],"answer":0,"answerLetter":"A","solution":"Küpün yüzey alanı 6a²’dir. 6·4²=96 cm²."},
+    {"id":4,"difficulty":"orta","category":"Küp","question":"Ayrıtı 3 cm olan küpün hacmi kaç cm³’tür?","options":["27","9","18","54","81"],"answer":0,"answerLetter":"A","solution":"Küpün hacmi a³’tür. 3³=27 cm³."},
+    {"id":5,"difficulty":"orta","category":"Silindir","question":"Taban yarıçapı r, yüksekliği h olan dik silindirin hacmi hangisidir?","options":["πr²h","2πrh","πrh","4πr²","1/3πr²h"],"answer":0,"answerLetter":"A","solution":"Silindirin hacmi taban alanı πr² ile yüksekliğin çarpımıdır: πr²h."},
+    {"id":6,"difficulty":"orta","category":"Silindir","question":"Yarıçapı 3 cm, yüksekliği 5 cm olan silindirin hacmi kaç π cm³’tür?","options":["45","15","30","90","9"],"answer":0,"answerLetter":"A","solution":"V=πr²h=π·9·5=45π cm³."},
+    {"id":7,"difficulty":"orta","category":"Silindir","question":"Yarıçapı 2, yüksekliği 6 olan silindirin yanal alanı kaç π birimkaredir?","options":["24","12","36","8","48"],"answer":0,"answerLetter":"A","solution":"Yanal alan çevre·yükseklik=2πr·h=2π·2·6=24π olur."},
+    {"id":8,"difficulty":"orta","category":"Koni","question":"Taban yarıçapı r, yüksekliği h olan dik koninin hacmi hangisidir?","options":["1/3πr²h","πr²h","2πrh","1/2πr²h","4/3πr³"],"answer":0,"answerLetter":"A","solution":"Koni hacmi aynı taban ve yüksekliğe sahip silindir hacminin üçte biridir: 1/3πr²h."},
+    {"id":9,"difficulty":"orta","category":"Koni","question":"Yarıçapı 3 cm, yüksekliği 4 cm olan koninin hacmi kaç π cm³’tür?","options":["12","36","9","4","24"],"answer":0,"answerLetter":"A","solution":"V=1/3·π·3²·4=12π cm³."},
+    {"id":10,"difficulty":"orta","category":"Koni","question":"Dik konide ana doğru, yarıçap ve yükseklik arasındaki ilişki hangisidir?","options":["l²=r²+h²","l=r+h","l²=r²-h²","l=2r+h","l=πrh"],"answer":0,"answerLetter":"A","solution":"Eksen kesiti dik üçgen olduğundan Pisagor’a göre l²=r²+h²’dir."},
+    {"id":11,"difficulty":"orta","category":"Küre","question":"Yarıçapı r olan kürenin hacmi hangisidir?","options":["4/3πr³","4πr²","πr²h","2πr³","1/3πr³"],"answer":0,"answerLetter":"A","solution":"Kürenin hacmi 4/3πr³ formülüyle hesaplanır."},
+    {"id":12,"difficulty":"orta","category":"Küre","question":"Yarıçapı 3 cm olan kürenin yüzey alanı kaç π cm²’dir?","options":["36","27","12","9","18"],"answer":0,"answerLetter":"A","solution":"Küre yüzey alanı 4πr²’dir. 4·9=36π cm²."},
+    {"id":13,"difficulty":"orta","category":"Küre","question":"Yarıçapı 3 cm olan kürenin hacmi kaç π cm³’tür?","options":["36","27","9","12","18"],"answer":0,"answerLetter":"A","solution":"V=4/3π·3³=4/3·27π=36π cm³."},
+    {"id":14,"difficulty":"orta","category":"Piramit","question":"Bir piramidin hacmi aşağıdakilerden hangisidir?","options":["1/3·taban alanı·yükseklik","Taban alanı·yükseklik","2·taban alanı·yükseklik","Taban çevresi·yükseklik","4/3πr³"],"answer":0,"answerLetter":"A","solution":"Piramidin hacmi taban alanı ile yüksekliğin çarpımının üçte biridir."},
+    {"id":15,"difficulty":"orta","category":"Piramit","question":"Taban alanı 18 cm², yüksekliği 5 cm olan piramidin hacmi kaç cm³’tür?","options":["30","90","23","15","45"],"answer":0,"answerLetter":"A","solution":"V=1/3·18·5=30 cm³."},
+    {"id":16,"difficulty":"orta","category":"Kesik koni","question":"Kesik koninin hacmi hesaplanırken aşağıdakilerden hangisi kullanılır?","options":["İki taban yarıçapı ve yükseklik","Sadece büyük taban çevresi","Yalnızca ana doğru","Kürenin yarıçapı","Tek taban alanı"],"answer":0,"answerLetter":"A","solution":"Kesik koninin hacmi büyük-küçük taban yarıçapları ve yükseklik kullanılarak hesaplanır."},
+    {"id":17,"difficulty":"orta","category":"Katı cisim kesitleri","question":"Bir kürenin herhangi bir düzlemle kesitinin şekli nedir?","options":["Çember","Üçgen","Dikdörtgen","Elips olmak zorunda","Beşgen"],"answer":0,"answerLetter":"A","solution":"Kürenin düzlem kesiti, düzlemin küreyi kesmesi durumunda bir çemberdir."},
+    {"id":18,"difficulty":"orta","category":"Benzerlik ve hacim","question":"Benzer iki katı cismin uzunlukları oranı 2 ise hacimleri oranı kaçtır?","options":["8","2","4","6","16"],"answer":0,"answerLetter":"A","solution":"Benzer katı cisimlerde hacim oranı uzunluk oranının küpüdür: 2³=8."},
+    {"id":19,"difficulty":"orta","category":"Açınım","question":"Bir silindirin açınımında hangi şekiller bulunur?","options":["Bir dikdörtgen ve iki eş çember","Bir üçgen ve bir çember","İki kare ve bir dikdörtgen","Altı kare","Bir daire ve bir üçgen"],"answer":0,"answerLetter":"A","solution":"Silindirin yanal yüzü dikdörtgen, tabanları ise iki eş çemberdir."},
+    {"id":20,"difficulty":"zor","category":"Katı cisimler","question":"Aşağıdaki ifadelerden hangisi yanlıştır?","options":["Kürenin hacmi 4πr²’dir","Silindirin hacmi πr²h’dir","Koninin hacmi silindirin üçte biridir","Küpün yüzey alanı 6a²’dir","Piramidin hacmi taban alanı·yüksekliğin üçte biridir"],"answer":0,"answerLetter":"A","solution":"Yanlış ifade A’dır. 4πr² kürenin yüzey alanıdır; kürenin hacmi 4/3πr³’tür."}
+  ]
+}
