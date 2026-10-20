@@ -1,0 +1,30 @@
+{
+  "id": "ayt-geometri-dogrunun-analitik-incelenmesi",
+  "title": "Doğrunun Analitik İncelenmesi",
+  "lesson": "AYT Geometri",
+  "description": "Doğrunun eğimi, denklemi, paralellik-diklik ve uzaklık ilişkileri.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {"id":1,"difficulty":"orta","category":"Eğim","question":"A(1,2) ve B(4,8) noktalarından geçen doğrunun eğimi kaçtır?","options":["2","3","1/2","6","-2"],"answer":0,"answerLetter":"A","solution":"Eğim (8-2)/(4-1)=6/3=2’dir."},
+    {"id":2,"difficulty":"orta","category":"Doğru denklemi","question":"Eğimi 3 ve y eksenini 2’de kesen doğrunun denklemi hangisidir?","options":["y=3x+2","y=2x+3","y=3x-2","y=-3x+2","3y=x+2"],"answer":0,"answerLetter":"A","solution":"Doğrunun eğim-kesim formu y=mx+n’dir. m=3 ve n=2 olduğundan y=3x+2 olur."},
+    {"id":3,"difficulty":"orta","category":"Doğru denklemi","question":"(2,5) noktasından geçen ve eğimi -1 olan doğrunun denklemi hangisidir?","options":["y=-x+7","y=x+3","y=-x+3","y=2x+1","y=-2x+5"],"answer":0,"answerLetter":"A","solution":"y-5=-1(x-2) eşitliğinden y=-x+7 elde edilir."},
+    {"id":4,"difficulty":"orta","category":"Eksen kesişimleri","question":"2x+3y=6 doğrusunun x eksenini kestiği noktanın apsisi kaçtır?","options":["3","2","6","-3","1"],"answer":0,"answerLetter":"A","solution":"x ekseninde y=0’dır. 2x=6 ve x=3 bulunur."},
+    {"id":5,"difficulty":"orta","category":"Eksen kesişimleri","question":"2x+3y=6 doğrusunun y eksenini kestiği noktanın ordinatı kaçtır?","options":["2","3","6","-2","1"],"answer":0,"answerLetter":"A","solution":"y ekseninde x=0’dır. 3y=6 ve y=2 bulunur."},
+    {"id":6,"difficulty":"orta","category":"Paralel doğrular","question":"y=2x+5 doğrusuna paralel ve (1,4) noktasından geçen doğrunun denklemi hangisidir?","options":["y=2x+2","y=-2x+6","y=2x+5","y=x+3","y=1/2x+4"],"answer":0,"answerLetter":"A","solution":"Paralel doğruların eğimleri eşittir. y=2x+n ve (1,4) için 4=2+n, n=2 olur."},
+    {"id":7,"difficulty":"orta","category":"Dik doğrular","question":"Eğimi 3 olan doğruya dik bir doğrunun eğimi kaçtır?","options":["-1/3","3","-3","1/3","0"],"answer":0,"answerLetter":"A","solution":"Dik doğruların eğimleri çarpımı -1’dir. 3·m=-1 olduğundan m=-1/3’tür."},
+    {"id":8,"difficulty":"orta","category":"Doğru denklemi","question":"3x-2y+6=0 doğrusunun eğimi kaçtır?","options":["3/2","-3/2","2/3","-2/3","3"],"answer":0,"answerLetter":"A","solution":"-2y=-3x-6 ve y=3/2x+3 olur. Eğimi 3/2’dir."},
+    {"id":9,"difficulty":"orta","category":"Noktanın doğruya uzaklığı","question":"(3,4) noktasının x eksenine uzaklığı kaçtır?","options":["4","3","5","7","1"],"answer":0,"answerLetter":"A","solution":"x eksenine uzaklık noktanın ordinatının mutlak değeridir: |4|=4."},
+    {"id":10,"difficulty":"orta","category":"Noktanın doğruya uzaklığı","question":"(2,3) noktasının x=5 doğrusuna uzaklığı kaçtır?","options":["3","2","5","8","1"],"answer":0,"answerLetter":"A","solution":"Dikey x=5 doğrusuna uzaklık apsis farkıdır: |2-5|=3."},
+    {"id":11,"difficulty":"orta","category":"İki doğru arasındaki açı","question":"Eğimleri 1 ve -1 olan iki doğru arasındaki dar açı kaç derecedir?","options":["90","45","30","60","180"],"answer":0,"answerLetter":"A","solution":"Eğimlerin çarpımı -1 olduğundan doğrular diktir; açı 90 derecedir."},
+    {"id":12,"difficulty":"orta","category":"Doğru parçası","question":"A(-2,1) ve B(4,9) noktaları arasındaki uzaklık kaçtır?","options":["10","8","12","6","14"],"answer":0,"answerLetter":"A","solution":"Uzaklık √((4+2)^2+(9-1)^2)=√(36+64)=10’dur."},
+    {"id":13,"difficulty":"orta","category":"Orta nokta","question":"A(-3,5) ve B(7,-1) noktalarını birleştiren doğru parçasının orta noktası nedir?","options":["(2,2)","(4,4)","(-5,6)","(5,-2)","(1,3)"],"answer":0,"answerLetter":"A","solution":"Orta nokta ((-3+7)/2,(5-1)/2)=(2,2) olur."},
+    {"id":14,"difficulty":"orta","category":"Doğru denklemi","question":"x eksenine paralel ve (2,-4) noktasından geçen doğrunun denklemi hangisidir?","options":["y=-4","x=2","y=2","x=-4","y=x-4"],"answer":0,"answerLetter":"A","solution":"x eksenine paralel doğrular yataydır ve y sabittir. Noktanın ordinatı -4 olduğundan y=-4’tür."},
+    {"id":15,"difficulty":"orta","category":"Doğru denklemi","question":"y eksenine paralel ve (-3,5) noktasından geçen doğrunun denklemi hangisidir?","options":["x=-3","y=5","x=3","y=-3","y=x+8"],"answer":0,"answerLetter":"A","solution":"y eksenine paralel doğruların apsisi sabittir. Bu nedenle x=-3’tür."},
+    {"id":16,"difficulty":"orta","category":"Kesişim noktası","question":"y=2x+1 ve y=-x+7 doğrularının kesişim noktasının apsisi kaçtır?","options":["2","1","3","4","6"],"answer":0,"answerLetter":"A","solution":"2x+1=-x+7 olduğundan 3x=6 ve x=2 bulunur."},
+    {"id":17,"difficulty":"orta","category":"Parametre","question":"y=ax+4 doğrusu (2,10) noktasından geçiyorsa a kaçtır?","options":["3","2","4","5","1"],"answer":0,"answerLetter":"A","solution":"10=2a+4, 2a=6 ve a=3’tür."},
+    {"id":18,"difficulty":"orta","category":"Alan","question":"Koordinat düzleminde A(0,0), B(4,0), C(0,3) üçgeninin alanı kaçtır?","options":["6","12","7","5","3"],"answer":0,"answerLetter":"A","solution":"Dik üçgen alanı 1/2·4·3=6’dır."},
+    {"id":19,"difficulty":"orta","category":"Doğru ve çember","question":"Bir doğrunun çemberle kesişim sayısını belirlemede hangi uzaklık karşılaştırılır?","options":["Merkezden doğruya uzaklık ile yarıçap","Doğrunun eğimi ile çap","Merkez koordinatları ile apsis","Çevre ile alan","Kiriş ile yay"],"answer":0,"answerLetter":"A","solution":"Merkezden doğruya uzaklık yarıçaptan küçükse iki, eşitse bir, büyükse sıfır kesişim vardır."},
+    {"id":20,"difficulty":"zor","category":"Doğru yorumu","question":"Aşağıdaki ifadelerden hangisi yanlıştır?","options":["Paralel doğruların eğimleri çarpımı -1’dir","Dik doğruların eğimleri çarpımı -1’dir","Yatay doğrunun eğimi 0’dır","Dikey doğrunun eğimi tanımsızdır","Bir doğrunun eğimi yön değişimini gösterir"],"answer":0,"answerLetter":"A","solution":"Yanlış ifade A’dır. Paralel doğruların eğimleri eşittir; eğimlerinin çarpımı -1 olan doğrular diktir."}
+  ]
+}
