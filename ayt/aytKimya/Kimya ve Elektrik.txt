@@ -40,24 +40,24 @@
     </div>
 
     <h2>1. REDOKS TEPKİMELERİ VE METALİK AKTİFLİK</h2>
-    <p>Elektron alışverişi ile gerçekleşen kimyasal tepkimelere <b>indirgenme-yükseltgenme (redoks) tepkimeleri</b> denir. Elektron veren (yükseltgenen) madde, karşıdakini indirgediği için <b>indirgen</b> özellik gösterir. Elektron alan (indirgenen) madde ise karşıdakini yükselttiği için <b>yükseltgen</b> özellik gösterir.</p>
-    <p><b>Metalik Aktiflik:</b> Metallerin elektron verme (yükseltgenme) eğilimlerinin bir ölçüsüdür. Aktifliği Hidrojenden yüksek olan metallere aktif metaller, düşük olanlara ise soy metaller (Cu, Hg, Ag, Pt, Au) denir. Bir metal çubuk, kendisinden daha pasif bir metal iyonu içeren çözeltiye batırılırsa <strong>kendiliğinden tepkime (aşınma) gerçekleşir</strong>. Pasif bir metal aktif bir iyon çözeltisinde ise asla aşınmaz.</p>
+    <p>Elektron alışverişi ile gerçekleşen kimyasal tepkimelere <b>indirgenme-yükseltgenme (redoks) tepkimeleri</b> denir. Elektron veren (yükseltgenen) madde, karşıdakini indirgediği için <b>indirgen</b> özellik gösterir. Elektron alan (indirgenen) madde ise karşıdakini yükseltgediği için <b>yükseltgen</b> özellik gösterir.</p>
+    <p><b>Metalik Aktiflik:</b> Metallerin elektron verme (yükseltgenme) eğilimlerinin bir ölçüsüdür. Aktifliği Hidrojenden yüksek olan metallere aktif metaller, düşük olanlara ise pasif metaller (yarı soy: Cu, Hg, Ag; soy: Pt, Au) denir. Bir metal çubuk, kendisinden daha pasif bir metal iyonu içeren çözeltiye batırılırsa <strong>kendiliğinden tepkime (aşınma) gerçekleşir</strong>. Pasif bir metal aktif bir iyon çözeltisinde ise asla aşınmaz.</p>
 
     <h2>2. GALVANİK HÜCRELER (PİLLER) VE ANOT-KATOT AYRIMI</h2>
-    <p>Kendiliğinden gerçekleşen (istemsiz olmayan) redoks tepkimelerinden kimyasal enerjiyi elektrik enerjisine dönüştüren sistemlere <b>galvanik hücre</b> denir. İki yarı hücreden oluşur ve aradaki yük denkliğini sağlamak için <strong>tuz köprüsü</strong> (anyonlar anoda, katyonlar katoda akar) kullanılır. Standart şartlarda (25°C, 1 M çözelti) pillerin çalışma mekanizması şu kurallara dayanır:</p>
+    <p>Kendiliğinden gerçekleşen (istemli) redoks tepkimelerinden kimyasal enerjiyi elektrik enerjisine dönüştüren sistemlere <b>galvanik hücre</b> denir. İki yarı hücreden oluşur ve aradaki yük denkliğini sağlamak için <strong>tuz köprüsü</strong> (anyonlar anoda, katyonlar katoda akar) kullanılır. Standart şartlarda (25°C, 1 M çözelti) pillerin çalışma mekanizması şu kurallara dayanır:</p>
     <ul>
         <li><b>Anot (Yükseltgenme Hücresi):</b> Elektron verme (yükseltgenme) potansiyeli <strong>büyük olan</strong> metal anottur. Zamanla anot çubuğun kütlesi aşınarak <u>azalır</u>, çözeltideki katyon derişimi ise <u>artar</u>.</li>
         <li><b>Katot (İndirgenme Hücresi):</b> Yükseltgenme potansiyeli <strong>küçük olan</strong> (pasif) metalin bulunduğu taraftır. Elektronlar dış devrede daima <strong>Anottan Katoda doğru</strong> akar. Çözeltideki katyonlar gelen elektronları alarak indirgenir. Katot çubuğunun kütlesi genellikle <u>artar</u>.</li>
     </ul>
     <p></p>
 
-    <h2>3. NERST DENKLEMİ VE PİL POTANSİYELİNE ETKİ EDEN FAKTÖRLER</h2>
-    <p>Pil tepkimeleri tersinir (denge) tepkimeleridir ve ekzotermiktir (ısı veren). Dolayısıyla Le Chatelier ilkesine göre dengeyi <strong>ürünler yönüne (sağa)</strong> kaydıran tüm etkiler pil potansiyelini ($E_{pil}$) <b>artırır</b>; girenler yönüne kaydıranlar ise <strong>azaltır</strong>. Sıcaklık artırılırsa denge sola kayacağından pil gerilimi <u>azalır</u> (Piller soğukta daha verimli çalışır).</p>
+    <h2>3. NERNST DENKLEMİ VE PİL POTANSİYELİNE ETKİ EDEN FAKTÖRLER</h2>
+    <p>Pil tepkimeleri tersinir (denge) tepkimeleridir ve genellikle ekzotermiktir (ısı veren). Dolayısıyla Le Chatelier ilkesine göre dengeyi <strong>ürünler yönüne (sağa)</strong> kaydıran tüm etkiler pil potansiyelini ($E_{pil}$) <b>artırır</b>; girenler yönüne kaydıranlar ise <strong>azaltır</strong>. Sıcaklık artırılırsa denge sola kayacağından pil gerilimi <u>azalır</u> (Bu, denge hesabının sonucudur. Gerçek pillerde soğukta iyonların hareketi yavaşladığı için pilin verebildiği akım ve kapasite düşer.)</p>
     <p><b>Nernst Denklemi:</b> Çözeltilerin derişimleri 1 Molar'dan farklı olduğunda pil potansiyelini hesaplamak için kullanılan analitik formüldür:</p>
     <p style="text-align: center; font-size: 11pt; font-weight: bold; margin: 12px 0;">
         E<sub>pil</sub> = E°<sub>pil</sub> - (0.0592 / n) . logQ
     </p>
-    <p>Burada <b>E°<sub>pil</sub></b>: Standart pil potansiyeli, <b>n</b>: Alınan/verilen elektron sayısı, <b>Q</b>: Denge kesridir (Anot derişimi / Katot derişimi kalıbıdır).</p>
+    <p>Burada <b>E°<sub>pil</sub></b>: Standart pil potansiyeli, <b>n</b>: Alınan/verilen elektron sayısı, <b>Q</b>: Denge kesridir (ürün iyonlarının derişimleri / giren iyonların derişimleri). Metal-metal iyonu pillerinde bu, anot derişimi / katot derişimi demektir; derişimlere tepkimedeki katsayılar üs olarak yazılır.</p>
     <p><b>Derişim Pilleri:</b> Elektrotları aynı, sadece yarı hücrelerdeki çözelti derişimleri farklı olan pillerdir. Derişimi <strong>küçük olan hücre anot</strong>, <strong>büyük olan hücre katottur</strong>. Derişimler eşitlendiğinde pil çalışmayı durdurur ($E_{pil} = 0$).</p>
 
     <h2>4. ELEKTROLİZ VE FARADAY YASALARI</h2>

@@ -1,22 +1,292 @@
-{"id":"ayt-kimya-tepkimelerde-hiz-test-1","title":"Kimyasal Tepkimelerde Hız Testi","lesson":"AYT Kimya","description":"Kimyasal tepkimelerde hız konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Tepkime hızı","question":"Kimyasal tepkime hızı genel olarak neyi ifade eder?","options":["Birim zamanda derişim değişimini","Toplam kütleyi","Atom numarasını","Çözücü miktarını","Kabın hacmini"],"answer":0,"answerLetter":"A","solution":"Tepkime hızı, giren veya ürün derişiminin zamana göre değişimidir."},
-{"id":2,"difficulty":"medium","category":"Çarpışma teorisi","question":"Etkili çarpışma için taneciklerin hangi koşulu sağlaması gerekir?","options":["Yeterli enerji ve uygun yönelim","Yalnızca büyük kütle","Hareketsiz olma","Aynı renkte olma","Düşük enerjiyle çarpışma"],"answer":0,"answerLetter":"A","solution":"Tepkime için çarpışma enerjisi aktivasyon enerjisini aşmalı ve yönelim uygun olmalıdır."},
-{"id":3,"difficulty":"medium","category":"Sıcaklık","question":"Sıcaklık artırıldığında tepkime hızının artmasının temel nedeni nedir?","options":["Aktivasyon enerjisini aşan tanecik sayısının artması","Taneciklerin kütlesinin artması","Denge sabitinin her zaman değişmesi","Hacmin sıfırlanması","Moleküllerin yok olması"],"answer":0,"answerLetter":"A","solution":"Sıcaklık artışı daha fazla taneciğin yeterli kinetik enerjiye ulaşmasını sağlar."},
-{"id":4,"difficulty":"medium","category":"Derişim","question":"Gaz hâlindeki girenlerin derişimi artırılırsa sabit sıcaklıkta tepkime hızı genellikle nasıl değişir?","options":["Artar","Azalır","Değişmez","Sıfır olur","Önce azalır"],"answer":0,"answerLetter":"A","solution":"Derişim artışı çarpışma sıklığını artırarak hızı yükseltir."},
-{"id":5,"difficulty":"hard","category":"Yüzey alanı","question":"Katı bir maddenin toz hâline getirilmesi tepkime hızını neden artırabilir?","options":["Temas yüzeyini artırdığı için","Kütleyi artırdığı için","Sıcaklığı sıfırladığı için","Basıncı yok ettiği için","Mol sayısını azalttığı için"],"answer":0,"answerLetter":"A","solution":"Yüzey alanı arttıkça diğer taneciklerle etkili çarpışma olasılığı artar."},
-{"id":6,"difficulty":"medium","category":"Katalizör","question":"Katalizör tepkime hızını nasıl etkiler?","options":["Aktivasyon enerjisini düşürür","Girenlerin derişimini yok eder","Ürünlerin enerjisini sıfırlar","Dengeyi kesin değiştirir","Tepkime entalpisini değiştirir"],"answer":0,"answerLetter":"A","solution":"Katalizör daha düşük aktivasyon enerjili bir yol sağlar."},
-{"id":7,"difficulty":"hard","category":"Hız bağıntısı","question":"Bir tepkimenin hız bağıntısı deneysel olarak nasıl belirlenir?","options":["Derişimlerin hıza etkisi incelenerek","Atom numaraları toplanarak","Ürün rengine bakılarak","Kabın şekli ölçülerek","Kütle korunumu yok sayılarak"],"answer":0,"answerLetter":"A","solution":"Hız bağıntısındaki dereceler deneysel hız-deneyleriyle bulunur."},
-{"id":8,"difficulty":"medium","category":"Ortalama hız","question":"Ortalama tepkime hızı nasıl tanımlanır?","options":["Derişim değişiminin zaman değişimine oranı","Kütlenin hacme oranı","Sıcaklığın basınca oranı","Mol kütlesinin zamana oranı","Enerjinin hacme oranı"],"answer":0,"answerLetter":"A","solution":"Ortalama hız Δderişim/Δzaman olarak ifade edilir."},
-{"id":9,"difficulty":"medium","category":"Hız grafikleri","question":"Bir tepkimede zamanla girenlerin derişimi genellikle nasıl değişir?","options":["Azalır","Artar","Sabit kalır","Sıfırdan başlar ve artar","Önce artar sonra sonsuz olur"],"answer":0,"answerLetter":"A","solution":"Girenler ürünlere dönüştüğü için derişimleri zamanla azalır."},
-{"id":10,"difficulty":"hard","category":"Tepkime mekanizması","question":"Yavaş basamak için hangi ifade doğrudur?","options":["Tepkime mekanizmasının hız belirleyen basamağı olabilir","Her zaman en hızlı basamaktır","Katalizör tarafından yok edilir","Ürün oluşturamaz","Dengeyi tek başına belirler"],"answer":0,"answerLetter":"A","solution":"En yavaş basamak toplam tepkime hızını belirleyen basamak olabilir."},
-{"id":11,"difficulty":"medium","category":"Basınç","question":"Gaz tepkimesinde hacim azaltılırsa sabit sıcaklıkta derişimler nasıl etkilenir?","options":["Artar","Azalır","Değişmez","Sıfır olur","Yalnızca ürünler değişir"],"answer":0,"answerLetter":"A","solution":"Aynı mol gaz daha küçük hacme sıkıştığı için derişimler artar."},
-{"id":12,"difficulty":"hard","category":"Aktivasyon enerjisi","question":"Aktivasyon enerjisi çok yüksek olan tepkimeler için hangisi beklenir?","options":["Uygun koşul yoksa yavaş gerçekleşmeleri","Her zaman anında tamamlanmaları","Katalizörsüz hızlanmaları","Enerji gerektirmemeleri","Çarpışma yapmamaları"],"answer":0,"answerLetter":"A","solution":"Yüksek enerji engeli etkili çarpışma sayısını azaltabilir."},
-{"id":13,"difficulty":"medium","category":"Hız faktörleri","question":"Aşağıdakilerden hangisi tepkime hızını doğrudan etkileyen faktörlerden biridir?","options":["Sıcaklık","Ürünün adı","Atom sembolünün yazımı","Kabın rengi","Çözelti etiketi"],"answer":0,"answerLetter":"A","solution":"Sıcaklık, derişim, basınç, yüzey alanı ve katalizör hızı etkiler."},
-{"id":14,"difficulty":"hard","category":"Kataliz ve denge","question":"Katalizör dengeye ulaşma süresini nasıl etkiler?","options":["İleri ve geri tepkimeleri hızlandırarak kısaltır","Yalnızca ileri tepkimeyi hızlandırır","Dengeyi ürünlere kaydırır","Denge sabitini sıfırlar","Geri tepkimeyi durdurur"],"answer":0,"answerLetter":"A","solution":"Katalizör her iki yönü de hızlandırır; denge konumu ve sabiti değişmez."},
-{"id":15,"difficulty":"medium","category":"Çarpışma sıklığı","question":"Gaz taneciklerinin basıncını artırmak çarpışma sıklığını nasıl etkiler?","options":["Genellikle artırır","Azaltır","Değiştirmez","Çarpışmayı yok eder","Yalnızca rengi değiştirir"],"answer":0,"answerLetter":"A","solution":"Hacmin küçülmesi tanecikleri birbirine yaklaştırarak çarpışma sıklığını artırır."},
-{"id":16,"difficulty":"medium","category":"Tepkime hızı ölçümü","question":"Bir gazın oluştuğu tepkimenin hızı hangi ölçümle izlenebilir?","options":["Gaz hacminin zamanla değişimiyle","Çözeltinin rengi tek başına","Kabın rengiyle","Atom kütlesiyle","Çekirdek yüküyle"],"answer":0,"answerLetter":"A","solution":"Gaz hacmi veya basınç değişiminin zamana bağlı ölçümü hız hakkında bilgi verir."},
-{"id":17,"difficulty":"hard","category":"Hız derecesi","question":"Bir reaktanın derişimi iki katına çıkarıldığında hız dört katına çıkıyorsa hız bu reaktana göre kaçıncı derecedendir?","options":["İkinci","Birinci","Sıfırıncı","Üçüncü","Dördüncü"],"answer":0,"answerLetter":"A","solution":"Hız derişimin karesiyle orantılıysa ikinci dereceden bağımlılık vardır."},
-{"id":18,"difficulty":"medium","category":"Tepkime yolu","question":"Katalizörlü ve katalizörsüz tepkimelerde başlangıç ve son hâl için hangisi doğrudur?","options":["Aynıdır, yalnızca izlenen yol farklıdır","Son ürünler mutlaka farklıdır","Entalpi her zaman değişir","Girenler farklı elementlerdir","Denge oluşmaz"],"answer":0,"answerLetter":"A","solution":"Katalizör mekanizmayı ve aktivasyon enerjisini değiştirir, başlangıç-son hâlleri değiştirmez."},
-{"id":19,"difficulty":"hard","category":"Hız ve sıcaklık","question":"Sıcaklığın artırılması aşağıdakilerden hangisini doğrudan değiştirmeyebilir?","options":["Tepkime entalpisini","Etkili çarpışma sayısını","Ortalama kinetik enerjiyi","Tepkime hızını","Hız sabitini"],"answer":0,"answerLetter":"A","solution":"Sıcaklık hızı etkiler; ancak tepkimenin entalpi değişimi başlangıç-son hâllere bağlıdır."},
-{"id":20,"difficulty":"hard","category":"Hız değerlendirmesi","question":"Bir tepkimeyi hızlandırmak isteyen araştırmacı aşağıdakilerden hangisini uygulayabilir?","options":["Uygun katalizör kullanmak","Sıcaklığı düşürmek","Temas yüzeyini azaltmak","Girenleri seyreltmek","Gaz hacmini artırmak"],"answer":0,"answerLetter":"A","solution":"Uygun katalizör aktivasyon enerjisini düşürerek tepkimeyi hızlandırabilir."}
-]}
+{
+  "id": "ayt-kimya-tepkimelerde-hiz-test-1",
+  "title": "Kimyasal Tepkimelerde Hız Testi",
+  "lesson": "AYT Kimya",
+  "description": "Kimyasal tepkimelerde hız konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "N₂(g) + 3H₂(g) → 2NH₃(g) tepkimesinde N₂'nin harcanma hızı 0,1 M/s'dir.\nH₂'nin harcanma hızı kaç M/s'dir?",
+      "options": [
+        "0,1",
+        "0,2",
+        "0,3",
+        "0,4",
+        "0,6"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Hızlar katsayılarla orantılıdır: 3·0,1 = 0,3 M/s."
+    },
+    {
+      "id": 2,
+      "question": "Bir tepkimede katalizör kullanıldığında,\nI. Aktifleşme enerjisi düşer.\nII. Tepkime entalpisi değişmez.\nIII. Oluşan toplam ürün miktarı artar.\nyargılarından hangileri doğrudur? (Tepkime tam verimlidir.)",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Katalizör tepkimenin yolunu değiştirip hızı artırır. Ürün miktarı girenlerin miktarına bağlıdır."
+    },
+    {
+      "id": 3,
+      "question": "Sabit sıcaklıkta A(g) + B(g) → ürün tepkimesinde yalnızca A'nın derişimi 2 katına çıkarıldığında hız 4 katına, yalnızca B'nin derişimi 2 katına çıkarıldığında hız 2 katına çıkıyor.\nTepkimenin hız bağıntısı aşağıdakilerden hangisidir?",
+      "options": [
+        "k[A][B]",
+        "k[A][B]²",
+        "k[A]²[B]²",
+        "k[A]⁴[B]²",
+        "k[A]²[B]"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "A'nın üssü 2 (2² = 4), B'nin üssü 1 (2¹ = 2) bulunur."
+    },
+    {
+      "id": 4,
+      "question": "Bir çarpışmanın etkin olabilmesi için,\nI. taneciklerin uygun doğrultuda çarpışması,\nII. taneciklerin en az aktifleşme enerjisine sahip olması,\nIII. ortamda mutlaka katalizör bulunması\nkoşullarından hangileri gereklidir?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Katalizör, gereken enerjiyi düşürerek tepkimeyi hızlandırır; fakat etkin çarpışma için zorunlu değildir."
+    },
+    {
+      "id": 5,
+      "question": "NO₂(g) + F₂(g) → NO₂F(g) + F(g)   (yavaş)\nNO₂(g) + F(g) → NO₂F(g)   (hızlı)\nBasamaklarıyla gerçekleşen tepkimenin hız bağıntısı aşağıdakilerden hangisidir?",
+      "options": [
+        "k[NO₂]²[F₂]",
+        "k[NO₂][F]",
+        "k[NO₂F][F]",
+        "k[NO₂]²",
+        "k[NO₂][F₂]"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Basamaklı tepkimelerde hızı yavaş basamak belirler."
+    },
+    {
+      "id": 6,
+      "question": "Hız bağıntısı TH = k[X]²[Y] olan tepkime toplam kaçıncı derecedendir?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Üslerin toplamı 2 + 1 = 3'tür."
+    },
+    {
+      "id": 7,
+      "question": "Hız bağıntısı TH = k[A][B] olan tepkimede hız mol/L·s birimiyle verildiğinde hız sabitinin birimi aşağıdakilerden hangisidir?",
+      "options": [
+        "L/mol·s",
+        "mol/L·s",
+        "1/s",
+        "L²/mol²·s",
+        "mol/L"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "k = hız/([A][B]) = (mol/L·s)/(mol²/L²) = L/mol·s'dir."
+    },
+    {
+      "id": 8,
+      "question": "Eşit kütlede CaCO₃'ün aynı derişim ve sıcaklıktaki HCl çözeltisiyle tepkimesi hangi durumda en hızlı başlar?",
+      "options": [
+        "CaCO₃ tek parça hâlindeyken",
+        "CaCO₃ iri parçalar hâlindeyken",
+        "Asit çözeltisi soğutulduğunda",
+        "CaCO₃ ince toz hâlindeyken",
+        "Asit çözeltisi suyla seyreltildiğinde"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Temas yüzeyi arttıkça birim zamandaki etkin çarpışma sayısı artar."
+    },
+    {
+      "id": 9,
+      "question": "2 L'lik kapalı kapta bulunan 4 mol A gazından 10 saniye sonra 2 mol kalıyor.\nA'nın ortalama harcanma hızı kaç M/s'dir?",
+      "options": [
+        "0,05",
+        "0,1",
+        "0,2",
+        "0,4",
+        "1"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Derişim 2 M'dan 1 M'a düşer. Hız 1/10 = 0,1 M/s'dir."
+    },
+    {
+      "id": 10,
+      "question": "H₂O₂(suda) + I⁻(suda) → H₂O(s) + IO⁻(suda)\nH₂O₂(suda) + IO⁻(suda) → H₂O(s) + O₂(g) + I⁻(suda)\nBu mekanizmada katalizör aşağıdakilerden hangisidir?",
+      "options": [
+        "IO⁻",
+        "I⁻",
+        "H₂O₂",
+        "O₂",
+        "H₂O"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "I⁻ ilk basamakta girer, ikinci basamakta aynen geri oluşur. IO⁻ ise ara üründür."
+    },
+    {
+      "id": 11,
+      "question": "Bir tepkimenin geri aktifleşme enerjisi 75 kJ, entalpi değişimi +25 kJ'dür.\nİleri aktifleşme enerjisi kaç kJ'dür?",
+      "options": [
+        "25",
+        "50",
+        "75",
+        "100",
+        "125"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "ΔH = Eₐ(ileri) − Eₐ(geri) olduğundan ileri aktifleşme enerjisi 25 + 75 = 100 kJ'dür."
+    },
+    {
+      "id": 12,
+      "question": "Bir tepkimenin sıcaklığı artırıldığında aşağıdakilerden hangisi değişmez?",
+      "options": [
+        "Hız sabiti",
+        "Aktifleşme enerjisi",
+        "Etkin çarpışma sayısı",
+        "Ortalama kinetik enerji",
+        "Tepkime hızı"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Sıcaklık, eşik enerjisini aşan tanecik sayısını artırır. Aktifleşme enerjisi değişmez."
+    },
+    {
+      "id": 13,
+      "question": "Tek basamakta gerçekleşen 2A(g) + B(g) → C(g) tepkimesinin bulunduğu kabın hacmi sabit sıcaklıkta yarıya indiriliyor.\nTepkimenin başlangıç hızı kaç katına çıkar?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "16"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "TH = k[A]²[B]'dir. Derişimler 2 katına çıktığından hız 2²·2 = 8 katına çıkar."
+    },
+    {
+      "id": 14,
+      "question": "Sabit hacim ve sıcaklıkta gerçekleşen N₂(g) + 3H₂(g) → 2NH₃(g) tepkimesinin hızı aşağıdakilerden hangisi ölçülerek izlenebilir?",
+      "options": [
+        "Toplam basınçtaki azalma",
+        "Toplam basınçtaki artış",
+        "Toplam kütledeki azalma",
+        "Toplam atom sayısındaki değişme",
+        "Çözelti rengindeki koyulaşma"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Gaz mol sayısı 4'ten 2'ye indiği için basınç azalır. Kütle ve atom sayısı korunur."
+    },
+    {
+      "id": 15,
+      "question": "Bir tepkimede girenlerin potansiyel enerjisi 30 kJ, aktifleşmiş kompleksinki 110 kJ, ürünlerinki 50 kJ'dür.\nGeri tepkimenin aktifleşme enerjisi kaç kJ'dür?",
+      "options": [
+        "10",
+        "15",
+        "20",
+        "50",
+        "60"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Geri aktifleşme enerjisi 110 − 50 = 60 kJ'dür.",
+      "image": "gorseller/ayt/aytKimya/hiz-15.png",
+      "imageQuestion": "Potansiyel enerji-tepkime koordinatı grafiğine göre geri tepkimenin aktifleşme enerjisi kaç kJ'dür?"
+    },
+    {
+      "id": 16,
+      "question": "Bir tepkimede A maddesinin derişimi 30 saniyede 0,8 M'dan 0,2 M'a düşüyor.\nA'nın ortalama harcanma hızı kaç M/s'dir?",
+      "options": [
+        "0,01",
+        "0,02",
+        "0,03",
+        "0,06",
+        "0,2"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Hız = 0,6/30 = 0,02 M/s'dir."
+    },
+    {
+      "id": 17,
+      "question": "Oda sıcaklığında aşağıdaki tepkimelerden hangisinin en hızlı gerçekleşmesi beklenir?",
+      "options": [
+        "Ag⁺(suda) + Cl⁻(suda) → AgCl(k)",
+        "C₃H₈(g) + 5O₂(g) → 3CO₂(g) + 4H₂O(g)",
+        "4Fe(k) + 3O₂(g) → 2Fe₂O₃(k)",
+        "N₂(g) + 3H₂(g) → 2NH₃(g)",
+        "2CO(g) + O₂(g) → 2CO₂(g)"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Zıt yüklü iyonlar arasındaki çökelme tepkimelerinde bağ kopması gerekmediğinden tepkime çok hızlıdır."
+    },
+    {
+      "id": 18,
+      "question": "Tek basamakta gerçekleşen C(k) + O₂(g) → CO₂(g) tepkimesinin hız bağıntısı aşağıdakilerden hangisidir?",
+      "options": [
+        "k[C][O₂]",
+        "k[C]",
+        "k[CO₂]",
+        "k[C][O₂]²",
+        "k[O₂]"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Saf katıların derişimi sabit olduğundan hız bağıntısına yazılmaz."
+    },
+    {
+      "id": 19,
+      "question": "Hız bağıntısı TH = k[A][B] olan bir tepkimede [A] = 0,1 M ve [B] = 0,2 M iken hız 0,04 M/s ölçülüyor.\nHız sabiti k'nin sayısal değeri kaçtır?",
+      "options": [
+        "0,5",
+        "0,8",
+        "2",
+        "4",
+        "8"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "k = 0,04/(0,1·0,2) = 2'dir."
+    },
+    {
+      "id": 20,
+      "question": "NO₂(g) + F₂(g) → NO₂F(g) + F(g)   (yavaş)\nNO₂(g) + F(g) → NO₂F(g)   (hızlı)\nBu mekanizmadaki ara ürün aşağıdakilerden hangisidir?",
+      "options": [
+        "NO₂",
+        "F₂",
+        "NO₂F",
+        "F",
+        "NO₂ ve F₂"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Ara ürün bir basamakta oluşup sonraki basamakta harcanır. F, birinci basamakta oluşur ve ikincide harcanır."
+    }
+  ]
+}

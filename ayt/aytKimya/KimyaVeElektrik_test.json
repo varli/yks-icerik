@@ -1,23 +1,292 @@
-{"id":"ayt-kimya-kimya-ve-elektrik-test-1","title":"Kimya ve Elektrik Testi","lesson":"AYT Kimya","description":"Elektrokimya, galvanik hücreler, elektroliz ve pil potansiyeli konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Redoks","question":"Elektron veren tür hangi olayı gerçekleştirir?","options":["Yükseltgenme","İndirgenme","Nötrleşme","Çökelme","Hidroliz"],"answer":0,"answerLetter":"A","solution":"Elektron verme yükseltgenme, elektron alma indirgenmedir."},
-{"id":2,"difficulty":"easy","category":"Redoks","question":"Elektron alan tür için hangisi doğrudur?","options":["İndirgenir","Yükseltgenir","Asit olur","Baz olur","Çöker"],"answer":0,"answerLetter":"A","solution":"Elektron alan tür indirgenir."},
-{"id":3,"difficulty":"medium","category":"Galvanik hücre","question":"Galvanik pilde kimyasal enerji neye dönüşür?","options":["Elektrik enerjisine","Yalnızca ısıya","Kütleye","Ses enerjisine","Işık enerjisine zorunlu olarak"],"answer":0,"answerLetter":"A","solution":"Kendiliğinden gerçekleşen redoks tepkimesi elektrik enerjisi üretir."},
-{"id":4,"difficulty":"easy","category":"Anot-katot","question":"Galvanik pilde yükseltgenme hangi elektrotta gerçekleşir?","options":["Anotta","Katotta","Tuz köprüsünde","Dış devrede","Her ikisinde"],"answer":0,"answerLetter":"A","solution":"Yükseltgenme her zaman anotta gerçekleşir."},
-{"id":5,"difficulty":"easy","category":"Katot","question":"Galvanik pilde indirgenme hangi elektrotta gerçekleşir?","options":["Katotta","Anotta","Tuz köprüsünde","Tel üzerinde","Çözelti dışında"],"answer":0,"answerLetter":"A","solution":"Elektron alma yani indirgenme katotta gerçekleşir."},
-{"id":6,"difficulty":"medium","category":"Elektron akışı","question":"Galvanik pilde elektronlar dış devrede hangi yönde akar?","options":["Anottan katoda","Katottan anoda","Tuz köprüsünden anoda","Çözeltiden dışarı","Rastgele"],"answer":0,"answerLetter":"A","solution":"Elektronlar yükseltgenmenin olduğu anottan katoda doğru akar."},
-{"id":7,"difficulty":"medium","category":"Tuz köprüsü","question":"Tuz köprüsünün temel görevi nedir?","options":["Elektriksel nötrlüğü sağlamak ve iyon geçişini sağlamak","Elektron üretmek","Gerilimi sıfırlamak","Elektrotları eritmek","Suyu buharlaştırmak"],"answer":0,"answerLetter":"A","solution":"Tuz köprüsü iyon hareketiyle çözeltilerde yük birikmesini önler."},
-{"id":8,"difficulty":"medium","category":"Pil potansiyeli","question":"Standart pil potansiyeli hangi bağıntıyla bulunur?","options":["E°pil=E°katot-E°anot","E°pil=E°katot+E°anot","E°pil=E°anot-E°katot","E°pil=E°katot/E°anot","E°pil=0 her zaman"],"answer":0,"answerLetter":"A","solution":"İndirgenme potansiyelleri kullanılarak E°pil=E°katot−E°anot hesaplanır."},
-{"id":9,"difficulty":"hard","category":"Kendiliğindenlik","question":"E°pil pozitif ise redoks tepkimesi için hangisi doğrudur?","options":["Standart koşullarda kendiliğinden gerçekleşir","Kesinlikle gerçekleşmez","Yalnızca elektrolizle olur","Elektron alışverişi yoktur","Tepkime tersine dönemez"],"answer":0,"answerLetter":"A","solution":"Pozitif hücre potansiyeli standart koşullarda istemli tepkimeyi gösterir."},
-{"id":10,"difficulty":"medium","category":"Elektroliz","question":"Elektrolizde elektrik enerjisi neye dönüşür?","options":["Kimyasal enerjiye","Yalnızca mekanik enerjiye","Kütleye","Ses enerjisine","Yer çekimi enerjisine"],"answer":0,"answerLetter":"A","solution":"Elektroliz istemsiz kimyasal tepkimeyi dış elektrik enerjisiyle gerçekleştirir."},
-{"id":11,"difficulty":"easy","category":"Elektroliz elektrotları","question":"Elektrolizde de yükseltgenme hangi elektrotta gerçekleşir?","options":["Anotta","Katotta","Her ikisinde","Tuz köprüsünde","Güç kaynağında"],"answer":0,"answerLetter":"A","solution":"Anot her sistemde yükseltgenme elektrodudur."},
-{"id":12,"difficulty":"medium","category":"Elektroliz yasası","question":"Elektrolizde açığa çıkan madde miktarı hangi büyüklüklerle ilişkilidir?","options":["Geçen yük ve mol elektron sayısıyla","Yalnızca sıcaklıkla","Kabın hacmiyle yalnızca","Elektrodun rengiyle","Basınçla yalnızca"],"answer":0,"answerLetter":"A","solution":"Faraday yasasına göre madde miktarı geçen elektrik yüküyle orantılıdır."},
-{"id":13,"difficulty":"medium","category":"Faraday sabiti","question":"Bir mol elektronun taşıdığı elektrik yüküne ne ad verilir?","options":["Faraday sabiti","Avogadro sabiti","Gaz sabiti","Planck sabiti","Boltzmann sabiti"],"answer":0,"answerLetter":"A","solution":"Bir mol elektron yükü yaklaşık 96500 C olup Faraday sabitidir."},
-{"id":14,"difficulty":"hard","category":"Korozyon","question":"Demirin oksijen ve su etkisiyle paslanması hangi olaya örnektir?","options":["Korozyon","Elektroliz","Nötrleşme","Çökelme","Süblimleşme"],"answer":0,"answerLetter":"A","solution":"Metallerin çevre etkisiyle yükseltgenerek bozulmasına korozyon denir."},
-{"id":15,"difficulty":"medium","category":"Korozyon önleme","question":"Demiri paslanmaya karşı koruma yöntemlerinden biri hangisidir?","options":["Galvanizleme","Suya bırakma","Oksijen miktarını artırma","Asitleme","Isıtıp açıkta bırakma"],"answer":0,"answerLetter":"A","solution":"Demirin çinko ile kaplanması galvanizleme korozyonu önler."},
-{"id":16,"difficulty":"hard","category":"Nernst ilişkisi","question":"Elektrot potansiyeli hangi koşullardan etkilenebilir?","options":["İyon derişimi ve sıcaklıktan","Yalnızca elektrodun renginden","Kabın şeklinden yalnızca","Ses frekansından","Kütle çekiminden"],"answer":0,"answerLetter":"A","solution":"Elektrot potansiyeli derişim, sıcaklık ve gaz basıncı gibi koşullara bağlıdır."},
-{"id":17,"difficulty":"medium","category":"Pil kullanımı","question":"Bir pil çalışırken anotta ne olur?","options":["Yükseltgenme ve elektron üretimi","İndirgenme ve elektron tüketimi","Tuz oluşumu zorunlu olarak","Su buharlaşması","Elektron yok olması"],"answer":0,"answerLetter":"A","solution":"Anot maddesi yükseltgenir ve dış devreye elektron verir."},
-{"id":18,"difficulty":"hard","category":"Derişim pili","question":"Derişim pilinde elektrik enerjisinin kaynağı nedir?","options":["Aynı tür iyonların derişim farkı","Farklı metallerin kütlesi","Sıcaklık farkı zorunlu olarak","Basınç farkı yalnızca","Elektrot rengi"],"answer":0,"answerLetter":"A","solution":"Derişim farkı iyonların hareketini ve pil potansiyelini oluşturur."},
-{"id":19,"difficulty":"medium","category":"Elektrik yükü","question":"Bir devreden geçen yük miktarı hangi bağıntıyla hesaplanır?","options":["Q=It","Q=I/t","Q=I+t","Q=V/I","Q=IR"],"answer":0,"answerLetter":"A","solution":"Sabit akım için yük Q=I·t bağıntısıyla bulunur."},
-{"id":20,"difficulty":"hard","category":"Genel elektrokimya","question":"Elektrokimyasal hücrelerde anot ve katot için değişmeyen bilgi hangisidir?","options":["Anotta yükseltgenme, katotta indirgenme olur","Anotta indirgenme, katotta yükseltgenme olur","İkisinde de yalnızca indirgenme olur","Elektrotların görevi yoktur","Elektronlar katottan anoda akar"
-],"answer":0,"answerLetter":"A","solution":"Anot-katot tanımı elektrot türünden bağımsız olarak yükseltgenme ve indirgenmeye dayanır."
-}]}
+{
+  "id": "ayt-kimya-kimya-ve-elektrik-test-1",
+  "title": "Kimya ve Elektrik Testi",
+  "lesson": "AYT Kimya",
+  "description": "Elektrokimya, galvanik hücreler, elektroliz ve pil potansiyeli konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "KMnO₄ bileşiğinde manganın yükseltgenme basamağı kaçtır?",
+      "options": [
+        "+7",
+        "+2",
+        "+4",
+        "+5",
+        "+6"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "+1 + Mn + 4·(−2) = 0 ise Mn = +7'dir."
+    },
+    {
+      "id": 2,
+      "question": "Cr₂O₇²⁻ iyonunda kromun yükseltgenme basamağı kaçtır?",
+      "options": [
+        "+3",
+        "+5",
+        "+7",
+        "+12",
+        "+6"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "2Cr + 7·(−2) = −2 ise 2Cr = 12 ve Cr = +6'dır."
+    },
+    {
+      "id": 3,
+      "question": "Zn(k) + Cu²⁺(suda) → Zn²⁺(suda) + Cu(k) tepkimesinde indirgen madde aşağıdakilerden hangisidir?",
+      "options": [
+        "Cu²⁺",
+        "Zn²⁺",
+        "Cu",
+        "Zn ve Cu",
+        "Zn"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Zn elektron vererek yükseltgenir ve Cu²⁺'yi indirger; indirgendir."
+    },
+    {
+      "id": 4,
+      "question": "Asidik ortamda gerçekleşen MnO₄⁻ + Fe²⁺ + H⁺ → Mn²⁺ + Fe³⁺ + H₂O tepkimesi en küçük tam sayılarla denkleştirildiğinde Fe²⁺'nin katsayısı kaç olur?",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "5",
+        "8"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Mn 5 elektron alır (+7'den +2'ye), her Fe²⁺ 1 elektron verir. Fe²⁺'nin katsayısı 5'tir."
+    },
+    {
+      "id": 5,
+      "question": "Standart koşullarda Zn-Cu pilinin gerilimi kaç volttur? (Zn²⁺/Zn: E° = −0,76 V, Cu²⁺/Cu: E° = +0,34 V)",
+      "options": [
+        "0,34",
+        "0,42",
+        "0,76",
+        "1,10",
+        "1,52"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "E°pil = E°katot − E°anot = 0,34 − (−0,76) = 1,10 V'tur.",
+      "image": "gorseller/ayt/aytKimya/elektrik-05.png",
+      "imageQuestion": "Şekildeki standart Zn-Cu pilinin gerilimi kaç volttur? (Zn²⁺/Zn: −0,76 V, Cu²⁺/Cu: +0,34 V)"
+    },
+    {
+      "id": 6,
+      "question": "Zn-Cu galvanik pili çalışırken aşağıdakilerden hangisi gerçekleşir? (Zn, Cu'dan aktiftir.)",
+      "options": [
+        "Cu elektrotun kütlesi azalır.",
+        "Elektronlar dış devrede Cu'dan Zn'ye akar.",
+        "Zn elektrotun kütlesi azalır.",
+        "Zn elektrotta indirgenme olur.",
+        "Cu²⁺ derişimi artar."
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Zn anottur ve yükseltgenerek çözünür. Katotta Cu²⁺ indirgenip Cu elektrotta birikir."
+    },
+    {
+      "id": 7,
+      "question": "Galvanik pilde tuz köprüsünün görevi aşağıdakilerden hangisidir?",
+      "options": [
+        "Elektronların çözeltiden geçmesini sağlamak",
+        "Elektrotların kütlesini sabit tutmak",
+        "Pil tepkimesinin sıcaklığını artırmak",
+        "Çözeltileri tamamen karıştırmak",
+        "Yarı hücrelerde yük denkliğini sağlamak"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Tuz köprüsündeki anyonlar anoda, katyonlar katoda doğru gider. Elektronlar dış devreden akar."
+    },
+    {
+      "id": 8,
+      "question": "Zn(k) + Cu²⁺(suda) → Zn²⁺(suda) + Cu(k) pilinde aşağıdaki işlemlerden hangisi pil gerilimini artırır?",
+      "options": [
+        "Cu²⁺ derişimini artırmak",
+        "Zn²⁺ derişimini artırmak",
+        "Zn elektrotun kütlesini artırmak",
+        "Cu elektrotun yüzeyini büyütmek",
+        "Cu²⁺ bulunan kaba su eklemek"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Cu²⁺ girenlerdedir; derişimi artınca tepkime ürünlere kayar. Elektrotların kütlesi ve yüzeyi gerilimi etkilemez."
+    },
+    {
+      "id": 9,
+      "question": "25 °C'de Zn-Cu pilinde [Zn²⁺] = 1 M ve [Cu²⁺] = 0,01 M'dır. E°pil = 1,10 V olduğuna göre pil gerilimi kaç volttur? (E = E° − (0,06/n)·logQ)",
+      "options": [
+        "0,98",
+        "1,04",
+        "1,07",
+        "1,13",
+        "1,16"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Q = 1/0,01 = 100, n = 2'dir. E = 1,10 − 0,03·2 = 1,04 V olur."
+    },
+    {
+      "id": 10,
+      "question": "Elektrotları aynı metal olan ve gerilimini yalnızca iyon derişimleri farkından alan piller hangi adla bilinir?",
+      "options": [
+        "Derişim pili",
+        "Yakıt pili",
+        "Kuru pil",
+        "Lityum iyon pili",
+        "Akümülatör"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Derişim pillerinde standart pil gerilimi sıfırdır. Derişimler eşitlendiğinde pil durur."
+    },
+    {
+      "id": 11,
+      "question": "CuSO₄ çözeltisinin elektrolizinde devreden 0,2 mol elektron geçiyor.\nKatotta kaç gram bakır toplanır? (Cu: 64 g/mol)",
+      "options": [
+        "3,2",
+        "6,4",
+        "12,8",
+        "19,2",
+        "32"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Cu²⁺ + 2e⁻ → Cu olduğundan 0,1 mol, yani 6,4 g bakır toplanır."
+    },
+    {
+      "id": 12,
+      "question": "AgNO₃ çözeltisinden 9650 s süreyle 2 A akım geçiriliyor.\nKatotta kaç gram gümüş toplanır? (Ag: 108 g/mol, 1 F = 96500 C)",
+      "options": [
+        "5,4",
+        "10,8",
+        "21,6",
+        "43,2",
+        "54"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Q = 2·9650 = 19300 C, yani 0,2 mol e⁻'dir. 0,2 mol Ag 21,6 g'dır."
+    },
+    {
+      "id": 13,
+      "question": "Erimiş NaCl'nin elektrolizinde katotta ve anotta sırasıyla hangi maddeler oluşur?",
+      "options": [
+        "Cl₂ ve Na",
+        "H₂ ve Cl₂",
+        "Na ve O₂",
+        "Na ve Cl₂",
+        "H₂ ve O₂"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Katotta Na⁺ indirgenir, anotta Cl⁻ yükseltgenir. Ortamda su yoktur."
+    },
+    {
+      "id": 14,
+      "question": "Derişik NaCl'nin sulu çözeltisi elektroliz edildiğinde katotta hangi madde açığa çıkar?",
+      "options": [
+        "Na",
+        "Cl₂",
+        "O₂",
+        "H₂",
+        "HCl"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Suyun indirgenmesi Na⁺'nınkinden kolaydır; katotta H₂ gazı çıkar ve ortam bazikleşir."
+    },
+    {
+      "id": 15,
+      "question": "Suyun elektrolizinde katotta normal koşullarda 4,48 L H₂ gazı toplanıyor.\nAnotta aynı koşullarda kaç L O₂ gazı toplanır?",
+      "options": [
+        "1,12",
+        "2,24",
+        "4,48",
+        "8,96",
+        "11,2"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "2H₂O → 2H₂ + O₂ olduğundan oksijenin hacmi hidrojeninkinin yarısıdır."
+    },
+    {
+      "id": 16,
+      "question": "Demir bir boruyu katodik korumayla paslanmaktan korumak için boruya aşağıdaki metallerden hangisi bağlanabilir? (İndirgenme potansiyelleri: Mg −2,37, Fe −0,44, Sn −0,14, Cu +0,34, Ag +0,80 V)",
+      "options": [
+        "Sn",
+        "Mg",
+        "Cu",
+        "Ag",
+        "Sn veya Cu"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Bağlanan metal demirden daha kolay yükseltgenmelidir. Magnezyum kurban elektrot olur ve demir katot olarak korunur."
+    },
+    {
+      "id": 17,
+      "question": "Bir demir kaşığı elektrolizle gümüş kaplamak için aşağıdaki düzeneklerden hangisi kurulmalıdır?",
+      "options": [
+        "Kaşık katoda, gümüş anoda bağlanır.",
+        "Kaşık anoda, gümüş katoda bağlanır.",
+        "Kaşık ve gümüş anoda bağlanır.",
+        "Kaşık katoda bağlanır, çözelti Fe²⁺ içerir.",
+        "Kaşık çözeltiye konur, üretece bağlanmaz."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Kaplanacak cisim katottur; çözelti Ag⁺ içerir. Ag⁺ iyonları katotta indirgenip kaşığı kaplar."
+    },
+    {
+      "id": 18,
+      "question": "İndirgenme potansiyelleri Zn²⁺/Zn −0,76 V, Cu²⁺/Cu +0,34 V ve Ag⁺/Ag +0,80 V'tur.\nAşağıdaki tepkimelerden hangisi standart koşullarda istemlidir?",
+      "options": [
+        "2Ag(k) + Cu²⁺(suda) → 2Ag⁺(suda) + Cu(k)",
+        "Cu(k) + Zn²⁺(suda) → Cu²⁺(suda) + Zn(k)",
+        "2Ag(k) + Zn²⁺(suda) → 2Ag⁺(suda) + Zn(k)",
+        "Cu(k) + 2H⁺(suda) → Cu²⁺(suda) + H₂(g)",
+        "Cu(k) + 2Ag⁺(suda) → Cu²⁺(suda) + 2Ag(k)"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "E° = 0,80 − 0,34 = +0,46 V'tur. Pil gerilimi pozitif olan tepkimeler istemlidir."
+    },
+    {
+      "id": 19,
+      "question": "Hidrojen-oksijen yakıt piliyle ilgili,\nI. Kimyasal enerji doğrudan elektrik enerjisine dönüşür.\nII. Net tepkimenin ürünü sudur.\nIII. Hidrojen anotta indirgenir.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Hidrojen anotta yükseltgenir, oksijen katotta indirgenir."
+    },
+    {
+      "id": 20,
+      "question": "Galvanik ve elektrolitik hücrelerin ikisi için de aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Anot negatif kutuptur.",
+        "Tepkime istemlidir.",
+        "Yükseltgenme anotta gerçekleşir.",
+        "Dışarıdan elektrik enerjisi verilir.",
+        "Kimyasal enerji elektriğe dönüşür."
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Her iki hücrede yükseltgenme anotta, indirgenme katotta olur. Anotun işareti galvanikte −, elektrolitikte +'dır."
+    }
+  ]
+}

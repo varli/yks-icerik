@@ -1,22 +1,290 @@
-{"id":"ayt-kimya-enerji-kaynaklari-bilimsel-gelismeler-test-1","title":"Enerji Kaynakları ve Bilimsel Gelişmeler Testi","lesson":"AYT Kimya","description":"Yenilenebilir enerji kaynakları, yakıtlar, bataryalar ve sürdürülebilir kimya konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Yenilenebilir enerji","question":"Aşağıdakilerden hangisi yenilenebilir enerji kaynağıdır?","options":["Güneş enerjisi","Kömür","Petrol","Doğal gaz","Uran yum"],"answer":0,"answerLetter":"A","solution":"Güneş enerjisi doğal süreçlerle sürekli yenilenebilen bir kaynaktır."},
-{"id":2,"difficulty":"easy","category":"Fosil yakıt","question":"Aşağıdakilerden hangisi fosil yakıttır?","options":["Kömür","Rüzgâr","Güneş","Jeotermal","Hidroelektrik"],"answer":0,"answerLetter":"A","solution":"Kömür, milyonlarca yılda oluşan fosil yakıttır."},
-{"id":3,"difficulty":"medium","category":"Yanma","question":"Fosil yakıtların tam yanmasında temel ürünler hangileridir?","options":["CO2 ve H2O","CO ve H2","C ve O2","H2 ve O2","SO2 ve N2"],"answer":0,"answerLetter":"A","solution":"Hidrokarbonların tam yanması CO2 ve H2O oluşturur."},
-{"id":4,"difficulty":"medium","category":"Sera etkisi","question":"Karbondioksit artışının önemli çevresel sonuçlarından biri nedir?","options":["Sera etkisinin ve küresel ısınmanın artması","Oksijenin tamamen yok olması","Yer çekiminin azalması","Deniz suyunun tamamen donması","Güneş’in sönmesi"],"answer":0,"answerLetter":"A","solution":"CO2 sera gazı olduğundan atmosferde ısı tutulmasını artırır."},
-{"id":5,"difficulty":"easy","category":"Güneş enerjisi","question":"Güneş pillerinde ışık enerjisinin elektrik enerjisine dönüşmesini sağlayan etki hangisidir?","options":["Fotovoltaik etki","Elektroliz","Korozyon","Nötrleşme","Süblimleşme"],"answer":0,"answerLetter":"A","solution":"Fotovoltaik hücreler ışığı doğrudan elektrik enerjisine dönüştürür."},
-{"id":6,"difficulty":"medium","category":"Rüzgâr enerjisi","question":"Rüzgâr türbininde temel enerji dönüşümü hangisidir?","options":["Havanın kinetik enerjisinden elektrik enerjisine","Kimyasal enerjiden ses enerjisine","Nükleer enerjiden ısıya","Elektrikten kütleye","Işık enerjisinden yakıta"],"answer":0,"answerLetter":"A","solution":"Rüzgârın hareket enerjisi türbin ve jeneratörle elektriğe çevrilir."},
-{"id":7,"difficulty":"medium","category":"Jeotermal enerji","question":"Jeotermal enerji hangi kaynaktan elde edilir?","options":["Yer altındaki ısıdan","Güneş ışığından yalnızca","Rüzgâr hareketinden","Deniz tuzundan","Kömür yanmasından"],"answer":0,"answerLetter":"A","solution":"Jeotermal enerji, Dünya’nın iç ısısından yararlanır."},
-{"id":8,"difficulty":"medium","category":"Biyoyakıt","question":"Biyoyakıtlar genel olarak hangi kaynaktan elde edilir?","options":["Biyokütleden","Metallerden","Mineral tuzlardan","Saf sudan","Soygazlardan"],"answer":0,"answerLetter":"A","solution":"Biyoyakıtlar bitkisel ve hayvansal organik maddelerden üretilir."},
-{"id":9,"difficulty":"hard","category":"Hidrojen enerjisi","question":"Hidrojen yakıt hücresinde ideal ürünlerden biri hangisidir?","options":["Su","Kömür","Kükürt dioksit","Amonyak zorunlu olarak","Metan"],"answer":0,"answerLetter":"A","solution":"Hidrojenin oksijenle tepkimesi elektrik enerjisi ve su oluşturur."},
-{"id":10,"difficulty":"medium","category":"Yakıt hücresi","question":"Yakıt hücreleri için hangisi doğrudur?","options":["Kimyasal enerjiyi doğrudan elektrik enerjisine dönüştürür","Yalnızca ısı üretir","Yakıt kullanmaz","Elektrik enerjisini yakıta çevirir","Her zaman kömür yakar"],"answer":0,"answerLetter":"A","solution":"Yakıt hücreleri redoks tepkimesinden elektrik üretir."},
-{"id":11,"difficulty":"easy","category":"Pil","question":"Pillerde kimyasal enerji hangi enerjiye dönüşür?","options":["Elektrik enerjisine","Yalnızca ışığa","Kütleye","Ses enerjisine","Nükleer enerjiye"],"answer":0,"answerLetter":"A","solution":"Galvanik hücrelerde kendiliğinden redoks tepkimesi elektrik üretir."},
-{"id":12,"difficulty":"medium","category":"Şarj edilebilir pil","question":"Şarj edilebilir piller için hangisi doğrudur?","options":["Tersinir tepkimelerle yeniden kullanılabilirler","Tek kullanımlıktır","Hiç kimyasal değişim olmaz","Yalnızca ısı üretir","Elektron taşımaz"],"answer":0,"answerLetter":"A","solution":"Dış elektrik enerjisi verilerek tepkimeleri tersine çevrilebilir."},
-{"id":13,"difficulty":"hard","category":"Lityum iyon pil","question":"Lityum iyon pillerin yaygın olmasının nedenlerinden biri nedir?","options":["Yüksek enerji yoğunluğuna sahip olmaları","Hiç şarj edilememeleri","Çok düşük gerilim üretmeleri","Su içermeleri zorunluluğu","Kütlelerinin sonsuz olması"],"answer":0,"answerLetter":"A","solution":"Lityum iyon piller yüksek enerji yoğunluğu ve tekrar şarj edilebilme avantajına sahiptir."},
-{"id":14,"difficulty":"medium","category":"Nükleer enerji","question":"Nükleer santrallerde enerji genellikle hangi olaydan elde edilir?","options":["Çekirdek fisyonundan","Kömürün yanmasından","Rüzgâr hareketinden","Kimyasal nötrleşmeden","Buzun erimesinden"],"answer":0,"answerLetter":"A","solution":"Nükleer santrallerde ağır çekirdeklerin fisyonundan açığa çıkan ısı kullanılır."},
-{"id":15,"difficulty":"hard","category":"Enerji verimi","question":"Enerji dönüşümünde verimin yüzde 100’den küçük olmasının temel nedeni nedir?","options":["Enerjinin bir kısmının ısı ve diğer kayıplara gitmesi","Enerjinin yok olması","Kütlenin sıfır olması","Elektronların durması","Yasaların geçersiz olması"],"answer":0,"answerLetter":"A","solution":"Enerji korunur ancak bir kısmı kullanılamayan ısıya dönüşebilir."},
-{"id":16,"difficulty":"medium","category":"Sürdürülebilirlik","question":"Sürdürülebilir kimyanın amaçlarından biri hangisidir?","options":["Atığı ve çevresel zararı azaltmak","Daha fazla toksik atık üretmek","Enerjiyi boşa harcamak","Yenilenemeyen kaynakları artırmak","Verimi düşürmek"],"answer":0,"answerLetter":"A","solution":"Sürdürülebilir kimya daha az tehlikeli madde, atık ve enerji kullanmayı hedefler."},
-{"id":17,"difficulty":"medium","category":"Geri dönüşüm","question":"Geri dönüşümün kimyasal ve çevresel faydası nedir?","options":["Hammadde ve enerji tüketimini azaltmak","Atık miktarını artırmak","Yakıt tüketimini artırmak","Madenleri hızlı tüketmek","Suyu kirletmek"],"answer":0,"answerLetter":"A","solution":"Geri dönüşüm yeni hammadde çıkarma ve üretim enerjisi ihtiyacını azaltır."},
-{"id":18,"difficulty":"hard","category":"Yeşil kimya","question":"Yeşil kimyada atom ekonomisi neyi amaçlar?","options":["Tepkime atomlarının mümkün olduğunca ürüne katılmasını","Daha çok yan ürün oluşturmayı","Atıkları artırmayı","Sadece yüksek sıcaklık kullanmayı","Katalizörü yok etmeyi"],"answer":0,"answerLetter":"A","solution":"Atom ekonomisi, başlangıç maddelerindeki atomların çoğunun üründe bulunmasını hedefler."},
-{"id":19,"difficulty":"medium","category":"Katalizör","question":"Enerji verimliliği açısından katalizörün görevi nedir?","options":["Aktivasyon enerjisini düşürmek","Tepkimeyi her zaman durdurmak","Ürün miktarını sıfırlamak","Denge sabitini zorunlu değiştirmek","Enerjiyi yok etmek"],"answer":0,"answerLetter":"A","solution":"Katalizör alternatif yol sağlayarak aktivasyon enerjisini düşürür."},
-{"id":20,"difficulty":"hard","category":"Bilimsel gelişme","question":"Yeni enerji teknolojilerinin geliştirilmesinde kimyanın rolü nedir?","options":["Malzeme, yakıt, elektrot ve depolama sistemlerini geliştirmek","Yalnızca sıcaklık ölçmek","Enerjiyi yok etmek","Elektronları ortadan kaldırmak","Sadece renk değişimini incelemek"],"answer":0,"answerLetter":"A","solution":"Kimya yeni pil, yakıt hücresi, katalizör ve enerji depolama malzemelerinin geliştirilmesini sağlar."
-}]}
+{
+  "id": "ayt-kimya-enerji-kaynaklari-bilimsel-gelismeler-test-1",
+  "title": "Enerji Kaynakları ve Bilimsel Gelişmeler Testi",
+  "lesson": "AYT Kimya",
+  "description": "Yenilenebilir enerji kaynakları, yakıtlar, bataryalar ve sürdürülebilir kimya konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Aşağıdakilerden hangisi fosil yakıttır?",
+      "options": [
+        "Biyodizel",
+        "Hidrojen",
+        "Uranyum",
+        "Doğal gaz",
+        "Biyogaz"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Doğal gaz, petrol ve kömür milyonlarca yılda canlı kalıntılarından oluşan fosil yakıtlardır."
+    },
+    {
+      "id": 2,
+      "question": "Aşağıdaki enerji kaynaklarından hangisi yenilenebilir değildir?",
+      "options": [
+        "Güneş",
+        "Rüzgâr",
+        "Kömür",
+        "Jeotermal",
+        "Hidroelektrik"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Kömürün oluşumu milyonlarca yıl sürer; tüketildiğinde insan yaşamı ölçeğinde yenilenmez."
+    },
+    {
+      "id": 3,
+      "question": "Doğal gazın hacimce en büyük bileşeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Metan",
+        "Etan",
+        "Propan",
+        "Bütan",
+        "Azot"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Doğal gazın büyük bölümü CH₄'tür. Az miktarda etan, propan, azot ve CO₂ bulunabilir."
+    },
+    {
+      "id": 4,
+      "question": "Ham petrolün rafineride bileşenlerine ayrılmasında kullanılan temel yöntem aşağıdakilerden hangisidir?",
+      "options": [
+        "Süzme",
+        "Mıknatısla ayırma",
+        "Kristallendirme",
+        "Elektroliz",
+        "Ayrımsal damıtma"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Petrolün bileşenleri kaynama noktaları farkından yararlanılarak ayrılır."
+    },
+    {
+      "id": 5,
+      "question": "Mutfak tüplerinde kullanılan LPG'nin temel bileşenleri aşağıdakilerden hangisidir?",
+      "options": [
+        "Propan ve bütan",
+        "Metan ve etan",
+        "Etanol ve metanol",
+        "Benzen ve toluen",
+        "Hidrojen ve metan"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "LPG, basınçla sıvılaştırılmış petrol gazıdır ve başlıca propan ile bütandan oluşur."
+    },
+    {
+      "id": 6,
+      "question": "Aşağıdaki kömür türlerinden hangisinin karbon yüzdesi en yüksektir?",
+      "options": [
+        "Linyit",
+        "Taş kömürü",
+        "Turba",
+        "Alt bitümlü kömür",
+        "Antrasit"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Kömürleşme arttıkça karbon oranı artar: turba, linyit, taş kömürü, antrasit."
+    },
+    {
+      "id": 7,
+      "question": "Kükürt içeren yakıtların yanmasıyla oluşan ve asit yağmurlarına neden olan gaz aşağıdakilerden hangisidir?",
+      "options": [
+        "CO",
+        "CH₄",
+        "N₂",
+        "SO₂",
+        "O₂"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "SO₂, atmosferde su ve oksijenle sülfüroz ve sülfürik aside dönüşür. Azot oksitler de asit yağmurlarına katkı yapar."
+    },
+    {
+      "id": 8,
+      "question": "Bitkisel yağların metanolle tepkimesinden elde edilen yakıt aşağıdakilerden hangisidir?",
+      "options": [
+        "Biyodizel",
+        "Biyogaz",
+        "LPG",
+        "Kok kömürü",
+        "Doğal gaz"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Yağlardaki trigliseritler katalizör eşliğinde metanolle tepkimeye girerek yağ asidi metil esterlerini (biyodizel) oluşturur."
+    },
+    {
+      "id": 9,
+      "question": "Organik atıkların oksijensiz ortamda mikroorganizmalarca parçalanmasıyla oluşan biyogazın yakıt değeri taşıyan ana bileşeni aşağıdakilerden hangisidir?",
+      "options": [
+        "CO₂",
+        "CH₄",
+        "N₂",
+        "H₂O",
+        "O₂"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Biyogaz başlıca metan ve karbondioksitten oluşur. Yanıcı olan metandır."
+    },
+    {
+      "id": 10,
+      "question": "Şeker pancarı ve mısır gibi bitkilerin mayalanmasıyla elde edilip benzine katılabilen yakıt aşağıdakilerden hangisidir?",
+      "options": [
+        "Biyodizel",
+        "Fuel oil",
+        "Metil tersiyer bütil eter",
+        "Gliserin",
+        "Biyoetanol"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Şekerlerin fermantasyonuyla etanol ve CO₂ oluşur."
+    },
+    {
+      "id": 11,
+      "question": "Hidrojenin yakıt olarak kullanılmasıyla ilgili,\nI. Yandığında temel ürün sudur.\nII. Birim kütle başına verdiği enerji benzininkinden büyüktür.\nIII. Doğada serbest hâlde bol bulunduğundan üretilmesi gerekmez.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Hidrojen çoğunlukla bileşiklerinde bulunur; sudan veya hidrokarbonlardan enerji harcanarak elde edilir."
+    },
+    {
+      "id": 12,
+      "question": "Hidrojen üretiminin aşağıdaki yollarından hangisinde karbon salımı en azdır?",
+      "options": [
+        "Doğal gazın su buharıyla tepkimesi",
+        "Kömürün gazlaştırılması",
+        "Kömür santrali elektriğiyle suyun elektrolizi",
+        "Petrol ürünlerinin parçalanması",
+        "Rüzgâr elektriğiyle suyun elektrolizi"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Hidrojen bir enerji taşıyıcısıdır; ne kadar çevreci olduğu üretiminde kullanılan enerjiye bağlıdır."
+    },
+    {
+      "id": 13,
+      "question": "Güneş pilleri (fotovoltaik hücreler) hangi enerji dönüşümünü gerçekleştirir?",
+      "options": [
+        "Elektrik enerjisini ışık enerjisine",
+        "Işık enerjisini elektrik enerjisine",
+        "Kimyasal enerjiyi ısı enerjisine",
+        "Isı enerjisini kimyasal enerjiye",
+        "Hareket enerjisini elektrik enerjisine"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Yarı iletken malzeme soğurduğu ışıkla elektronları harekete geçirir ve elektrik akımı oluşur."
+    },
+    {
+      "id": 14,
+      "question": "Güneş pili yapımında en yaygın kullanılan yarı iletken element aşağıdakilerden hangisidir?",
+      "options": [
+        "Bakır",
+        "Silisyum",
+        "Helyum",
+        "Kükürt",
+        "Demir"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Silisyum bir yarı metaldir. İletkenliği az miktarda bor veya fosfor katılarak ayarlanır."
+    },
+    {
+      "id": 15,
+      "question": "Nükleer santrallerde yaygın olarak yararlanılan tepkime türü aşağıdakilerden hangisidir?",
+      "options": [
+        "Füzyon",
+        "Yanma",
+        "Fisyon",
+        "Nötrleşme",
+        "Esterleşme"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Uranyum-235 gibi ağır çekirdekler nötronla bölünür ve açığa çıkan ısıyla elektrik üretilir."
+    },
+    {
+      "id": 16,
+      "question": "Nükleer enerji santralleriyle ilgili,\nI. Elektrik üretimi sırasında fosil yakıt yakılmaz.\nII. Uzun süre güvenle saklanması gereken radyoaktif atıklar oluşur.\nIII. Kullanılan uranyum yenilenebilir bir kaynaktır.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Uranyum yer kabuğunda sınırlı miktarda bulunur ve yenilenebilir değildir."
+    },
+    {
+      "id": 17,
+      "question": "Nanoteknoloji genellikle hangi boyut aralığındaki yapılarla ilgilenir?",
+      "options": [
+        "1-100 mikrometre",
+        "1-100 nanometre",
+        "1-100 milimetre",
+        "1-100 santimetre",
+        "1-100 pikometre"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "1 nm = 10⁻⁹ m'dir. Bu boyutta maddelerin optik, elektriksel ve kimyasal özellikleri değişebilir."
+    },
+    {
+      "id": 18,
+      "question": "Aynı maddenin nanoparçacıklarının iri parçalarına göre daha tepkin olmasının başlıca nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Yüzey alanı/hacim oranının büyük olması",
+        "Toplam kütlesinin daha büyük olması",
+        "Atom numarasının değişmesi",
+        "Yüzeyindeki atom oranının azalması",
+        "Çekirdeğinin kararsızlaşması"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Parçacık küçüldükçe yüzeyde bulunan atomların oranı artar."
+    },
+    {
+      "id": 19,
+      "question": "Sürdürülebilirlik kavramı aşağıdakilerden hangisini anlatır?",
+      "options": [
+        "Kaynakları en kısa sürede tüketmeyi",
+        "Yalnızca fosil yakıt kullanmayı",
+        "Üretimi tamamen durdurmayı",
+        "Gelecek kuşakları gözeterek kaynak kullanmayı",
+        "Atıkları doğrudan toprağa gömmeyi"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Bugünün gereksinimleri, gelecek kuşakların gereksinimlerini karşılama olanağı azaltılmadan karşılanır."
+    },
+    {
+      "id": 20,
+      "question": "Aşağıdakilerden hangisi yeşil kimya ilkelerine uygundur?",
+      "options": [
+        "Zehirli çözücü kullanımını artırmak",
+        "Tepkimelerde ham maddeyi fazla harcamak",
+        "Katalizör kullanımından kaçınmak",
+        "Atığı oluşmadan önlemek",
+        "Kalıcı ve parçalanmayan ürünler tasarlamak"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Yeşil kimya atığı önlemeyi, daha güvenli çözücüleri, katalizörü ve doğada parçalanabilen ürünleri öne çıkarır."
+    }
+  ]
+}

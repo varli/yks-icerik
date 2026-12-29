@@ -1,22 +1,292 @@
-{"id":"ayt-kimya-tepkimelerde-enerji-test-1","title":"Kimyasal Tepkimelerde Enerji Testi","lesson":"AYT Kimya","description":"Kimyasal tepkimelerde enerji konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Ekzotermik","question":"Ekzotermik tepkimeler için hangisi doğrudur?","options":["Çevreye ısı verir","Çevreden ısı alır","Entalpisi mutlaka artar","Bağ oluşumu olmaz","Sıcaklık değişmez"],"answer":0,"answerLetter":"A","solution":"Ekzotermik tepkimelerde sistem çevreye ısı verir."},
-{"id":2,"difficulty":"easy","category":"Endotermik","question":"Endotermik tepkimede sistem ne yapar?","options":["Çevreden ısı alır","Çevreye ısı verir","Enerji değişimi olmaz","Kütlesi yok olur","Basıncı sıfırlar"],"answer":0,"answerLetter":"A","solution":"Endotermik süreçlerde ısı sisteme alınır."},
-{"id":3,"difficulty":"medium","category":"Entalpi","question":"Bir tepkimenin entalpi değişimi negatifse tepkime hangi türdür?","options":["Ekzotermik","Endotermik","Nötrleşmemiş","Çözünmez","Radyoaktif olmak zorunda"],"answer":0,"answerLetter":"A","solution":"ΔH negatif ise sistem enerji veriyor, yani tepkime ekzotermiktir."},
-{"id":4,"difficulty":"medium","category":"Bağ enerjisi","question":"Kimyasal bağların koparılması için ne gerekir?","options":["Enerji alınması","Enerji verilmesi zorunluluğu olmaması","Kütle kaybı","Nötron oluşumu","Sıcaklığın sıfırlanması"],"answer":0,"answerLetter":"A","solution":"Bağ koparmak enerji gerektirir; bağ oluşumu ise enerji açığa çıkarabilir."},
-{"id":5,"difficulty":"hard","category":"Bağ enerjisi","question":"Bir tepkimenin yaklaşık entalpi değişimi nasıl hesaplanır?","options":["Kırılan bağ enerjileri toplamından oluşan bağ enerjileri toplamı çıkarılır","Tüm bağlar toplanır","Ürün molüyle çarpılır","Sıcaklık doğrudan bölünür","Basınçla toplanır"],"answer":0,"answerLetter":"A","solution":"ΔH yaklaşık olarak kırılan bağlar eksi oluşan bağlar enerjisidir."},
-{"id":6,"difficulty":"medium","category":"Hess yasası","question":"Hess yasasına göre toplam entalpi değişimi neye bağlıdır?","options":["Başlangıç ve son hâle","Tepkime basamaklarının sayısına","Ara maddelerin rengine","Kabın şekline","Karıştırma hızına"],"answer":0,"answerLetter":"A","solution":"Entalpi hâl fonksiyonudur; yol değil başlangıç ve son hâl önemlidir."},
-{"id":7,"difficulty":"medium","category":"Kalorimetri","question":"Kalorimetrede ölçülen temel büyüklük aşağıdakilerden hangisidir?","options":["Isı değişimi","Atom numarası","Elektron dizilimi","Çözünürlük","Mol kütlesi"],"answer":0,"answerLetter":"A","solution":"Kalorimetre tepkime veya fiziksel olay sırasında alınan-verilen ısıyı ölçer."},
-{"id":8,"difficulty":"hard","category":"Özgül ısı","question":"Q=m.c.ΔT bağıntısında c neyi gösterir?","options":["Özgül ısı kapasitesini","Kütleyi","Sıcaklık değişimini","Isı miktarını","Mol sayısını"],"answer":0,"answerLetter":"A","solution":"c, birim kütlenin sıcaklığını bir derece değiştirmek için gereken ısıdır."},
-{"id":9,"difficulty":"medium","category":"Oluşum entalpisi","question":"Standart oluşum entalpisi hangi oluşum için tanımlanır?","options":["Bir mol bileşiğin elementlerinden oluşması","Bir mol gazın sıkıştırılması","Bir atomun iyonlaşması","Bir sıvının kaynaması","Bir tuzun süzülmesi"],"answer":0,"answerLetter":"A","solution":"Standart oluşum entalpisi bir mol bileşiğin elementlerinden oluşma entalpisidir."},
-{"id":10,"difficulty":"hard","category":"Tepkime entalpisi","question":"Ürünlerin standart oluşum entalpileri toplamından girenlerin toplamı çıkarılırsa ne bulunur?","options":["Tepkimenin entalpi değişimi","Aktivasyon enerjisi","Hız sabiti","Denge sabiti","Çözünürlük"],"answer":0,"answerLetter":"A","solution":"ΔH°tepkime = ürünlerin ΔH°f toplamı - girenlerin ΔH°f toplamıdır."},
-{"id":11,"difficulty":"medium","category":"Aktivasyon enerjisi","question":"Aktivasyon enerjisi nedir?","options":["Tepkimenin başlaması için aşılması gereken enerji engeli","Ürünlerin toplam kütlesi","Çözücünün ısısı","Bağların tüm enerjisi","Gaz basıncı"],"answer":0,"answerLetter":"A","solution":"Aktivasyon enerjisi tepkimeye girecek taneciklerin aşması gereken enerji bariyeridir."},
-{"id":12,"difficulty":"hard","category":"Katalizör","question":"Katalizör tepkimeyi nasıl etkiler?","options":["Aktivasyon enerjisini düşürür","ΔH değerini değiştirir","Dengeyi ürünlere zorlar","Ürün miktarını artırır","Tepkimeyi imkânsızlaştırır"],"answer":0,"answerLetter":"A","solution":"Katalizör alternatif düşük enerjili yol sağlar; tepkime entalpisini ve denge konumunu değiştirmez."},
-{"id":13,"difficulty":"medium","category":"Enerji diyagramı","question":"Ekzotermik tepkimede ürünlerin enerjisi girenlere göre nasıldır?","options":["Daha düşüktür","Daha yüksektir","Eşittir","Sıfırdır","Basınca bağlıdır"],"answer":0,"answerLetter":"A","solution":"Enerji çevreye verildiği için ürünlerin entalpi düzeyi daha düşüktür."},
-{"id":14,"difficulty":"medium","category":"Enerji diyagramı","question":"Endotermik tepkimede ürünlerin entalpisi için hangisi doğrudur?","options":["Girenlerden büyüktür","Girenlerden küçüktür","Her zaman sıfırdır","Değişmez","Kütleye eşittir"],"answer":0,"answerLetter":"A","solution":"Endotermik tepkimede sistem enerji aldığı için ürünler daha yüksek entalpiye sahiptir."},
-{"id":15,"difficulty":"hard","category":"Tepkime yönü","question":"Bir tepkimenin ters çevrilmesi entalpi değişimini nasıl etkiler?","options":["İşaretini değiştirir","Değerini sıfırlar","İki katına çıkarır","Değiştirmez","Sadece sıcaklığı değiştirir"],"answer":0,"answerLetter":"A","solution":"Ters tepkimenin entalpi değişimi ileri tepkimenin negatifidir."},
-{"id":16,"difficulty":"medium","category":"Tepkime katsayıları","question":"Bir tepkimenin katsayıları iki katına çıkarılırsa entalpi değişimi ne olur?","options":["İki katına çıkar","Yarıya iner","Değişmez","Sıfırlanır","İşareti mutlaka değişir"],"answer":0,"answerLetter":"A","solution":"Entalpi tepkime miktarıyla orantılıdır; katsayılar iki katına çıkarsa ΔH de iki katına çıkar."},
-{"id":17,"difficulty":"hard","category":"Enerji kaynakları","question":"Yanma tepkimelerinde açığa çıkan enerjinin temel kaynağı nedir?","options":["Ürün bağları oluşurken enerji açığa çıkması","Atomların yok olması","Elektronların çekirdekten kopması","Kütlenin tamamen yok olması","Suyun donması"],"answer":0,"answerLetter":"A","solution":"Yanma sırasında yeni ve daha kararlı bağlar oluşurken enerji açığa çıkar."},
-{"id":18,"difficulty":"medium","category":"Enerji ve sıcaklık","question":"Bir tepkimenin ekzotermik olması çevrenin sıcaklığını nasıl etkileyebilir?","options":["Artırabilir","Kesinlikle azaltır","Değiştirmez","Sıfırlar","Basıncı yok eder"],"answer":0,"answerLetter":"A","solution":"Çevreye verilen ısı çevrenin sıcaklığını artırabilir."},
-{"id":19,"difficulty":"hard","category":"Hess uygulaması","question":"Hess yasasının kullanılabilmesinin nedeni aşağıdakilerden hangisidir?","options":["Entalpinin hâl fonksiyonu olması","Tüm tepkimelerin hızlı olması","Katalizör kullanılması","Maddenin gaz olması","Sıcaklığın sıfır olması"],"answer":0,"answerLetter":"A","solution":"Entalpi yalnızca başlangıç ve son hâle bağlı olduğundan basamaklar toplanabilir."},
-{"id":20,"difficulty":"hard","category":"Enerji değerlendirmesi","question":"Bir yakıtın enerji verimliliğini değerlendirirken aşağıdakilerden hangisi birlikte dikkate alınmalıdır?","options":["Açığa çıkan enerji, emisyonlar ve kullanım koşulları","Yalnızca yakıtın rengi","Sadece yoğunluğu","Kabın şekli","Atom numarası tek başına"],"answer":0,"answerLetter":"A","solution":"Enerji değerlendirmesi verim, çevresel etki ve güvenlik koşullarıyla birlikte yapılmalıdır."}
-]}
+{
+  "id": "ayt-kimya-tepkimelerde-enerji-test-1",
+  "title": "Kimyasal Tepkimelerde Enerji Testi",
+  "lesson": "AYT Kimya",
+  "description": "Kimyasal tepkimelerde enerji konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Aşağıdaki olaylardan hangisi ekzotermiktir?",
+      "options": [
+        "Su buharının yoğuşması",
+        "Buzun erimesi",
+        "Suyun elektrolizi",
+        "Naftalinin süblimleşmesi",
+        "Sodyum atomunun iyonlaşması"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Yoğuşma sırasında tanecikler yaklaşır ve çevreye ısı verilir. Diğer olaylar enerji gerektirir."
+    },
+    {
+      "id": 2,
+      "question": "Aşağıdaki tepkimelerden hangisi endotermiktir?",
+      "options": [
+        "C(k) + O₂(g) → CO₂(g)",
+        "2H₂(g) + O₂(g) → 2H₂O(s)",
+        "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(s)",
+        "H⁺(suda) + OH⁻(suda) → H₂O(s)",
+        "N₂(g) + O₂(g) → 2NO(g)"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Azotun oksijenle tepkimesi ısı alır. Yanma ve nötrleşme tepkimeleri ekzotermiktir."
+    },
+    {
+      "id": 3,
+      "question": "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(s) tepkimesinin standart entalpi değişimi kaç kJ'dür? (Standart oluşum entalpileri: CH₄ −75, CO₂ −394, H₂O(s) −286 kJ/mol)",
+      "options": [
+        "−605",
+        "−755",
+        "−1041",
+        "−891",
+        "+891"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "ΔH = [−394 + 2·(−286)] − (−75) = −966 + 75 = −891 kJ'dür."
+    },
+    {
+      "id": 4,
+      "question": "C(k) + O₂(g) → CO₂(g)   ΔH = −394 kJ\nCO(g) + 1/2 O₂(g) → CO₂(g)   ΔH = −283 kJ\nBuna göre C(k) + 1/2 O₂(g) → CO(g) tepkimesinin entalpi değişimi kaç kJ'dür?",
+      "options": [
+        "+111",
+        "−677",
+        "−111",
+        "+677",
+        "−222"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "İkinci tepkime ters çevrilip birinciyle toplanır: −394 + 283 = −111 kJ."
+    },
+    {
+      "id": 5,
+      "question": "H₂(g) + Cl₂(g) → 2HCl(g) tepkimesinin entalpi değişimi kaç kJ'dür? (Bağ enerjileri: H−H 436, Cl−Cl 242, H−Cl 431 kJ/mol)",
+      "options": [
+        "+184",
+        "−247",
+        "+247",
+        "−92",
+        "−184"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "ΔH = kopan − oluşan = (436 + 242) − 2·431 = −184 kJ'dür."
+    },
+    {
+      "id": 6,
+      "question": "N₂(g) + 3H₂(g) → 2NH₃(g) tepkimesinin entalpi değişimi kaç kJ'dür? (Bağ enerjileri: N≡N 946, H−H 436, N−H 391 kJ/mol)",
+      "options": [
+        "−92",
+        "+92",
+        "−46",
+        "−1081",
+        "+1081"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Kopan bağlar 946 + 3·436 = 2254, oluşan bağlar 6·391 = 2346 kJ'dür. ΔH = −92 kJ olur."
+    },
+    {
+      "id": 7,
+      "question": "Bir tepkimede girenlerin potansiyel enerjisi 40 kJ, aktifleşmiş kompleksinki 120 kJ, ürünlerinki 20 kJ'dür.\nTepkimenin entalpi değişimi kaç kJ'dür?",
+      "options": [
+        "−20",
+        "+20",
+        "+80",
+        "−80",
+        "+100"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "ΔH = 20 − 40 = −20 kJ'dür. Tepkime ekzotermiktir.",
+      "image": "gorseller/ayt/aytKimya/entalpi-07.png",
+      "imageQuestion": "Potansiyel enerji-tepkime koordinatı grafiği verilen tepkimenin entalpi değişimi kaç kJ'dür?"
+    },
+    {
+      "id": 8,
+      "question": "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(s) tepkimesinin entalpi değişimi −890 kJ'dür.\n8 g CH₄ yakıldığında açığa çıkan ısı kaç kJ'dür? (CH₄: 16 g/mol)",
+      "options": [
+        "111",
+        "222",
+        "445",
+        "890",
+        "1780"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "8/16 = 0,5 mol CH₄ yanar. Açığa çıkan ısı 0,5·890 = 445 kJ'dür."
+    },
+    {
+      "id": 9,
+      "question": "25 °C ve 1 atm'de aşağıdakilerden hangisinin standart oluşum entalpisi sıfırdır?",
+      "options": [
+        "O₃(g)",
+        "C(elmas)",
+        "Br₂(g)",
+        "O₂(g)",
+        "I₂(g)"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Elementlerin en kararlı hâllerinin oluşum entalpisi sıfırdır. Kararlı hâller O₂(g), C(grafit), Br₂(s) ve I₂(k)'dir."
+    },
+    {
+      "id": 10,
+      "question": "1/2 N₂(g) + 3/2 H₂(g) → NH₃(g) tepkimesinin entalpi değişimi −46 kJ'dür.\n2NH₃(g) → N₂(g) + 3H₂(g) tepkimesinin entalpi değişimi kaç kJ'dür?",
+      "options": [
+        "−92",
+        "+46",
+        "−46",
+        "+92",
+        "+23"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Tepkime ters çevrilince işaret değişir, 2 ile çarpılınca entalpi de 2 ile çarpılır: +92 kJ."
+    },
+    {
+      "id": 11,
+      "question": "200 g suyun sıcaklığını 20 °C'den 30 °C'ye çıkarmak için kaç kJ ısı gerekir? (Suyun öz ısısı 4,2 J/g·°C)",
+      "options": [
+        "0,84",
+        "4,2",
+        "8,4",
+        "16,8",
+        "25,2"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "q = m·c·Δt = 200·4,2·10 = 8400 J = 8,4 kJ'dür."
+    },
+    {
+      "id": 12,
+      "question": "H⁺(suda) + OH⁻(suda) → H₂O(s) tepkimesinin entalpi değişimi −57 kJ'dür.\n0,2 mol HCl ile 0,2 mol NaOH'nin sulu çözeltileri karıştırıldığında açığa çıkan ısı kaç kJ'dür?",
+      "options": [
+        "5,7",
+        "11,4",
+        "22,8",
+        "28,5",
+        "57"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "0,2 mol su oluşur: 0,2·57 = 11,4 kJ."
+    },
+    {
+      "id": 13,
+      "question": "Ekzotermik bir tepkimeyle ilgili,\nI. Ürünlerin toplam entalpisi girenlerinkinden küçüktür.\nII. Entalpi değişimi negatiftir.\nIII. Aktifleşme enerjisi sıfırdır.\nyargılarından hangileri kesinlikle doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Ekzotermik tepkimelerin de başlaması için genellikle aktifleşme enerjisi gerekir; örneğin odun kendiliğinden tutuşmaz."
+    },
+    {
+      "id": 14,
+      "question": "25 °C ve 1 atm'de sıvı suyun standart oluşum tepkimesi aşağıdakilerden hangisidir?",
+      "options": [
+        "2H₂(g) + O₂(g) → 2H₂O(s)",
+        "H₂(g) + 1/2 O₂(g) → H₂O(s)",
+        "2H(g) + O(g) → H₂O(s)",
+        "H⁺(suda) + OH⁻(suda) → H₂O(s)",
+        "H₂O(g) → H₂O(s)"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Oluşum tepkimesinde 1 mol bileşik, elementlerinin en kararlı hâllerinden oluşur. (s) sıvıyı gösterir."
+    },
+    {
+      "id": 15,
+      "question": "CH₄(g) → C(g) + 4H(g) tepkimesinin entalpi değişimi +1660 kJ'dür.\nC−H bağının ortalama bağ enerjisi kaç kJ/mol'dür?",
+      "options": [
+        "332",
+        "415",
+        "830",
+        "1245",
+        "1660"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Tepkimede 4 mol C−H bağı kopar: 1660/4 = 415 kJ/mol."
+    },
+    {
+      "id": 16,
+      "question": "S(k) + O₂(g) → SO₂(g)   ΔH = −297 kJ\n2SO₂(g) + O₂(g) → 2SO₃(g)   ΔH = −198 kJ\nBuna göre SO₃(g)'nin oluşum entalpisi kaç kJ/mol'dür?",
+      "options": [
+        "−396",
+        "−495",
+        "−198",
+        "+396",
+        "−99"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "İkinci tepkime 2'ye bölünüp birinciyle toplanır: −297 − 99 = −396 kJ."
+    },
+    {
+      "id": 17,
+      "question": "H₂(g) + 1/2 O₂(g) → H₂O(g)   ΔH = −242 kJ\nH₂O(s) → H₂O(g)   ΔH = +44 kJ\nBuna göre H₂(g) + 1/2 O₂(g) → H₂O(s) tepkimesinin entalpi değişimi kaç kJ'dür? ((s): sıvı)",
+      "options": [
+        "−198",
+        "+286",
+        "+198",
+        "−242",
+        "−286"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "İkinci tepkime ters çevrilip toplanır: −242 − 44 = −286 kJ."
+    },
+    {
+      "id": 18,
+      "question": "Bitkilerin CO₂ ve H₂O'dan glikoz ürettiği fotosentez için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Ekzotermiktir, ürünlerin entalpisi daha küçüktür.",
+        "Endotermiktir, ürünlerin entalpisi daha küçüktür.",
+        "Ekzotermiktir, ürünlerin entalpisi daha büyüktür.",
+        "Endotermiktir, ürünlerin entalpisi daha büyüktür.",
+        "Entalpi değişimi sıfırdır, enerji gerekmez."
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Fotosentezde ışık enerjisi soğurulur ve glikozun yapısında kimyasal enerji olarak depolanır."
+    },
+    {
+      "id": 19,
+      "question": "Hess yasasının geçerli olmasının nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Bütün tepkimelerin tek basamakta gerçekleşmesi",
+        "Katalizörün tepkime ısısını azaltması",
+        "Entalpinin izlenen yola göre değişmesi",
+        "Tepkime hızının sıcaklıkla artması",
+        "Entalpinin yalnızca ilk ve son duruma bağlı olması"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Entalpi bir hâl fonksiyonudur. Tepkime kaç basamakta gerçekleşirse gerçekleşsin toplam ΔH aynıdır."
+    },
+    {
+      "id": 20,
+      "question": "Hidrojen gazının molar yanma entalpisi −286 kJ/mol'dür.\n1 g H₂ yandığında açığa çıkan ısı kaç kJ'dür? (H₂: 2 g/mol)",
+      "options": [
+        "71,5",
+        "143",
+        "286",
+        "429",
+        "572"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "1 g H₂ 0,5 mol'dür: 286/2 = 143 kJ."
+    }
+  ]
+}

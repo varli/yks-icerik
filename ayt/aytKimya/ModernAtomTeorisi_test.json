@@ -1,22 +1,290 @@
-{"id":"ayt-kimya-modern-atom-teorisi-test-1","title":"Modern Atom Teorisi Testi","lesson":"AYT Kimya","description":"Modern atom teorisi konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Atom modelleri","question":"Rutherford atom modelinin açıklamakta yetersiz kaldığı temel konu aşağıdakilerden hangisidir?","options":["Elektronların çekirdek çevresindeki kararlı davranışı","Atomun büyük bölümünün boşluk olması","Pozitif yükün çekirdekte toplanması","Çekirdeğin varlığı","Alfa saçılmaları"],"answer":0,"answerLetter":"A","solution":"Rutherford modeli elektronların neden çekirdeğe düşmediğini açıklayamaz."},
-{"id":2,"difficulty":"medium","category":"Bohr modeli","question":"Bohr atom modeline göre elektronlar için aşağıdakilerden hangisi doğrudur?","options":["Belirli enerji düzeylerinde bulunurlar","Çekirdeğin içinde hareket ederler","Her enerjide kararlı olabilirler","Enerji alırken çekirdeğe yaklaşırlar","Dalga özelliği gösteremezler"],"answer":0,"answerLetter":"A","solution":"Bohr modelinde elektronlar belirli enerji düzeylerinde bulunur."},
-{"id":3,"difficulty":"medium","category":"Işık spektrumu","question":"Elektronun yüksek enerji düzeyinden düşük enerji düzeyine geçmesi sırasında ne olur?","options":["Enerji farkına eşit enerjide foton yayılır","Atom mutlaka iyonlaşır","Çekirdek parçalanır","Foton soğurulur","Kütle numarası değişir"],"answer":0,"answerLetter":"A","solution":"Enerji düzeyleri arasındaki fark foton olarak yayılır."},
-{"id":4,"difficulty":"hard","category":"De Broglie","question":"De Broglie hipotezine göre hareketli bir parçacık için aşağıdakilerden hangisi söylenebilir?","options":["Dalga boyu vardır ve momentum arttıkça azalır","Hiçbir zaman dalga özelliği göstermez","Dalga boyu hızdan bağımsızdır","Yalnızca protonlar dalga özelliği gösterir","Dalgasal davranış yalnızca ışığa aittir"],"answer":0,"answerLetter":"A","solution":"De Broglie bağıntısına göre dalga boyu momentumla ters orantılıdır."},
-{"id":5,"difficulty":"medium","category":"Heisenberg belirsizliği","question":"Heisenberg belirsizlik ilkesine göre aşağıdakilerden hangisi aynı anda kesin olarak belirlenemez?","options":["Elektronun konumu ve momentumu","Protonun kütlesi ve yükü","Atomun proton ve nötron sayısı","Elementin sembolü ve adı","Çekirdeğin toplam yükü ve atom numarası"],"answer":0,"answerLetter":"A","solution":"Konum ve momentumun aynı anda kesin bilinmesi mümkün değildir."},
-{"id":6,"difficulty":"easy","category":"Kuantum sayıları","question":"Baş kuantum sayısı n neyi belirtir?","options":["Elektronun temel enerji düzeyini","Orbitalin yönelimini","Orbitalin şeklini","Elektronun dönüş yönünü","Çekirdek yükünü"],"answer":0,"answerLetter":"A","solution":"n enerji düzeyini ve elektronun çekirdeğe ortalama uzaklığını ifade eder."},
-{"id":7,"difficulty":"medium","category":"Kuantum sayıları","question":"Azimut kuantum sayısı l aşağıdakilerden hangisini belirler?","options":["Orbitalin şeklini ve alt enerji düzeyini","Elektronun spin yönünü","Çekirdek kütlesini","Atomun nötron sayısını","Enerji düzeyinin numarasını tek başına"],"answer":0,"answerLetter":"A","solution":"l, s, p, d ve f alt enerji düzeylerini yani orbital biçimini belirler."},
-{"id":8,"difficulty":"medium","category":"Orbitaller","question":"Bir p alt enerji düzeyinde kaç orbital bulunur?","options":["3","1","2","5","7"],"answer":0,"answerLetter":"A","solution":"p alt düzeyinde üç orbital vardır ve toplam altı elektron alabilir."},
-{"id":9,"difficulty":"hard","category":"Elektron dizilimi","question":"Bir orbitalde en fazla iki elektron bulunmasının nedeni nedir?","options":["Bu iki elektronun zıt spinli olması gerektiği için","Orbitalin üç elektron alması yasak olduğu için","Elektronların çekirdekte bulunması nedeniyle","Hund kuralı bunu zorunlu kıldığı için","Pauli ilkesi aynı spinli elektronları zorunlu kıldığı için"],"answer":0,"answerLetter":"A","solution":"Pauli ilkesine göre aynı orbitaldeki iki elektronun spinleri zıt olmalıdır."},
-{"id":10,"difficulty":"medium","category":"Hund kuralı","question":"Eş enerjili orbitaller elektronlarla doldurulurken Hund kuralına göre ne yapılır?","options":["Önce orbitallere birer elektron yerleştirilir","Her orbital hemen iki elektron alır","Elektronlar çekirdeğe taşınır","En yüksek enerji düzeyi önce dolar","Orbitaller rastgele doldurulur"],"answer":0,"answerLetter":"A","solution":"Elektronlar eş enerjili orbitallere önce tek tek ve paralel spinle yerleşir."},
-{"id":11,"difficulty":"hard","category":"Elektron dizilimi","question":"4s orbitalinin 3d orbitalinden önce dolmasının temel açıklaması nedir?","options":["4s orbitalinin enerji bakımından daha düşük olması","4s’in çekirdekte bulunması","3d’nin elektron alamaması","4s’in yalnızca bir elektron alması","Baş kuantum sayısının önemsiz olması"],"answer":0,"answerLetter":"A","solution":"Aufbau ilkesine göre elektronlar daha düşük enerjili orbitale önce yerleşir."},
-{"id":12,"difficulty":"medium","category":"Periyodik özellikler","question":"Periyodik tabloda bir periyotta soldan sağa gidildikçe atom yarıçapı genellikle neden azalır?","options":["Çekirdek çekiminin artması","Katman sayısının azalması","Elektron sayısının azalması","Nötronların yok olması","Atom numarasının değişmemesi"],"answer":0,"answerLetter":"A","solution":"Aynı enerji düzeyinde etkin çekirdek yükü arttığı için elektronlar çekirdeğe yaklaşır."},
-{"id":13,"difficulty":"medium","category":"İyonlaşma enerjisi","question":"Bir periyotta soldan sağa gidildikçe iyonlaşma enerjisinin genel olarak artmasının nedeni nedir?","options":["Elektronun çekirdek tarafından daha güçlü çekilmesi","Atom yarıçapının sürekli artması","Çekirdek yükünün azalması","Katman sayısının artması","Elektronların tamamen yok olması"],"answer":0,"answerLetter":"A","solution":"Etkin çekirdek yükünün artması elektronu koparmayı zorlaştırır."},
-{"id":14,"difficulty":"hard","category":"Elektron ilgisi","question":"Elektron ilgisi genel olarak neyi ifade eder?","options":["Gaz hâlindeki nötr atomun elektron alırken enerji değişimini","Elektronun çekirdekten kopması için gereken enerjiyi","Çekirdek bölünme enerjisini","Nötronun yükünü","Atomun kütle numarasını"],"answer":0,"answerLetter":"A","solution":"Elektron ilgisi atomun elektron kazanması sırasındaki enerji değişimidir."},
-{"id":15,"difficulty":"medium","category":"Manyetik özellik","question":"Eşleşmemiş elektronu bulunan bir atom veya iyon için hangi ifade doğrudur?","options":["Paramanyetik özellik gösterir","Diamanyetik olmak zorundadır","Elektron içermez","Çekirdek yükü sıfırdır","Nötr olması imkânsızdır"],"answer":0,"answerLetter":"A","solution":"Eşleşmemiş elektronlar paramanyetik davranışa neden olur."},
-{"id":16,"difficulty":"hard","category":"İyon oluşumu","question":"Bir atom elektron verdiğinde aşağıdakilerden hangisi gerçekleşir?","options":["Pozitif yüklü iyon oluşur ve yarıçap genellikle küçülür","Negatif iyon oluşur ve yarıçap kesin büyür","Proton sayısı azalır","Kütle numarası kesin değişir","Çekirdek parçalanır"],"answer":0,"answerLetter":"A","solution":"Elektron kaybı katyon oluşturur; elektron-elektron itmesi azaldığı için yarıçap küçülebilir."},
-{"id":17,"difficulty":"medium","category":"İzotop","question":"İzotop atomlarla ilgili aşağıdakilerden hangisi doğrudur?","options":["Proton sayıları aynı, nötron sayıları farklıdır","Nötron sayıları aynı, protonları farklıdır","Kimyasal özellikleri tamamen farklıdır","Atom numaraları farklıdır","Kütle numaraları kesinlikle aynıdır"],"answer":0,"answerLetter":"A","solution":"İzotoplar aynı elementin proton sayısı aynı, nötron sayısı farklı atomlarıdır."},
-{"id":18,"difficulty":"hard","category":"Spektrum","question":"Bir elementin çizgi spektrumunun kendine özgü olması neyi mümkün kılar?","options":["Elementin spektrumundan tanınmasını","Elementin proton sayısının değişmesini","Elektronların yok olmasını","Tüm elementlerin aynı ışığı yaymasını","Atomun nötrleşmesini"],"answer":0,"answerLetter":"A","solution":"Her elementin enerji düzeyleri farklı olduğundan çizgi spektrumu ayırt edicidir."},
-{"id":19,"difficulty":"medium","category":"Orbital elektron kapasitesi","question":"Bir d alt enerji düzeyinin alabileceği maksimum elektron sayısı kaçtır?","options":["10","2","6","14","18"],"answer":0,"answerLetter":"A","solution":"d alt düzeyinde beş orbital bulunur; her biri iki elektron alır."},
-{"id":20,"difficulty":"hard","category":"Modern atom teorisi","question":"Modern atom modelinde orbital kavramı aşağıdakilerden hangisini ifade eder?","options":["Elektronun bulunma olasılığının yüksek olduğu bölgeyi","Elektronun kesin yörüngesini","Çekirdeğin yüzeyini","Nötronların hareket yolunu","Atomun tamamını"],"answer":0,"answerLetter":"A","solution":"Orbital, elektronun bulunma olasılığının yüksek olduğu üç boyutlu bölgedir."}
-]}
+{
+  "id": "ayt-kimya-modern-atom-teorisi-test-1",
+  "title": "Modern Atom Teorisi Testi",
+  "lesson": "AYT Kimya",
+  "description": "Modern atom teorisi konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Baş kuantum sayısı n = 3, açısal momentum kuantum sayısı ℓ = 1 olan orbital aşağıdakilerden hangisidir?",
+      "options": [
+        "3p",
+        "3s",
+        "3d",
+        "2p",
+        "3f"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "ℓ = 0 s, ℓ = 1 p, ℓ = 2 d orbitalini gösterir. n = 3 ve ℓ = 1 ise orbital 3p'dir."
+    },
+    {
+      "id": 2,
+      "question": "ℓ = 2 olan bir alt kabuk için manyetik kuantum sayısı (mₗ) kaç farklı değer alabilir?",
+      "options": [
+        "2",
+        "3",
+        "5",
+        "7",
+        "10"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "mₗ, −ℓ ile +ℓ arasındaki tam sayıları alır: −2, −1, 0, +1, +2 olmak üzere 5 değer."
+    },
+    {
+      "id": 3,
+      "question": "Baş kuantum sayısı n = 3 olan enerji düzeyinde en fazla kaç elektron bulunabilir?",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "18",
+        "32"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Bir enerji düzeyindeki en fazla elektron sayısı 2n² = 2·9 = 18'dir."
+    },
+    {
+      "id": 4,
+      "question": "Baş kuantum sayısı n = 4 olan enerji düzeyindeki toplam orbital sayısı kaçtır?",
+      "options": [
+        "4",
+        "8",
+        "9",
+        "16",
+        "32"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Orbital sayısı n² = 16'dır (1 s, 3 p, 5 d, 7 f)."
+    },
+    {
+      "id": 5,
+      "question": "Bir elektron için aşağıda verilen n ve ℓ kuantum sayılarından hangisi olamaz?",
+      "options": [
+        "n = 3, ℓ = 2",
+        "n = 2, ℓ = 1",
+        "n = 4, ℓ = 0",
+        "n = 4, ℓ = 3",
+        "n = 2, ℓ = 2"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "ℓ en fazla n − 1 olabilir. n = 2 için ℓ yalnızca 0 veya 1'dir."
+    },
+    {
+      "id": 6,
+      "question": "₂₆Fe atomunun temel hâl elektron diziliminde d orbitallerinde toplam kaç elektron bulunur?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "₂₆Fe: [Ar] 4s² 3d⁶ dizilimindedir."
+    },
+    {
+      "id": 7,
+      "question": "₂₄Cr atomunun temel hâl elektron dizilimi aşağıdakilerden hangisidir? (₁₈Ar)",
+      "options": [
+        "[Ar] 4s² 3d⁴",
+        "[Ar] 3d⁶",
+        "[Ar] 4s¹ 3d⁵",
+        "[Ar] 4s² 4p⁴",
+        "[Ar] 4s¹ 4p⁵"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Yarı dolu 4s¹ 3d⁵ dizilimi daha kararlı olduğundan krom temel hâlde bu dizilimde bulunur."
+    },
+    {
+      "id": 8,
+      "question": "₂₅Mn atomunun temel hâlinde kaç yarı dolu orbital vardır?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "7"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "₂₅Mn: [Ar] 4s² 3d⁵. Beş d orbitalinin her birinde birer elektron bulunur."
+    },
+    {
+      "id": 9,
+      "question": "₁₇Cl atomunun temel hâlinde açısal momentum kuantum sayısı ℓ = 1 olan kaç elektron vardır?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "11",
+        "12"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Dizilim 1s² 2s² 2p⁶ 3s² 3p⁵'tir. p orbitallerinde 6 + 5 = 11 elektron bulunur."
+    },
+    {
+      "id": 10,
+      "question": "₂₆Fe atomu Fe²⁺ iyonuna dönüştüğünde iyonun elektron dizilimi aşağıdakilerden hangisi olur? (₁₈Ar)",
+      "options": [
+        "[Ar] 4s² 3d⁴",
+        "[Ar] 3d⁶",
+        "[Ar] 4s¹ 3d⁵",
+        "[Ar] 4s² 3d⁶",
+        "[Ar] 3d⁵"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Katyon oluşurken elektronlar önce baş kuantum sayısı en büyük olan 4s orbitalinden kopar."
+    },
+    {
+      "id": 11,
+      "question": "Aşağıdaki orbitallerden hangisinin enerjisi (n + ℓ) kuralına göre en yüksektir?",
+      "options": [
+        "4s",
+        "3d",
+        "4p",
+        "3p",
+        "5s"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "n + ℓ değerleri: 4s 4, 3d 5, 4p 5, 5s 5, 3p 4. Eşitlikte n'si büyük olan 5s'nin enerjisi en yüksektir."
+    },
+    {
+      "id": 12,
+      "question": "Bir atomdaki iki elektronun dört kuantum sayısının tamamı aynı olamaz.\nBu ifade aşağıdakilerden hangisidir?",
+      "options": [
+        "Pauli dışlama ilkesi",
+        "Hund kuralı",
+        "Aufbau ilkesi",
+        "Heisenberg belirsizlik ilkesi",
+        "Le Chatelier ilkesi"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Aynı orbitaldeki iki elektronun n, ℓ ve mₗ değerleri aynıdır; bu yüzden spinleri zıt olmalıdır."
+    },
+    {
+      "id": 13,
+      "question": "₇N atomunun 2p orbitallerindeki üç elektronun ayrı orbitallere aynı spinle yerleşmesi aşağıdakilerden hangisiyle açıklanır?",
+      "options": [
+        "Hund kuralı",
+        "Pauli dışlama ilkesi",
+        "Aufbau ilkesi",
+        "Heisenberg belirsizlik ilkesi",
+        "Avogadro yasası"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Eş enerjili orbitallere elektronlar önce birer birer ve aynı spinle yerleşir."
+    },
+    {
+      "id": 14,
+      "question": "₁₁Na, ₁₂Mg ve ₁₃Al elementlerinin birinci iyonlaşma enerjileri arasındaki ilişki aşağıdakilerden hangisidir?",
+      "options": [
+        "Na < Mg < Al",
+        "Na < Al < Mg",
+        "Al < Mg < Na",
+        "Mg < Al < Na",
+        "Al < Na < Mg"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Aynı periyotta 2A grubunun s orbitali dolu olduğundan birinci iyonlaşma enerjisi 3A'dan büyüktür."
+    },
+    {
+      "id": 15,
+      "question": "Bir baş grup elementinin ilk dört iyonlaşma enerjisi sırasıyla 738, 1451, 7733 ve 10540 kJ/mol'dür.\nBu element periyodik sistemin hangi grubundadır?",
+      "options": [
+        "1A",
+        "2A",
+        "3A",
+        "4A",
+        "5A"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "En büyük artış 2. ile 3. iyonlaşma enerjisi arasındadır. Atomun 2 değerlik elektronu vardır."
+    },
+    {
+      "id": 16,
+      "question": "₁₁Na, ₁₂Mg ve ₁₇Cl atomlarının yarıçapları arasındaki ilişki aşağıdakilerden hangisidir?",
+      "options": [
+        "Na > Mg > Cl",
+        "Cl > Mg > Na",
+        "Mg > Na > Cl",
+        "Na > Cl > Mg",
+        "Cl > Na > Mg"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Üçü de 3. periyottadır. Aynı periyotta soldan sağa çekirdek yükü artar ve yarıçap küçülür."
+    },
+    {
+      "id": 17,
+      "question": "₈O²⁻, ₉F⁻, ₁₁Na⁺ ve ₁₂Mg²⁺ iyonlarından yarıçapı en büyük olan ve en küçük olan sırasıyla hangileridir?",
+      "options": [
+        "Mg²⁺ ve O²⁻",
+        "F⁻ ve Na⁺",
+        "Na⁺ ve F⁻",
+        "O²⁻ ve Na⁺",
+        "O²⁻ ve Mg²⁺"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Hepsinin 10 elektronu vardır. Proton sayısı arttıkça elektronlar daha çok çekilir ve yarıçap küçülür."
+    },
+    {
+      "id": 18,
+      "question": "Periyodik özelliklerle ilgili,\nI. Elektron ilgisi en yüksek element klordur.\nII. Elektronegatifliği en yüksek element flordur.\nIII. Aynı periyotta birinci iyonlaşma enerjisi en büyük olan element soygazdır.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Flor atomu çok küçük olduğundan elektron ilgisi klorunkinden küçüktür; elektronegatiflikte ise ilk sıradadır."
+    },
+    {
+      "id": 19,
+      "question": "Temel hâl elektron dizilimi [Ar] 4s² 3d³ olan elementin periyodik sistemdeki yeri aşağıdakilerden hangisidir?",
+      "options": [
+        "4. periyot, 5A grubu",
+        "4. periyot, 5B grubu",
+        "3. periyot, 5B grubu",
+        "4. periyot, 3B grubu",
+        "3. periyot, 5A grubu"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "En büyük n değeri 4'tür. Son elektron d orbitalindedir; 2 + 3 = 5 olduğundan 5B grubundadır."
+    },
+    {
+      "id": 20,
+      "question": "Modern atom teorisine göre,\nI. Elektronun yeri ve hızı aynı anda kesin olarak belirlenemez.\nII. Orbital, elektronun bulunma olasılığının yüksek olduğu bölgedir.\nIII. Elektronlar çekirdek çevresinde belirli dairesel yörüngelerde dolanır.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Dairesel yörünge düşüncesi Bohr modeline aittir. Modern atom teorisi olasılık bölgelerinden söz eder."
+    }
+  ]
+}

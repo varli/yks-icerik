@@ -1,22 +1,292 @@
-{"id":"ayt-kimya-sivi-cozeltiler-test-1","title":"Sıvı Çözeltiler ve Çözünürlük Testi","lesson":"AYT Kimya","description":"Sıvı çözeltiler ve çözünürlük konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Çözelti","question":"Çözeltiyi oluşturan ve miktarı fazla olan bileşene ne ad verilir?","options":["Çözücü","Çözünen","Çökelek","Emülsiyon","Süspansiyon"],"answer":0,"answerLetter":"A","solution":"Çözücü, çözünen maddeyi çözen ve genellikle miktarı fazla olan bileşendir."},
-{"id":2,"difficulty":"easy","category":"Derisim","question":"Molarite hangi büyüklüğün birim hacimdeki miktarını ifade eder?","options":["Çözünen mol sayısının çözelti hacmine oranını","Çözücü kütlesinin çözünen hacmine oranını","Çözelti kütlesini","Suyun sıcaklığını","Gaz basıncını"],"answer":0,"answerLetter":"A","solution":"Molarite mol çözünen/litre çözelti olarak tanımlanır."},
-{"id":3,"difficulty":"medium","category":"Molalite","question":"Molalite hesaplanırken çözücü olarak hangi büyüklük kullanılır?","options":["Çözücünün kilogramı","Çözeltinin litresi","Çözünenin litresi","Çözelti kütlesi","Gazın hacmi"],"answer":0,"answerLetter":"A","solution":"Molalite, çözünen molünün kilogram çözücüye oranıdır."},
-{"id":4,"difficulty":"medium","category":"Seyreltme","question":"Bir çözeltinin üzerine çözücü eklenirse çözünen mol sayısı sabitken molarite nasıl değişir?","options":["Azalır","Artar","Değişmez","Sıfır olur","Önce artar sonra sabit kalır"],"answer":0,"answerLetter":"A","solution":"Hacim arttığı için aynı mol çözünen daha seyreltik hâle gelir."},
-{"id":5,"difficulty":"hard","category":"Çözünürlük","question":"Katıların çoğunun sudaki çözünürlüğü sıcaklık artırıldığında nasıl değişir?","options":["Artar","Azalır","Değişmez","Sıfırlanır","Basınca eşit olur"],"answer":0,"answerLetter":"A","solution":"Çoğu katının çözünmesi endotermik olduğundan sıcaklık artışı çözünürlüğü artırır."},
-{"id":6,"difficulty":"medium","category":"Gaz çözünürlüğü","question":"Gazların sıvılardaki çözünürlüğü basınç artırıldığında genellikle ne olur?","options":["Artar","Azalır","Değişmez","Sıfır olur","Yalnızca renk değişir"],"answer":0,"answerLetter":"A","solution":"Gaz çözünürlüğü basınçla doğru orantılıdır."},
-{"id":7,"difficulty":"medium","category":"Konsantrasyon","question":"Kütlece yüzde derişim neyi ifade eder?","options":["Çözünen kütlesinin çözelti kütlesine oranını","Mol sayısının sıcaklığa oranını","Çözücü hacminin basınca oranını","Gaz hacminin kütlesini","Çözeltinin kaynama noktasını"],"answer":0,"answerLetter":"A","solution":"Kütlece yüzde, çözünen kütlesinin çözelti kütlesine oranının yüzde olarak ifadesidir."},
-{"id":8,"difficulty":"hard","category":"Doygunluk","question":"Doymuş çözelti için aşağıdakilerden hangisi doğrudur?","options":["Belirli sıcaklıkta çözebileceği maksimum çözüneni içerir","Hiç çözünen içermez","Her sıcaklıkta aynı derişimdedir","Mutlaka heterojendir","Çözücü içermez"],"answer":0,"answerLetter":"A","solution":"Doymuş çözelti belirli koşullarda çözünürlük sınırına ulaşmıştır."},
-{"id":9,"difficulty":"medium","category":"Kristallendirme","question":"Kristallendirme yöntemi hangi özelliğe dayanır?","options":["Çözünürlüğün sıcaklıkla değişmesine","Maddenin yanmasına","Gazların sıkışmasına","Atom numarasına","Yoğunluğun sıfırlanmasına"],"answer":0,"answerLetter":"A","solution":"Sıcaklık değişiminde çözünürlük farkından yararlanılarak kristal elde edilir."},
-{"id":10,"difficulty":"hard","category":"Koligatif özellikler","question":"Koligatif özellikler temel olarak neye bağlıdır?","options":["Çözeltideki tanecik sayısına","Taneciklerin rengine","Çözücünün adına yalnızca","Kabın şekline","Maddenin kokusuna"],"answer":0,"answerLetter":"A","solution":"Kaynama yükselmesi ve donma alçalması gibi özellikler tanecik sayısına bağlıdır."},
-{"id":11,"difficulty":"medium","category":"Kaynama noktası","question":"Uçucu olmayan bir madde çözücüde çözündüğünde çözeltinin kaynama noktası nasıl değişir?","options":["Yükselir","Düşer","Değişmez","Sıfır olur","Basınca bağımlı olmaz"],"answer":0,"answerLetter":"A","solution":"Uçucu olmayan çözünen buhar basıncını düşürür ve kaynama sıcaklığını yükseltir."},
-{"id":12,"difficulty":"medium","category":"Donma noktası","question":"Uçucu olmayan çözünen eklenmesi donma noktasını nasıl etkiler?","options":["Düşürür","Yükseltir","Değiştirmez","Sıfıra eşitler","Basıncı yok eder"],"answer":0,"answerLetter":"A","solution":"Çözeltinin donma noktası saf çözücüye göre daha düşüktür."},
-{"id":13,"difficulty":"hard","category":"Ozmoz","question":"Ozmoz olayında çözücü molekülleri hangi yönde geçer?","options":["Seyreltik çözeltiden derişik çözeltiye","Derişikten seyreltik çözeltiye","Çözünenin çok olduğu her iki yöne eşit","Yalnızca gaz fazına","Hiçbir yöne"],"answer":0,"answerLetter":"A","solution":"Yarı geçirgen zardan çözücü, derişimi düşük ortamdan yüksek ortama geçer."},
-{"id":14,"difficulty":"medium","category":"Elektrolit","question":"Suda iyonlarına ayrışarak elektrik akımını ileten çözeltiye ne denir?","options":["Elektrolit çözelti","Süspansiyon","Alaşı m","Emülsiyon","Saf madde"],"answer":0,"answerLetter":"A","solution":"İyon içeren çözeltiler elektrik akımını iletir ve elektrolit olarak adlandırılır."},
-{"id":15,"difficulty":"hard","category":"Çözünme","question":"İyonik bir katının suda çözünmesi sırasında su moleküllerinin iyonları çevrelemesine ne ad verilir?","options":["Hidratasyon","İyonlaşma enerjisi","Süblimleşme","Yoğunlaşma","Polimerleşme"],"answer":0,"answerLetter":"A","solution":"Su moleküllerinin iyonları çevrelemesi hidratasyon olarak adlandırılır."},
-{"id":16,"difficulty":"medium","category":"Çözünürlüğe etki edenler","question":"Katı çözünürlüğünü etkileyen temel faktörlerden biri aşağıdakilerden hangisidir?","options":["Sıcaklık","Kabın rengi","Çözünenin adı","Işık şiddeti her zaman","Ses frekansı"],"answer":0,"answerLetter":"A","solution":"Katıların çözünürlüğü çoğunlukla sıcaklık ve çözünen-çözücü etkileşimine bağlıdır."},
-{"id":17,"difficulty":"medium","category":"Karıştırma","question":"Bir katının çözünme hızını artırmak için aşağıdakilerden hangisi yapılabilir?","options":["Karıştırmak ve tanecik boyutunu küçültmek","Sıcaklığı her zaman düşürmek","Temas yüzeyini azaltmak","Çözücüyü uzaklaştırmak","Karıştırmayı durdurmak"],"answer":0,"answerLetter":"A","solution":"Karıştırma ve yüzey alanını artırma çözücü-çözünen temasını artırır."},
-{"id":18,"difficulty":"hard","category":"Derişim karşılaştırması","question":"Aynı sıcaklıkta iki çözeltiden molaritesi büyük olanın özelliği nedir?","options":["Birim hacimde daha fazla çözünen taneciği içerir","Daha az çözünen içerir","Çözücü içermez","Mutlaka doymamıştır","Kaynama noktası kesin düşüktür"],"answer":0,"answerLetter":"A","solution":"Molarite birim hacimdeki çözünen molünü gösterir."},
-{"id":19,"difficulty":"medium","category":"Çözünürlük dengesi","question":"Doymuş çözeltide çözünme ve kristallenme hızları için ne söylenebilir?","options":["Birbirine eşittir","Çözünme sıfırdır","Kristallenme sıfırdır","İkisi de sürekli azalır","Yalnızca çözünme gerçekleşir"],"answer":0,"answerLetter":"A","solution":"Doymuş çözeltide dinamik denge vardır; iki olayın hızları eşittir."},
-{"id":20,"difficulty":"hard","category":"Çözelti hazırlama","question":"Belirli derişimde çözelti hazırlarken en güvenilir yöntem aşağıdakilerden hangisidir?","options":["Çözüneni hesaplayıp uygun hacme tamamlamak","Göz kararı madde eklemek","Çözücüyü tamamen buharlaştırmak","Sıcaklığı ölçmemek","Hacmi tahmin etmek"],"answer":0,"answerLetter":"A","solution":"Derişim hesabı yapılıp çözelti balon jojede doğru hacme tamamlanmalıdır."}
-]}
+{
+  "id": "ayt-kimya-sivi-cozeltiler-test-1",
+  "title": "Sıvı Çözeltiler ve Çözünürlük Testi",
+  "lesson": "AYT Kimya",
+  "description": "Sıvı çözeltiler ve çözünürlük konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "0,5 mol şekerin suda çözünmesiyle 250 mL çözelti hazırlanıyor.\nÇözeltinin derişimi kaç molardır?",
+      "options": [
+        "0,125",
+        "0,5",
+        "1",
+        "1,25",
+        "2"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "M = n/V = 0,5/0,25 = 2 M'dir."
+    },
+    {
+      "id": 2,
+      "question": "20 g NaOH ile 500 mL sulu çözelti hazırlanıyor.\nÇözeltinin derişimi kaç molardır? (NaOH: 40 g/mol)",
+      "options": [
+        "0,2",
+        "0,25",
+        "0,5",
+        "1",
+        "2"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "20/40 = 0,5 mol'dür. M = 0,5/0,5 = 1 M olur."
+    },
+    {
+      "id": 3,
+      "question": "Yoğunluğu 1,4 g/mL olan kütlece %49'luk H₂SO₄ çözeltisinin derişimi kaç molardır? (H₂SO₄: 98 g/mol)",
+      "options": [
+        "7",
+        "9",
+        "14",
+        "17",
+        "20"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "1 L çözelti 1400 g'dır ve 686 g H₂SO₄ içerir. 686/98 = 7 mol olduğundan derişim 7 M'dir."
+    },
+    {
+      "id": 4,
+      "question": "6 M'lık 100 mL HCl çözeltisine su eklenerek hacim 400 mL'ye tamamlanıyor.\nSon derişim kaç molardır?",
+      "options": [
+        "1,5",
+        "2",
+        "2,4",
+        "3",
+        "4,5"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "M₁V₁ = M₂V₂ eşitliğinden 600 = 400·M, M = 1,5 olur."
+    },
+    {
+      "id": 5,
+      "question": "1 M'lık 200 mL ve 4 M'lık 100 mL NaCl çözeltileri karıştırılıyor.\nKarışımın derişimi kaç molardır? (Hacimler toplanabilir.)",
+      "options": [
+        "1,5",
+        "2",
+        "2,5",
+        "3",
+        "5"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Toplam 0,2 + 0,4 = 0,6 mol, toplam hacim 0,3 L'dir. M = 2 olur."
+    },
+    {
+      "id": 6,
+      "question": "18 g glikoz 200 g suda çözülüyor.\nÇözeltinin molal derişimi kaçtır? (C₆H₁₂O₆: 180 g/mol)",
+      "options": [
+        "0,05",
+        "0,1",
+        "0,5",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "18/180 = 0,1 mol'dür. m = 0,1/0,2 kg = 0,5 molal olur."
+    },
+    {
+      "id": 7,
+      "question": "500 g içme suyu örneğinde 2 mg florür iyonu bulunuyor.\nFlorür derişimi kaç ppm'dir?",
+      "options": [
+        "4",
+        "8",
+        "10",
+        "20",
+        "40"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "ppm, kilogram başına miligramdır: 2 mg/0,5 kg = 4 ppm."
+    },
+    {
+      "id": 8,
+      "question": "20 g tuzun 80 g suda çözünmesiyle hazırlanan çözelti kütlece yüzde kaçlıktır?",
+      "options": [
+        "%16",
+        "%20",
+        "%25",
+        "%40",
+        "%80"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Çözelti 100 g'dır. Kütlece yüzde 20/100 = %20 olur."
+    },
+    {
+      "id": 9,
+      "question": "0,2 M Al₂(SO₄)₃ çözeltisindeki SO₄²⁻ iyonlarının derişimi kaç molardır? (Tuz tamamen iyonlaşmaktadır.)",
+      "options": [
+        "0,1",
+        "0,2",
+        "0,4",
+        "0,6",
+        "1"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Her 1 mol tuzdan 3 mol SO₄²⁻ oluşur: 3·0,2 = 0,6 M."
+    },
+    {
+      "id": 10,
+      "question": "0,5 molal NaCl çözeltisinin 1 atm basınçta donmaya başlama sıcaklığı kaç °C'dir? (Suyun molal donma noktası alçalması sabiti 1,86 °C/m; NaCl tamamen iyonlaşmaktadır.)",
+      "options": [
+        "−0,93",
+        "−3,72",
+        "+1,86",
+        "−1,86",
+        "−0,5"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "NaCl 2 iyon verir: ΔT = 1,86·0,5·2 = 1,86 °C. Donma −1,86 °C'de başlar."
+    },
+    {
+      "id": 11,
+      "question": "1 atm basınçta aşağıdaki sulu çözeltilerden hangisinin kaynamaya başlama sıcaklığı en yüksektir?",
+      "options": [
+        "1 molal NaCl",
+        "1 molal CaCl₂",
+        "1 molal glikoz",
+        "2 molal şeker",
+        "1 molal KNO₃"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Toplam tanecik derişimleri: CaCl₂ 3, NaCl 2, glikoz 1, şeker 2, KNO₃ 2 molaldir."
+    },
+    {
+      "id": 12,
+      "question": "Bir sıcaklıkta saf suyun buhar basıncı 24 mmHg'dir.\nAynı sıcaklıkta, suyun mol kesrinin 0,75 olduğu şekerli suyun buhar basıncı kaç mmHg'dir?",
+      "options": [
+        "6",
+        "12",
+        "18",
+        "20",
+        "32"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Raoult yasasına göre P = 24·0,75 = 18 mmHg'dir."
+    },
+    {
+      "id": 13,
+      "question": "Bir tuzun 25 °C'deki çözünürlüğü 40 g/100 g sudur.\n25 °C'de 250 g suda en çok kaç gram tuz çözünebilir?",
+      "options": [
+        "20",
+        "30",
+        "40",
+        "80",
+        "100"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "40·250/100 = 100 g'dır."
+    },
+    {
+      "id": 14,
+      "question": "Bir tuzun çözünürlüğü 20 °C'de 30 g/100 g su, 60 °C'de 60 g/100 g sudur.\n60 °C'de hazırlanan 320 g doygun çözelti 20 °C'ye soğutulursa kaç gram tuz çöker?",
+      "options": [
+        "30",
+        "60",
+        "80",
+        "90",
+        "120"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "320 g doygun çözeltide 200 g su, 120 g tuz vardır. 20 °C'de 200 g su 60 g tuz çözer; 60 g çöker.",
+      "image": "gorseller/ayt/aytKimya/cozelti-14.png",
+      "imageQuestion": "Çözünürlük grafiği verilen tuzun 60 °C'deki 320 g doygun çözeltisi 20 °C'ye soğutuluyor. Kaç gram tuz çöker?"
+    },
+    {
+      "id": 15,
+      "question": "Bir gazın sudaki çözünürlüğü hangi koşullarda en büyüktür?",
+      "options": [
+        "Düşük sıcaklık ve yüksek basınçta",
+        "Yüksek sıcaklık ve yüksek basınçta",
+        "Düşük sıcaklık ve düşük basınçta",
+        "Yüksek sıcaklık ve düşük basınçta",
+        "Basınçtan bağımsız, yüksek sıcaklıkta"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Gazların sudaki çözünürlüğü sıcaklık azaldıkça ve basınç arttıkça artar."
+    },
+    {
+      "id": 16,
+      "question": "Apolar yapılı iyot (I₂) aşağıdaki sıvılardan hangisinde en iyi çözünür?",
+      "options": [
+        "H₂O",
+        "Tuzlu su",
+        "Şekerli su",
+        "Derişik amonyak çözeltisi",
+        "CCl₄"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Benzer benzeri çözer. CCl₄ de I₂ gibi apolardır."
+    },
+    {
+      "id": 17,
+      "question": "Seyreltik çözeltilerin koligatif özellikleriyle ilgili,\nI. Çözünen taneciklerin toplam derişimine bağlıdır.\nII. Uçucu olmayan katı eklenince çözücünün buhar basıncı düşer.\nIII. Uçucu olmayan katı eklenince donmaya başlama sıcaklığı yükselir.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Uçucu olmayan katı eklenince kaynama noktası yükselir, donmaya başlama sıcaklığı ise düşer."
+    },
+    {
+      "id": 18,
+      "question": "Kütlece %10'luk 400 g tuz çözeltisinden 200 g su buharlaştırılıyor.\nTuz çökmediğine göre son çözelti kütlece yüzde kaçlıktır?",
+      "options": [
+        "%5",
+        "%15",
+        "%20",
+        "%25",
+        "%40"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Tuz 40 g'dır ve değişmez. Son çözelti 200 g olduğundan 40/200 = %20'dir."
+    },
+    {
+      "id": 19,
+      "question": "1 mol su ile 3 mol etanol karıştırılıyor.\nEtanolün mol kesri kaçtır?",
+      "options": [
+        "0,25",
+        "0,33",
+        "0,5",
+        "0,75",
+        "3"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Mol kesri 3/(1 + 3) = 0,75'tir."
+    },
+    {
+      "id": 20,
+      "question": "Deniz suyundan ters ozmozla tatlı su elde edilirken aşağıdakilerden hangisi yapılır?",
+      "options": [
+        "Deniz suyuna daha fazla tuz eklenip beklenir.",
+        "Tatlı su tarafına yüksek basınç uygulanır.",
+        "Deniz suyu yalnızca filtre kâğıdından süzülür.",
+        "Deniz suyu sıfırın altında tutularak tuzu çöktürülür.",
+        "Deniz suyuna ozmotik basıncından büyük basınç uygulanır."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Yeterli basınç uygulandığında su, yarı geçirgen zardan derişik tuzlu taraftan tatlı su tarafına geçer."
+    }
+  ]
+}
