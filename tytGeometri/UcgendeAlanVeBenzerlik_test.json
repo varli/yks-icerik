@@ -11,321 +11,351 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Üçgende Alan ve Benzerlik",
-      "question": "Tabanı 10 cm ve bu tabana ait yüksekliği 6 cm olan üçgenin alanı kaç cm²'dir?",
+      "question": "ABC üçgeninde D noktası [AB], E noktası [AC] üzerindedir ve [DE] // [BC]'dir. |AD| = 4 cm, |DB| = 6 cm ve |DE| = 6 cm'dir.\nBuna göre |BC| kaç cm'dir?",
       "options": [
-        "30",
-        "16",
-        "20",
-        "40",
-        "60"
+        "7",
+        "9",
+        "10",
+        "12",
+        "15"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Alan=taban×yükseklik/2=10×6/2=30."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "|AD|/|AB| = 4/10 = |DE|/|BC|: |BC| = 6·10/4 = 15. Oran |AD|/|DB| değildir.",
+      "image": "gorseller/tytGeometri/alan-01.png",
+      "imageQuestion": "Şekilde [DE] // [BC] olduğuna göre |BC| kaç cm'dir?"
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Üçgende Alan ve Benzerlik",
-      "question": "Alanı 24 cm², tabanı 8 cm olan üçgenin bu tabana ait yüksekliği kaç cm'dir?",
+      "question": "ABC üçgeninde [DE] // [BC] ve |DB| = 2|AD|'dir (D [AB], E [AC] üzerinde). ADE üçgeninin alanı 5 cm²'dir.\nDBCE dörtgeninin alanı kaç cm²'dir?",
       "options": [
-        "8",
-        "12",
-        "6",
-        "3",
-        "4"
+        "20",
+        "40",
+        "45",
+        "50",
+        "55"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "24=8h/2 ⇒ h=6."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Benzerlik oranı 1/3, alanlar oranı 1/9'dur. ABC 45, DBCE 45−5 = 40.",
+      "image": "gorseller/tytGeometri/alan-02.png",
+      "imageQuestion": "Şekilde [DE] // [BC], |DB| = 2|AD| ve ADE'nin alanı 5 cm²'dir. Boyalı alan kaç cm²'dir?"
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Üçgende Alan ve Benzerlik",
-      "question": "Benzer iki üçgenin benzerlik oranı 2 ise çevreleri oranı kaçtır?",
+      "question": "ABC üçgeninde |AB| = 8 cm, |AC| = 5 cm ve m(BAC) = 30°'dir.\nABC üçgeninin alanı kaç cm²'dir?",
       "options": [
-        "1",
-        "4",
-        "6",
-        "8",
-        "2"
+        "15",
+        "20",
+        "10√3",
+        "10",
+        "40"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Benzer şekillerde çevreler karşılıklı uzunluklarla aynı oranda değişir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "C'den [AB]'ye inen yükseklik 5/2 = 2,5 cm'dir: 8·2,5/2 = 10.",
+      "image": "gorseller/tytGeometri/alan-03.png",
+      "imageQuestion": "Şekildeki ABC üçgeninin alanı kaç cm²'dir?"
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "Üçgende Alan ve Benzerlik",
-      "question": "Benzerlik oranı 3 olan iki üçgenin alanları oranı kaçtır?",
+      "question": "ABC üçgeninde D noktası [BC] üzerindedir. |BD| = 3 cm, |DC| = 5 cm ve ABC üçgeninin alanı 40 cm²'dir.\nABD üçgeninin alanı kaç cm²'dir?",
       "options": [
-        "27",
-        "9",
-        "3",
-        "6",
-        "12"
+        "15",
+        "18",
+        "24",
+        "25",
+        "28"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Alan oranı benzerlik oranının karesidir: 3²=9."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Yükseklikleri ortak olduğundan alanlar tabanlarla orantılıdır: 40·3/8 = 15.",
+      "image": "gorseller/tytGeometri/alan-04.png",
+      "imageQuestion": "Şekilde ABC'nin alanı 40 cm² olduğuna göre boyalı alan kaç cm²'dir?"
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "Üçgende Alan ve Benzerlik",
-      "question": "Aynı yüksekliğe sahip iki üçgenin alanları oranı neye eşittir?",
+      "question": "[AE] ile [BD] C noktasında kesişmektedir ve [AB] // [DE]'dir. |AB| = 6 cm, |DE| = 9 cm ve |AC| = 4 cm'dir.\nBuna göre |CE| kaç cm'dir?",
       "options": [
-        "Açıları oranına",
-        "Yüksekliklerin karesine",
-        "Her zaman 1'e",
-        "Tabanları oranına",
-        "Çevreleri oranına"
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Alan=taban×ortak yükseklik/2 olduğundan alan oranı taban oranıdır."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "ABC ile EDC benzerdir: 4/|CE| = 6/9, |CE| = 6.",
+      "image": "gorseller/tytGeometri/alan-05.png",
+      "imageQuestion": "Şekilde [AB] // [DE] olduğuna göre |CE| kaç cm'dir?"
     },
     {
       "id": 6,
       "difficulty": "easy",
       "category": "Üçgende Alan ve Benzerlik",
-      "question": "Aynı tabana sahip iki üçgenin alanları oranı neye eşittir?",
+      "question": "Aynı anda 1,8 metre boyundaki bir kişinin gölgesi 2,4 metre, bir ağacın gölgesi 12 metredir.\nAğacın boyu kaç metredir?",
       "options": [
-        "Yükseklikleri oranına",
-        "Tabanları oranına",
-        "Çevreleri oranına",
-        "Kenar sayısına",
-        "Her zaman 2'ye"
+        "4,8",
+        "6",
+        "7,2",
+        "9",
+        "10"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Ortak taban varsa alanlar yüksekliklerle doğru orantılıdır."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "1,8/2,4 = h/12 ise h = 9.",
+      "image": "gorseller/tytGeometri/alan-06.png",
+      "imageQuestion": "Şekilde kişinin ve ağacın gölgeleri aynı G noktasında bitmektedir. Ağacın boyu |AB| kaç metredir?"
     },
     {
       "id": 7,
       "difficulty": "medium",
       "category": "Üçgende Alan ve Benzerlik",
-      "question": "Kenarları 3, 4, 5 olan dik üçgenin alanı kaçtır?",
+      "question": "Kenar uzunlukları 13 cm, 14 cm ve 15 cm olan üçgenin alanı kaç cm²'dir?",
       "options": [
-        "10",
-        "12",
-        "6",
-        "5",
-        "7"
+        "84",
+        "90",
+        "91",
+        "168",
+        "174"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Dik kenarlar 3 ve 4 olduğundan alan 3×4/2=6."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Yarı çevre u = 21: √(21·8·7·6) = √7056 = 84."
     },
     {
       "id": 8,
       "difficulty": "medium",
       "category": "Üçgende Alan ve Benzerlik",
-      "question": "Benzer iki üçgende birincinin bir kenarı 4, karşılık gelen ikinci kenar 12 ise benzerlik oranı ikinci/birinci kaçtır?",
+      "question": "Tabanı 12 cm, bu tabana ait yüksekliği 6 cm olan bir üçgenin içine, bir kenarı bu taban üzerinde olan ve diğer iki köşesi öteki kenarlara değen bir kare çizilmiştir.\nKarenin bir kenarı kaç cm'dir?",
       "options": [
-        "2",
+        "3,5",
         "4",
-        "8",
-        "16",
-        "3"
+        "4,5",
+        "5",
+        "5,5"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "12/4=3."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Üstteki küçük üçgen büyük üçgene benzerdir: (6−x)/6 = x/12, x = 4.",
+      "image": "gorseller/tytGeometri/alan-08.png",
+      "imageQuestion": "Şekilde |BC| = 12 cm, A'dan inen yükseklik 6 cm'dir ve boyalı dörtgen karedir. Karenin bir kenarı kaç cm'dir?"
     },
     {
       "id": 9,
       "difficulty": "medium",
       "category": "Üçgende Alan ve Benzerlik",
-      "question": "Benzerlik oranı 1/2 olan iki üçgenin alanları oranı kaçtır?",
+      "question": "ABC üçgeninde D noktası [AB], E noktası [AC] üzerindedir ve m(ADE) = m(ACB)'dir. |AD| = 4 cm, |DB| = 5 cm ve |AE| = 3 cm'dir.\nBuna göre |EC| kaç cm'dir?",
       "options": [
-        "4",
-        "1/4",
-        "1/2",
-        "1",
-        "2"
+        "5",
+        "6",
+        "8",
+        "9",
+        "10"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Alan oranı uzunluk oranının karesidir: (1/2)²=1/4."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "ADE ile ACB benzerdir: |AD|·|AB| = |AE|·|AC|, 4·9 = 3·|AC|, |AC| = 12, |EC| = 9.",
+      "image": "gorseller/tytGeometri/alan-09.png",
+      "imageQuestion": "Şekilde işaretli açılar eşittir. |EC| kaç cm'dir?"
     },
     {
       "id": 10,
       "difficulty": "medium",
       "category": "Üçgende Alan ve Benzerlik",
-      "question": "Tabanı 12 ve yüksekliği 5 olan üçgenin alanı kaçtır?",
+      "question": "Ölçeği 1/1000 olan bir planda bir arsanın alanı 5 cm²'dir.\nArsanın gerçek alanı kaç m²'dir?",
       "options": [
-        "24",
-        "34",
-        "60",
-        "30",
-        "17"
+        "50",
+        "250",
+        "500",
+        "5000",
+        "50 000"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "12×5/2=30."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Alanlar oranı ölçeğin karesidir: 5·1 000 000 cm² = 5 000 000 cm² = 500 m²."
     },
     {
       "id": 11,
       "difficulty": "medium",
       "category": "Üçgende Alan ve Benzerlik",
-      "question": "Alan=taban×yükseklik/2=10×6/2=30. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Düz bir zeminde 6 metre ve 3 metre yüksekliğinde iki dik direk vardır. Her direğin tepesi, diğerinin dibine gergin bir iple bağlanmıştır.\nİplerin kesiştiği nokta yerden kaç metre yüksektedir?",
       "options": [
-        "30",
-        "16",
-        "20",
-        "40",
-        "60"
+        "2",
+        "2,5",
+        "4,5",
+        "5",
+        "5,5"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Alan=taban×yükseklik/2=10×6/2=30."
+      "solution": "1/h = 1/6+1/3 = 1/2 ise h = 2. Sonuç direkler arası uzaklığa bağlı değildir.",
+      "image": "gorseller/tytGeometri/alan-11.png",
+      "imageQuestion": "Şekildeki [AB] ve [CD] direklerinde ipler E'de kesişiyor. |EH| kaç metredir?"
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Üçgende Alan ve Benzerlik",
-      "question": "24=8h/2 ⇒ h=6. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "ABC üçgeninde D, [BC]'nin; E, [AD]'nin orta noktasıdır. ABC üçgeninin alanı 48 cm²'dir.\nABE üçgeninin alanı kaç cm²'dir?",
       "options": [
-        "8",
         "12",
-        "6",
-        "3",
-        "4"
+        "16",
+        "24",
+        "28",
+        "32"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "24=8h/2 ⇒ h=6."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "[AD] alanı ikiye böler: 24. [BE] de ABD'yi ikiye böler: 12.",
+      "image": "gorseller/tytGeometri/alan-12.png",
+      "imageQuestion": "Şekilde |BD| = |DC|, |AE| = |ED| ve ABC'nin alanı 48 cm²'dir. Boyalı alan kaç cm²'dir?"
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Üçgende Alan ve Benzerlik",
-      "question": "Benzer şekillerde çevreler karşılıklı uzunluklarla aynı oranda değişir. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "ABC üçgeninde D noktası [AB], E noktası [AC] üzerindedir. |AD| = |AB|/3, |AE| = |AC|/2 ve ABC üçgeninin alanı 60 cm²'dir.\nADE üçgeninin alanı kaç cm²'dir?",
       "options": [
         "1",
         "4",
-        "6",
-        "8",
-        "2"
+        "7",
+        "10",
+        "12"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Benzer şekillerde çevreler karşılıklı uzunluklarla aynı oranda değişir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "A açısı ortaktır: 60·(1/3)·(1/2) = 10.",
+      "image": "gorseller/tytGeometri/alan-13.png",
+      "imageQuestion": "Şekilde |DB| = 2|AD|, |AE| = |EC| ve ABC'nin alanı 60 cm²'dir. Boyalı alan kaç cm²'dir?"
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Üçgende Alan ve Benzerlik",
-      "question": "Alan oranı benzerlik oranının karesidir: 3²=9. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Benzer iki üçgenin çevreleri 12 cm ve 18 cm'dir. Küçük üçgenin alanı 20 cm²'dir.\nBüyük üçgenin alanı kaç cm²'dir?",
       "options": [
-        "27",
-        "9",
-        "3",
-        "6",
-        "12"
+        "20",
+        "25",
+        "30",
+        "40",
+        "45"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Alan oranı benzerlik oranının karesidir: 3²=9."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Benzerlik oranı 2/3, alanlar oranı 4/9'dur: 20·9/4 = 45."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Üçgende Alan ve Benzerlik",
-      "question": "Alan=taban×ortak yükseklik/2 olduğundan alan oranı taban oranıdır. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Birbirine paralel d₁, d₂ ve d₃ doğruları iki kesenle kesilmiştir. Birinci kesen üzerinde ayrılan parçalar sırasıyla 4 cm ve 6 cm, ikinci kesende d₁ ile d₂ arasındaki parça 6 cm'dir.\nİkinci kesende d₂ ile d₃ arasındaki parça kaç cm'dir?",
       "options": [
-        "Açıları oranına",
-        "Yüksekliklerin karesine",
-        "Her zaman 1'e",
-        "Tabanları oranına",
-        "Çevreleri oranına"
+        "7",
+        "8",
+        "9",
+        "10",
+        "12"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Alan=taban×ortak yükseklik/2 olduğundan alan oranı taban oranıdır."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Thales teoremi: 4/6 = 6/x ise x = 9.",
+      "image": "gorseller/tytGeometri/alan-15.png",
+      "imageQuestion": "Şekilde d₁ // d₂ // d₃ olduğuna göre |EF| kaç cm'dir?"
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Üçgende Alan ve Benzerlik",
-      "question": "Ortak taban varsa alanlar yüksekliklerle doğru orantılıdır. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Bir üçgenin tabanı %20 artırılıp bu tabana ait yüksekliği %20 azaltılıyor.\nÜçgenin alanı nasıl değişir?",
       "options": [
-        "Yükseklikleri oranına",
-        "Tabanları oranına",
-        "Çevreleri oranına",
-        "Kenar sayısına",
-        "Her zaman 2'ye"
+        "Değişmez",
+        "%4 azalır",
+        "%4 artar",
+        "%20 azalır",
+        "%40 artar"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Ortak taban varsa alanlar yüksekliklerle doğru orantılıdır."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "1,2·0,8 = 0,96 olduğundan alan %4 azalır."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Üçgende Alan ve Benzerlik",
-      "question": "Dik kenarlar 3 ve 4 olduğundan alan 3×4/2=6. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "ABC üçgeninde [DE] // [BC]'dir (D [AB], E [AC] üzerinde). |AD|/|AB| = 2/5 ve |BC| − |DE| = 9 cm'dir.\nBuna göre |BC| kaç cm'dir?",
       "options": [
         "10",
         "12",
-        "6",
-        "5",
-        "7"
+        "15",
+        "18",
+        "22,5"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Dik kenarlar 3 ve 4 olduğundan alan 3×4/2=6."
+      "solution": "|DE| = 2k, |BC| = 5k ise 3k = 9, k = 3, |BC| = 15."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Üçgende Alan ve Benzerlik",
-      "question": "12/4=3. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Dik kenarları |AB| = 6 cm ve |AC| = 12 cm olan ABC dik üçgeninin içine, bir köşesi A'da ve karşı köşesi [BC] üzerinde olan bir kare çiziliyor.\nKarenin bir kenarı kaç cm'dir?",
       "options": [
-        "2",
+        "3",
+        "3,6",
         "4",
-        "8",
-        "16",
-        "3"
+        "4,5",
+        "5"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "12/4=3."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Benzerlikten (6−x)/6 = x/12: 72−12x = 6x, x = 4.",
+      "image": "gorseller/tytGeometri/alan-18.png",
+      "imageQuestion": "Şekilde ADEF karedir. |AB| = 6 cm ve |AC| = 12 cm olduğuna göre karenin bir kenarı kaç cm'dir?"
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Üçgende Alan ve Benzerlik",
-      "question": "Alan oranı uzunluk oranının karesidir: (1/2)²=1/4. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Yere yatay konmuş küçük bir aynaya 2 metre uzaktan bakan kişi, aynada bir direğin tepesini görmektedir. Kişinin göz yüksekliği 1,5 metre, aynanın direğe uzaklığı 10 metredir.\nDireğin boyu kaç metredir?",
       "options": [
+        "3",
         "4",
-        "1/4",
-        "1/2",
-        "1",
-        "2"
+        "5",
+        "6",
+        "7,5"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Alan oranı uzunluk oranının karesidir: (1/2)²=1/4."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Işın aynadan eşit açıyla yansıdığından üçgenler benzerdir: 1,5/2 = h/10, h = 7,5.",
+      "image": "gorseller/tytGeometri/alan-19.png",
+      "imageQuestion": "Şekilde ayna O noktasındadır ve işaretli açılar eşittir. Direğin boyu |CD| kaç metredir?"
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Üçgende Alan ve Benzerlik",
-      "question": "12×5/2=30. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "ABC üçgeninin [BC] kenarı üzerinde sırasıyla D ve E noktaları alınıyor. |BD| : |DE| : |EC| = 2 : 3 : 4 ve ABC üçgeninin alanı 54 cm²'dir.\nADE üçgeninin alanı kaç cm²'dir?",
       "options": [
+        "15",
+        "18",
         "24",
-        "34",
-        "60",
-        "30",
-        "17"
+        "27",
+        "30"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "12×5/2=30."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Yükseklik ortak olduğundan alanlar 2 : 3 : 4 oranındadır: 54·3/9 = 18.",
+      "image": "gorseller/tytGeometri/alan-20.png",
+      "imageQuestion": "Şekilde ABC'nin alanı 54 cm² olduğuna göre boyalı alan kaç cm²'dir?"
     }
   ]
 }

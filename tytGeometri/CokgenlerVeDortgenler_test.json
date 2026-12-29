@@ -11,321 +11,351 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Çokgenler ve Dörtgenler",
-      "question": "Bir dörtgenin iç açılar toplamı kaç derecedir?",
+      "question": "Bir iç açısının ölçüsü 144° olan düzgün çokgen kaç kenarlıdır?",
       "options": [
-        "360°",
-        "180°",
-        "270°",
-        "540°",
-        "720°"
+        "9",
+        "10",
+        "12",
+        "15",
+        "16"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Dörtgenlerin iç açılar toplamı 360°'dir."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Dış açı 180−144 = 36°'dir: 360/36 = 10."
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Çokgenler ve Dörtgenler",
-      "question": "Bir beşgenin iç açılar toplamı kaç derecedir?",
+      "question": "Bir düzgün sekizgenin kaç köşegeni vardır?",
       "options": [
-        "600°",
-        "720°",
-        "540°",
-        "360°",
-        "450°"
+        "12",
+        "16",
+        "20",
+        "24",
+        "28"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "(5−2)×180=540°."
+      "solution": "n(n−3)/2 = 8·5/2 = 20."
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Çokgenler ve Dörtgenler",
-      "question": "Düzgün altıgenin bir iç açısı kaç derecedir?",
+      "question": "ABCD paralelkenarında m(DAB) = (3x + 10)° ve m(ABC) = (2x + 20)°'dir.\nBuna göre x kaçtır?",
       "options": [
-        "60°",
-        "90°",
-        "135°",
-        "150°",
-        "120°"
+        "30",
+        "32",
+        "36",
+        "38",
+        "40"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Düzgün altıgende bir iç açı 720/6=120°'dir."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Paralelkenarda ardışık açıların toplamı 180°'dir: 5x+30 = 180, x = 30.",
+      "image": "gorseller/tytGeometri/dortgen-03.png",
+      "imageQuestion": "Şekildeki ABCD paralelkenarında x kaçtır?"
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "Çokgenler ve Dörtgenler",
-      "question": "Bir n-genin iç açılar toplamı hangi formülle bulunur?",
+      "question": "ABCD paralelkenarında A açısının açıortayı [BC]'yi E noktasında kesiyor. |BE| = 6 cm ve |EC| = 4 cm'dir.\nParalelkenarın çevresi kaç cm'dir?",
       "options": [
-        "(n−1)×90°",
-        "(n−2)×180°",
-        "n×180°",
-        "(n+2)×180°",
-        "360°/n"
+        "20",
+        "24",
+        "28",
+        "32",
+        "36"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Çokgenin iç açılar toplamı (n−2)×180°'dir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "İç ters açılardan ABE ikizkenardır: |AB| = |BE| = 6. |BC| = 10; çevre 2(6+10) = 32.",
+      "image": "gorseller/tytGeometri/dortgen-04.png",
+      "imageQuestion": "Şekildeki ABCD paralelkenarında [AE] açıortaydır. Paralelkenarın çevresi kaç cm'dir?"
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "Çokgenler ve Dörtgenler",
-      "question": "Herhangi bir dışbükey çokgenin dış açılar toplamı kaç derecedir?",
+      "question": "Köşegenlerinin uzunlukları 12 cm ve 16 cm olan eşkenar dörtgenin çevresi kaç cm'dir?",
       "options": [
-        "540°",
-        "720°",
-        "n×180°",
-        "360°",
-        "180°"
+        "12",
+        "20",
+        "28",
+        "32",
+        "40"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Her dışbükey çokgenin birer dış açısının toplamı 360°'dir."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Köşegenler birbirini dik ortalar: kenar √(36+64) = 10, çevre 40.",
+      "image": "gorseller/tytGeometri/dortgen-05.png",
+      "imageQuestion": "Şekilde ABCD eşkenar dörtgen, |AC| = 16 cm ve |BD| = 12 cm'dir. Çevresi kaç cm'dir?"
     },
     {
       "id": 6,
       "difficulty": "easy",
       "category": "Çokgenler ve Dörtgenler",
-      "question": "Karşılıklı kenarları paralel olan dörtgene ne denir?",
+      "question": "Alt tabanı 14 cm, üst tabanı 8 cm olan bir yamukta, yan kenarların orta noktalarını birleştiren doğru parçası kaç cm'dir?",
       "options": [
-        "Paralelkenar",
-        "Yamuk",
-        "Deltoid",
-        "Üçgen",
-        "Beşgen"
+        "9",
+        "10",
+        "11",
+        "12",
+        "22"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Paralelkenarda iki çift karşılıklı kenar paraleldir."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Orta taban, tabanların aritmetik ortalamasıdır: (14+8)/2 = 11.",
+      "image": "gorseller/tytGeometri/dortgen-06.png",
+      "imageQuestion": "Şekilde [AB] // [DC], E ve F yan kenarların orta noktalarıdır. |EF| kaç cm'dir?"
     },
     {
       "id": 7,
       "difficulty": "medium",
       "category": "Çokgenler ve Dörtgenler",
-      "question": "Dikdörtgenin köşegenleri için hangisi doğrudur?",
+      "question": "Paralel kenarları 10 cm ve 6 cm, yüksekliği 5 cm olan yamuğun alanı kaç cm²'dir?",
       "options": [
-        "Uzunlukları farklıdır",
-        "Kesişmezler",
-        "Uzunlukları eşittir",
-        "Birbirine diktir",
-        "Her zaman açıortaydır"
+        "20",
+        "30",
+        "40",
+        "50",
+        "60"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Dikdörtgenin köşegen uzunlukları eşittir ve birbirini ortalar."
+      "solution": "(10+6)·5/2 = 40.",
+      "image": "gorseller/tytGeometri/dortgen-07.png",
+      "imageQuestion": "Şekildeki ABCD yamuğunun alanı kaç cm²'dir?"
     },
     {
       "id": 8,
       "difficulty": "medium",
       "category": "Çokgenler ve Dörtgenler",
-      "question": "Karenin alanı bir kenarı a ise nedir?",
+      "question": "ABCD dikdörtgeninde köşegenler O noktasında kesişiyor ve m(ABD) = 35°'dir.\nBuna göre m(AOD) kaç derecedir?",
       "options": [
-        "2a",
-        "4a",
-        "a/2",
-        "2a²",
-        "a²"
+        "5",
+        "20",
+        "35",
+        "55",
+        "70"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Karenin alanı kenar×kenar=a²'dir."
+      "solution": "|OA| = |OB| olduğundan m(OAB) = 35°. AOB üçgeninin dış açısı m(AOD) = 70.",
+      "image": "gorseller/tytGeometri/dortgen-08.png",
+      "imageQuestion": "Şekildeki ABCD dikdörtgeninde m(AOD) kaç derecedir?"
     },
     {
       "id": 9,
       "difficulty": "medium",
       "category": "Çokgenler ve Dörtgenler",
-      "question": "Yamuğun alanı hangi ifadeyle bulunur?",
+      "question": "ABCD karesinde E noktası [BC] üzerindedir. |AE| = 13 cm ve |BE| = 5 cm'dir.\nKarenin alanı kaç cm²'dir?",
       "options": [
-        "Çevre × yükseklik",
-        "(Alt taban + üst taban) × yükseklik / 2",
-        "Taban × yükseklik",
-        "Kenar²",
-        "Köşegenlerin çarpımı"
+        "100",
+        "121",
+        "144",
+        "169",
+        "196"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Yamuk alanı paralel kenarların toplamının yarısı ile yüksekliğin çarpımıdır."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "ABE dik üçgeninde |AB| = √(169−25) = 12. Alan 144.",
+      "image": "gorseller/tytGeometri/dortgen-09.png",
+      "imageQuestion": "Şekilde |AE| = 13 cm ve |BE| = 5 cm olduğuna göre ABCD karesinin alanı kaç cm²'dir?"
     },
     {
       "id": 10,
       "difficulty": "medium",
       "category": "Çokgenler ve Dörtgenler",
-      "question": "Eşkenar dörtgende köşegenler için hangisi doğrudur?",
+      "question": "ABCD karesinin içine ABE eşkenar üçgeni çizilmiştir.\nBuna göre m(DEC) kaç derecedir?",
       "options": [
-        "Kesişmezler",
-        "Paraleldir",
-        "Kenarlarla ilgisizdir",
-        "Birbirine diktir",
-        "Eşit olmak zorundadır"
+        "150",
+        "165",
+        "175",
+        "185",
+        "195"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Eşkenar dörtgenin köşegenleri birbirini dik keser."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "m(DAE) = 30° ve |AD| = |AE| ise m(AED) = 75°. Benzer şekilde m(BEC) = 75°. 360−60−75−75 = 150.",
+      "image": "gorseller/tytGeometri/dortgen-10.png",
+      "imageQuestion": "Şekilde ABCD kare, ABE eşkenar üçgendir. m(DEC) kaç derecedir?"
     },
     {
       "id": 11,
       "difficulty": "medium",
       "category": "Çokgenler ve Dörtgenler",
-      "question": "Dörtgenlerin iç açılar toplamı 360°'dir. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "ABCDE düzgün beşgeninde m(CAD) kaç derecedir?",
       "options": [
-        "360°",
-        "180°",
-        "270°",
-        "540°",
-        "720°"
+        "12",
+        "21",
+        "30",
+        "36",
+        "45"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Dörtgenlerin iç açılar toplamı 360°'dir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Bir iç açı 108°'dir. ABC ikizkenar olduğundan m(BAC) = 36° ve m(DAE) = 36°. 108−72 = 36.",
+      "image": "gorseller/tytGeometri/dortgen-11.png",
+      "imageQuestion": "Şekildeki ABCDE düzgün beşgeninde m(CAD) kaç derecedir?"
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Çokgenler ve Dörtgenler",
-      "question": "(5−2)×180=540°. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Çevresi 36 cm olan düzgün altıgenin alanı kaç cm²'dir?",
       "options": [
-        "600°",
-        "720°",
-        "540°",
-        "360°",
-        "450°"
+        "36√3",
+        "48√3",
+        "72",
+        "108√3",
+        "54√3"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "(5−2)×180=540°."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Bir kenar 6 cm'dir ve altı eşkenar üçgenden oluşur: 6·36√3/4 = 54√3."
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Çokgenler ve Dörtgenler",
-      "question": "Düzgün altıgende bir iç açı 720/6=120°'dir. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "ABCD deltoidinde |AB| = |AD| ve |CB| = |CD|'dir. Köşegenlerin uzunlukları |AC| = 14 cm ve |BD| = 10 cm'dir.\nDeltoidin alanı kaç cm²'dir?",
       "options": [
-        "60°",
-        "90°",
-        "135°",
-        "150°",
-        "120°"
+        "13",
+        "35",
+        "48",
+        "70",
+        "96"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Düzgün altıgende bir iç açı 720/6=120°'dir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Köşegenler diktir: 14·10/2 = 70.",
+      "image": "gorseller/tytGeometri/dortgen-13.png",
+      "imageQuestion": "Şekildeki ABCD deltoidinde |AC| = 14 cm ve |BD| = 10 cm'dir. Alanı kaç cm²'dir?"
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Çokgenler ve Dörtgenler",
-      "question": "Çokgenin iç açılar toplamı (n−2)×180°'dir. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Alanı 60 cm² olan ABCD paralelkenarının içinde bir P noktası alınıyor. PAB üçgeninin alanı 12 cm²'dir.\nPCD üçgeninin alanı kaç cm²'dir?",
       "options": [
-        "(n−1)×90°",
-        "(n−2)×180°",
-        "n×180°",
-        "(n+2)×180°",
-        "360°/n"
+        "18",
+        "24",
+        "30",
+        "33",
+        "36"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Çokgenin iç açılar toplamı (n−2)×180°'dir."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Karşılıklı iki üçgenin alanları toplamı, paralelkenarın yarısıdır: 30−12 = 18.",
+      "image": "gorseller/tytGeometri/dortgen-14.png",
+      "imageQuestion": "Şekildeki ABCD paralelkenarının alanı 60 cm², PAB üçgeninin alanı 12 cm²'dir. Boyalı alan kaç cm²'dir?"
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Çokgenler ve Dörtgenler",
-      "question": "Her dışbükey çokgenin birer dış açısının toplamı 360°'dir. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Bir zemin döşemesinde bir köşe noktasının çevresi, 2 kare ve eşkenar üçgenlerle hiç boşluk kalmadan ve üst üste gelmeden tamamlanmıştır.\nBu noktada kaç eşkenar üçgen vardır?",
       "options": [
-        "540°",
-        "720°",
-        "n×180°",
-        "360°",
-        "180°"
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Her dışbükey çokgenin birer dış açısının toplamı 360°'dir."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Kareler 180° kaplar; kalan 180° için 180/60 = 3 üçgen gerekir."
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Çokgenler ve Dörtgenler",
-      "question": "Paralelkenarda iki çift karşılıklı kenar paraleldir. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "|AB| = 8 cm ve |AD| = 10 cm olan ABCD dikdörtgeni biçimindeki kâğıt, [AE] boyunca katlanınca D köşesi [BC] üzerindeki F noktasına gelmiştir (E, [DC] üzerinde).\nBuna göre |DE| kaç cm'dir?",
       "options": [
-        "Paralelkenar",
-        "Yamuk",
-        "Deltoid",
-        "Üçgen",
-        "Beşgen"
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Paralelkenarda iki çift karşılıklı kenar paraleldir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "|AF| = 10 ise |BF| = 6, |FC| = 4. |DE| = |EF| = x: x² = 16+(8−x)², x = 5.",
+      "image": "gorseller/tytGeometri/dortgen-16.png",
+      "imageQuestion": "Şekildeki dikdörtgen kâğıt [AE] boyunca katlanınca D köşesi F'ye gelmiştir. |DE| kaç cm'dir?"
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Çokgenler ve Dörtgenler",
-      "question": "Dikdörtgenin köşegen uzunlukları eşittir ve birbirini ortalar. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Köşegenleri birbirine dik olan bir ikizkenar yamuğun yüksekliği 7 cm'dir.\nBu yamuğun alanı kaç cm²'dir?",
       "options": [
-        "Uzunlukları farklıdır",
-        "Kesişmezler",
-        "Uzunlukları eşittir",
-        "Birbirine diktir",
-        "Her zaman açıortaydır"
+        "42",
+        "49",
+        "98",
+        "105",
+        "112"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Dikdörtgenin köşegen uzunlukları eşittir ve birbirini ortalar."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Bu yamukta orta taban yüksekliğe eşittir: alan 7·7 = 49."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Çokgenler ve Dörtgenler",
-      "question": "Karenin alanı kenar×kenar=a²'dir. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Alanı 48 cm² olan bir dikdörtgenin kenarlarının orta noktaları sırasıyla birleştiriliyor.\nOluşan dörtgenin alanı kaç cm²'dir?",
       "options": [
-        "2a",
-        "4a",
-        "a/2",
-        "2a²",
-        "a²"
+        "24",
+        "32",
+        "36",
+        "40",
+        "44"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Karenin alanı kenar×kenar=a²'dir."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Köşelerdeki dört dik üçgenin alanları toplamı dikdörtgenin yarısıdır: 48/2 = 24.",
+      "image": "gorseller/tytGeometri/dortgen-18.png",
+      "imageQuestion": "Şekilde E, F, G, H kenarların orta noktalarıdır ve ABCD dikdörtgeninin alanı 48 cm²'dir. Boyalı alan kaç cm²'dir?"
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Çokgenler ve Dörtgenler",
-      "question": "Yamuk alanı paralel kenarların toplamının yarısı ile yüksekliğin çarpımıdır. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "ABCD yamuğunda [AB] // [DC]'dir ve köşegenler O noktasında kesişmektedir. AOB üçgeninin alanı 9 cm², DOC üçgeninin alanı 4 cm²'dir.\nYamuğun alanı kaç cm²'dir?",
       "options": [
-        "Çevre × yükseklik",
-        "(Alt taban + üst taban) × yükseklik / 2",
-        "Taban × yükseklik",
-        "Kenar²",
-        "Köşegenlerin çarpımı"
+        "24",
+        "25",
+        "36",
+        "41",
+        "46"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Yamuk alanı paralel kenarların toplamının yarısı ile yüksekliğin çarpımıdır."
+      "solution": "Benzerlik oranı 3/2'dir. Yan üçgenlerin her biri √(9·4) = 6 cm²: 9+4+6+6 = 25.",
+      "image": "gorseller/tytGeometri/dortgen-19.png",
+      "imageQuestion": "Şekilde [AB] // [DC], AOB'nin alanı 9 cm² ve DOC'nin alanı 4 cm²'dir. Yamuğun alanı kaç cm²'dir?"
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Çokgenler ve Dörtgenler",
-      "question": "Eşkenar dörtgenin köşegenleri birbirini dik keser. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Kenarları 20 m ve 12 m olan dikdörtgen biçimindeki bir bahçenin içine, kenarları boyunca 1 metre genişliğinde bir yürüyüş yolu yapılmıştır.\nYolun alanı kaç m²'dir?",
       "options": [
-        "Kesişmezler",
-        "Paraleldir",
-        "Kenarlarla ilgisizdir",
-        "Birbirine diktir",
-        "Eşit olmak zorundadır"
+        "26",
+        "28",
+        "30",
+        "32",
+        "60"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Eşkenar dörtgenin köşegenleri birbirini dik keser."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "İçte 18 m x 10 m'lik bölge kalır: 240−180 = 60.",
+      "image": "gorseller/tytGeometri/dortgen-20.png",
+      "imageQuestion": "Şekilde boyalı bölge, bahçenin kenarları boyunca 1 m genişliğindeki yoldur. Yolun alanı kaç m²'dir?"
     }
   ]
 }
