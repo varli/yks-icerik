@@ -64,7 +64,7 @@
     </ul>
 
     <h2>2. YARIM AÇI (İKİ KAT AÇI) FORMÜLLERİ</h2>
-    <p>Toplam formüllerinde b yerine a yazılmasıyla türetilen, bir açının değerinden o açının yarısının trigonometrik değerlerine geçiş sağlayan formüllerdir:</p>
+    <p>Toplam formüllerinde b yerine a yazılmasıyla türetilen, bir açının iki katının trigonometrik değerlerini açının kendi değerleri cinsinden veren formüllerdir:</p>
     
     <table>
         <thead>
@@ -206,7 +206,7 @@
     </div>
 
     <div class="question-block">
-        <div class="question-title"><b>Soru 5:</b> tanx . tan2x = 1 denkleminin (0, &pi;) aralığındaki kökü aşağıdakilerden hangisidir?</div>
+        <div class="question-title"><b>Soru 5:</b> tanx . tan2x = 1 denkleminin (0, &pi;/2) aralığındaki kökü aşağıdakilerden hangisidir?</div>
         <ul class="options-list">
             <li>A) &pi;/6</li>
             <li>B) &pi;/4</li>
@@ -224,7 +224,7 @@
             <br>• Tanjantın genel denklem çözüm kuralını uygulayalım (x = &alpha; + k&pi;):
             <br>&nbsp;&nbsp;&nbsp;&nbsp; 2x = (&pi;/2 - x) + k&pi;
             <br>&nbsp;&nbsp;&nbsp;&nbsp; 3x = &pi;/2 + k&pi;  &rarr;  <b>x = &pi;/6 + k&pi;/3</b>
-            <br>• (0, &pi;) aralığına uygun kök aradığımız için k = 0 yazalım:
+            <br>• (0, &pi;/2) aralığında yalnız k = 0 değeri kök verir (k = 1 için x = &pi;/2 olur; bu değer aralığın dışındadır ve tanx burada tanımsızdır):
             <br>&nbsp;&nbsp;&nbsp;&nbsp; x = &pi;/6 + 0 = <b>&pi;/6</b> (30&deg;) olarak aranan aralıktaki kök elde edilir.
         </div>
     </div>

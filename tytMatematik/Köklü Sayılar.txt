@@ -169,10 +169,10 @@
     <p>Bir köklü ifadenin reel (gerçek) sayı belirtebilmesi için kök derecesine (<span class="math">n</span>) bakılır:</p>
     <ul>
         <li><strong>Kök derecesi tek ise (<span class="math">3, 5, 7, ...</span>):</strong> Kökün içi her gerçek sayıyı alabilir. <span class="math"><sup>3</sup>&radic;-8 = -2</span> gibi negatif sonuçlar tanımlıdır.</li>
-        <li><strong>Kök derecesi çift ise (<span class="math">2, 4, 6, ...</span>):</strong> Kökün içi asla negatif olamaz, <u>sıfırdan büyük veya eşit</u> olmak zorundadır (<span class="math">a &ge; 0</span>). Aksi halde ifade reel sayı belirtmez (karmaşık sayı olur).</li>
+        <li><strong>Kök derecesi çift ise (<span class="math">2, 4, 6, ...</span>):</strong> Kökün içi asla negatif olamaz, <u>sıfırdan büyük veya eşit</u> olmak zorundadır (<span class="math">a &ge; 0</span>). Aksi halde ifade reel sayı belirtmez (karmaşık sayı olur). Sonuç da negatif olamaz: <span class="math">&radic;4 = 2</span>'dir, <span class="math">-2</span> değildir.</li>
     </ul>
 
-    <h3>Kö dışına çıkarma kuralı:</h3>
+    <h3>Kök dışına çıkarma kuralı:</h3>
     <div class="math-block">
         Kök derecesi tek ise: <span class="math"><sup>n</sup>&radic;a<sup>n</sup> = a</span> <br/>
         Kök derecesi çift ise: <span class="math"><sup>n</sup>&radic;a<sup>n</sup> = |a|</span> (Mutlak değer içinde çıkar!)

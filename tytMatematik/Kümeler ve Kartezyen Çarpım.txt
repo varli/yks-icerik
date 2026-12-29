@@ -169,7 +169,7 @@
     <p>Bir <span class="math">A</span> kümesinin her elemanı, aynı zamanda bir <span class="math">B</span> kümesinin de elemanı oluyorsa <span class="math">A</span> kümesine <span class="math">B</span> kümesinin <strong>alt kümesi</strong> denir ve <span class="math">A \subseteq B</span> şeklinde gösterilir.</p>
     <ul>
         <li>Eleman sayısı <span class="math">n</span> olan bir kümenin alt küme sayısı: <span class="math">2^n</span> formülüyle hesaplanır.</li>
-        <li>Kendisi hariç alt kümelerinin sayısına (Özaltı küme sayısı): <span class="math">2^n - 1</span> denir.</li>
+        <li>Kendisi hariç alt kümelerinin sayısı (öz alt küme sayısı): <span class="math">2^n - 1</span></li>
         <li>Boş küme (<span class="math">\emptyset</span>), her kümenin alt kümesidir (<span class="math">\emptyset \subseteq A</span>).</li>
         <li>Her küme, kendisinin bir alt kümesidir (<span class="math">A \subseteq A</span>).</li>
         <li>Eleman sayısı <span class="math">n</span> olan bir kümenin <span class="math">r</span> elemanlı alt kümelerinin sayısı kombinasyon ile bulunur: <span class="math">C(n, r) = \frac{n!}{(n-r)! \cdot r!}</span></li>

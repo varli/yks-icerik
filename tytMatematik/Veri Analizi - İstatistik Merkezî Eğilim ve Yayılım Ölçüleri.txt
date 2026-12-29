@@ -180,7 +180,7 @@
             <tr>
                 <td><strong>Aritmetik Ortalama</strong></td>
                 <td>Veri grubundaki tüm terimlerin toplamının, toplam terim sayısına bölünmesiyle bulunur.</td>
-                <td>Tüm veri grubunu en iyi temsil eden genel duyarlı ölçüdür.</td>
+                <td>Hesabına bütün veriler katılır; bu yüzden uç değerlerden (aşırı büyük veya küçük sayılardan) etkilenir.</td>
             </tr>
             <tr>
                 <td><strong>Medyan (Ortanca)</strong></td>
@@ -199,7 +199,7 @@
         <strong>⚠️ TYT Sınav İpucu (Medyan Bulma Altın Kuralı):</strong> Öğrencilerin sınavda en çok yaptığı hata, veri grubunu <strong>küçükten büyüğe sıralamadan</strong> doğrudan ortadaki sayıyı seçmeleridir. Soru kökünde mod veya medyan kelimesini gördüğünüz an yapacağınız ilk iş, sayı dizisini sıraya dizmek olmalıdır!
     </div>
 
-    <h2>2. Merkezî Yayılım Ölçüleri</h2>
+    <h2>2. Yayılım Ölçüleri</h2>
     <p>Verilerin merkezden ne kadar uzaklaştığını, ne kadar geniş bir alana dağıldığını veya birbirine ne kadar yakın (homojen/istikrarlı) olduğunu ölçer.</p>
     <ul>
         <li><strong>Açıklık (Ranj):</strong> Veri grubundaki <strong>en büyük değer</strong> ile <strong>en küçük değer</strong> arasındaki farktır. Verilerin ne kadarlık bir genişlikte yayıldığını gösteren en basit ölçüdür.</li>

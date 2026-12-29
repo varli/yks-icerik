@@ -25,10 +25,10 @@
     </div>
 
     <h2>1. Açıortay Teoremi</h2>
-    <p>Bir üçgenin köşesinden çıkan ve karşı kenarı oranlayan doğru parçasına açıortay denir. Açıortay, karşı kenarı, kolların uzunluklarıyla <strong>orantılı</strong> parçalara böler.</p>
+    <p>Bir üçgenin bir köşesindeki açıyı iki eş açıya bölen doğru parçasına açıortay denir. Açıortay, karşı kenarı, kolların uzunluklarıyla <strong>orantılı</strong> parçalara böler.</p>
     
     <div class="math-block">
-        <span class="math">\frac{c}{n} = \frac{b}{m}</span> (İç Açıortay Teoremi)
+        <span class="math">\frac{c}{n} = \frac{b}{m}</span> (İç Açıortay Teoremi; n parçası c kenarına, m parçası b kenarına komşudur.)
     </div>
     
     <p><strong>Açıortay Uzunluğu:</strong> İç açıortay uzunluğunun karesi, kolların çarpımından, ayırdığı parçaların çarpımının çıkarılmasına eşittir: <span class="math">n_A^2 = (b \cdot c) - (m \cdot n)</span></p>
