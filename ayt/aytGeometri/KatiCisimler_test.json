@@ -6,25 +6,299 @@
   "questionCount": 20,
   "version": 1,
   "questions": [
-    {"id":1,"difficulty":"orta","category":"Prizma","question":"Dikdörtgenler prizmasının hacmi nasıl hesaplanır?","options":["Uzunluk·genişlik·yükseklik","Taban çevresi·yükseklik","4πr^2","1/3·taban alanı·yükseklik","πr^2h"],"answer":0,"answerLetter":"A","solution":"Dikdörtgenler prizmasının hacmi üç boyutunun çarpımıdır: a·b·c."},
-    {"id":2,"difficulty":"orta","category":"Prizma","question":"Ayrıtları 2, 3 ve 5 cm olan dikdörtgenler prizmasının hacmi kaç cm³’tür?","options":["30","10","25","60","15"],"answer":0,"answerLetter":"A","solution":"Hacim 2·3·5=30 cm³’tür."},
-    {"id":3,"difficulty":"orta","category":"Küp","question":"Ayrıtı 4 cm olan küpün yüzey alanı kaç cm²’dir?","options":["96","64","16","48","24"],"answer":0,"answerLetter":"A","solution":"Küpün yüzey alanı 6a²’dir. 6·4²=96 cm²."},
-    {"id":4,"difficulty":"orta","category":"Küp","question":"Ayrıtı 3 cm olan küpün hacmi kaç cm³’tür?","options":["27","9","18","54","81"],"answer":0,"answerLetter":"A","solution":"Küpün hacmi a³’tür. 3³=27 cm³."},
-    {"id":5,"difficulty":"orta","category":"Silindir","question":"Taban yarıçapı r, yüksekliği h olan dik silindirin hacmi hangisidir?","options":["πr²h","2πrh","πrh","4πr²","1/3πr²h"],"answer":0,"answerLetter":"A","solution":"Silindirin hacmi taban alanı πr² ile yüksekliğin çarpımıdır: πr²h."},
-    {"id":6,"difficulty":"orta","category":"Silindir","question":"Yarıçapı 3 cm, yüksekliği 5 cm olan silindirin hacmi kaç π cm³’tür?","options":["45","15","30","90","9"],"answer":0,"answerLetter":"A","solution":"V=πr²h=π·9·5=45π cm³."},
-    {"id":7,"difficulty":"orta","category":"Silindir","question":"Yarıçapı 2, yüksekliği 6 olan silindirin yanal alanı kaç π birimkaredir?","options":["24","12","36","8","48"],"answer":0,"answerLetter":"A","solution":"Yanal alan çevre·yükseklik=2πr·h=2π·2·6=24π olur."},
-    {"id":8,"difficulty":"orta","category":"Koni","question":"Taban yarıçapı r, yüksekliği h olan dik koninin hacmi hangisidir?","options":["1/3πr²h","πr²h","2πrh","1/2πr²h","4/3πr³"],"answer":0,"answerLetter":"A","solution":"Koni hacmi aynı taban ve yüksekliğe sahip silindir hacminin üçte biridir: 1/3πr²h."},
-    {"id":9,"difficulty":"orta","category":"Koni","question":"Yarıçapı 3 cm, yüksekliği 4 cm olan koninin hacmi kaç π cm³’tür?","options":["12","36","9","4","24"],"answer":0,"answerLetter":"A","solution":"V=1/3·π·3²·4=12π cm³."},
-    {"id":10,"difficulty":"orta","category":"Koni","question":"Dik konide ana doğru, yarıçap ve yükseklik arasındaki ilişki hangisidir?","options":["l²=r²+h²","l=r+h","l²=r²-h²","l=2r+h","l=πrh"],"answer":0,"answerLetter":"A","solution":"Eksen kesiti dik üçgen olduğundan Pisagor’a göre l²=r²+h²’dir."},
-    {"id":11,"difficulty":"orta","category":"Küre","question":"Yarıçapı r olan kürenin hacmi hangisidir?","options":["4/3πr³","4πr²","πr²h","2πr³","1/3πr³"],"answer":0,"answerLetter":"A","solution":"Kürenin hacmi 4/3πr³ formülüyle hesaplanır."},
-    {"id":12,"difficulty":"orta","category":"Küre","question":"Yarıçapı 3 cm olan kürenin yüzey alanı kaç π cm²’dir?","options":["36","27","12","9","18"],"answer":0,"answerLetter":"A","solution":"Küre yüzey alanı 4πr²’dir. 4·9=36π cm²."},
-    {"id":13,"difficulty":"orta","category":"Küre","question":"Yarıçapı 3 cm olan kürenin hacmi kaç π cm³’tür?","options":["36","27","9","12","18"],"answer":0,"answerLetter":"A","solution":"V=4/3π·3³=4/3·27π=36π cm³."},
-    {"id":14,"difficulty":"orta","category":"Piramit","question":"Bir piramidin hacmi aşağıdakilerden hangisidir?","options":["1/3·taban alanı·yükseklik","Taban alanı·yükseklik","2·taban alanı·yükseklik","Taban çevresi·yükseklik","4/3πr³"],"answer":0,"answerLetter":"A","solution":"Piramidin hacmi taban alanı ile yüksekliğin çarpımının üçte biridir."},
-    {"id":15,"difficulty":"orta","category":"Piramit","question":"Taban alanı 18 cm², yüksekliği 5 cm olan piramidin hacmi kaç cm³’tür?","options":["30","90","23","15","45"],"answer":0,"answerLetter":"A","solution":"V=1/3·18·5=30 cm³."},
-    {"id":16,"difficulty":"orta","category":"Kesik koni","question":"Kesik koninin hacmi hesaplanırken aşağıdakilerden hangisi kullanılır?","options":["İki taban yarıçapı ve yükseklik","Sadece büyük taban çevresi","Yalnızca ana doğru","Kürenin yarıçapı","Tek taban alanı"],"answer":0,"answerLetter":"A","solution":"Kesik koninin hacmi büyük-küçük taban yarıçapları ve yükseklik kullanılarak hesaplanır."},
-    {"id":17,"difficulty":"orta","category":"Katı cisim kesitleri","question":"Bir kürenin herhangi bir düzlemle kesitinin şekli nedir?","options":["Çember","Üçgen","Dikdörtgen","Elips olmak zorunda","Beşgen"],"answer":0,"answerLetter":"A","solution":"Kürenin düzlem kesiti, düzlemin küreyi kesmesi durumunda bir çemberdir."},
-    {"id":18,"difficulty":"orta","category":"Benzerlik ve hacim","question":"Benzer iki katı cismin uzunlukları oranı 2 ise hacimleri oranı kaçtır?","options":["8","2","4","6","16"],"answer":0,"answerLetter":"A","solution":"Benzer katı cisimlerde hacim oranı uzunluk oranının küpüdür: 2³=8."},
-    {"id":19,"difficulty":"orta","category":"Açınım","question":"Bir silindirin açınımında hangi şekiller bulunur?","options":["Bir dikdörtgen ve iki eş çember","Bir üçgen ve bir çember","İki kare ve bir dikdörtgen","Altı kare","Bir daire ve bir üçgen"],"answer":0,"answerLetter":"A","solution":"Silindirin yanal yüzü dikdörtgen, tabanları ise iki eş çemberdir."},
-    {"id":20,"difficulty":"zor","category":"Katı cisimler","question":"Aşağıdaki ifadelerden hangisi yanlıştır?","options":["Kürenin hacmi 4πr²’dir","Silindirin hacmi πr²h’dir","Koninin hacmi silindirin üçte biridir","Küpün yüzey alanı 6a²’dir","Piramidin hacmi taban alanı·yüksekliğin üçte biridir"],"answer":0,"answerLetter":"A","solution":"Yanlış ifade A’dır. 4πr² kürenin yüzey alanıdır; kürenin hacmi 4/3πr³’tür."}
+    {
+      "id": 1,
+      "question": "20 cm × 14 cm boyutlarındaki dikdörtgen bir kartonun dört köşesinden bir kenarı 3 cm olan kareler kesilip atılıyor. Kalan parça kenarlardan yukarı katlanarak üstü açık bir kutu yapılıyor.\n\nKutunun hacmi kaç cm³'tür?",
+      "options": [
+        "252",
+        "288",
+        "336",
+        "420",
+        "504"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Taban 20 − 6 = 14 cm ve 14 − 6 = 8 cm, yükseklik 3 cm'dir. Hacim 14·8·3 = 336.",
+      "image": "gorseller/ayt/aytGeometri/kati-01.png",
+      "imageQuestion": "Taralı kareler kesilip karton kesikli çizgilerden katlanarak üstü açık kutu yapılıyor. Hacmi kaç cm³'tür?"
+    },
+    {
+      "id": 2,
+      "question": "Cisim köşegeninin uzunluğu 6√3 cm olan küpün hacmi kaç cm³'tür?",
+      "options": [
+        "108",
+        "125",
+        "162",
+        "216",
+        "324"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Cisim köşegeni a√3 olduğundan a = 6 cm'dir. Hacim 6³ = 216."
+    },
+    {
+      "id": 3,
+      "question": "Bir ayrıtı 2 cm olan üç küp, yüzleri tam çakışacak biçimde yan yana yapıştırılıyor.\n\nOluşan cismin yüzey alanı kaç cm²'dir?",
+      "options": [
+        "48",
+        "56",
+        "60",
+        "64",
+        "72"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Üç küpün toplam yüzey alanı 3·24 = 72'dir. İki yapışma yerinde 4 yüz (4·4 = 16) kaybolur: 72 − 16 = 56."
+    },
+    {
+      "id": 4,
+      "question": "Tabanı 10 cm × 8 cm olan dikdörtgenler prizması biçimindeki kapta bir miktar su vardır. Bir taş suya tümüyle batırılınca su seviyesi 3 cm yükselmiş, su taşmamıştır.\n\nTaşın hacmi kaç cm³'tür?",
+      "options": [
+        "180",
+        "210",
+        "240",
+        "270",
+        "300"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Taşın hacmi yükselen suyun hacmine eşittir: 10·8·3 = 240."
+    },
+    {
+      "id": 5,
+      "question": "Yanal yüzü açıldığında bir kenarı 12π cm, öteki kenarı 5 cm olan bir dikdörtgen elde edilen dik silindirin yüksekliği 5 cm'dir.\n\nBu silindirin hacmi kaç cm³'tür?",
+      "options": [
+        "60π",
+        "90π",
+        "150π",
+        "180π",
+        "360π"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Taban çevresi 2πr = 12π ise r = 6 cm'dir. Hacim π·36·5 = 180π."
+    },
+    {
+      "id": 6,
+      "question": "Taban çevresi 16 cm, yüksekliği 6 cm olan dik silindirin alt tabanının çevresindeki A noktasında bir karınca vardır. B noktası üst tabanın çevresinde, A'nın tam karşısındadır.\n\nKarınca yanal yüzeyden B'ye en kısa yoldan giderse kaç cm yol alır?",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "14",
+        "22"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Yanal yüz açılınca yatay uzaklık çevrenin yarısı 8 cm, düşey uzaklık 6 cm olur. √(64 + 36) = 10.",
+      "image": "gorseller/ayt/aytGeometri/kati-06.png",
+      "imageQuestion": "Taban çevresi 16 cm olan silindirde karınca yanal yüzeyden A'dan B'ye en kısa yoldan kaç cm gider?"
+    },
+    {
+      "id": 7,
+      "question": "Taban yarıçapı 6 cm, yüksekliği 8 cm olan dik koni biçimindeki bir parti şapkasının yan yüzü kâğıtla kaplanacaktır.\n\nKaç cm² kâğıt gerekir?",
+      "options": [
+        "48π",
+        "72π",
+        "60π",
+        "80π",
+        "96π"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Ana doğru √(36 + 64) = 10 cm'dir. Yanal alan π·6·10 = 60π. Şapkanın tabanı açık olduğu için taban alanı eklenmez."
+    },
+    {
+      "id": 8,
+      "question": "Yarıçapı 10 cm olan yarım daire biçimindeki bir kâğıt, düz kenarı birleştirilerek koni hâline getiriliyor.\n\nKoninin yüksekliği kaç cm'dir?",
+      "options": [
+        "5√3",
+        "5",
+        "5√2",
+        "10",
+        "10√3"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Yarım dairenin yayı 10π, koninin taban çevresidir: r = 5. Ana doğru 10 cm'dir. h = √(100 − 25) = 5√3."
+    },
+    {
+      "id": 9,
+      "question": "Taban ayrıtı 10 cm, yüksekliği 12 cm olan düzgün kare piramidin yanal alanı kaç cm²'dir?",
+      "options": [
+        "240",
+        "260",
+        "300",
+        "360",
+        "400"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Yan yüz yüksekliği √(12² + 5²) = 13 cm'dir. Yanal alan 4·(10·13/2) = 260.",
+      "image": "gorseller/ayt/aytGeometri/kati-09.png",
+      "imageQuestion": "Şekildeki düzgün kare piramidin yanal alanı kaç cm²'dir?"
+    },
+    {
+      "id": 10,
+      "question": "Tepesi aşağıda duran dik koni biçimindeki bir bardağın hacmi 240 cm³'tür. Bardakta, yüksekliğinin yarısına kadar su vardır.\n\nBardağı tam doldurmak için kaç cm³ su eklenmelidir?",
+      "options": [
+        "120",
+        "160",
+        "180",
+        "200",
+        "210"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Su, bardağa benzer bir konidir ve benzerlik oranı 1/2'dir. Hacmi 240·(1/8) = 30 cm³ olur; 240 − 30 = 210 eklenmelidir.",
+      "image": "gorseller/ayt/aytGeometri/kati-10.png",
+      "imageQuestion": "Hacmi 240 cm³ olan koni biçimindeki bardakta yarı yüksekliğe kadar su vardır. Tam dolması için kaç cm³ su eklenmelidir?"
+    },
+    {
+      "id": 11,
+      "question": "Taban yarıçapı 6 cm olan silindir biçimindeki bir kapta su vardır. Yarıçapı 3 cm olan bir bilye suya tümüyle batırılıyor ve su taşmıyor.\n\nSu seviyesi kaç cm yükselir?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Bilyenin hacmi (4/3)π·27 = 36π'dir. Kabın taban alanı 36π olduğundan yükselme 1 cm'dir."
+    },
+    {
+      "id": 12,
+      "question": "Yarıçapı 13 cm olan bir küre, merkezine 5 cm uzaklıkta bir düzlemle kesiliyor.\n\nKesitin alanı kaç cm²'dir?",
+      "options": [
+        "144π",
+        "64π",
+        "100π",
+        "121π",
+        "169π"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Kesitin yarıçapı √(169 − 25) = 12 cm'dir. Alan 144π.",
+      "image": "gorseller/ayt/aytGeometri/kati-12.png",
+      "imageQuestion": "Şekildeki O merkezli küre, merkezine 5 cm uzaklıktaki bir düzlemle kesilmiştir. Kesitin alanı kaç cm²'dir?"
+    },
+    {
+      "id": 13,
+      "question": "Hacmi 36π cm³ olan bir top, silindir biçimindeki bir kutuya yanal yüze ve iki tabana da değecek biçimde yerleştirilmiştir.\n\nKutuda topun dışında kalan boşluk kaç cm³'tür?",
+      "options": [
+        "9π",
+        "12π",
+        "24π",
+        "27π",
+        "18π"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "(4/3)πr³ = 36π ise r = 3'tür. Kutunun yarıçapı 3, yüksekliği 6 cm, hacmi 54π'dir. Boşluk 54π − 36π = 18π."
+    },
+    {
+      "id": 14,
+      "question": "Dik kenarları 3 cm ve 4 cm olan bir dik üçgen, önce 4 cm'lik kenarı, sonra 3 cm'lik kenarı etrafında 360° döndürülerek iki koni elde ediliyor.\n\nBu konilerin hacimleri farkı kaç cm³'tür?",
+      "options": [
+        "π",
+        "2π",
+        "4π",
+        "3π",
+        "5π"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "4 cm etrafında: π·9·4/3 = 12π. 3 cm etrafında: π·16·3/3 = 16π. Fark 4π.",
+      "image": "gorseller/ayt/aytGeometri/kati-14.png",
+      "imageQuestion": "Aynı dik üçgen I ve II'de kesikli eksen etrafında döndürülüyor. Oluşan konilerin hacimleri farkı kaç cm³'tür?"
+    },
+    {
+      "id": 15,
+      "question": "Kenarları 4 cm ve 6 cm olan bir dikdörtgen, 6 cm'lik kenarı etrafında 360° döndürülüyor.\n\nOluşan cismin hacmi kaç cm³'tür?",
+      "options": [
+        "24π",
+        "48π",
+        "72π",
+        "144π",
+        "96π"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Yarıçapı 4 cm, yüksekliği 6 cm olan bir silindir oluşur: π·16·6 = 96π."
+    },
+    {
+      "id": 16,
+      "question": "Tabanı bir kenarı 4 cm olan eşkenar üçgen, yüksekliği 6√3 cm olan dik prizmanın hacmi kaç cm³'tür?",
+      "options": [
+        "36",
+        "48",
+        "64",
+        "72",
+        "96"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Taban alanı 4²·√3/4 = 4√3 cm²'dir. Hacim 4√3·6√3 = 72."
+    },
+    {
+      "id": 17,
+      "question": "Bir dikdörtgenler prizmasının ortak köşeli üç yüzünün alanları 6 cm², 8 cm² ve 12 cm²'dir.\n\nPrizmanın hacmi kaç cm³'tür?",
+      "options": [
+        "24",
+        "26",
+        "32",
+        "48",
+        "58"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "ab·bc·ac = (abc)² = 6·8·12 = 576. Hacim √576 = 24."
+    },
+    {
+      "id": 18,
+      "question": "Bir ayrıtı 6 cm olan tahta küpün, karşılıklı iki yüzünün ortasından geçen ve kesiti bir kenarı 2 cm olan kare biçimindeki bir delik açılıyor. Delik küpü boydan boya geçmektedir.\n\nOluşan cismin yüzey alanı kaç cm²'dir?",
+      "options": [
+        "208",
+        "216",
+        "240",
+        "256",
+        "264"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Küpün yüzeyi 216'dır. İki yüzden 4'er cm² eksilir (208), deliğin içinde 4·(2·6) = 48 cm² eklenir: 256.",
+      "image": "gorseller/ayt/aytGeometri/kati-18.png",
+      "imageQuestion": "6 cm ayrıtlı küpe, bir kenarı 2 cm olan kare kesitli ve küpü boydan boya geçen bir delik açılmıştır. Yüzey alanı kaç cm²'dir?"
+    },
+    {
+      "id": 19,
+      "question": "Koni biçimindeki bir ölçek, yarıçapı kendi yarıçapının 2 katı ve yüksekliği kendi yüksekliğine eşit olan silindir biçimindeki bir kovayı doldurmak için kullanılacaktır.\n\nKova kaç dolu ölçekle tam dolar?",
+      "options": [
+        "3",
+        "4",
+        "6",
+        "8",
+        "12"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Koninin hacmi πr²h/3, kovanınki π(2r)²h = 4πr²h'dir. Oran 12'dir."
+    },
+    {
+      "id": 20,
+      "question": "Taban yarıçapı 4 cm olan silindir biçimindeki bardakta 9 cm yüksekliğinde su vardır. Suyun tamamı, taban yarıçapı 6 cm olan boş bir silindire dökülüyor.\n\nSuyun yeni yüksekliği kaç cm olur?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Hacim değişmez: π·16·9 = π·36·h. h = 144/36 = 4."
+    }
   ]
 }

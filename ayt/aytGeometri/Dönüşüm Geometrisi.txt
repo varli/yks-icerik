@@ -66,7 +66,7 @@
     </div>
 
     <h2>3. SİMETRİ (YANSIMA) DÖNÜŞÜMÜ</h2>
-    <p>Bir noktanın bir doğruya veya başka bir noktaya göre eşit uzaklıktaki dik izdüşüm görüntüsüne <b>simetri</b> denir. Soru çözümlerinde hız kazandıran temel simetri kuralları şunlardır:</p>
+    <p>Bir noktanın bir doğruya göre simetriği, doğrunun öteki yanında ve doğruya aynı uzaklıkta olan noktadır; iki noktayı birleştiren doğru parçası simetri eksenine diktir. Noktaya göre simetride ise simetri merkezi, iki noktanın tam ortasıdır. Soru çözümlerinde hız kazandıran temel simetri kuralları şunlardır:</p>
 
     <h3>A) Noktanın Noktaya Göre Simetriği</h3>
     <p>A(x, y) noktasının B(a, b) noktasına göre simetriği olan A'(x', y') noktası orta nokta mantığıyla bulunur. B noktası A ile A' noktalarının tam ortasında kalacağından pratik formül şöyledir:</p>
@@ -116,10 +116,38 @@
 
     <div class="tip-box">
         <strong>⚠️ DOĞRUNUN NOKTAYA GÖRE SİMETRİĞİ:</strong>
-        <br>Bir d: Ax + By + C = 0 doğrusunun P(a, b) noktasına göre simetriği kendisinden uzak, paralel başka bir doğrudur. Çözüm yaparken doğru üzerindeki genel (x, y) değişkenleri yerine noktanın simetri kuralından gelen <b>(2a - x)</b> ve <b>(2b - y)</b> ifadeleri yazılıp denklem düzenlenir.
+        <br>Bir d: Ax + By + C = 0 doğrusunun P(a, b) noktasına göre simetriği kendisine paralel bir doğrudur; nokta doğrunun üzerindeyse simetrik doğru kendisidir. Çözüm yaparken doğru üzerindeki genel (x, y) değişkenleri yerine noktanın simetri kuralından gelen <b>(2a - x)</b> ve <b>(2b - y)</b> ifadeleri yazılıp denklem düzenlenir.
     </div>
 
-    <h2>4. ÜNİTE PEKİŞTİRME SORULARI (DETAYLI AKADEMİK ÇÖZÜMLÜ)</h2>
+    <h2>4. DOĞRU VE EĞRİLERİN DÖNÜŞÜMÜ, BİLEŞKE DÖNÜŞÜMLER</h2>
+    <h3>Dönüşümlerin koruduğu özellikler</h3>
+    <p>Öteleme, dönme ve yansıma <b>uzunluğu, açıyı ve alanı korur</b>; görüntü ilk şekle eştir. Yansıma, köşelerin sıralanış yönünü (saat yönü - tersi) değiştirir; öteleme ve dönme değiştirmez.</p>
+    <h3>Denklemi verilen şeklin dönüşümü</h3>
+    <ul>
+        <li><b>a birim sağa:</b> x yerine x - a yazılır.</li>
+        <li><b>a birim sola:</b> x yerine x + a yazılır.</li>
+        <li><b>b birim yukarı:</b> y yerine y - b yazılır.</li>
+        <li><b>b birim aşağı:</b> y yerine y + b yazılır.</li>
+        <li><b>y = x'e göre yansıma:</b> x ile y yer değiştirir.</li>
+        <li><b>x eksenine göre yansıma:</b> y yerine -y yazılır.</li>
+        <li><b>y eksenine göre yansıma:</b> x yerine -x yazılır.</li>
+    </ul>
+    <p><b>Örnek:</b> y = 2x + 1 doğrusu 3 birim sağa, 2 birim yukarı ötelenirse y - 2 = 2(x - 3) + 1, yani y = 2x - 3 olur. Ötelemede eğim değişmez.</p>
+    <h3>Orijin dışındaki bir nokta etrafında dönme</h3>
+    <p>Merkez M(a, b) orijine ötelenir, dönme uygulanır, sonra geri ötelenir. <b>Örnek:</b> A(5, 3), M(2, 1) etrafında +90° dönerse: fark (3, 2) → (-2, 3) → A'(0, 4).</p>
+    <h3>Bileşke dönüşümler</h3>
+    <ul>
+        <li><b>Art arda iki öteleme:</b> Tek bir ötelemedir.</li>
+        <li><b>Aynı merkezli iki dönme:</b> Açıları toplamı kadar bir dönmedir.</li>
+        <li><b>Paralel iki doğruya göre art arda yansıma:</b> Doğrular arasındaki uzaklığın iki katı kadar ötelemedir.</li>
+        <li><b>Dik kesişen iki doğruya göre art arda yansıma:</b> Kesişim noktası etrafında 180° dönmedir.</li>
+    </ul>
+    <h3>En kısa yol</h3>
+    <p>A'dan bir doğruya uğrayıp B'ye giden en kısa yol için A'nın doğruya göre simetriği A' alınır; en kısa yol |A'B| uzunluğundadır (A ve B doğrunun aynı yanındaysa).</p>
+    <h3>Dönme simetrisi</h3>
+    <p>Düzgün n-gen, merkezi etrafında en az 360°/n döndürüldüğünde kendisiyle çakışır ve n tane simetri ekseni vardır.</p>
+
+    <h2>5. ÜNİTE PEKİŞTİRME SORULARI (DETAYLI AKADEMİK ÇÖZÜMLÜ)</h2>
 
     <div class="question-block">
         <div class="question-title"><b>Soru 1:</b> A(-2, 5) noktası x ekseni boyunca 4 birim sağa ve y ekseni boyunca 3 birim aşağı ötelendiğinde elde edilen A' noktasının koordinatları toplamı kaçtır?</div>

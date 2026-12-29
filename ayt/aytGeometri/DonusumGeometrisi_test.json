@@ -6,25 +6,295 @@
   "questionCount": 20,
   "version": 1,
   "questions": [
-    {"id":1,"difficulty":"orta","category":"Öteleme","question":"(x,y) noktasının 3 birim sağa ve 2 birim yukarı ötelenmiş görüntüsü hangisidir?","options":["(x+3,y+2)","(x-3,y-2)","(x+2,y+3)","(3x,2y)","(x-2,y+3)"],"answer":0,"answerLetter":"A","solution":"Sağa 3 birim x’e, yukarı 2 birim y’ye eklenir: (x+3,y+2)."},
-    {"id":2,"difficulty":"orta","category":"Öteleme","question":"A(2,-1) noktası 4 birim sola ve 3 birim aşağı ötelenirse yeni koordinatları ne olur?","options":["(-2,-4)","(6,2)","(-2,2)","(2,-4)","(4,-3)"],"answer":0,"answerLetter":"A","solution":"x koordinatından 4, y koordinatından 3 çıkarılır: (2-4,-1-3)=(-2,-4)."},
-    {"id":3,"difficulty":"orta","category":"x eksenine göre yansıma","question":"P(a,b) noktasının x eksenine göre simetriği hangisidir?","options":["(a,-b)","(-a,b)","(-a,-b)","(b,a)","(a,b)"],"answer":0,"answerLetter":"A","solution":"x eksenine göre yansımalarda x sabit kalır, y’nin işareti değişir: (a,-b)."},
-    {"id":4,"difficulty":"orta","category":"y eksenine göre yansıma","question":"P(a,b) noktasının y eksenine göre simetriği hangisidir?","options":["(-a,b)","(a,-b)","(-a,-b)","(b,-a)","(a,b)"],"answer":0,"answerLetter":"A","solution":"y eksenine göre yansımalarda y sabit kalır, x’in işareti değişir: (-a,b)."},
-    {"id":5,"difficulty":"orta","category":"Orijine göre yansıma","question":"P(3,-5) noktasının orijine göre simetriği hangisidir?","options":["(-3,5)","(3,5)","(-3,-5)","(5,-3)","(5,3)"],"answer":0,"answerLetter":"A","solution":"Orijine göre simetride her iki koordinatın işareti değişir: (-3,5)."},
-    {"id":6,"difficulty":"orta","category":"Dönme","question":"(x,y) noktasının orijin etrafında saat yönünün tersine 90 derece döndürülmüş görüntüsü hangisidir?","options":["(-y,x)","(y,-x)","(-x,-y)","(x,-y)","(y,x)"],"answer":0,"answerLetter":"A","solution":"Orijin etrafında pozitif yönlü 90 derece dönmede (x,y), (-y,x) olur."},
-    {"id":7,"difficulty":"orta","category":"Dönme","question":"(2,3) noktası orijin etrafında saat yönünde 90 derece döndürülürse görüntüsü nedir?","options":["(3,-2)","(-3,2)","(-2,-3)","(-3,-2)","(2,-3)"],"answer":0,"answerLetter":"A","solution":"Saat yönünde 90 derece dönme dönüşümü (x,y)→(y,-x) olduğundan (2,3)→(3,-2)."},
-    {"id":8,"difficulty":"orta","category":"Dönme","question":"(x,y) noktasının orijin etrafında 180 derece döndürülmüş görüntüsü hangisidir?","options":["(-x,-y)","(y,-x)","(-y,x)","(x,-y)","(-x,y)"],"answer":0,"answerLetter":"A","solution":"180 derecelik dönme, orijine göre yansımayla aynıdır: (-x,-y)."},
-    {"id":9,"difficulty":"orta","category":"Doğruya göre yansıma","question":"y=x doğrusuna göre yansımada bir noktanın koordinatları nasıl değişir?","options":["(x,y)→(y,x)","(x,y)→(-x,y)","(x,y)→(x,-y)","(x,y)→(-y,-x)","(x,y)→(x+y,y)"],"answer":0,"answerLetter":"A","solution":"y=x doğrusuna göre yansımada apsis ve ordinat yer değiştirir: (y,x)."},
-    {"id":10,"difficulty":"orta","category":"Doğruya göre yansıma","question":"A(2,5) noktasının y=x doğrusuna göre simetriği hangisidir?","options":["(5,2)","(-2,5)","(2,-5)","(-5,-2)","(7,3)"],"answer":0,"answerLetter":"A","solution":"y=x yansımasında koordinatlar yer değiştirir; A’nın görüntüsü (5,2)’dir."},
-    {"id":11,"difficulty":"orta","category":"Dönüşüm özellikleri","question":"Aşağıdaki dönüşümlerden hangisi uzaklıkları korur?","options":["Öteleme","Germe","Eğme","Düzensiz ölçekleme","Perspektif dönüşüm"],"answer":0,"answerLetter":"A","solution":"Öteleme, dönme ve yansıma gibi izometriler uzaklıkları korur; seçeneklerde öteleme vardır."},
-    {"id":12,"difficulty":"orta","category":"Dönüşüm özellikleri","question":"Bir şeklin öteleme dönüşümünde aşağıdakilerden hangisi değişmez?","options":["Uzunluk ve açı ölçüleri","Koordinatların tamamı","Konum","Bölgedeki yeri","Merkeze uzaklık"],"answer":0,"answerLetter":"A","solution":"Öteleme şeklin konumunu değiştirir; uzunluk, açı ve biçim korunur."},
-    {"id":13,"difficulty":"orta","category":"Bileşke dönüşüm","question":"Bir noktaya önce x eksenine göre, sonra y eksenine göre yansıma uygulanırsa sonuç hangi dönüşüme denktir?","options":["Orijine göre yansıma","Öteleme","90 derece dönme","Birim dönüşüm","Germe"],"answer":0,"answerLetter":"A","solution":"(x,y) önce (x,-y), sonra (-x,-y) olur; bu orijine göre yansımadır."},
-    {"id":14,"difficulty":"orta","category":"Öteleme vektörü","question":"A(1,2) noktası A'(6,-1) noktasına öteleniyorsa öteleme vektörü nedir?","options":["(5,-3)","(-5,3)","(7,1)","(6,-1)","(5,3)"],"answer":0,"answerLetter":"A","solution":"Öteleme vektörü A'-A=(6-1,-1-2)=(5,-3) olur."},
-    {"id":15,"difficulty":"orta","category":"Dönme merkezi","question":"Bir şeklin dönme dönüşümünde sabit kalan nokta aşağıdakilerden hangisidir?","options":["Dönme merkezi","Her köşe noktası","Yansıma ekseni","Öteleme vektörü","Çevre merkezi"],"answer":0,"answerLetter":"A","solution":"Dönme sırasında dönme merkezi yer değiştirmeyen tek sabit noktadır."},
-    {"id":16,"difficulty":"orta","category":"Simetri","question":"Bir şeklin hem x hem y eksenine göre simetrisi varsa bu iki dönüşümün bileşkesi neye denktir?","options":["Orijine göre simetriye","Birim dönüşüme","Öteleme dönüşümüne","45 derece dönmeye","Germe dönüşümüne"],"answer":0,"answerLetter":"A","solution":"x ve y eksenine ardışık yansıma (x,y)→(-x,-y) verir; bu orijine göre simetridir."},
-    {"id":17,"difficulty":"orta","category":"Alan","question":"Bir şekil 2 katsayısıyla homotetik olarak büyütülürse alanı kaç katına çıkar?","options":["4","2","8","1/2","6"],"answer":0,"answerLetter":"A","solution":"Alan, uzunluk ölçeğinin karesiyle değişir. 2^2=4 kat olur."},
-    {"id":18,"difficulty":"orta","category":"Dönüşüm ve yön","question":"Bir şeklin doğruya göre yansıması aşağıdaki özelliklerden hangisini değiştirebilir?","options":["Yönelimini","Kenar uzunluklarını","Açı ölçülerini","Alanını","Şeklin biçimini"],"answer":0,"answerLetter":"A","solution":"Yansıma uzaklık, açı ve alanı korur; ancak şeklin yönelimini değiştirebilir."},
-    {"id":19,"difficulty":"orta","category":"Koordinat dönüşümü","question":"P(-4,1) noktası 180 derece orijin etrafında döndürülürse hangi bölgeye gider?","options":["I. bölge","II. bölge","III. bölge","IV. bölge","Eksen üzerinde"],"answer":3,"answerLetter":"D","solution":"180 derece dönmede P(4,-1) olur. x pozitif, y negatif olduğu için IV. bölgededir."},
-    {"id":20,"difficulty":"zor","category":"Dönüşüm yorumu","question":"Aşağıdakilerden hangisi doğrudur?","options":["Dönme ve yansıma uzunlukları koruyan dönüşümlerdir","Öteleme açıları değiştirir","Yansıma alanı her zaman yarıya indirir","180 derece dönme yalnızca x koordinatını değiştirir","Öteleme şeklin biçimini bozar"],"answer":0,"answerLetter":"A","solution":"Dönme, yansıma ve öteleme izometrik dönüşümlerdir; uzunluk ve açıları korurlar."}
+    {
+      "id": 1,
+      "question": "Bir öteleme A(3, −2) noktasını A'(−1, 4) noktasına taşımaktadır.\n\nAynı öteleme B(5, 1) noktasını hangi noktaya taşır?",
+      "options": [
+        "(1, 7)",
+        "(9, −5)",
+        "(1, −5)",
+        "(9, 7)",
+        "(2, 6)"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Öteleme 4 birim sola, 6 birim yukarıdır. B' = (5 − 4, 1 + 6) = (1, 7)."
+    },
+    {
+      "id": 2,
+      "question": "y = 2x + 1 doğrusu 3 birim sağa ve 2 birim yukarı ötelenmektedir.\n\nElde edilen doğrunun denklemi aşağıdakilerden hangisidir?",
+      "options": [
+        "y = 2x + 9",
+        "y = 2x + 6",
+        "y = 2x − 7",
+        "y = 5x + 3",
+        "y = 2x − 3"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "x yerine x − 3, y yerine y − 2 yazılır: y − 2 = 2(x − 3) + 1, y = 2x − 3. Eğim değişmez."
+    },
+    {
+      "id": 3,
+      "question": "(x − 1)² + (y + 2)² = 9 çemberi 4 birim sola ve 5 birim yukarı ötelenmektedir.\n\nYeni çemberin denklemi aşağıdakilerden hangisidir?",
+      "options": [
+        "(x − 5)² + (y − 3)² = 9",
+        "(x + 3)² + (y + 7)² = 9",
+        "(x − 3)² + (y + 3)² = 9",
+        "(x + 3)² + (y − 3)² = 9",
+        "(x + 3)² + (y − 3)² = 36"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Merkez (1, −2), ötelenince (−3, 3) olur. Öteleme yarıçapı değiştirmez."
+    },
+    {
+      "id": 4,
+      "question": "A(3, 4) noktası orijin etrafında pozitif yönde 90° döndürülerek A' noktası elde ediliyor.\n\nBuna göre |AA'| kaç birimdir?",
+      "options": [
+        "5",
+        "5√2",
+        "7",
+        "5√3",
+        "10"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "|OA| = |OA'| = 5 ve aradaki açı 90°'dir. AOA' ikizkenar dik üçgeninde hipotenüs 5√2'dir.",
+      "image": "gorseller/ayt/aytGeometri/donusum-04.png",
+      "imageQuestion": "Şekilde A noktası O etrafında 90° döndürülerek A' elde edilmiştir. |AA'| kaç birimdir?"
+    },
+    {
+      "id": 5,
+      "question": "A(5, 3) noktası, M(2, 1) noktası etrafında pozitif yönde 90° döndürülmektedir.\n\nElde edilen nokta aşağıdakilerden hangisidir?",
+      "options": [
+        "(−3, 5)",
+        "(4, −2)",
+        "(−2, 3)",
+        "(1, 4)",
+        "(0, 4)"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "A − M = (3, 2)'dir. 90° dönünce (−2, 3) olur. M eklenince (0, 4) bulunur.",
+      "image": "gorseller/ayt/aytGeometri/donusum-05.png",
+      "imageQuestion": "A noktası M etrafında pozitif yönde 90° döndürülürse hangi nokta elde edilir?"
+    },
+    {
+      "id": 6,
+      "question": "A(4, 0) noktası orijin etrafında pozitif yönde 60° döndürülmektedir.\n\nElde edilen nokta aşağıdakilerden hangisidir?",
+      "options": [
+        "(2, 2√3)",
+        "(2√3, 2)",
+        "(−2, 2√3)",
+        "(2, −2√3)",
+        "(2√2, 2√2)"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "(4cos60°, 4sin60°) = (2, 2√3)."
+    },
+    {
+      "id": 7,
+      "question": "A(2m − 1, n + 3) noktasının x eksenine göre yansıması B(5, −7) noktasıdır.\n\nBuna göre m + n kaçtır?",
+      "options": [
+        "4",
+        "5",
+        "7",
+        "8",
+        "10"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Apsis değişmez: 2m − 1 = 5, m = 3. Ordinat işaret değiştirir: n + 3 = 7, n = 4. Toplam 7."
+    },
+    {
+      "id": 8,
+      "question": "A(5, 3) noktasının önce x = 2 doğrusuna, sonra y = −1 doğrusuna göre yansıması alınıyor.\n\nElde edilen nokta aşağıdakilerden hangisidir?",
+      "options": [
+        "(−1, −5)",
+        "(−1, 5)",
+        "(1, −5)",
+        "(−3, −4)",
+        "(9, −5)"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "x = 2'ye göre: (4 − 5, 3) = (−1, 3). y = −1'e göre: (−1, −2 − 3) = (−1, −5)."
+    },
+    {
+      "id": 9,
+      "question": "y = 3x − 6 doğrusunun y = x doğrusuna göre yansıması aşağıdakilerden hangisidir?",
+      "options": [
+        "y = −3x + 6",
+        "y = x/3 + 2",
+        "y = x/3 − 2",
+        "y = −x/3 + 2",
+        "y = 3x + 6"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "x ile y yer değiştirir: x = 3y − 6, y = x/3 + 2."
+    },
+    {
+      "id": 10,
+      "question": "2x − y + 4 = 0 doğrusunun P(1, 2) noktasına göre simetriği aşağıdakilerden hangisidir?",
+      "options": [
+        "2x − y + 8 = 0",
+        "2x + y − 4 = 0",
+        "x − 2y − 4 = 0",
+        "2x − y − 4 = 0",
+        "2x − y = 0"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "x yerine 2 − x, y yerine 4 − y yazılır: 2(2 − x) − (4 − y) + 4 = 0, yani 2x − y − 4 = 0."
+    },
+    {
+      "id": 11,
+      "question": "A(1, 5) noktasının y = x + 2 doğrusuna göre yansıması aşağıdakilerden hangisidir?",
+      "options": [
+        "(5, 1)",
+        "(3, 3)",
+        "(3, 5)",
+        "(7, 3)",
+        "(2, 4)"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "A'dan geçen ve doğruya dik olan doğru y = −x + 6'dır. Kesişim noktası (2, 4), [AA']'nün ortasıdır. A' = (3, 3)."
+    },
+    {
+      "id": 12,
+      "question": "A(1, 3) ve B(7, 5) noktalarındaki iki evden, x ekseniyle gösterilen dereye uğranacaktır. A'dan çıkan bir kişi önce dereye, sonra B'ye gidecektir.\n\nBu kişinin alacağı en kısa yol kaç birimdir?",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "A'nın x eksenine göre yansıması A'(1, −3)'tür. En kısa yol |A'B| = √(6² + 8²) = 10 birimdir.",
+      "image": "gorseller/ayt/aytGeometri/donusum-12.png",
+      "imageQuestion": "A'dan çıkıp x eksenindeki dereye uğrayarak B'ye giden en kısa yol kaç birimdir?"
+    },
+    {
+      "id": 13,
+      "question": "Bir düzgün sekizgen, merkezi etrafında döndürülerek kendisiyle çakıştırılacaktır.\n\nDöndürme açısı en az kaç derece olmalıdır?",
+      "options": [
+        "30",
+        "36",
+        "45",
+        "60",
+        "90"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Düzgün n-gen 360°/n döndürüldüğünde kendisiyle çakışır: 360/8 = 45.",
+      "image": "gorseller/ayt/aytGeometri/donusum-13.png",
+      "imageQuestion": "Şekildeki düzgün sekizgen O etrafında en az kaç derece döndürülürse kendisiyle çakışır?"
+    },
+    {
+      "id": 14,
+      "question": "Bir çizim programında A(2, −5) noktası, orijin etrafında pozitif yönde 90° döndürme işlemi art arda 2026 kez uygulanarak hareket ettiriliyor.\n\nNoktanın son konumu aşağıdakilerden hangisidir?",
+      "options": [
+        "(−2, 5)",
+        "(2, −5)",
+        "(5, 2)",
+        "(−5, −2)",
+        "(2, 5)"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Dört dönmede nokta başa döner. 2026'nın 4'e bölümünden kalan 2'dir; sonuç 180° dönmeyle aynıdır: (−2, 5)."
+    },
+    {
+      "id": 15,
+      "question": "I. Öteleme, doğru parçasının uzunluğunu değiştirmez.\nII. Yansıma, şeklin alanını değiştirir.\nIII. Dönme, açıların ölçüsünü değiştirmez.\n\nBu ifadelerden hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız III",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Öteleme, dönme ve yansıma uzunluğu, açıyı ve alanı korur. Bu nedenle II yanlıştır."
+    },
+    {
+      "id": 16,
+      "question": "Köşeleri K(1, 1), L(4, 1) ve M(1, 3) olan üçgen önce y eksenine göre yansıtılıyor, sonra 2 birim aşağı öteleniyor.\n\nL köşesinin son konumu aşağıdakilerden hangisidir?",
+      "options": [
+        "(−4, 3)",
+        "(4, −3)",
+        "(−4, 1)",
+        "(4, −1)",
+        "(−4, −1)"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "y eksenine göre yansıma: (−4, 1). 2 birim aşağı: (−4, −1).",
+      "image": "gorseller/ayt/aytGeometri/donusum-16.png",
+      "imageQuestion": "KLM üçgeni y eksenine göre yansıtılıp 2 birim aşağı ötelenirse L'nin son konumu hangisidir?"
+    },
+    {
+      "id": 17,
+      "question": "y = (x − 3)² + 1 parabolünün y = x² parabolüyle çakışması için uygulanması gereken öteleme aşağıdakilerden hangisidir?",
+      "options": [
+        "3 birim sağa, 1 birim yukarı",
+        "3 birim sola, 1 birim aşağı",
+        "3 birim sola, 1 birim yukarı",
+        "3 birim sağa, 1 birim aşağı",
+        "1 birim sola, 3 birim aşağı"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Tepe noktası (3, 1)'den (0, 0)'a taşınmalıdır: 3 birim sola ve 1 birim aşağı."
+    },
+    {
+      "id": 18,
+      "question": "A(−3, 7) noktasının y = −x doğrusuna göre yansıması B noktasıdır.\n\nBuna göre |AB| kaç birimdir?",
+      "options": [
+        "4",
+        "2√2",
+        "8",
+        "10√2",
+        "4√2"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "y = −x'e göre (x, y) → (−y, −x): B(−7, 3). |AB| = √(16 + 16) = 4√2."
+    },
+    {
+      "id": 19,
+      "question": "O(0, 0), A(4, 0) ve B(4, 3) köşeli üçgen, orijin etrafında pozitif yönde 90° döndürülüyor. B noktasının görüntüsü B' oluyor.\n\nBuna göre OBB' üçgeninin alanı kaç birimkaredir?",
+      "options": [
+        "6",
+        "10",
+        "12",
+        "12,5",
+        "25"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "|OB| = |OB'| = 5 ve m(BOB') = 90°'dir. Alan = 5·5/2 = 12,5."
+    },
+    {
+      "id": 20,
+      "question": "H, A, S, T, N harfleri düz çizgilerle ve standart biçimde yazılmıştır.\n\nBu harflerden kaç tanesi 180° döndürüldüğünde yine aynı harf olarak görünür?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "H, S ve N harflerinin 180° dönme simetrisi vardır. A ve T yalnızca düşey eksene göre simetriktir; 180° dönünce ters görünür."
+    }
   ]
 }

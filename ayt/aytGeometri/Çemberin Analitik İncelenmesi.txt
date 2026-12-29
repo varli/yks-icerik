@@ -96,7 +96,28 @@
         <li><b>h &lt; r ise:</b> Doğru, çemberi <b>iki farklı noktada keser</b>. Çember içinde oluşan kirişin uzunluğu Pitagor teoremiyle hesaplanır.</li>
     </ul>
 
-    <h2>5. ÜNİTE PEKİŞTİRME SORULARI (DETAYLI AKADEMİK ÇÖZÜMLÜ)</h2>
+    <h2>5. TEĞET, KİRİŞ, UZAKLIK VE İKİ ÇEMBER</h2>
+    <h3>Bir noktanın çembere göre durumu</h3>
+    <p>Merkeze uzaklık d olsun: d &lt; r ise nokta içeride, d = r ise çemberin üzerinde, d &gt; r ise dışarıdadır. Dışarıdaki noktanın çembere <b>en kısa uzaklığı d - r, en uzun uzaklığı d + r</b>'dir.</p>
+    <h3>Çapının uçları bilinen çember</h3>
+    <p>Merkez, çapın orta noktasıdır; yarıçap, çapın yarısıdır. Dik üçgenin çevrel çemberinin çapı hipotenüstür.</p>
+    <h3>Uzunluk hesapları</h3>
+    <ul>
+        <li><b>Teğet uzunluğu:</b> Dıştaki noktadan çizilen teğet: √(d² - r²)</li>
+        <li><b>Kiriş uzunluğu:</b> Merkezin doğruya uzaklığı h ise 2√(r² - h²)</li>
+        <li><b>Çember üzerindeki noktada teğet:</b> Teğet, o noktaya çizilen yarıçapa diktir; eğimi yarıçapın eğiminin negatif çarpmaya göre tersidir.</li>
+    </ul>
+    <p><b>Örnek:</b> (x - 1)² + (y - 2)² = 10 çemberine A(4, 3)'te çizilen teğet: Yarıçapın eğimi 1/3, teğetin eğimi -3'tür. Denklem y - 3 = -3(x - 4), yani y = -3x + 15 olur.</p>
+    <h3>İki çemberin birbirine göre durumu</h3>
+    <ul>
+        <li><b>Ayrık, dışta:</b> d > r₁ + r₂</li>
+        <li><b>Dıştan teğet:</b> d = r₁ + r₂</li>
+        <li><b>İki noktada kesişen:</b> |r₁ - r₂| < d < r₁ + r₂</li>
+        <li><b>İçten teğet:</b> d = |r₁ - r₂| (r₁ ≠ r₂)</li>
+        <li><b>Biri ötekinin içinde:</b> d < |r₁ - r₂|</li>
+    </ul>
+
+    <h2>6. ÜNİTE PEKİŞTİRME SORULARI (DETAYLI AKADEMİK ÇÖZÜMLÜ)</h2>
 
     <div class="question-block">
         <div class="question-title"><b>Soru 1:</b> Merkezi M(2, -4) olan ve orijinden (0,0) geçen çemberin standart denklemi aşağıdakilerden hangisidir?</div>

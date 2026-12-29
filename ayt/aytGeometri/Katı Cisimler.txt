@@ -57,24 +57,24 @@
     </div>
 
     <h2>2. PİRAMİTLER VE DİK DAİRESEL KONİ</h2>
-    <p>Tabanı herhangi bir çokgen olan ve yan yüzleri bir tepe noktasında birleşen üçgenlerden oluşan katı cisimlere <b>piramit</b> denir. Tepe noktasından tabana inen dikme tabanın ağırlık merkezinden geçiyorsa buna <b>düzgün piramit</b> adı verilir.</p>
+    <p>Tabanı herhangi bir çokgen olan ve yan yüzleri bir tepe noktasında birleşen üçgenlerden oluşan katı cisimlere <b>piramit</b> denir. Tabanı düzgün çokgen olan ve tepe noktasından inen dikmenin ayağı tabanın merkezinde bulunan piramide düzgün piramit denir.</p>
     <ul>
-        <li><b>Hacim Kuralı:</b> Sivrilen katı cisimlerin (piramit ve koni) hacmi, prizma hacminin <u>üçte birine</u> eşittir: <b>V = (Taban Alanı . Yükseklik) / 3</b></li>
+        <li><b>Hacim Kuralı:</b> Piramit ve koninin hacmi, tabanı ve yüksekliği aynı olan prizma ya da silindirin hacminin üçte biridir: <b>V = (Taban Alanı . Yükseklik) / 3</b></li>
     </ul>
 
     <h3>Dik Dairesel Koni:</h3>
-    <p>Tabanı daire olan düzgün bir piramittir. Taban yarıçapı r, yüksekliği h ve yanal kenar (ana doğru) uzunluğu a olan bir konide dik üçgen ilişkisinden <b>a<sup>2</sup> = r<sup>2</sup> + h<sup>2</sup></b> bağıntısı mevcuttur. Alan ve hacim formülleri:</p>
+    <p>Tabanı daire olan, tepe noktasından inen dikmenin ayağı dairenin merkezinde bulunan cisimdir. Taban yarıçapı r, yüksekliği h ve yanal kenar (ana doğru) uzunluğu a olan bir konide dik üçgen ilişkisinden <b>a<sup>2</sup> = r<sup>2</sup> + h<sup>2</sup></b> bağıntısı mevcuttur. Alan ve hacim formülleri:</p>
     <p style="text-indent: 40px;"><b>Yanal Alan = &pi;.r.a</b> &nbsp; | &nbsp; <b>Bütün Alan = &pi;.r.a + &pi;.r<sup>2</sup></b> &nbsp; | &nbsp; <b>Hacim = (&pi;.r<sup>2</sup>.h) / 3</b></p>
     <div class="highlight-box">
         <strong>⚠️ KONİ SEKTÖR AÇISI İLİŞKİSİ:</strong>
-        <br>Bir koni açıldığında yan yüzey bir daire dilimi (sektör) belirtir. Bu daire diliminin merkez açısı &alpha; ile koninin taban yarıçapı (r) ve ana doğrusu (a) arasında ÖSYM'nin sormayı çok sevdiği şu altın oran vardır:
+        <br>Bir koni açıldığında yan yüzey bir daire dilimi (sektör) belirtir. Bu daire diliminin merkez açısı &alpha; ile koninin taban yarıçapı (r) ve ana doğrusu (a) arasında şu bağıntı vardır:
         <p style="text-align: center; font-size: 12pt; font-weight: bold; margin: 10px 0;">
             r / a = &alpha; / 360&deg;
         </p>
     </div>
 
     <h2>3. KÜRE</h2>
-    <p>Uzayda sabit bir noktadan eşit uzaklıktaki noktaların oluşturduğu kapalı yüzeye <b>küre</b> denir. Kürenin en büyük özelliği, açınımının düzleme pürüzsüz yerleştirilemiyor oluşudur. Yarıçapı R olan bir kürenin yüzey alanı ve hacmi integral yardımıyla şu şekilde ispatlanır:</p>
+    <p>Uzayda sabit bir noktadan eşit uzaklıktaki noktaların oluşturduğu kapalı yüzeye küre denir. Küre yüzeyi düzleme tam olarak açılamaz. Yarıçapı R olan bir kürenin yüzey alanı ve hacmi şöyledir:</p>
     <table style="margin: 15px 0;">
         <thead>
             <tr>
@@ -85,16 +85,36 @@
         <tbody>
             <tr>
                 <td><b>Kürenin Yüzey Alanı</b></td>
-                <td>Taban dairesinin alanının tam 4 katıdır: <b>A = 4.&pi;.R<sup>2</sup></b></td>
+                <td>Merkezinden geçen kesitin (büyük daire) alanının 4 katıdır: <b>A = 4.&pi;.R<sup>2</sup></b></td>
             </tr>
             <tr>
                 <td><b>Kürenin Hacmi</b></td>
-                <td>Küp bağıntısının rasyonel katıdır: <b>V = (4 / 3) . &pi; . R<sup>3</sup></b></td>
+                <td>Yarıçapın küpüyle orantılıdır: <b>V = (4 / 3) . &pi; . R<sup>3</sup></b></td>
             </tr>
         </tbody>
     </table>
 
-    <h2>4. ÜNİTE PEKİŞTİRME SORULARI (DETAYLI AKADEMİK ÇÖZÜMLÜ)</h2>
+    <h2>4. KÜP, BENZERLİK, KESİTLER VE DÖNEL CİSİMLER</h2>
+    <h3>Küp</h3>
+    <p>Bir ayrıtı a olan küpte: hacim a³, yüzey alanı 6a², yüzey köşegeni a√2, cisim köşegeni a√3.</p>
+    <h3>Kare piramit</h3>
+    <p>Taban ayrıtı a, yüksekliği h olan düzgün kare piramitte yan yüz yüksekliği k = √(h² + (a/2)²); yanal alan 2·a·k; bütün alan 2·a·k + a².</p>
+    <h3>Benzerlik</h3>
+    <p>Benzer cisimlerde uzunluklar oranı k ise alanlar oranı k², hacimler oranı k³'tür. Koni ya da piramit, yüksekliğinin ortasından tabana paralel kesilirse üstteki küçük cismin hacmi bütünün 1/8'i, alttaki kesik cismin hacmi 7/8'idir.</p>
+    <h3>Kürenin kesiti</h3>
+    <p>Küreyi kesen düzlemin kesiti dairedir. Düzlemin merkeze uzaklığı d ise kesitin yarıçapı r = √(R² - d²)'dir. Düzlem merkezden geçerse kesit en büyük dairedir.</p>
+    <h3>Dönel cisimler</h3>
+    <ul>
+        <li><b>Dikdörtgen:</b> Bir kenarı etrafında 360° döndürülürse silindir oluşur; eksen olan kenar yükseklik, öteki kenar yarıçaptır.</li>
+        <li><b>Dik üçgen:</b> Bir dik kenarı etrafında döndürülürse koni oluşur; eksen olan kenar yüksekliktir.</li>
+        <li><b>Yarım daire:</b> Çapı etrafında döndürülürse küre oluşur.</li>
+    </ul>
+    <h3>Sıvı problemleri</h3>
+    <p>Sıvının hacmi kap değişse de aynı kalır. Suya tümüyle batan cismin hacmi, su taşmadıkça yükselen suyun hacmine eşittir: taban alanı × yükselme.</p>
+    <h3>Yüzey üzerinde en kısa yol</h3>
+    <p>Yüzey düzleme açılır, iki nokta doğru parçasıyla birleştirilir. Silindirde karşılıklı iki nokta arasında yatay uzaklık çevrenin yarısı, yani πr'dir.</p>
+
+    <h2>5. ÜNİTE PEKİŞTİRME SORULARI (DETAYLI AKADEMİK ÇÖZÜMLÜ)</h2>
 
     <div class="question-block">
         <div class="question-title"><b>Soru 1:</b> Kenar uzunlukları 4 cm, 6 cm ve 8 cm olan bir dikdörtgenler prizmasının cisim köşegeninin uzunluğu kaç cm'dir?</div>
@@ -139,7 +159,7 @@
     </div>
 
     <div class="question-block">
-        <div class="question-title"><b>Soru 3:</b> Taban yarıçapı 5 cm ve ana doğrusu (a) 13 cm olan bir dik dairesel koninin hacmi kaç &pi; cm<sup>3</sup>'dir?</div>
+        <div class="question-title"><b>Soru 3:</b> Taban yarıçapı 5 cm ve ana doğrusu (a) 13 cm olan bir dik dairesel koninin hacmi kaç cm3'tür?</div>
         <ul class="options-list">
             <li>A) 50&pi;</li>
             <li>B) 100&pi;</li>
@@ -160,7 +180,7 @@
     </div>
 
     <div class="question-block">
-        <div class="question-title"><b>Soru 4:</b> Yarıçapı 6 cm olan demir bir küre eritilerek taban yarıçapı 3 cm olan dik dairesel silindir biçiminde eş kadehler dökülecektir. Silindirlerin yüksekliği 8 cm olacağına göre, bu küreden kaç adet tam silindir elde edilir?</div>
+        <div class="question-title"><b>Soru 4:</b> Yarıçapı 6 cm olan demir bir küre eritilerek taban yarıçapı 3 cm olan dik dairesel silindir biçiminde eş parçalar dökülecektir. Silindirlerin yüksekliği 8 cm olacağına göre, bu küreden kaç adet tam silindir elde edilir?</div>
         <ul class="options-list">
             <li>A) 3</li>
             <li>B) 4</li>
@@ -177,7 +197,7 @@
             <br>• Bir adet silindirin hacmini hesaplayalım (r = 3 cm, h = 8 cm):
             <br>&nbsp;&nbsp;&nbsp;&nbsp; V<sub>silindir</sub> = &pi; . r<sup>2</sup> . h = &pi; . 3<sup>2</sup> . 8 = &pi; . 9 . 8 = 72&pi; cm<sup>3</sup>.
             <br>• Kaç adet silindir çıkacağını bulmak için oranlama yapalım:
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; Adet = V<sub>küre</sub> / V<sub>silindir</sub> = 288&pi; / 72&pi; = <b>4 adet</b> tam silindir kap elde edilir.
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; Adet = V<sub>küre</sub> / V<sub>silindir</sub> = 288&pi; / 72&pi; = <b></b>4 adet silindir elde edilir.
         </div>
     </div>
 
