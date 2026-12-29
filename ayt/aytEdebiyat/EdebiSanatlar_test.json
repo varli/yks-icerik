@@ -6,25 +6,285 @@
   "questionCount": 20,
   "version": 1,
   "questions": [
-    {"id":1,"difficulty":"orta","category":"Teşbih","question":"‘Yanakların elma gibi kızarmış.’ cümlesinde hangi edebî sanat vardır?","options":["Teşbih","Kinaye","Tevriye","Mecazımürsel","Tariz"],"answer":0,"answerLetter":"A","solution":"Elma gibi ifadesiyle yanak, elmaya benzetilmiştir; benzetme edatı kullanıldığı için teşbihtir."},
-    {"id":2,"difficulty":"orta","category":"Teşbih-i beliğ","question":"‘Sınıfın yıldızı yine birinci oldu.’ cümlesindeki sanat aşağıdakilerden hangisidir?","options":["Teşbih-i beliğ","Hüsnütalil","Tecahülüarif","Tevriye","İrsalimesel"],"answer":0,"answerLetter":"A","solution":"Öğrenci, yıldız olarak gösterilmiş; benzetme edatı ve yönü söylenmeden yapılan bu benzetme teşbih-i beliğdir."},
-    {"id":3,"difficulty":"orta","category":"İstiare","question":"‘Ufukta bir güneş daha doğdu.’ dizesinde yeni doğan güneşle başarılı bir genç kastediliyorsa hangi sanat vardır?","options":["Açık istiare","Kapalı istiare","Mecazımürsel","Kinaye","Tezat"],"answer":0,"answerLetter":"A","solution":"Sadece benzetilen olan güneş söylenmiş, benzeyen genç gizlenmiştir. Bu açık istiaredir."},
-    {"id":4,"difficulty":"orta","category":"İstiare","question":"‘Dalgalar kıyıya küstü, geri çekildi.’ cümlesinde hangi sanat öne çıkmaktadır?","options":["Kapalı istiare","Açık istiare","Teşbih-i beliğ","Tevriye","Mübalağa"],"answer":0,"answerLetter":"A","solution":"Dalgaların küsmesi, insana ait bir özellik olan küsmeyle anlatılmıştır. Benzeyen söylenmiş, benzetilen insan gizlenmiştir; bu kapalı istiaredir."},
-    {"id":5,"difficulty":"orta","category":"Mecazımürsel","question":"‘Bugün bütün okul törene katıldı.’ cümlesinde ‘okul’ sözcüğü öğrenciler ve öğretmenler yerine kullanılmıştır. Bu sanat nedir?","options":["Mecazımürsel","Teşhis","Kinaye","Tariz","İntak"],"answer":0,"answerLetter":"A","solution":"Bina ile içindeki insanlar arasında parça-bütün ilişkisi kurulmuştur; benzetme amacı olmadan yapılan bu aktarım mecazımürseldir."},
-    {"id":6,"difficulty":"orta","category":"Kinaye","question":"‘Onun eli açıktır.’ sözünde asıl anlatılmak istenen aşağıdakilerden hangisidir?","options":["Cömert olması","Elini açması","Çalışkan olması","Güçlü olması","Kararsız olması"],"answer":0,"answerLetter":"A","solution":"Söz hem gerçek hem mecaz anlama gelebilir; asıl kastedilen mecaz anlam olan cömertliktir. Bu kinayedir."},
-    {"id":7,"difficulty":"orta","category":"Tevriye","question":"‘Bâkî kalan bu kubbede bir hoş sadâ imiş.’ dizesinde ‘Bâkî’ sözcüğünün şair adı ve kalıcı anlamını birlikte düşündüren sanat hangisidir?","options":["Tevriye","Kinaye","İham","Mecazımürsel","Cinas"],"answer":0,"answerLetter":"A","solution":"Bâkî sözcüğünün yakın anlamı kalıcı, uzak anlamı şairin adıdır. Uzak anlamın kastedilmesi tevriyedir."},
-    {"id":8,"difficulty":"orta","category":"Teşhis","question":"‘Rüzgâr, gece boyunca pencereme dert anlattı.’ cümlesinde hangi sanat vardır?","options":["Teşhis","Tevriye","İrsalimesel","Mecazımürsel","Tezat"],"answer":0,"answerLetter":"A","solution":"Rüzgâra insana özgü dert anlatma özelliği verildiği için kişileştirme, yani teşhis vardır."},
-    {"id":9,"difficulty":"orta","category":"İntak","question":"‘Ağaç, “Beni kesmeyin.” diye seslendi.’ cümlesindeki sanat aşağıdakilerden hangisidir?","options":["İntak","Teşhis","Mübalağa","Kinaye","Hüsnütalil"],"answer":0,"answerLetter":"A","solution":"İnsan dışındaki bir varlık konuşturulmuştur. Konuşturma sanatına intak denir; intak aynı zamanda teşhisi de içerir."},
-    {"id":10,"difficulty":"orta","category":"Hüsnütalil","question":"‘Güller, seni kıskandığı için boynunu büktü.’ dizesinde hangi sanat vardır?","options":["Hüsnütalil","Tevriye","Cinas","Tariz","Mecazımürsel"],"answer":0,"answerLetter":"A","solution":"Güllerin bükülmesi gerçek nedeni yerine kıskançlık gibi güzel ve hayalî bir nedene bağlanmıştır; bu hüsnütalildir."},
-    {"id":11,"difficulty":"orta","category":"Mübalağa","question":"‘Seni beklerken yollara gözlerim taş oldu.’ dizesinde hangi sanat kullanılmıştır?","options":["Mübalağa","Teşbih","Kinaye","Tevriye","İntak"],"answer":0,"answerLetter":"A","solution":"Gözlerin gerçekten taşa dönüşmesi mümkün değildir; durumun etkisini artırmak için abartılmıştır. Bu mübalağadır."},
-    {"id":12,"difficulty":"orta","category":"Tezat","question":"‘Gülüşünde bir ağlayış saklıydı.’ dizesinde karşıt anlamlı kavramların birlikte kullanılması hangi sanattır?","options":["Tezat","Cinas","İstiare","İrsalimesel","Tariz"],"answer":0,"answerLetter":"A","solution":"Gülüş ve ağlayış karşıt durumları aynı bağlamda verilmiştir; bu tezat sanatıdır."},
-    {"id":13,"difficulty":"orta","category":"Tecahülüarif","question":"Şairin bildiği bir gerçeği bilmiyormuş gibi söylemesine ne ad verilir?","options":["Tecahülüarif","Hüsnütalil","Teşhis","Kinaye","Tenasüp"],"answer":0,"answerLetter":"A","solution":"Bilinen bir gerçeği anlam ve nükte oluşturmak için bilmiyormuş gibi söyleme sanatına tecahülüarif denir."},
-    {"id":14,"difficulty":"orta","category":"Tariz","question":"Çok geç kalan birine ‘Ne kadar da dakiksin!’ denilerek karşıt bir anlam kastediliyorsa hangi sanat vardır?","options":["Tariz","Kinaye","Tevriye","Teşbih","Tenasüp"],"answer":0,"answerLetter":"A","solution":"Sözün görünürdeki anlamının tersi kastedilerek iğneleme yapılmıştır. Bu tarizdir."},
-    {"id":15,"difficulty":"orta","category":"Tenasüp","question":"‘Bülbül, gül, bahçe ve bahar aynı dizede buluştu.’ ifadesinde anlamca ilgili sözcüklerin kullanılması hangi sanattır?","options":["Tenasüp","Tezat","Cinas","Tariz","İntak"],"answer":0,"answerLetter":"A","solution":"Bülbül, gül, bahçe ve bahar arasında anlam ilgisi vardır; bu sözcüklerin birlikte kullanılması tenasüptür."},
-    {"id":16,"difficulty":"orta","category":"Cinas","question":"‘Gül yüzüne bakıp da gül, gönlüm.’ dizesinde aynı sesle farklı anlam taşıyan sözcüklerin kullanılması hangi sanattır?","options":["Cinas","Tevriye","Kinaye","Mübalağa","Hüsnütalil"],"answer":0,"answerLetter":"A","solution":"İlk gül çiçek, ikinci gül ise gülmek anlamındadır. Yazılış ve söylenişleri aynı, anlamları farklı olduğu için cinas vardır."},
-    {"id":17,"difficulty":"orta","category":"İrsalimesel","question":"‘Damlaya damlaya göl olur.’ atasözünün bir düşünceyi desteklemek amacıyla kullanılması hangi sanattır?","options":["İrsalimesel","Tevriye","Teşhis","Tariz","Tezat"],"answer":0,"answerLetter":"A","solution":"Atasözleri ve özlü sözlerden yararlanarak düşünceyi kanıtlama veya destekleme sanatına irsalimesel denir."},
-    {"id":18,"difficulty":"orta","category":"Leffüneşir","question":"Bir dizede önce birkaç unsurun söylenip sonra bunlarla ilgili özelliklerin sıralanmasına ne ad verilir?","options":["Leffüneşir","Tenasüp","Cinas","Kinaye","Teşhis"],"answer":0,"answerLetter":"A","solution":"Birden çok unsuru topluca söyleyip bunların özelliklerini daha sonra verme sanatına leffüneşir denir."},
-    {"id":19,"difficulty":"orta","category":"Tezat ve mecaz","question":"‘Karanlığın içinde ışığı aradım.’ cümlesinde belirgin karşıtlık aşağıdakilerden hangisidir?","options":["Karanlık–ışık","İçinde–aradım","Ben–ışık","Cümle–söz","Aramak–bulmak"],"answer":0,"answerLetter":"A","solution":"Karanlık ve ışık karşıt kavramlardır. Bu karşıtlığın birlikte kullanılması tezat oluşturur."},
-    {"id":20,"difficulty":"zor","category":"Sanatların ayrımı","question":"Aşağıdaki eşleştirmelerden hangisi yanlıştır?","options":["Teşhis – insan dışındaki varlığı kişileştirme","İntak – insan dışındaki varlığı konuşturma","Hüsnütalil – olayı güzel ve hayalî nedene bağlama","Tevriye – bir sözcüğün gerçek ve mecaz anlamını birlikte kullanma","Mübalağa – bir durumu olduğundan büyük veya küçük gösterme"],"answer":3,"answerLetter":"D","solution":"Bir sözcüğün gerçek ve mecaz anlamını birlikte düşündürme kinayedir. Tevriyede ise sözcüğün iki gerçek anlamından uzak olanı kastedilir; bu nedenle D yanlıştır."}
+    {
+      "id": 1,
+      "question": "Vurulup tertemiz alnından, uzanmış yatıyor,\nBir hilal uğruna, ya Rab, ne güneşler batıyor!\n\nBu dizelerde \"güneşler\" sözcüğüyle yapılan edebî sanat aşağıdakilerden hangisidir?",
+      "options": [
+        "Kapalı istiare",
+        "Açık istiare",
+        "Teşbihibeliğ",
+        "Kinaye",
+        "Tevriye"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Şehitler güneşe benzetilmiş, benzeyen (şehitler) söylenmeyip yalnızca kendisine benzetilen (güneş) söylenmiştir. Bu, açık istiaredir."
+    },
+    {
+      "id": 2,
+      "question": "Yüce dağlar birbirine göz eder\n\nBu dizede aşağıdaki edebî sanatlardan hangisi vardır?",
+      "options": [
+        "İntak",
+        "Tariz",
+        "Cinas",
+        "İrsalimesel",
+        "Teşhis"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "İnsana özgü olan \"göz etmek\" eylemi dağlara verilmiş, dağlar kişileştirilmiştir. Dağlar konuşturulmadığı için intak yoktur."
+    },
+    {
+      "id": 3,
+      "question": "Sular mı yandı? Neden tunca benziyor mermer?\n\nBu dizede şairin, akşam kızıllığının suya ve mermere yansıdığını bildiği hâlde bilmiyormuş gibi davranması aşağıdaki sanatlardan hangisine örnektir?",
+      "options": [
+        "İrsalimesel",
+        "İntak",
+        "Kinaye",
+        "Tecahülüarif",
+        "Tevriye"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Şair, bildiği bir gerçeği bilmezlikten gelerek soru yoluyla anlatmıştır. Bu sanata tecahülüarif denir."
+    },
+    {
+      "id": 4,
+      "question": "Güzel şeyler düşünelim diye\nYemyeşil oluvermiş ağaçlar\n\nBu dizelerdeki edebî sanat aşağıdakilerden hangisidir?",
+      "options": [
+        "Telmih",
+        "Tariz",
+        "Tevriye",
+        "Hüsnütalil",
+        "Leffüneşir"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Ağaçların yeşermesi mevsimle ilgili doğal bir olaydır. Şair bunu \"güzel şeyler düşünelim\" gibi hayalî ve güzel bir nedene bağlamıştır; bu hüsnütalildir."
+    },
+    {
+      "id": 5,
+      "question": "Ne büyüksün ki kanın kurtarıyor tevhidi...\nBedr'in arslanları ancak bu kadar şanlı idi.\n\nBu dizelerde Bedir Savaşı'nın hatırlatılması aşağıdaki sanatlardan hangisine örnektir?",
+      "options": [
+        "Tecahülüarif",
+        "Telmih",
+        "Tevriye",
+        "Hüsnütalil",
+        "Cinas"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Herkesçe bilinen tarihî bir olaya gönderme yapılmıştır. Bu sanata telmih (anımsatma) denir."
+    },
+    {
+      "id": 6,
+      "question": "Bir nasihatim var zamana uygun\nTut sözümü yattıkça yat uyanma\n\nBu dizelerde şairin söylediğinin tam tersini kastetmesi aşağıdaki sanatlardan hangisidir?",
+      "options": [
+        "Kinaye",
+        "Mübalağa",
+        "Tariz",
+        "Telmih",
+        "Tenasüp"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Şair \"uyanma\" derken aslında uyanık olunmasını istemekte, vurdumduymazlığı iğnelemektedir. Sözün tersini kastederek iğnelemek tarizdir. Kinayede ise gerçek ve mecaz anlam birlikte bulunur."
+    },
+    {
+      "id": 7,
+      "question": "Bulamadım dünyada gönüle mekân\nNerde bir gül bitse etrafı diken\n\nBu dizelerde \"etrafı diken\" sözünün hem gerçek anlamını düşündürüp hem de \"güzelliklerin yanında sıkıntı bulunması\" anlamını kastetmesi aşağıdaki sanatlardan hangisidir?",
+      "options": [
+        "Kinaye",
+        "Tevriye",
+        "Cinas",
+        "Hüsnütalil",
+        "Tariz"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Gülün çevresinde diken bulunması gerçek anlamıyla doğrudur; ama asıl anlatılmak istenen mecaz anlamdır. Bu, kinayedir. Tevriyede iki anlam da gerçektir."
+    },
+    {
+      "id": 8,
+      "question": "Tahir Efendi bana kelp demiş\nİltifatı bu sözde zâhirdir\nMalikî mezhebim benim zira\nİtikadımca kelp tâhirdir\n\n(kelp: köpek, tâhir: temiz)\n\nŞair son dizede \"tâhir\" sözcüğünü hem \"temiz\" anlamına hem de kişi adı olarak anlaşılacak biçimde kullanmıştır. Bu sanat aşağıdakilerden hangisidir?",
+      "options": [
+        "Mübalağa",
+        "Telmih",
+        "İntak",
+        "Tevriye",
+        "Hüsnütalil"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Birden çok gerçek anlamı olan bir sözcüğü yakın anlamını söyler gibi yapıp uzak anlamını kastederek kullanmak tevriyedir. Şair, \"Köpek, Tahir'dir.\" anlamını sezdirmektedir."
+    },
+    {
+      "id": 9,
+      "question": "Neden böyle düşman görünürsünüz\nYıllar yılı dost bildiğim aynalar\n\nBu dizelerde karşıt kavramların bir arada kullanılmasıyla oluşan edebî sanat aşağıdakilerden hangisidir?",
+      "options": [
+        "Cinas",
+        "Leffüneşir",
+        "Tezat",
+        "İrsalimesel",
+        "Tariz"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "\"Dost\" ve \"düşman\" karşıt kavramlardır ve aynı varlık için birlikte kullanılmıştır. Bu sanat tezattır."
+    },
+    {
+      "id": 10,
+      "question": "Merkez-i hâke atsalar da bizi\nKüre-i arzı patlatır çıkarız\n\n(merkez-i hâk: toprağın merkezi, küre-i arz: yerküre)\n\nBu dizelerde aşağıdaki edebî sanatlardan hangisi en belirgindir?",
+      "options": [
+        "Tevriye",
+        "Cinas",
+        "Mübalağa",
+        "Tariz",
+        "İntak"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Yerin merkezine atılan insanların yerküreyi patlatıp çıkması, gerçekte olamayacak kadar büyütülmüş bir anlatımdır. Bu, mübalağadır."
+    },
+    {
+      "id": 11,
+      "question": "Aşağıdaki cümlelerin hangisinde mecazımürsel (ad aktarması) vardır?",
+      "options": [
+        "Pamuk gibi yumuşacık elleri vardı ninemin.",
+        "Rüzgâr, bütün gece bana eski masallar anlattı.",
+        "Bir ah çeksem karşıki dağlar yıkılır.",
+        "Güneş, denizin kollarında uykuya daldı.",
+        "Bu romancıyı okumadan roman yazmaya kalkışma."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "\"Romancıyı okumak\" sözüyle romancının eserleri kastedilmiştir; yazar söylenip eseri anlatılmıştır. Diğer cümlelerde teşbih, teşhis ve mübalağa vardır."
+    },
+    {
+      "id": 12,
+      "question": "Elleri yaprak gibi titriyordu.\n\nBu cümledeki benzetmeyle ilgili aşağıdakilerden hangisi yanlıştır?",
+      "options": [
+        "Benzeyen \"elleri\" sözcüğüdür.",
+        "Benzetme edatı kullanılmamıştır.",
+        "Benzetme yönü \"titremek\"tir.",
+        "Kendisine benzetilen \"yaprak\"tır.",
+        "Benzetmenin dört ögesi de vardır."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "\"gibi\" sözcüğü benzetme edatıdır. Cümlede benzeyen, kendisine benzetilen, benzetme yönü ve benzetme edatı bulunduğundan ayrıntılı bir teşbih vardır."
+    },
+    {
+      "id": 13,
+      "question": "Gözlerin zindan, kirpiklerin ok\n\nBu dizede yalnızca benzeyen ve kendisine benzetilen ögelerle kurulan sanat aşağıdakilerden hangisidir?",
+      "options": [
+        "Açık istiare",
+        "Kapalı istiare",
+        "Mecazımürsel",
+        "Tecahülüarif",
+        "Teşbihibeliğ"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Göz zindana, kirpik oka benzetilmiş; benzetme yönü ve edatı söylenmemiştir. İki temel ögeyle yapılan benzetmeye teşbihibeliğ (güzel benzetme) denir. İstiarede ise temel ögelerden yalnızca biri bulunur."
+    },
+    {
+      "id": 14,
+      "question": "Dal bir gün dedi ki tomurcuğuna:\n\"Tenimde bir yara işler gibisin.\"\n\nBu dizelerde dalın konuşturulması aşağıdaki sanatlardan hangisine örnektir?",
+      "options": [
+        "Tevriye",
+        "İntak",
+        "Telmih",
+        "Tariz",
+        "Cinas"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "İnsan dışındaki bir varlığın konuşturulması intaktır. İntak bulunan yerde teşhis de vardır."
+    },
+    {
+      "id": 15,
+      "question": "Kaldırımlar, çilekeş yalnızların annesi;\nKaldırımlar, içimde yaşamış bir insandır.\n\nBu dizelerde \"kaldırımlar\" sözcüğünün yinelenmesiyle anlatımın güçlendirilmesi aşağıdaki sanatlardan hangisidir?",
+      "options": [
+        "Tekrir",
+        "Telmih",
+        "Tevriye",
+        "Tariz",
+        "İrsalimesel"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Anlatımı güçlendirmek için bir sözcüğün ya da söz öbeğinin yinelenmesine tekrir denir."
+    },
+    {
+      "id": 16,
+      "question": "Balık baştan kokar bunu bilmemek\nSeyrani gafilin ahmaklığından\n\nBu dizelerde bir atasözüne yer verilmesiyle oluşan sanat aşağıdakilerden hangisidir?",
+      "options": [
+        "Telmih",
+        "Tenasüp",
+        "Leffüneşir",
+        "Hüsnütalil",
+        "İrsalimesel"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Düşünceyi inandırıcı kılmak için şiirde atasözü ya da özdeyiş kullanılmasına irsalimesel denir. \"Balık baştan kokar\" bir atasözüdür."
+    },
+    {
+      "id": 17,
+      "question": "Gönlümde ateştin, gözümde yaştın\nNe diye tutuştun, ne diye taştın\n\nBu dizelerde \"ateş - tutuşmak\", \"yaş - taşmak\" biçiminde kurulan ilgi aşağıdaki sanatlardan hangisidir?",
+      "options": [
+        "Leffüneşir",
+        "Tevriye",
+        "Tariz",
+        "Hüsnütalil",
+        "Cinas"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "İlk dizede iki kavram (ateş, yaş) verilmiş, ikinci dizede bunlarla ilgili eylemler aynı sırayla söylenmiştir. Bu sanat leffüneşirdir."
+    },
+    {
+      "id": 18,
+      "question": "Artık demir almak günü gelmişse zamandan\nMeçhule giden bir gemi kalkar bu limandan\n\nBu dizelerde \"demir almak\", \"gemi\" ve \"liman\" gibi anlamca ilgili sözcüklerin bir arada kullanılması aşağıdaki sanatlardan hangisidir?",
+      "options": [
+        "Tezat",
+        "Tekrir",
+        "İntak",
+        "Tenasüp",
+        "Tariz"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Aralarında karşıtlık dışında anlam ilgisi bulunan sözcüklerin bir arada kullanılmasına tenasüp denir. Buradaki sözcükler denizcilikle ilgilidir."
+    },
+    {
+      "id": 19,
+      "question": "Kısmetindir gezdiren yer yer seni\nGöğe çıksan akıbet yer yer seni\n\nBu dizelerde \"yer yer\" sözünün iki dizede farklı anlamlarda kullanılması aşağıdaki sanatlardan hangisini oluşturur?",
+      "options": [
+        "Cinas",
+        "Kinaye",
+        "Tezat",
+        "Tekrir",
+        "Mecazımürsel"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "İlk dizede \"yer yer\" çeşitli yerleri, ikinci dizede ise \"toprak yer (yutar)\" anlamını karşılar. Yazılışı aynı, anlamı farklı sözlerin kullanılması cinastır. Anlam değiştiği için tekrir değildir."
+    },
+    {
+      "id": 20,
+      "question": "Edebî sanatlarla ilgili,\n\nI. Teşhis yapılan yerde kapalı istiare de vardır.\nII. İntak yapılan yerde teşhis de vardır.\nIII. Açık istiarede yalnızca benzeyen öge söylenir.\n\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Kişileştirilen varlık insana benzetilip insan söylenmediği için kapalı istiare oluşur; konuşturulan varlık da kişileştirilmiştir. Açık istiarede ise yalnızca kendisine benzetilen söylenir; III yanlıştır."
+    }
   ]
 }

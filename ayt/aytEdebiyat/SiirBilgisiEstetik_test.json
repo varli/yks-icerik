@@ -6,25 +6,285 @@
   "questionCount": 20,
   "version": 1,
   "questions": [
-    {"id":1,"difficulty":"orta","category":"Nazım birimi","question":"İki dizeden oluşan nazım birimine ne ad verilir?","options":["Beyit","Dörtlük","Bent","Kıta","Mısra"],"answer":0,"answerLetter":"A","solution":"İki dizeden oluşan nazım birimi beyittir."},
-    {"id":2,"difficulty":"orta","category":"Nazım birimi","question":"Dört dizeden oluşan nazım birimi aşağıdakilerden hangisidir?","options":["Dörtlük","Beyit","Bent","Mısra","Kaside"],"answer":0,"answerLetter":"A","solution":"Dört dizeden oluşan nazım birimine dörtlük denir."},
-    {"id":3,"difficulty":"orta","category":"Ölçü","question":"Hece ölçüsünde dizelerdeki hece sayısının eşit olması hangi özelliği gösterir?","options":["Ölçü birliğini","Kafiye düzenini","Redif kullanımını","Nazım türünü","Söz sanatını"],"answer":0,"answerLetter":"A","solution":"Hece ölçüsünde temel şart, dizelerdeki hece sayılarının eşit olmasıdır; bu ölçü birliğini sağlar."},
-    {"id":4,"difficulty":"orta","category":"Aruz ölçüsü","question":"Aşağıdaki sanatçı topluluklarından hangisi aruz ölçüsünü özellikle kullanmıştır?","options":["Divan şairleri","Âşıklar","Garipçiler","Beş Hececiler","Millî Edebiyat hikâyecileri"],"answer":0,"answerLetter":"A","solution":"Aruz ölçüsü Divan edebiyatının temel ölçüsüdür ve Divan şairlerince yaygın biçimde kullanılmıştır."},
-    {"id":5,"difficulty":"orta","category":"Serbest ölçü","question":"Dizelerde hece sayısı ve durak zorunluluğunun bulunmadığı ölçü aşağıdakilerden hangisidir?","options":["Serbest ölçü","Hece ölçüsü","Aruz ölçüsü","Parmak hesabı","Duraklı ölçü"],"answer":0,"answerLetter":"A","solution":"Serbest ölçüde belirli bir hece sayısı, durak veya aruz kalıbı zorunluluğu yoktur."},
-    {"id":6,"difficulty":"orta","category":"Kafiye","question":"Dize sonlarında tek ses benzerliğine dayanan uyağa ne ad verilir?","options":["Yarım kafiye","Tam kafiye","Zengin kafiye","Tunç kafiye","Cinaslı kafiye"],"answer":0,"answerLetter":"A","solution":"Tek ses benzerliği yarım kafiyedir. Halk şiirinde özellikle sık kullanılır."},
-    {"id":7,"difficulty":"orta","category":"Kafiye","question":"Dize sonlarında iki sesin benzeşmesine dayanan kafiye türü hangisidir?","options":["Tam kafiye","Yarım kafiye","Zengin kafiye","Tunç kafiye","İç kafiye"],"answer":0,"answerLetter":"A","solution":"İki ses benzerliği tam kafiye olarak adlandırılır."},
-    {"id":8,"difficulty":"orta","category":"Kafiye","question":"Dize sonlarında üç veya daha fazla sesin benzeşmesiyle oluşan uyak hangisidir?","options":["Zengin kafiye","Yarım kafiye","Tam kafiye","Cinaslı kafiye","Redif"],"answer":0,"answerLetter":"A","solution":"Üç veya daha fazla ses benzerliği zengin kafiyedir."},
-    {"id":9,"difficulty":"orta","category":"Kafiye","question":"Bir sözcüğün, başka bir sözcüğün içinde aynen yer almasıyla oluşan uyak türü hangisidir?","options":["Tunç kafiye","Tam kafiye","Yarım kafiye","Zengin kafiye","Cinaslı kafiye"],"answer":0,"answerLetter":"A","solution":"Kısa olan sözcüğün uzun sözcük içinde bulunması tunç kafiyedir; tunç kafiye zengin kafiyenin özel bir türüdür."},
-    {"id":10,"difficulty":"orta","category":"Redif","question":"Dize sonlarında aynı görev ve anlamla tekrarlanan ek veya sözcüklere ne ad verilir?","options":["Redif","Kafiye","Uyak düzeni","Ölçü","Nazım birimi"],"answer":0,"answerLetter":"A","solution":"Aynı görev ve anlamdaki ek ya da sözcük tekrarları rediftir."},
-    {"id":11,"difficulty":"orta","category":"Uyak düzeni","question":"aabb biçimindeki uyak düzeni aşağıdakilerden hangisidir?","options":["Düz uyak","Çapraz uyak","Sarmal uyak","Mani tipi uyak"," koşmalı uyak"],"answer":0,"answerLetter":"A","solution":"İlk iki ve son iki dize kendi arasında uyaklandığı için aabb düz uyak düzenidir."},
-    {"id":12,"difficulty":"orta","category":"Uyak düzeni","question":"abab biçimindeki uyak düzenine ne ad verilir?","options":["Çapraz uyak","Düz uyak","Sarmal uyak","Mani tipi uyak","Mesnevi tipi uyak"],"answer":0,"answerLetter":"A","solution":"Birinci ile üçüncü, ikinci ile dördüncü dizelerin uyaklanması çapraz uyaktır."},
-    {"id":13,"difficulty":"orta","category":"Uyak düzeni","question":"abba biçimindeki uyak düzeni aşağıdakilerden hangisidir?","options":["Sarmal uyak","Çapraz uyak","Düz uyak","Mani tipi uyak","Koşma tipi uyak"],"answer":0,"answerLetter":"A","solution":"Birinci-dördüncü ve ikinci-üçüncü dizelerin uyaklanması sarmal uyaktır."},
-    {"id":14,"difficulty":"orta","category":"Nazım türü","question":"Aşk, doğa ve yiğitlik gibi konuları işleyen; dörtlüklerle ve hece ölçüsüyle yazılan halk şiiri nazım biçimi hangisidir?","options":["Koşma","Gazel","Kaside","Rubai","Mesnevi"],"answer":0,"answerLetter":"A","solution":"Koşma, halk edebiyatında dörtlüklerle ve çoğunlukla 11'li hece ölçüsüyle yazılan yaygın nazım biçimidir."},
-    {"id":15,"difficulty":"orta","category":"Nazım türü","question":"Divan edebiyatında aşk, güzellik ve şarap konularının işlendiği nazım biçimi hangisidir?","options":["Gazel","Kaside","Koşma","Semai","Varsağı"],"answer":0,"answerLetter":"A","solution":"Gazel, Divan edebiyatında genellikle aşk, güzellik ve şarap konularını işler."},
-    {"id":16,"difficulty":"orta","category":"Nazım türü","question":"Bir kişiyi veya dinî-büyük bir şahsiyeti övmek amacıyla yazılan Divan şiiri nazım biçimi hangisidir?","options":["Kaside","Gazel","Mesnevi","Rubai","Murabba"],"answer":0,"answerLetter":"A","solution":"Kaside, bir kişiyi övmek amacıyla yazılan ve beyitlerden oluşan Divan nazım biçimidir."},
-    {"id":17,"difficulty":"orta","category":"Şiir türü","question":"Toplumsal sorunları, siyaseti ve düşünceleri eleştirel biçimde işleyen şiir türü hangisidir?","options":["Satirik şiir","Lirik şiir","Pastoral şiir","Epik şiir","Didaktik şiir"],"answer":0,"answerLetter":"A","solution":"Eleştiri ve yergi amacı taşıyan şiirlere satirik şiir denir."},
-    {"id":18,"difficulty":"orta","category":"Şiir türü","question":"Aşk, özlem, ayrılık ve acı gibi duyguları coşkulu biçimde anlatan şiir türü hangisidir?","options":["Lirik şiir","Epik şiir","Didaktik şiir","Pastoral şiir","Satirik şiir"],"answer":0,"answerLetter":"A","solution":"Coşkulu bireysel duyguları işleyen şiirler lirik şiir olarak adlandırılır."},
-    {"id":19,"difficulty":"orta","category":"Şiir türü","question":"Savaş, kahramanlık ve tarihî olayları coşkulu biçimde anlatan şiir türü hangisidir?","options":["Epik şiir","Lirik şiir","Pastoral şiir","Didaktik şiir","Satirik şiir"],"answer":0,"answerLetter":"A","solution":"Kahramanlık ve savaş konularını işleyen şiirler epik şiirdir."},
-    {"id":20,"difficulty":"zor","category":"Estetik","question":"Bir şiirin estetik değerini değerlendirirken aşağıdakilerden hangisi temel ölçütlerden biri değildir?","options":["Şairin nüfus kayıt bilgileri","Dil ve söyleyiş güzelliği","İmge ve çağrışım gücü","Ahenk ve ritim","Tema ile yapı arasındaki uyum"],"answer":0,"answerLetter":"A","solution":"Şairin nüfus kayıt bilgileri şiirin estetik değerini belirleyen bir ölçüt değildir. Dil, ahenk, imge ve yapı uyumu estetik değerlendirmede önemlidir."}
+    {
+      "id": 1,
+      "question": "Bu vatan toprağın kara bağrında\nSıradağlar gibi duranlarındır\nBir tarih boyunca onun uğrunda\nKendini tarihe verenlerindir\n\nBu dörtlüğün uyak düzeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Düz uyak",
+        "Sarma uyak",
+        "Mani tipi uyak",
+        "Çapraz uyak",
+        "Örüşük uyak"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "\"bağrında - uğrunda\" ve \"duranlarındır - verenlerindir\" kendi aralarında uyaklıdır. abab düzeni çapraz uyaktır."
+    },
+    {
+      "id": 2,
+      "question": "Yağız atlar kişnedi, meşin kırbaç şakladı,\nBir dakika araba yerinde durakladı.\nNeden sonra sarsıldı altımda demir yaylar,\nGözlerimin önünden geçti kervansaraylar.\n\nBu dizelerin ölçüsü ve uyak düzeni aşağıdakilerin hangisinde doğru verilmiştir?",
+      "options": [
+        "11'li hece ölçüsü - düz uyak",
+        "14'lü hece ölçüsü - çapraz uyak",
+        "14'lü hece ölçüsü - düz uyak",
+        "Serbest ölçü - sarma uyak",
+        "11'li hece ölçüsü - çapraz uyak"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Dizeler 7+7 duraklı 14 heceden oluşur. İlk iki dize ve son iki dize kendi arasında uyaklı olduğu için (aabb) uyak düzeni düzdür."
+    },
+    {
+      "id": 3,
+      "question": "Neden sonra sarsıldı altımda demir yaylar,\nGözlerimin önünden geçti kervansaraylar.\n\nBu dizelerdeki ses benzerliğiyle ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "\"-lar\" redif, \"-ay\" tam uyaktır.",
+        "\"-aylar\" zengin uyaktır, redif yoktur.",
+        "\"-lar\" redif, \"-y\" yarım uyaktır.",
+        "\"-aylar\" sözcük hâlinde rediftir.",
+        "\"-lar\" redif, \"yay\" cinaslı uyaktır."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "\"-lar\" iki dizede de çoğul ekidir, rediftir. Geriye kalan \"yay\" ve \"saray\" sözcüklerinde \"-ay\" sesleri ortaktır; iki ses benzerliği tam uyaktır."
+    },
+    {
+      "id": 4,
+      "question": "Bir dörtlükte birinci dize ile dördüncü dizenin, ikinci dize ile üçüncü dizenin uyaklı olması aşağıdakilerden hangisiyle adlandırılır?",
+      "options": [
+        "Çapraz uyak",
+        "Düz uyak",
+        "Mani tipi uyak",
+        "Tunç uyak",
+        "Sarma uyak"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "abba düzeninde dıştaki dizeler içtekileri sardığı için bu düzene sarma (sarmal) uyak denir. Tunç uyak ise uyak düzeni değil, uyak türüdür."
+    },
+    {
+      "id": 5,
+      "question": "Niçin kondun a bülbül\nKapımdaki asmaya\nBen yârimden ayrılmam\nGötürseler asmaya\n\nBu manide \"asmaya\" sözcükleriyle sağlanan uyak türü aşağıdakilerden hangisidir?",
+      "options": [
+        "Cinaslı uyak",
+        "Yarım uyak",
+        "Tam uyak",
+        "Zengin uyak",
+        "Tunç uyak"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "İlk \"asma\" üzüm bitkisi, ikincisi \"idam etmek\" anlamındaki eylemdir. Yazılışı aynı, anlamı farklı sözcüklerle cinaslı uyak yapılır."
+    },
+    {
+      "id": 6,
+      "question": "Yollar uzadı, güç kaldı\nBu dertlerim hep suç kaldı\n\nBu dizelerdeki uyak ve redifle ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "\"kaldı\" cinaslı uyak, \"güç\" ve \"suç\" ise sözcük hâlinde rediftir.",
+        "\"-dı\" redif, \"kal\" sözcükleri tunç uyaktır.",
+        "\"kaldı\" redif, \"güç\" ve \"suç\" sözcükleri zengin uyaktır.",
+        "\"ç kaldı\" bütünüyle zengin uyaktır, redif yoktur.",
+        "\"kaldı\" redif, \"-üç/-uç\" seslerindeki \"ç\" yarım uyaktır."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "\"kaldı\" sözcüğü iki dizede aynı anlam ve görevdedir, sözcük hâlinde rediftir. \"güç\" ve \"suç\" sözcüklerinde ortak olan tek ses \"ç\"dir; bu da yarım uyaktır."
+    },
+    {
+      "id": 7,
+      "question": "Bastığın yerleri \"toprak!\" diyerek geçme, tanı!\nDüşün altındaki binlerce kefensiz yatanı.\n\nBu dizelerde aşağıdaki uyak türlerinden hangisi vardır?",
+      "options": [
+        "Yarım uyak",
+        "Tam uyak",
+        "Cinaslı uyak",
+        "Tunç uyak",
+        "Sarma uyak"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "\"tanı\" sözcüğü, \"yatanı\" sözcüğünün içinde bütünüyle yer almaktadır. Bu tür uyağa tunç uyak denir."
+    },
+    {
+      "id": 8,
+      "question": "Rüzgârla dalgalanır uzakta yeşil orman\nBacalardan savrulur ince, mavi bir duman\n\nBu dizelerde aşağıdaki uyak türlerinden hangisi kullanılmıştır?",
+      "options": [
+        "Yarım uyak",
+        "Zengin uyak",
+        "Tam uyak",
+        "Tunç uyak",
+        "Cinaslı uyak"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "\"orman\" ve \"duman\" sözcüklerinde \"-man\" sesleri ortaktır. Üç ses benzerliği zengin uyaktır. Sözcüklerden biri diğerinin içinde yer almadığından tunç uyak değildir."
+    },
+    {
+      "id": 9,
+      "question": "Daha deniz görmemiş bir çoban çocuğuyum.\nBu dağların eskiden âşinasıdır soyum,\nBekçileri gibiyiz ebenced buraların,\nBu tenha derelerin, bu vahşi kayaların.\n\nBu dizeler konusu bakımından aşağıdaki şiir türlerinden hangisine örnektir?",
+      "options": [
+        "Epik şiir",
+        "Pastoral şiir",
+        "Satirik şiir",
+        "Didaktik şiir",
+        "Dramatik şiir"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Dizelerde çoban yaşamı, dağlar, dereler ve kayalar anlatılmıştır. Doğayı ve kır yaşamını işleyen şiirlere pastoral şiir denir."
+    },
+    {
+      "id": 10,
+      "question": "Okura bilgi vermeyi, öğüt vermeyi ya da ahlaki bir ders çıkarmayı amaçlayan şiirlerdir. Duygu yönü zayıftır; manzum fabllar bu türün örneklerindendir.\n\nBu parçada sözü edilen şiir türü aşağıdakilerden hangisidir?",
+      "options": [
+        "Lirik şiir",
+        "Pastoral şiir",
+        "Epik şiir",
+        "Dramatik şiir",
+        "Didaktik şiir"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Öğretici nitelik taşıyan şiirler didaktik şiirdir. Lirik şiirde duygu, epik şiirde kahramanlık, pastoral şiirde doğa öne çıkar."
+    },
+    {
+      "id": 11,
+      "question": "Ormanda büyüyen adam azgını\nÇarşıda pazarda insan beğenmez\n\nBu dizelerin alındığı şiir, konusu bakımından aşağıdaki şiir türlerinden hangisine girer?",
+      "options": [
+        "Pastoral şiir",
+        "Lirik şiir",
+        "Epik şiir",
+        "Dramatik şiir",
+        "Satirik şiir"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Dizelerde görgüsüz olduğu hâlde başkalarını küçümseyen bir kişi yerilmektedir. Eleştiri ve yergi içeren şiirler satiriktir. \"Orman\" sözcüğünün geçmesi şiiri pastoral yapmaz."
+    },
+    {
+      "id": 12,
+      "question": "Benden selam olsun Bolu Beyi'ne\nÇıkıp şu dağlara yaslanmalıdır\nOk gıcırtısından kalkan sesinden\nDağlar seda verip seslenmelidir\n\nBu dörtlükle ilgili aşağıdakilerden hangisi söylenemez?",
+      "options": [
+        "11'li hece ölçüsüyle söylenmiştir.",
+        "Pastoral şiire özgü bir söyleyiş vardır.",
+        "Meydan okuma ve yiğitlik havası taşır.",
+        "Redif ve uyakla ahenk sağlanmıştır.",
+        "Epik şiir özelliği göstermektedir."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Dörtlükte \"dağ\" sözcüğü geçse de konu doğa değil, savaş ve yiğitliktir. Şiir epiktir, pastoral değildir."
+    },
+    {
+      "id": 13,
+      "question": "Aruz ölçüsünde uzun okunması gereken bir hecenin ölçüye uydurmak için kısa okunmasına ne ad verilir?",
+      "options": [
+        "İmale",
+        "Ulama",
+        "Zihaf",
+        "Takti",
+        "Durak"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Uzun hecenin kısa okunması zihaftır. İmale bunun tersidir: kısa hecenin uzun okunmasıdır. Durak ise hece ölçüsüyle ilgilidir."
+    },
+    {
+      "id": 14,
+      "question": "İstanbul'u dinliyorum, gözlerim kapalı;\nÖnce hafiften bir rüzgâr esiyor;\nYavaş yavaş sallanıyor\nYapraklar, ağaçlarda;\n\nBu dizelerle ilgili aşağıdakilerden hangisi söylenebilir?",
+      "options": [
+        "Aruz ölçüsüyle ve beyit nazım birimiyle yazılmıştır.",
+        "14'lü hece ölçüsüyle, çapraz uyak düzeninde yazılmıştır.",
+        "Serbest ölçüyle, günlük dile yakın bir söyleyişle yazılmıştır.",
+        "Mani tipi uyak düzeni ve cinaslı uyak kullanılmıştır.",
+        "Didaktik bir amaçla, öğüt vermek için yazılmıştır."
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Dizelerin hece sayıları eşit değildir, düzenli uyak yoktur ve dil yalındır. Bu nitelikler serbest ölçülü şiire özgüdür."
+    },
+    {
+      "id": 15,
+      "question": "Eylülde melul oldu gönül soldu da lale\nBir kâküle meyletti gönül geldi bu hale\n\nBu dizelerde ahenk, uyağın yanı sıra en belirgin biçimde aşağıdakilerden hangisiyle sağlanmıştır?",
+      "options": [
+        "Serbest ölçü",
+        "Aliterasyon",
+        "Cinas",
+        "Mısra-ı berceste",
+        "Ulama"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "\"l\" ünsüzü iki dizede sık sık yinelenmiştir. Aynı ünsüzün yinelenmesiyle ahenk sağlamaya aliterasyon denir."
+    },
+    {
+      "id": 16,
+      "question": "Şiirler dış yapılarına göre nazım biçimi, konularına göre nazım türü adını alır.\n\nBuna göre aşağıdakilerden hangisi bir nazım türüdür?",
+      "options": [
+        "Mersiye",
+        "Gazel",
+        "Koşma",
+        "Rubai",
+        "Mesnevi"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Mersiye, ölüm konusuna göre verilmiş bir addır; nazım türüdür. Gazel, koşma, rubai ve mesnevi ise nazım birimi, ölçü ve uyak düzenine göre belirlenen nazım biçimleridir."
+    },
+    {
+      "id": 17,
+      "question": "I. Müzik\nII. Heykel\nIII. Mimari\n\nYukarıdaki sanat dallarından hangileri edebiyatla birlikte fonetik (işitsel) sanatlar grubunda yer alır?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Edebiyat ve müzik sese dayanan işitsel sanatlardır. Heykel ve mimari, maddeye biçim veren görsel (plastik) sanatlardandır."
+    },
+    {
+      "id": 18,
+      "question": "Şiir diliyle ilgili,\n\nI. İmge ve çağrışımlardan yararlanılır.\nII. Sözcükler yan ve mecaz anlamlarıyla da kullanılır.\nIII. Cümlenin ögeleri düzyazıdaki sıraya göre dizilmek zorundadır.\n\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Şiirde imge, çağrışım ve mecaz önemli yer tutar. Şair, ahengi sağlamak için cümle ögelerinin sırasını değiştirebilir; bu yüzden III yanlıştır."
+    },
+    {
+      "id": 19,
+      "question": "Bir şiirin en güçlü, en çok beğenilen ve dilden dile dolaşan dizesine ne ad verilir?",
+      "options": [
+        "Azade mısra",
+        "Matla beyti",
+        "Taç beyit",
+        "Mısra-ı berceste",
+        "Ziyade mısra"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Mısra-ı berceste, şiirin en güzel ve akılda kalan dizesidir. Azade mısra ise tek başına söylenmiş, bir şiire bağlı olmayan dizedir."
+    },
+    {
+      "id": 20,
+      "question": "Bir şiir, yazıldığı dönemin sosyal, siyasi, kültürel, dinî ve ekonomik koşullarından izler taşır. Şairin dünyaya bakışı da bu koşullar içinde biçimlenir. Şiiri doğru anlamak için dönemin bu ortak anlayışını bilmek gerekir.\n\nBu parçada sözü edilen \"dönemin ortak anlayışı\" aşağıdakilerden hangisidir?",
+      "options": [
+        "Tema",
+        "İmge",
+        "Ahenk",
+        "Zihniyet",
+        "Nazım birimi"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Bir dönemin sosyal, siyasi, kültürel ve dinî anlayışının bütününe zihniyet denir. Tema, şiirde işlenen temel duygu ya da düşüncedir."
+    }
   ]
 }
