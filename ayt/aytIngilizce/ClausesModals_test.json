@@ -6,25 +6,285 @@
   "questionCount": 20,
   "version": 1,
   "questions": [
-    {"id":1,"difficulty":"orta","category":"Relative clauses","question":"The woman ___ lives next door is a doctor.","options":["who","which","where","whose","when"],"answer":0,"answerLetter":"A","solution":"People için özne görevindeki relative pronoun ‘who’ kullanılır."},
-    {"id":2,"difficulty":"orta","category":"Relative clauses","question":"This is the book ___ I told you about.","options":["which","who","where","when","whose"],"answer":0,"answerLetter":"A","solution":"Book bir nesnedir; nesneler için ‘which’ kullanılabilir."},
-    {"id":3,"difficulty":"orta","category":"Relative clauses","question":"The town ___ I was born is very peaceful.","options":["where","who","which","whose","what"],"answer":0,"answerLetter":"A","solution":"Yer bildiren isimlerden sonra ‘where’ kullanılır."},
-    {"id":4,"difficulty":"orta","category":"Relative clauses","question":"The student ___ project won the prize was very happy.","options":["whose","who","which","where","whom"],"answer":0,"answerLetter":"A","solution":"Sahiplik anlamı bulunduğu için ‘whose’ kullanılır."},
-    {"id":5,"difficulty":"orta","category":"Noun clauses","question":"I don’t know ___ she will arrive.","options":["when","who","which","wherever","whose"],"answer":0,"answerLetter":"A","solution":"‘Ne zaman’ anlamındaki dolaylı soru için ‘when’ kullanılır."},
-    {"id":6,"difficulty":"orta","category":"Adverbial clauses","question":"___ it was raining, we went for a walk.","options":["Although","Because","Unless","So that","Since"],"answer":0,"answerLetter":"A","solution":"Yağmur yağmasına rağmen yürüyüşe çıkıldı; zıtlık için ‘although’ uygundur."},
-    {"id":7,"difficulty":"orta","category":"Adverbial clauses","question":"You will miss the bus ___ you hurry.","options":["unless","although","because","so that","while"],"answer":0,"answerLetter":"A","solution":"‘Unless’ -medikçe anlamı verir: Acele etmezsen otobüsü kaçırırsın."},
-    {"id":8,"difficulty":"orta","category":"Adverbial clauses","question":"She studied hard ___ she could pass the exam.","options":["so that","although","unless","whereas","despite"],"answer":0,"answerLetter":"A","solution":"Amaç bildiren ‘sınavı geçebilmek için’ ifadesinde ‘so that’ kullanılır."},
-    {"id":9,"difficulty":"orta","category":"Modals","question":"You ___ wear a seat belt in a car. It is required by law.","options":["must","might","could","would","used to"],"answer":0,"answerLetter":"A","solution":"Yasal zorunluluk için güçlü gereklilik bildiren ‘must’ kullanılır."},
-    {"id":10,"difficulty":"orta","category":"Modals","question":"___ I borrow your dictionary, please?","options":["May","Must","Should","Need","Ought"],"answer":0,"answerLetter":"A","solution":"Kibar izin istemek için ‘May I…?’ kullanılır."},
-    {"id":11,"difficulty":"orta","category":"Modals","question":"You look tired. You ___ take a rest.","options":["should","mustn’t","can’t","needn’t","wouldn’t"],"answer":0,"answerLetter":"A","solution":"Tavsiye vermek için ‘should’ kullanılır."},
-    {"id":12,"difficulty":"orta","category":"Modals","question":"It ___ rain tonight; the sky is very cloudy.","options":["might","mustn’t","needn’t","used to","ought"],"answer":0,"answerLetter":"A","solution":"Olasılık bildirmek için ‘might’ kullanılabilir."},
-    {"id":13,"difficulty":"orta","category":"Modals","question":"When I was young, I ___ swim very fast.","options":["could","must","may","should","need"],"answer":0,"answerLetter":"A","solution":"Geçmişteki yetenek için ‘could’ kullanılır."},
-    {"id":14,"difficulty":"orta","category":"Modals","question":"You ___ park here; it is forbidden.","options":["mustn’t","don’t have to","couldn’t","might not","wouldn’t"],"answer":0,"answerLetter":"A","solution":"Yasak bildirmek için ‘mustn’t’ kullanılır."},
-    {"id":15,"difficulty":"orta","category":"Modals","question":"You ___ bring any food. We have prepared everything.","options":["don’t have to","mustn’t","can’t","shouldn’t","couldn’t"],"answer":0,"answerLetter":"A","solution":"Gereksizlik bildirilmiştir; ‘don’t have to’ gerekir. Bu, yasak anlamına gelmez."},
-    {"id":16,"difficulty":"orta","category":"Conditionals","question":"If I had more time, I ___ learn another language.","options":["would","will","can","must","have"],"answer":0,"answerLetter":"A","solution":"Gerçek dışı veya düşük olasılıklı şimdiki durumlarda second conditional kullanılır: would learn."},
-    {"id":17,"difficulty":"orta","category":"Conditionals","question":"If you heat ice, it ___.","options":["melts","will melt","would melt","melted","has melted"],"answer":0,"answerLetter":"A","solution":"Genel bilimsel gerçeklerde zero conditional kullanılır; ‘melts’ doğrudur."},
-    {"id":18,"difficulty":"orta","category":"Modal perfect","question":"She ___ have forgotten the meeting; she never arrived.","options":["may","mustn’t","needn’t","shouldn’t","used to"],"answer":0,"answerLetter":"A","solution":"Geçmişteki olasılığı belirtmek için ‘may have forgotten’ kullanılır."},
-    {"id":19,"difficulty":"orta","category":"Modal perfect","question":"You ___ have told me earlier. Now it is too late.","options":["should","can","may","must","would"],"answer":0,"answerLetter":"A","solution":"Geçmişte yapılması gereken ama yapılmayan bir eylem için ‘should have told’ kullanılır."},
-    {"id":20,"difficulty":"zor","category":"Clauses & modals","question":"Choose the correct sentence.","options":["The man who helped me was very kind.","The man which helped me was very kind.","You must to leave now.","She can sings beautifully.","Although of the rain, we left."],"answer":0,"answerLetter":"A","solution":"İnsan için ‘who’ doğru kullanılmıştır. Modal fiillerden sonra yalın fiil gelir; although ise clause ile kullanılır."}
+    {
+      "id": 1,
+      "question": "The city of Mardin, ---- stone houses overlook the Mesopotamian plain, attracts thousands of visitors every year.",
+      "options": [
+        "which",
+        "where",
+        "that",
+        "whom",
+        "whose"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Boşluktan sonra yalın isim (stone houses) gelmiş ve sahiplik kurulmuştur: şehrin taş evleri. Bu nedenle whose gerekir."
+    },
+    {
+      "id": 2,
+      "question": "Istanbul, ---- connects Europe and Asia, has been a centre of trade for centuries.",
+      "options": [
+        "that",
+        "where",
+        "which",
+        "who",
+        "what"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Virgülle ayrılan ek bilgi cümlesinde that kullanılmaz. Yan cümlenin öznesi eksik olduğundan where değil which gelir."
+    },
+    {
+      "id": 3,
+      "question": "The laboratory ---- the first experiments were conducted has now been turned into a museum.",
+      "options": [
+        "which",
+        "that",
+        "whose",
+        "what",
+        "where"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Yan cümlenin öznesi (experiments) ve edilgen yüklemi tamdır; yer adı nitelendiği için where kullanılır."
+    },
+    {
+      "id": 4,
+      "question": "The company employs over two hundred engineers, most of ---- have at least five years of experience.",
+      "options": [
+        "who",
+        "them",
+        "which",
+        "whom",
+        "that"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Miktar bildiren \"most of\" ifadesinden sonra insanlar için whom gelir. Them kullanılırsa iki cümle bağlaçsız kalır."
+    },
+    {
+      "id": 5,
+      "question": "The results of the study were not ---- the researchers had expected, so they decided to repeat it.",
+      "options": [
+        "what",
+        "that",
+        "which",
+        "where",
+        "whose"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "\"Had expected\" fiilinin nesnesi eksiktir ve boşluktan önce nitelenecek bir isim yoktur. \"Beklediği şey\" anlamıyla what gerekir."
+    },
+    {
+      "id": 6,
+      "question": "Nobody could explain ---- the lights had suddenly gone out in the middle of the performance.",
+      "options": [
+        "what",
+        "which",
+        "whose",
+        "why",
+        "whom"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Yan cümlenin ögeleri tamdır; \"explain\" ile neden anlamı gerekir: ışıkların neden söndüğünü."
+    },
+    {
+      "id": 7,
+      "question": "The fact ---- bees play a vital role in food production is often overlooked.",
+      "options": [
+        "which",
+        "that",
+        "what",
+        "whether",
+        "whose"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "\"The fact\" isminin içeriği açıklanmaktadır ve yan cümlenin eksik ögesi yoktur. Bu yapıda that kullanılır: the fact that."
+    },
+    {
+      "id": 8,
+      "question": "There is an ongoing debate about ---- artificial intelligence will create more jobs than it destroys.",
+      "options": [
+        "if",
+        "whether",
+        "that",
+        "which",
+        "what"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Belirsizlik bildirilir ve boşluktan önce edat (about) vardır. Edattan sonra if kullanılmaz; whether gelir."
+    },
+    {
+      "id": 9,
+      "question": "Could you tell me ----?",
+      "options": [
+        "where is the nearest pharmacy",
+        "where does the nearest pharmacy",
+        "the nearest pharmacy where is",
+        "where the nearest pharmacy is",
+        "where the nearest pharmacy does"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Dolaylı soruda düz cümle sırası kullanılır: soru sözcüğü + özne + fiil."
+    },
+    {
+      "id": 10,
+      "question": "The documents ---- in the attic last week are believed to be over two hundred years old.",
+      "options": [
+        "finding",
+        "which found",
+        "found",
+        "were found",
+        "to find"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "\"Which were found\" ifadesinin kısaltılmışı found'dur. Belgeler bulunan şey olduğu için edilgen anlamlı V3 gerekir."
+    },
+    {
+      "id": 11,
+      "question": "Emma isn't answering her phone. She ---- in the library; she always turns it off there.",
+      "options": [
+        "must be",
+        "can't be",
+        "should have been",
+        "must have been",
+        "needn't be"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Konuşan, bildiği bir alışkanlığa dayanarak şimdiki zaman için güçlü bir çıkarım yapar: must be."
+    },
+    {
+      "id": 12,
+      "question": "You ---- all this food! We already have more than enough for ten people.",
+      "options": [
+        "must have bought",
+        "couldn't have bought",
+        "needn't have bought",
+        "should have bought",
+        "may have bought"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Yiyecek alınmıştır ama gerekli değildi. Gerekmediği hâlde yapılmış işler needn't have V3 ile anlatılır."
+    },
+    {
+      "id": 13,
+      "question": "Daniel ---- the email yet. If he had, he would have called me immediately.",
+      "options": [
+        "must have read",
+        "can't have read",
+        "should have read",
+        "needn't have read",
+        "might have read"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "\"Okumuş olsaydı hemen arardı.\" cümlesi, okumadığına ilişkin güçlü bir çıkarımı gösterir: can't have read."
+    },
+    {
+      "id": 14,
+      "question": "Visitors ---- touch the paintings, but they ---- leave their bags at the entrance if they don't want to; it is optional.",
+      "options": [
+        "don't have to / mustn't",
+        "mustn't / don't have to",
+        "mustn't / must",
+        "can / shouldn't",
+        "needn't / can't"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Tablolara dokunmak yasaktır: mustn't. Çantayı bırakmak ise isteğe bağlıdır, zorunlu değildir: don't have to."
+    },
+    {
+      "id": 15,
+      "question": "If the captain had received the storm warning in time, he ---- the ship's route.",
+      "options": [
+        "would have changed",
+        "will change",
+        "must have changed",
+        "would change",
+        "had changed"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Geçmişte gerçekleşmemiş koşul (third conditional): If + had V3, would have V3."
+    },
+    {
+      "id": 16,
+      "question": "If I ---- you, I ---- the contract carefully before signing it.",
+      "options": [
+        "am / would read",
+        "were / will read",
+        "were / would read",
+        "had been / read",
+        "was / had read"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Şimdiki zamana ilişkin gerçek dışı koşul ve öğüt: If I were you, I would..."
+    },
+    {
+      "id": 17,
+      "question": "Neither of the witnesses ---- able to describe the man ---- they had seen near the bank.",
+      "options": [
+        "were / which",
+        "was / whose",
+        "have been / whom",
+        "is / where",
+        "was / whom"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "\"Neither of\" biçimsel dilde tekil fiil alır. \"Had seen\" fiilinin nesnesi insan olduğu için whom kullanılır."
+    },
+    {
+      "id": 18,
+      "question": "The reason ---- many birds migrate is not only the cold but also the lack of food in winter.",
+      "options": [
+        "which",
+        "what",
+        "whose",
+        "why",
+        "whom"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "\"The reason\" isminden sonra, ögeleri tam olan yan cümle why ile bağlanır."
+    },
+    {
+      "id": 19,
+      "question": "He failed his driving test for the third time, ---- surprised no one who had seen him drive.",
+      "options": [
+        "which",
+        "that",
+        "what",
+        "it",
+        "who"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Virgülden sonra bütün bir cümleyi niteleyen zamir which'tir. That virgülden sonra kullanılmaz."
+    },
+    {
+      "id": 20,
+      "question": "The hikers got lost in the forest. They ---- a map with them, but they thought it was unnecessary.",
+      "options": [
+        "must have taken",
+        "can't have taken",
+        "needn't have taken",
+        "may have taken",
+        "should have taken"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Yapılması gereken ama yapılmayan iş eleştirilmektedir: should have V3. \"Gereksiz olduğunu düşündüler\" ifadesi haritayı almadıklarını gösterir."
+    }
   ]
 }

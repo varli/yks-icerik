@@ -82,8 +82,8 @@
                 <td><b>Kosinüs Yarım Açı</b></td>
                 <td>Kosinüsün üç farklı yazımı vardır, sorudaki sadeleştirmeye göre seçilir:
                 <br>1) <b>cos(2a) = cos<sup>2</sup>a - sin<sup>2</sup>a</b>
-                <br>2) <b>cos(2a) = 2.cos<sup>2</sup>a - 1</b> (Soruda yanındaki -1'i yok etmek için)
-                <br>3) <b>cos(2a) = 1 - 2.sin<sup>2</sup>a</b> (Soruda yanındaki +1'i yok etmek için)</td>
+                <br>2) <b>cos(2a) = 2.cos<sup>2</sup>a - 1</b> (1 + cos(2a) = 2.cos<sup>2</sup>a olduğundan yanındaki +1'i yok etmek için)
+                <br>3) <b>cos(2a) = 1 - 2.sin<sup>2</sup>a</b> (1 - cos(2a) = 2.sin<sup>2</sup>a olduğundan 1 - cos(2a) ifadesindeki 1'i yok etmek için)</td>
             </tr>
             <tr>
                 <td><b>Tanjant Yarım Açı</b></td>

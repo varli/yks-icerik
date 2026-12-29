@@ -6,25 +6,285 @@
   "questionCount": 20,
   "version": 1,
   "questions": [
-    {"id":1,"difficulty":"orta","category":"Toplumsal kurum","question":"Toplumsal kurum aşağıdakilerden hangisini ifade eder?","options":["Temel toplumsal ihtiyaçları karşılayan düzenli ilişki ve kurallar bütünü","Yalnızca bir bina","Tek bir bireyin davranışı","Geçici kalabalık","Doğal çevre"],"answer":0,"answerLetter":"A","solution":"Toplumsal kurumlar aile, eğitim ve ekonomi gibi temel ihtiyaçları karşılayan düzenli yapı ve kurallardır."},
-    {"id":2,"difficulty":"orta","category":"Aile kurumu","question":"Ailenin toplumsal işlevlerinden biri aşağıdakilerden hangisidir?","options":["Bireyin toplumsallaşmasını sağlamak","Bilimsel deney yapmak","Para politikasını belirlemek","Yasa çıkarmak","Üretim teknolojisi geliştirmek"],"answer":0,"answerLetter":"A","solution":"Aile, bireyin ilk toplumsallaştığı ortamdır; değer ve davranışları öğretir."},
-    {"id":3,"difficulty":"orta","category":"Aile kurumu","question":"Aile kurumunun biyolojik işlevi aşağıdakilerden hangisidir?","options":["Neslin devamını sağlamak","Kamuoyu oluşturmak","Siyasal karar almak","Bilgi üretmek","Dinî tören yönetmek"],"answer":0,"answerLetter":"A","solution":"Ailenin biyolojik işlevlerinden biri neslin devamını sağlamaktır."},
-    {"id":4,"difficulty":"orta","category":"Eğitim kurumu","question":"Eğitim kurumunun temel işlevlerinden biri nedir?","options":["Bilgi ve kültürü yeni kuşaklara aktarmak","Sadece tüketimi artırmak","Aileyi ortadan kaldırmak","Siyasi çatışma üretmek","Doğal kaynakları tüketmek"],"answer":0,"answerLetter":"A","solution":"Eğitim, bilgi ve kültürel mirası yeni kuşaklara aktarır ve bireyi toplumsal yaşama hazırlar."},
-    {"id":5,"difficulty":"orta","category":"Eğitim ve toplumsallaşma","question":"Okulun bireye kazandırdığı roller aşağıdakilerden hangisiyle ilgilidir?","options":["Toplumsal yaşama ve mesleğe hazırlık","Yalnızca biyolojik gelişim","Doğal çevreye uyum","Aile bağlarının yok olması","Ekonomik kriz oluşturma"],"answer":0,"answerLetter":"A","solution":"Okul, bireye bilgi ve beceri kazandırarak onu toplumsal ve mesleki rollere hazırlar."},
-    {"id":6,"difficulty":"orta","category":"Din kurumu","question":"Din kurumunun toplumsal işlevlerinden biri aşağıdakilerden hangisidir?","options":["Değer ve anlam çerçevesi sunmak","Bilimsel yasaları değiştirmek","Üretim araçlarını yönetmek","Nüfusu saymak","Yalnızca eğlence sağlamak"],"answer":0,"answerLetter":"A","solution":"Din, bireylere ve topluma değerler, anlam ve dayanışma çerçevesi sunabilir."},
-    {"id":7,"difficulty":"orta","category":"Ekonomi kurumu","question":"Ekonomi kurumunun temel işlevi aşağıdakilerden hangisidir?","options":["Mal ve hizmetlerin üretim, dağıtım ve tüketimini düzenlemek","Ahlak kurallarını belirlemek","Eğitim programı hazırlamak","Aile ilişkilerini yönetmek","Dinî inanç oluşturmak"],"answer":0,"answerLetter":"A","solution":"Ekonomi kurumu, kaynakların üretimi, dağıtımı ve tüketimiyle ilgilenir."},
-    {"id":8,"difficulty":"orta","category":"Siyaset kurumu","question":"Siyaset kurumunun temel konusu aşağıdakilerden hangisidir?","options":["Toplumda yönetim ve iktidar ilişkileri","Kişisel duygular","Aile içi iletişim","Sanat eserleri","Biyolojik kalıtım"],"answer":0,"answerLetter":"A","solution":"Siyaset, toplumda yönetim, iktidar, otorite ve karar alma ilişkilerini düzenler."},
-    {"id":9,"difficulty":"orta","category":"Hukuk","question":"Hukuk kurumunun toplumsal işlevi aşağıdakilerden hangisidir?","options":["Hak ve sorumlulukları düzenlemek","Kültürel eser üretmek","Bireyin zekâsını ölçmek","Ekonomik kaynak yaratmak","Aile kurmak"],"answer":0,"answerLetter":"A","solution":"Hukuk, toplumdaki hak, sorumluluk ve ilişkileri yazılı kurallarla düzenler."},
-    {"id":10,"difficulty":"orta","category":"Kültür","question":"Kültürün maddi unsurlarına aşağıdakilerden hangisi örnektir?","options":["Binalar ve teknolojik araçlar","İnançlar","Değerler","Normlar","Dil kuralları"],"answer":0,"answerLetter":"A","solution":"Kültürün maddi unsurları araç, bina ve teknoloji gibi fiziksel ürünlerdir."},
-    {"id":11,"difficulty":"orta","category":"Kültür","question":"İnanç, değer, norm ve dil kültürün hangi unsurlarıdır?","options":["Manevi unsurlar","Biyolojik unsurlar","Ekonomik kaynaklar","Doğal unsurlar","Genetik özellikler"],"answer":0,"answerLetter":"A","solution":"İnanç, değer, norm ve dil kültürün manevi unsurları arasında yer alır."},
-    {"id":12,"difficulty":"orta","category":"Kültürleme","question":"Bireyin içinde yaşadığı kültürün değer ve davranışlarını öğrenmesine ne ad verilir?","options":["Kültürleme","Kültürlenme","Kültür şoku","Yabancılaşma","Anomi"],"answer":0,"answerLetter":"A","solution":"Bireyin kendi toplumunun kültürünü öğrenmesi kültürleme sürecidir."},
-    {"id":13,"difficulty":"orta","category":"Kültürlenme","question":"Farklı kültürlerin karşılaşması sonucunda bireylerin birbirlerinden etkilenmesine ne denir?","options":["Kültürlenme","Kültürleme","Toplumsal kontrol","Anomi","Statü"],"answer":0,"answerLetter":"A","solution":"Kültürlenme, farklı kültürlerin etkileşimi sonucu karşılıklı kültürel alışveriştir."},
-    {"id":14,"difficulty":"orta","category":"Kültür şoku","question":"Bireyin yabancı bir kültürde yaşarken yoğun uyumsuzluk hissetmesine ne ad verilir?","options":["Kültür şoku","Kültürleme","Toplumsallaşma","Bütünleşme","Kültürel yayılma"],"answer":0,"answerLetter":"A","solution":"Alışılmamış kültürel ortamın oluşturduğu şaşkınlık ve uyumsuzluk kültür şokudur."},
-    {"id":15,"difficulty":"orta","category":"Kültürel gecikme","question":"Maddi kültür hızlı değişirken manevi kültürün geriden gelmesine ne denir?","options":["Kültürel gecikme","Kültür şoku","Anomi","Toplumsal hareketlilik","Kültürleme"],"answer":0,"answerLetter":"A","solution":"Ogburn’un kavramı olan kültürel gecikme, maddi ve manevi kültürün değişim hızlarının farklı olmasıdır."},
-    {"id":16,"difficulty":"orta","category":"Kültürel yayılma","question":"Bir kültür unsurunun başka toplumlara geçmesine ne ad verilir?","options":["Kültürel yayılma","Kültür şoku","Yabancılaşma","Toplumsal kontrol","Kültürleme"],"answer":0,"answerLetter":"A","solution":"Bir kültürdeki unsurun başka kültürlerce benimsenmesi kültürel yayılmadır."},
-    {"id":17,"difficulty":"orta","category":"Kültür ve toplum","question":"Etnosentrizm aşağıdakilerden hangisidir?","options":["Kendi kültürünü diğer kültürleri değerlendirmede ölçüt almak","Tüm kültürleri eşit görmek","Farklı kültürleri öğrenmek","Kültürler arası hoşgörü","Kültürel alışveriş"],"answer":0,"answerLetter":"A","solution":"Etnosentrizm, kişinin kendi kültürünü merkeze alıp diğer kültürleri onun ölçütleriyle değerlendirmesidir."},
-    {"id":18,"difficulty":"orta","category":"Kültürel görecelik","question":"Kültürel görecelik hangi yaklaşımı savunur?","options":["Kültürleri kendi koşulları içinde değerlendirmeyi","Tek kültürü üstün saymayı","Farklılıkları reddetmeyi","Kültürel değişimi durdurmayı","Normları yok saymayı"],"answer":0,"answerLetter":"A","solution":"Kültürel görecelik, kültürlerin kendi tarihsel ve toplumsal bağlamları içinde değerlendirilmesini savunur."},
-    {"id":19,"difficulty":"orta","category":"Toplumsal kurumlar","question":"Toplumsal kurumlarla ilgili aşağıdakilerden hangisi doğrudur?","options":["Kurumlar toplumun temel ihtiyaçlarını karşılar","Kurumlar değişmez ve etkilenmez","Kurumların bireylerle ilişkisi yoktur","Kurumlar yalnızca binalardan oluşur","Her toplumda aynı biçimde bulunur"],"answer":0,"answerLetter":"A","solution":"Kurumlar temel toplumsal ihtiyaçları karşılar; biçimleri toplumlara ve dönemlere göre değişebilir."},
-    {"id":20,"difficulty":"zor","category":"Kültür ve kurumlar","question":"Aşağıdakilerden hangisi yanlıştır?","options":["Kültür yalnızca maddi eşyalardan oluşur","Eğitim kültürü aktarır","Aile toplumsallaşmada önemlidir","Hukuk toplumsal ilişkileri düzenler","Ekonomi üretim ve tüketimle ilgilidir"],"answer":0,"answerLetter":"A","solution":"Kültür yalnızca maddi eşyalardan oluşmaz; inanç, değer, norm ve dil gibi manevi unsurları da kapsar."}
+    {
+      "id": 1,
+      "question": "Bir okulun öğrencilere bilgi kazandırması ve aynı zamanda ömür boyu sürecek arkadaşlıkların kurulmasına ortam hazırlaması sırasıyla eğitim kurumunun hangi işlevlerine örnektir?",
+      "options": [
+        "Gizli - açık",
+        "Ekonomik - siyasal",
+        "Açık - siyasal",
+        "Gizli - ekonomik",
+        "Açık - gizli"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Merton'a göre bir kurumun amaçlanan sonuçları açık işlev, amaçlanmayan sonuçları gizli işlevdir."
+    },
+    {
+      "id": 2,
+      "question": "Bir köyde her genç, kendi soyundan biriyle değil, mutlaka komşu köyden biriyle evlenmek zorundadır.\n\nBu evlilik kuralı aşağıdakilerden hangisidir?",
+      "options": [
+        "Endogami",
+        "Poligami",
+        "Egzogami",
+        "Neolokal",
+        "Levirat"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Grup dışından biriyle evlenme egzogami, grup içinden biriyle evlenme endogamidir."
+    },
+    {
+      "id": 3,
+      "question": "Büyükanne, büyükbaba, evli oğulları, gelinleri ve torunları aynı evde yaşamakta; tarlada birlikte çalışmakta ve kararları büyükbaba vermektedir.\n\nBu aile için aşağıdakilerden hangisi söylenemez?",
+      "options": [
+        "Geniş ailedir.",
+        "Patrilokal yerleşme görülür.",
+        "Ataerkil özellik taşır.",
+        "Bir üretim birimidir.",
+        "Neolokal yerleşme görülür."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Oğullar evlenince baba evinde kalmıştır (patrilokal). Neolokal yerleşmede yeni evliler ayrı ve bağımsız bir ev açar."
+    },
+    {
+      "id": 4,
+      "question": "Sanayileşmeyle birlikte çocuk bakımı kreşlere, eğitim okullara, yaşlı bakımı ilgili kuruluşlara kısmen geçmiştir.\n\nBu bilgilerden aşağıdaki sonuçlardan hangisine ulaşılabilir?",
+      "options": [
+        "Aile kurumu ortadan kalkmıştır.",
+        "Ailenin hiçbir işlevi değişmemiştir.",
+        "Geniş aile yaygınlaşmıştır.",
+        "Ailenin bazı işlevlerini başka kurumlar paylaşmıştır.",
+        "Kurumlar birbirinden etkilenmez."
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Parçada işlevlerin \"kısmen\" başka kurumlara geçtiği söyleniyor. Aile, duygusal destek ve ilk toplumsallaşma gibi işlevlerini sürdürür."
+    },
+    {
+      "id": 5,
+      "question": "Bir ekonomik krizde işsizlik artmış, evlenme yaşı yükselmiş, okulu bırakanların sayısı çoğalmış ve hükûmete güven azalmıştır.\n\nBu durum toplumsal kurumların hangi özelliğini gösterir?",
+      "options": [
+        "Birbirleriyle karşılıklı ilişki içinde olmalarını",
+        "Hiç değişmemelerini",
+        "Yalnızca bireylere bağlı olmalarını",
+        "Birbirinden bağımsız işlemelerini",
+        "Her toplumda aynı biçimi almalarını"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Ekonomideki değişme aileyi, eğitimi ve siyaseti etkilemiştir. Kurumlardan birindeki değişme ötekilere yansır."
+    },
+    {
+      "id": 6,
+      "question": "Bir aşirette liderlik, \"atalarımızdan beri böyledir\" anlayışıyla babadan oğula geçmektedir.\n\nWeber'e göre bu otorite türü aşağıdakilerden hangisidir?",
+      "options": [
+        "Karizmatik otorite",
+        "Yasal-ussal otorite",
+        "Bürokratik otorite",
+        "Geleneksel otorite",
+        "Demokratik otorite"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Meşruluğun kaynağı eskiden beri süren geleneklerdir. Liderin kişisel özellikleri ya da yazılı yasalar belirleyici değildir."
+    },
+    {
+      "id": 7,
+      "question": "Bir belediye başkanının görev süresi dolmuş, yerine yeni seçilen kişi geçmiştir. Memurlar aynı gün yeni başkanın talimatlarını uygulamaya başlamıştır.\n\nBu durum aşağıdaki yargılardan hangisini destekler?",
+      "options": [
+        "Karizmatik otorite kişisel özelliklere dayanır.",
+        "Yasal-ussal otoritede itaat kişiye değil makama gösterilir.",
+        "Geleneksel otorite soy yoluyla geçer.",
+        "Yasal-ussal otorite kişinin ömrüyle sınırlıdır.",
+        "Otorite her zaman zora dayanır."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Memurlar kişiye değil, yasaların belirlediği makama uyar. Bu yüzden kişi değişince otorite sürer."
+    },
+    {
+      "id": 8,
+      "question": "Olağanüstü kişisel özellikleriyle kitleleri peşinden sürükleyen bir liderin ölümünden sonra hareketi, kurallar ve seçimle iş başına gelen yöneticiler yürütmeye başlamıştır.\n\nWeber'e göre burada hangi otoriteden hangisine geçiş vardır?",
+      "options": [
+        "Gelenekselden karizmatiğe",
+        "Karizmatikten yasal-ussala",
+        "Yasal-ussaldan geleneksele",
+        "Karizmatikten geleneksele",
+        "Gelenekselden yasal-ussala"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Lidere bağlı karizmatik otorite, kurallara ve seçime dayanan yasal-ussal otoriteye dönüşmüştür."
+    },
+    {
+      "id": 9,
+      "question": "Bir toplumda ortak törenlerin ve inançların insanları bir araya getirdiği, zor zamanlarda moral verdiği ve dayanışmayı artırdığı gözlenmiştir.\n\nBu gözlem hangi kurumun işleviyle ilgilidir?",
+      "options": [
+        "Ekonomi",
+        "Siyaset",
+        "Hukuk",
+        "Din",
+        "Eğitim"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "İnanç ve ortak törenlerle anlam, moral desteği ve dayanışma sağlamak din kurumunun toplumsal işlevlerindendir."
+    },
+    {
+      "id": 10,
+      "question": "Bir sosyolog şöyle demiştir: \"Hiç kimse dilini, yemek alışkanlığını ya da selamlaşma biçimini bilerek doğmaz.\"\n\nBu söz kültürün hangi özelliğini vurgular?",
+      "options": [
+        "Değişmez olmasını",
+        "Her toplumda aynı olmasını",
+        "Öğrenilmiş olmasını",
+        "Yalnızca maddi ögelerden oluşmasını",
+        "Biyolojik olarak aktarılmasını"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Kültür kalıtımla değil, toplum içinde yaşayarak öğrenilir."
+    },
+    {
+      "id": 11,
+      "question": "Aşağıdakilerden hangisi manevi kültür ögesidir?",
+      "options": [
+        "Bayram ziyareti geleneği",
+        "Bakır tencere",
+        "Kerpiç ev",
+        "Halı tezgâhı",
+        "Akıllı telefon"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Gelenekler, inançlar, dil ve kurallar manevi kültürdür. Araç gereç, bina ve giysiler maddi kültürü oluşturur."
+    },
+    {
+      "id": 12,
+      "question": "Yapay zekâ uygulamaları hızla yayılmış; ancak bu uygulamaların ürettiği içeriklerin sorumluluğunu düzenleyen yasalar ve kullanım alışkanlıkları henüz oluşmamıştır.\n\nBu durum aşağıdakilerden hangisidir?",
+      "options": [
+        "Kültürel yayılma",
+        "Kültür şoku",
+        "Kültürel gecikme",
+        "Kültürel özümseme",
+        "Karşı kültür"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Maddi kültür hızla değişirken manevi kültürün (hukuk, alışkanlıklar) geride kalması Ogburn'un kültürel gecikme kavramıyla açıklanır."
+    },
+    {
+      "id": 13,
+      "question": "I. Bir çocuğun ailesinden bayramlaşmayı öğrenmesi\nII. Göçmenlerle yerli halkın yemek ve müziklerinin karşılıklı etkileşimle değişmesi\n\nBu durumlar sırasıyla aşağıdakilerden hangisidir?",
+      "options": [
+        "Kültürleşme - kültürlenme",
+        "Kültürlenme - kültürleşme",
+        "Kültür şoku - kültürel yayılma",
+        "Kültürlenme - asimilasyon",
+        "Kültürel yayılma - kültürleşme"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Bireyin kendi toplumunun kültürünü öğrenmesi kültürlenme, farklı kültürlerin karşılıklı etkileşimle değişmesi kültürleşmedir."
+    },
+    {
+      "id": 14,
+      "question": "Bir azınlık grubu birkaç kuşak içinde kendi dilini, giyimini ve geleneklerini bütünüyle bırakmış; içinde yaşadığı çoğunluktan ayırt edilemez hâle gelmiştir.\n\nBu süreç aşağıdakilerden hangisidir?",
+      "options": [
+        "Kültür şoku",
+        "Asimilasyon",
+        "Kültürel görecelik",
+        "Kültürlenme",
+        "Alt kültür"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Bir kültürün başka bir kültür içinde eriyerek özelliklerini yitirmesi asimilasyondur (kültürel özümseme)."
+    },
+    {
+      "id": 15,
+      "question": "Bir gezgin, elle yemek yiyen bir toplum için \"Çatal kullanmayı bile öğrenememişler, geri kalmışlar.\" demiştir.\n\nGezginin tutumu aşağıdakilerden hangisidir?",
+      "options": [
+        "Etnosentrizm",
+        "Kültürel görecelik",
+        "Kültürel gecikme",
+        "Kültürleşme",
+        "Karşı kültür"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Gezgin, kendi kültürünü ölçü alıp başka bir kültürü yargılamıştır. Kültürel görecelikte ise davranış o toplumun koşulları içinde değerlendirilir."
+    },
+    {
+      "id": 16,
+      "question": "Balıkçıların kendilerine özgü sözcükleri, inanışları ve çalışma alışkanlıkları vardır; ancak toplumun genel değerlerini de paylaşırlar.\n\nBu durum aşağıdakilerden hangisine örnektir?",
+      "options": [
+        "Karşı kültür",
+        "Kültür şoku",
+        "Alt kültür",
+        "Kültürel gecikme",
+        "Evrensel kültür"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Genel kültür içinde kendine özgü yanları olan grupların kültürü alt kültürdür. Karşı kültür ise egemen değerlere karşı çıkar."
+    },
+    {
+      "id": 17,
+      "question": "Kahvenin Yemen'den Osmanlı'ya, oradan Avrupa'ya geçerek pek çok toplumda günlük yaşamın parçası olması aşağıdakilerden hangisine örnektir?",
+      "options": [
+        "Kültürlenme",
+        "Kültür şoku",
+        "Karşı kültür",
+        "Kültürel görecelik",
+        "Kültürel yayılma"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Bir kültür ögesinin ortaya çıktığı yerden başka toplumlara geçmesi kültürel yayılmadır."
+    },
+    {
+      "id": 18,
+      "question": "Yurt dışına yeni giden bir öğrenci; dili, insanların mesafeli davranışını ve yemekleri yadırgamış, ilk haftalarda kendini yalnız ve şaşkın hissetmiştir.\n\nÖğrencinin yaşadığı durum aşağıdakilerden hangisidir?",
+      "options": [
+        "Kültürel gecikme",
+        "Asimilasyon",
+        "Etnosentrizm",
+        "Kültür şoku",
+        "Kültürel yozlaşma"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Yabancı bir kültüre giren bireyin yaşadığı şaşkınlık ve uyum güçlüğü kültür şokudur."
+    },
+    {
+      "id": 19,
+      "question": "Farklı ülkelerdeki gençlerin aynı markaları giymesi, aynı dizileri izlemesi ve benzer yiyecekler tüketmesi küreselleşmenin hangi sonucunu gösterir?",
+      "options": [
+        "Kültürlerin birbirine benzemesini",
+        "Toplumların birbirine kapanmasını",
+        "Yerel kültürlerin tümüyle yok olmasını",
+        "Kitle iletişiminin zayıflamasını",
+        "Toplumsal değişmenin durmasını"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Örnekler yaşam biçimlerinin benzeştiğini gösteriyor. Yerel kültürlerin tümüyle yok olduğu ise bu bilgilerden çıkarılamaz."
+    },
+    {
+      "id": 20,
+      "question": "\"Bir toplumun âdetleri, o toplumun tarihi ve yaşam koşulları içinde anlaşılmalıdır; hiçbir kültür ötekine üstünlük ölçüsü olamaz.\"\n\nBu görüş aşağıdakilerden hangisini yansıtır?",
+      "options": [
+        "Etnosentrizm",
+        "Kültür emperyalizmi",
+        "Asimilasyon",
+        "Kültürel yozlaşma",
+        "Kültürel görecelik"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Kültürleri kendi koşulları içinde değerlendirme anlayışı kültürel göreceliktir; etnosentrizmin karşıtıdır."
+    }
   ]
 }

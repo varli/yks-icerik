@@ -9,323 +9,283 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Asitler, Bazlar ve Tuzlar",
-      "question": "Sulu çözeltisine H⁺ iyonu verebilen maddeler genel olarak ne olarak adlandırılır?",
+      "question": "Aşağıdakilerden hangisi asitlerin genel özelliklerinden biri değildir?",
       "options": [
-        "Alaşım",
-        "Asit",
-        "Baz",
-        "Tuz",
-        "Metal"
+        "Kırmızı turnusol kâğıdını maviye çevirmeleri",
+        "Tatlarının ekşi olması",
+        "Sulu çözeltilerinin elektriği iletmesi",
+        "Bazlarla nötrleşmeleri",
+        "Oda sıcaklığında pH'lerinin 7'den küçük olması"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Arrhenius yaklaşımında asitler suda H⁺ derişimini artırır."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Asitler mavi turnusolu kırmızıya çevirir. Kırmızı turnusolu maviye çeviren bazlardır."
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Asitler, Bazlar ve Tuzlar",
-      "question": "Sulu çözeltisine OH⁻ iyonu verebilen maddeler genel olarak ne olarak adlandırılır?",
+      "question": "Oda sıcaklığında bir çözeltinin pH değeri 3'tür.\nBu çözelti ile ilgili aşağıdakilerden hangisi doğrudur?",
       "options": [
-        "Tuz",
-        "Ametal",
-        "Soy gaz",
-        "Baz",
-        "Asit"
+        "Bazik özellik gösterir.",
+        "Ele kayganlık hissi verir.",
+        "Nötr bir çözeltidir.",
+        "Elektrik akımını iletmez.",
+        "Mavi turnusolu kırmızıya çevirir."
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Arrhenius bazları suda OH⁻ derişimini artırır."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "pH < 7 olduğundan asidiktir; mavi turnusolu kırmızıya çevirir."
     },
     {
       "id": 3,
-      "difficulty": "easy",
-      "category": "Asitler, Bazlar ve Tuzlar",
-      "question": "25 °C'de pH değeri 7 olan çözelti genellikle nasıldır?",
+      "question": "K, L ve M çözeltilerinin oda sıcaklığındaki pH değerleri sırasıyla 2, 7 ve 12'dir.\nBunlar aşağıdakilerin hangisinde doğru sınıflandırılmıştır?",
       "options": [
-        "Nötr",
-        "Asidik",
-        "Bazik",
-        "Doymuş",
-        "Tampon"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "25 °C'de nötr çözeltinin pH değeri 7'dir."
-    },
-    {
-      "id": 4,
-      "difficulty": "easy",
-      "category": "Asitler, Bazlar ve Tuzlar",
-      "question": "pH değeri 7'den küçük olan çözelti genel olarak nasıldır?",
-      "options": [
-        "Metal",
-        "Tuzsuz",
-        "Asidik",
-        "Bazik",
-        "Nötr"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "25 °C'de pH<7 asidik ortamı gösterir."
-    },
-    {
-      "id": 5,
-      "difficulty": "easy",
-      "category": "Asitler, Bazlar ve Tuzlar",
-      "question": "pH değeri 7'den büyük olan çözelti genel olarak nasıldır?",
-      "options": [
-        "Asidik",
-        "Nötr",
-        "Saf metal",
-        "Apolar",
-        "Bazik"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "25 °C'de pH>7 bazik ortamı gösterir."
-    },
-    {
-      "id": 6,
-      "difficulty": "easy",
-      "category": "Asitler, Bazlar ve Tuzlar",
-      "question": "Asit ve bazın tepkimesi sonucunda genellikle hangi ürünler oluşur?",
-      "options": [
-        "Karbon ve azot",
-        "Tuz ve su",
-        "Yalnız hidrojen",
-        "Yalnız oksijen",
-        "Metal ve su"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Nötralleşme tepkimelerinde genel olarak tuz ve su oluşur."
-    },
-    {
-      "id": 7,
-      "difficulty": "medium",
-      "category": "Asitler, Bazlar ve Tuzlar",
-      "question": "Mavi turnusol kâğıdını kırmızıya çeviren çözelti hangisidir?",
-      "options": [
-        "Nötr çözelti",
-        "Saf su",
-        "Tuzların tümü",
-        "Asit",
-        "Baz"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Asitler mavi turnusolü kırmızıya çevirir."
-    },
-    {
-      "id": 8,
-      "difficulty": "medium",
-      "category": "Asitler, Bazlar ve Tuzlar",
-      "question": "Kırmızı turnusol kâğıdını maviye çeviren çözelti hangisidir?",
-      "options": [
-        "Baz",
-        "Asit",
-        "Nötr çözelti",
-        "Saf su",
-        "Tüm tuzlar"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Bazlar kırmızı turnusolü maviye çevirir."
-    },
-    {
-      "id": 9,
-      "difficulty": "medium",
-      "category": "Asitler, Bazlar ve Tuzlar",
-      "question": "HCl aşağıdaki madde sınıflarından hangisine örnektir?",
-      "options": [
-        "Alaşım",
-        "Soy gaz",
-        "Asit",
-        "Baz",
-        "Tuz"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "HCl hidroklorik asittir."
-    },
-    {
-      "id": 10,
-      "difficulty": "medium",
-      "category": "Asitler, Bazlar ve Tuzlar",
-      "question": "NaOH aşağıdaki madde sınıflarından hangisine örnektir?",
-      "options": [
-        "Asit",
-        "Tuz",
-        "Ametal",
-        "Soy gaz",
-        "Baz"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "NaOH sodyum hidroksit güçlü bir bazdır."
-    },
-    {
-      "id": 11,
-      "difficulty": "medium",
-      "category": "Asitler, Bazlar ve Tuzlar",
-      "question": "Aşağıdaki maddelerden hangisinin tadı ekşidir ve sulu çözeltisi asidiktir?",
-      "options": [
-        "Sabunlu su",
-        "Limon suyu",
-        "Karbonat çözeltisi",
-        "Kireç suyu",
-        "Çamaşır suyu"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Limon sitrik asit içerir; diğerleri bazik özelliktedir."
-    },
-    {
-      "id": 12,
-      "difficulty": "medium",
-      "category": "Asitler, Bazlar ve Tuzlar",
-      "question": "Sabunun ele kayganlık hissi vermesi hangi özelliğiyle ilgilidir?",
-      "options": [
-        "Asidik olmasıyla",
-        "Nötr olmasıyla",
-        "Metal olmasıyla",
-        "Bazik olmasıyla",
-        "Tuzlu olmasıyla"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Ele kayganlık hissi vermek bazların ortak özelliğidir."
-    },
-    {
-      "id": 13,
-      "difficulty": "medium",
-      "category": "Asitler, Bazlar ve Tuzlar",
-      "question": "25 °C'de pH değerleri 2, 7 ve 12 olan X, Y ve Z çözeltileri sırasıyla nasıldır?",
-      "options": [
-        "Asidik, nötr, bazik",
-        "Bazik, nötr, asidik",
-        "Nötr, asidik, bazik",
-        "Asidik, bazik, nötr",
-        "Bazik, asidik, nötr"
+        "Asit – Nötr – Baz",
+        "Baz – Nötr – Asit",
+        "Nötr – Asit – Baz",
+        "Asit – Baz – Nötr",
+        "Baz – Asit – Nötr"
       ],
       "answer": 0,
       "answerLetter": "A",
       "solution": "pH 7'den küçükse asidik, 7 ise nötr, büyükse baziktir."
     },
     {
-      "id": 14,
-      "difficulty": "medium",
-      "category": "Asitler, Bazlar ve Tuzlar",
-      "question": "Asidik bir çözeltiye bir miktar saf su eklenirse pH değeri nasıl değişir?",
+      "id": 4,
+      "question": "HCl + NaOH → NaCl + H₂O\nBu tepkimeyle ilgili aşağıdakilerden hangisi yanlıştır?",
       "options": [
-        "7'den büyük olur",
-        "Azalarak 0'a yaklaşır",
-        "7'ye yaklaşarak artar",
-        "Değişmez",
-        "14'e çıkar"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Seyrelme H⁺ derişimini azaltır; pH yükselir ama asidik çözelti yalnızca suyla bazik olmaz."
-    },
-    {
-      "id": 15,
-      "difficulty": "hard",
-      "category": "Asitler, Bazlar ve Tuzlar",
-      "question": "Arı sokmasında asidik etkiyi azaltmak için geleneksel olarak seyreltik bazik bir madde sürülmesi hangi tepkimeye dayanır?",
-      "options": [
-        "Yanma",
-        "Analiz",
-        "Polimerleşme",
-        "Süblimleşme",
-        "Nötralleşme"
+        "Nötrleşme tepkimesidir.",
+        "Oluşan tuz NaCl'dir.",
+        "Net iyon denklemi H⁺ + OH⁻ → H₂O'dur.",
+        "Asit ile baz birbirinin etkisini giderir.",
+        "Isı alarak gerçekleşir."
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Asit ile bazın birbirinin etkisini gidermesi nötralleşmedir."
+      "solution": "Nötrleşme tepkimeleri genellikle ısı açığa çıkarır (ekzotermiktir)."
     },
     {
-      "id": 16,
-      "difficulty": "hard",
-      "category": "Asitler, Bazlar ve Tuzlar",
-      "question": "HNO₃ ile KOH çözeltileri karıştırıldığında oluşan tuz hangisidir?",
+      "id": 5,
+      "question": "Aşağıdaki maddelerden hangisinin sulu çözeltisi baziktir?",
       "options": [
-        "KCl",
-        "KNO₃",
-        "NaNO₃",
-        "K₂SO₄",
-        "NH₄Cl"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "HNO₃ + KOH → KNO₃ + H₂O; tuz bazın katyonu ile asidin anyonundan oluşur."
-    },
-    {
-      "id": 17,
-      "difficulty": "hard",
-      "category": "Asitler, Bazlar ve Tuzlar",
-      "question": "Mermer yüzeyin limon suyuyla temasında matlaşıp köpürmesinin nedeni hangisidir?",
-      "options": [
-        "Bazın mermeri parlatması",
-        "Mermerin erimesi",
-        "Suyun donması",
-        "Asidin kalsiyum karbonatla CO₂ oluşturması",
-        "Mermerin mıknatıslanması"
+        "CO₂",
+        "HNO₃",
+        "CH₃COOH",
+        "NH₃",
+        "SO₂"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Mermer CaCO₃'tür; asitle tepkimesinde tuz, su ve karbondioksit gazı oluşur."
+      "solution": "NH₃ suda OH⁻ oluşturur. CO₂ ve SO₂ suyla asit oluşturur; HNO₃ ve CH₃COOH asittir."
     },
     {
-      "id": 18,
-      "difficulty": "hard",
-      "category": "Asitler, Bazlar ve Tuzlar",
-      "question": "Fenolftalein damlatıldığında pembe renk veren çözelti hangisi olabilir?",
+      "id": 6,
+      "question": "Aşağıdaki asitlerden hangisi suda büyük ölçüde iyonlaşan kuvvetli bir asittir?",
       "options": [
-        "NaOH çözeltisi",
-        "HCl çözeltisi",
-        "Sirke",
-        "Limon suyu",
-        "Saf su"
+        "HCl",
+        "CH₃COOH",
+        "HCN",
+        "H₂CO₃",
+        "HF"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Fenolftalein bazik ortamda pembe, asidik ve nötr ortamda renksizdir."
+      "solution": "HCl suda tümüyle iyonlaşır. Diğerleri zayıf asittir."
     },
     {
-      "id": 19,
-      "difficulty": "hard",
-      "category": "Asitler, Bazlar ve Tuzlar",
-      "question": "Çinko metali HCl çözeltisine atıldığında hangi gaz çıkar?",
+      "id": 7,
+      "question": "Mide yanması çeken bir kişiye antiasit verilmesinin amacı aşağıdakilerden hangisidir?",
       "options": [
-        "O₂",
-        "CO₂",
-        "H₂",
-        "Cl₂",
-        "N₂"
+        "Midedeki asit miktarının artırılması",
+        "Midenin pH değerinin düşürülmesi",
+        "Fazla asidin nötrleştirilmesi",
+        "Besinlerin elektrolizle ayrılması",
+        "Midede tuz oluşumunun önlenmesi"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Aktif metaller asitlerle tuz ve hidrojen gazı oluşturur: Zn + 2HCl → ZnCl₂ + H₂."
+      "solution": "Antiasitler bazik maddeler içerir; mide asidinin fazlasını nötrleştirir, pH yükselir."
     },
     {
-      "id": 20,
-      "difficulty": "hard",
-      "category": "Asitler, Bazlar ve Tuzlar",
-      "question": "Asit yağmurlarına yol açan gazlar hangi seçenekte birlikte verilmiştir?",
+      "id": 8,
+      "question": "Aşağıdaki metallerden hangisi seyreltik HCl çözeltisiyle H₂ gazı oluşturur?",
       "options": [
-        "O₂ ve N₂",
-        "H₂ ve He",
-        "Ar ve Ne",
-        "O₃ ve H₂",
-        "SO₂ ve NO₂"
+        "Bakır",
+        "Çinko",
+        "Gümüş",
+        "Altın",
+        "Platin"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Zn + 2HCl → ZnCl₂ + H₂. Bakır, gümüş, altın ve platin seyreltik HCl ile H₂ oluşturmaz."
+    },
+    {
+      "id": 9,
+      "question": "Mermerden yapılmış bir heykelin asit yağmurlarından zarar görmesi hangi tepkimeyle açıklanır?",
+      "options": [
+        "Mermerin suda erimesi",
+        "Metallerin asitle H₂ oluşturması",
+        "Bazların asitle tuz oluşturmaması",
+        "Karbonatların asitle CO₂ oluşturması",
+        "Mermerin havada yanması"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Mermer CaCO₃ içerir: CaCO₃ + 2H⁺ → Ca²⁺ + H₂O + CO₂."
+    },
+    {
+      "id": 10,
+      "question": "Günlük hayatta kullanılan aşağıdaki maddelerden hangisi asidiktir?",
+      "options": [
+        "Sabunlu su",
+        "Çamaşır sodası çözeltisi",
+        "Lavabo açıcı",
+        "Kireç suyu",
+        "Limon suyu"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Fosil yakıtlardan çıkan kükürt ve azot oksitler havadaki suyla sülfürik ve nitrik asit oluşturur."
+      "solution": "Limon suyunda sitrik asit bulunur. Diğerleri baziktir."
+    },
+    {
+      "id": 11,
+      "question": "Yaygın adları verilen asitlerin formülleriyle ilgili aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+      "options": [
+        "Tuz ruhu – HCl",
+        "Kezzap – H₂SO₄",
+        "Zaç yağı – H₂SO₄",
+        "Sirke asidi – CH₃COOH",
+        "Karınca asidi – HCOOH"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Kezzap HNO₃'tür."
+    },
+    {
+      "id": 12,
+      "question": "Kireç kalıntısı bulunan bir çaydanlığı temizlemek için aşağıdakilerden hangisini kullanmak en uygundur?",
+      "options": [
+        "Sabun",
+        "Sirke",
+        "Çamaşır sodası",
+        "Tuzlu su",
+        "Lavabo açıcı"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Kireç (CaCO₃) asitle tepkimeye girip çözünür; sirke zayıf asit içerir. Diğerleri asidik değildir."
+    },
+    {
+      "id": 13,
+      "question": "Çamaşır suyu ile tuz ruhunun karıştırılması neden tehlikelidir?",
+      "options": [
+        "Yanıcı metan gazı oluştuğu için",
+        "Karışım aniden donduğu için",
+        "Zehirli klor gazı oluştuğu için",
+        "Radyoaktif madde oluştuğu için",
+        "Oksijen tümüyle tükendiği için"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "NaClO içeren çamaşır suyu asitle karışınca zehirli Cl₂ gazı açığa çıkar."
+    },
+    {
+      "id": 14,
+      "question": "Bazlarla ilgili,\nI. Tatları acıdır.\nII. Sulu çözeltileri elektriği iletir.\nIII. Bütün bazların yapısında OH bulunur.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "NH₃'ün yapısında OH bulunmaz ama suda OH⁻ oluşturduğu için bazdır. (Kimyasallar tadılarak tanınmaz.)"
+    },
+    {
+      "id": 15,
+      "question": "KOH ile HNO₃'ün tepkimesinden oluşan tuzun formülü aşağıdakilerden hangisidir?",
+      "options": [
+        "KNO₂",
+        "KNO₃",
+        "K₂NO₃",
+        "KN",
+        "K(NO₃)₂"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Asidin anyonu (NO₃⁻) ile bazın katyonu (K⁺) tuzu oluşturur: KNO₃ + H₂O."
+    },
+    {
+      "id": 16,
+      "question": "Eşit derişimli ve eşit hacimli HCl ile NaOH çözeltileri oda sıcaklığında karıştırılıyor.\nSon çözeltinin pH değeri kaç olur?",
+      "options": [
+        "0",
+        "1",
+        "7",
+        "12",
+        "14"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Kuvvetli asit ve kuvvetli baz eşit molde olduğundan tam nötrleşir; çözelti nötrdür, pH = 7."
+    },
+    {
+      "id": 17,
+      "question": "Aşağıdaki tuz – kullanım alanı eşleştirmelerinden hangisi yanlıştır?",
+      "options": [
+        "NaHCO₃ – Alçı yapımı",
+        "NaCl – Besinlerin korunması",
+        "Na₂CO₃ – Cam ve temizlik ürünü yapımı",
+        "NH₄NO₃ – Gübre yapımı",
+        "CaCO₃ – Kireç ve çimento yapımı"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "NaHCO₃ kabartma tozunda ve yangın söndürücülerde kullanılır. Alçı kalsiyum sülfattan elde edilir."
+    },
+    {
+      "id": 18,
+      "question": "Alüminyum (Al), hem kuvvetli asitlerle hem de kuvvetli bazlarla H₂ gazı oluşturabilir.\nBu tür metallere ne ad verilir?",
+      "options": [
+        "Soy metal",
+        "Alkali metal",
+        "Yarı metal",
+        "Amfoter metal",
+        "Halojen"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Al, Zn, Sn, Pb, Cr ve Be gibi hem asit hem bazla tepkime verebilen metaller amfoterdir."
+    },
+    {
+      "id": 19,
+      "question": "Bir öğrenci içeriğini bilmediği renksiz bir çözeltinin asit mi baz mı olduğunu güvenli biçimde nasıl anlayabilir?",
+      "options": [
+        "Çözeltiyi tadarak",
+        "Çözeltiye dokunarak",
+        "Çözeltiyi yakından koklayarak",
+        "Turnusol kâğıdı kullanarak",
+        "Yalnızca rengine bakarak"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Belirteçler (turnusol, fenolftalein vb.) ile sınama güvenlidir. Kimyasallar tadılmaz ve ellenmez."
+    },
+    {
+      "id": 20,
+      "question": "Oda sıcaklığındaki bir asit çözeltisine azar azar baz çözeltisi ekleniyor.\nBu sırada,\nI. pH değeri yükselir.\nII. H⁺ derişimi azalır.\nIII. Tuz oluşur.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Baz H⁺ iyonlarını harcar; pH yükselir, tuz ve su oluşur."
     }
   ]
 }

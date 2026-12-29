@@ -9,323 +9,283 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Din Felsefesi",
-      "question": "Dinin temel kavram ve iddialarını akla dayalı biçimde sorgulayan felsefe dalı hangisidir?",
+      "question": "Din felsefesi ile teoloji (ilahiyat) arasındaki temel fark aşağıdakilerden hangisidir?",
       "options": [
-        "Din felsefesi",
-        "Etik",
-        "Estetik",
-        "Epistemoloji",
-        "Bilim felsefesi"
+        "Teolojinin dinî metinlerden hiçbir biçimde yararlanmaması",
+        "Din felsefesinin inancı akılla ve eleştirel biçimde ele alması",
+        "Din felsefesinin yalnızca tek bir dini incelemesi",
+        "Teolojinin Tanrı kavramıyla hiç ilgilenmemesi",
+        "Din felsefesinin vahyi savunmayı görev edinmesi"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Din felsefesi din, Tanrı, iman, vahiy ve kötülük gibi konuları felsefi yöntemle ele alır."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Teoloji belli bir dinin inançlarını kabul edip açıklar; din felsefesi inançtan bağımsız ve sorgulayıcıdır."
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Din Felsefesi",
-      "question": "Tanrı'nın varlığını kabul eden görüşe ne ad verilir?",
+      "question": "I. Tanrı var mıdır?\nII. Ruh ölümsüz müdür?\nIII. Namaz kaç rekâttır?\nBu sorulardan hangileri din felsefesinin sorularıdır?",
       "options": [
-        "Agnostisizm",
-        "Nihilizm",
-        "Septisizm",
-        "Teizm",
-        "Ateizm"
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Teizm Tanrı'nın varlığını kabul eden genel görüştür."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "III, belli bir dinin ibadet kuralına ilişkindir ve o dinin kaynaklarıyla yanıtlanır."
     },
     {
       "id": 3,
-      "difficulty": "easy",
-      "category": "Din Felsefesi",
-      "question": "Tanrı'nın varlığını reddeden görüş hangisidir?",
+      "question": "\"En yetkin varlığı düşünebiliyorum. Var olmasaydı en yetkin olmazdı. O hâlde Tanrı vardır.\"\nAnselmus'un bu akıl yürütmesi hangi kanıta örnektir?",
       "options": [
-        "Agnostisizm",
-        "Ateizm",
-        "Teizm",
-        "Deizm",
-        "Panteizm"
+        "Kozmolojik kanıt",
+        "Teleolojik kanıt",
+        "Ahlak kanıtı",
+        "Dinî deneyim kanıtı",
+        "Ontolojik kanıt"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Ateizm Tanrı'nın varlığını kabul etmeyen görüştür."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Tanrı'nın varlığı doğrudan \"en yetkin varlık\" kavramından çıkarılmaktadır."
     },
     {
       "id": 4,
-      "difficulty": "easy",
-      "category": "Din Felsefesi",
-      "question": "Tanrı'nın varlığı veya yokluğunun bilinemeyeceğini savunan görüş hangisidir?",
+      "question": "\"Var olan her şeyin bir nedeni vardır; nedenler zinciri sonsuza gidemez; o hâlde bir ilk neden olmalıdır.\"\nBu akıl yürütme hangi kanıta örnektir?",
       "options": [
-        "Teizm",
-        "Ateizm",
-        "Deizm",
-        "Panteizm",
-        "Agnostisizm"
+        "Ontolojik kanıt",
+        "Teleolojik kanıt",
+        "Ahlak kanıtı",
+        "Kozmolojik kanıt",
+        "Mucize kanıtı"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Agnostisizm Tanrı'nın varlığı konusunda kesin bilgiye ulaşılamayacağını savunur."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Kozmolojik (evrensel) kanıt, evrenin varlığından ilk nedene ulaşır."
     },
     {
       "id": 5,
-      "difficulty": "easy",
-      "category": "Din Felsefesi",
-      "question": "Tanrı'nın evreni yarattığını ancak sonrasında müdahale etmediğini savunan görüş hangisidir?",
+      "question": "\"Bir saat gördüğümde onu yapan bir ustanın bulunduğunu düşünürüm. Saatten çok daha düzenli olan evrenin de bir düzenleyicisi olmalıdır.\"\nBu görüş hangi kanıta örnektir?",
       "options": [
-        "Panteizm",
-        "Panenteizm",
-        "Deizm",
-        "Teizm",
-        "Ateizm"
+        "Ontolojik kanıt",
+        "İlk neden (kozmolojik) kanıtı",
+        "Ahlak kanıtı",
+        "Düzen ve amaç (teleolojik) kanıtı",
+        "Dinî deneyim kanıtı"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Deizm yaratıcı bir Tanrı'yı kabul eder ancak vahiy ve müdahale anlayışına mesafeli yaklaşır."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Evrendeki düzen ve amaçlılıktan bir düzenleyiciye ulaşılmaktadır."
     },
     {
       "id": 6,
-      "difficulty": "easy",
-      "category": "Din Felsefesi",
-      "question": "Tanrı ile evreni özdeş kabul eden görüş hangisidir?",
+      "question": "Kant'a göre Tanrı'nın varlığı kuramsal akılla kanıtlanamaz; ancak erdem ile mutluluğun birleşebilmesi için Tanrı'nın varlığı gerekli görülür.\nBu düşünce hangi kanıtla ilgilidir?",
       "options": [
-        "Panteizm",
-        "Deizm",
-        "Ateizm",
-        "Agnostisizm",
-        "Teizm"
+        "Ontolojik kanıt",
+        "Ahlak kanıtı",
+        "Kozmolojik kanıt",
+        "Teleolojik kanıt",
+        "Mucize kanıtı"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Panteizm Tanrı ile evreni bir ve özdeş kabul eden görüştür."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Kant Tanrı'yı pratik aklın (ahlakın) bir koyutu (postulatı) olarak ele alır."
     },
     {
       "id": 7,
-      "difficulty": "medium",
-      "category": "Din Felsefesi",
-      "question": "Evrendeki düzen ve amaçlılıktan hareketle Tanrı'nın varlığını temellendiren kanıt hangisidir?",
+      "question": "Tanrı'nın evreni yarattığına, evrenle ilişkisini sürdürdüğüne ve peygamberler aracılığıyla insanlara seslendiğine inanan görüş aşağıdakilerden hangisidir?",
       "options": [
-        "Kozmolojik kanıt",
-        "Ahlak kanıtı",
-        "Septik kanıt",
-        "Teleolojik kanıt",
-        "Ontolojik kanıt"
+        "Deizm",
+        "Panteizm",
+        "Teizm",
+        "Ateizm",
+        "Agnostisizm"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Teleolojik kanıt evrendeki düzen ve amaçlılıktan hareket eder."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "İslamiyet, Hristiyanlık ve Musevilik teist anlayışa dayanır."
     },
     {
       "id": 8,
-      "difficulty": "medium",
-      "category": "Din Felsefesi",
-      "question": "Evrenin varlığının bir ilk nedene ihtiyaç duyduğu düşüncesine dayanan kanıt hangisidir?",
+      "question": "\"Tanrı evreni yaratıp yasalarını koymuştur; ancak sonrasına karışmaz, vahiy ve peygamber göndermez.\"\nBu görüş aşağıdakilerden hangisidir?",
       "options": [
-        "Pragmatik kanıt",
-        "Kozmolojik kanıt",
-        "Teleolojik kanıt",
-        "Ontolojik kanıt",
-        "Estetik kanıt"
+        "Deizm",
+        "Teizm",
+        "Panteizm",
+        "Panenteizm",
+        "Ateizm"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Kozmolojik kanıt neden-sonuç ilişkisi üzerinden ilk neden veya zorunlu varlık düşüncesine ulaşır."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Deizm yaratıcı bir Tanrı'yı kabul eder; vahiy ve peygamberliği kabul etmez, akla dayanır."
     },
     {
       "id": 9,
-      "difficulty": "medium",
-      "category": "Din Felsefesi",
-      "question": "Tanrı'nın varlığı ile dünyadaki acı ve kötülüklerin nasıl bağdaştırılacağı hangi problemle ilgilidir?",
+      "question": "Spinoza'ya göre Tanrı ile doğa aynı şeydir; doğanın dışında ayrı bir Tanrı yoktur.\nBu görüş aşağıdakilerden hangisidir?",
       "options": [
-        "Bilgi problemi",
-        "Tümeller problemi",
-        "Değişim problemi",
-        "Özgürlük problemi",
-        "Kötülük problemi"
+        "Deizm",
+        "Teizm",
+        "Agnostisizm",
+        "Panteizm",
+        "Politeizm"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Kötülük problemi, mutlak iyi ve güçlü bir Tanrı anlayışıyla dünyadaki kötülüklerin ilişkisini sorgular."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Panteizm (tümtanrıcılık) Tanrı ile evreni özdeş sayar."
     },
     {
       "id": 10,
-      "difficulty": "medium",
-      "category": "Din Felsefesi",
-      "question": "Din felsefesinin yaklaşımında aşağıdakilerden hangisi esastır?",
+      "question": "Evrenin Tanrı'nın içinde olduğunu ancak Tanrı'nın evreni aştığını savunan görüş aşağıdakilerden hangisidir?",
       "options": [
-        "Deney yapma zorunluluğu",
-        "Tek bir inancı benimsetme",
-        "Eleştirel ve akılcı sorgulama",
-        "Sadece gelenekleri aktarma",
-        "Hiçbir görüşü sorgulamama"
+        "Panteizm",
+        "Deizm",
+        "Panenteizm",
+        "Ateizm",
+        "Agnostisizm"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Din felsefesi dinî kavramları tarafsız, tutarlı ve akla dayalı biçimde sorgulamayı amaçlar."
+      "solution": "Panteizmde Tanrı ile evren özdeştir; panenteizmde evren Tanrı'dadır ama Tanrı evrenden fazlasıdır."
     },
     {
       "id": 11,
-      "difficulty": "medium",
-      "category": "Din Felsefesi",
-      "question": "Din felsefesini teolojiden (ilahiyat) ayıran özellik hangisidir?",
+      "question": "\"Tanrı'nın var olduğunu da olmadığını da bilemeyiz; insan aklı bu konuda yetersizdir.\"\nBu görüş aşağıdakilerden hangisidir?",
       "options": [
-        "Konusuna akılla ve tarafsız yaklaşması",
-        "Belirli bir dini savunması",
-        "Vahyi temel dayanak alması",
-        "Tanrı kavramını hiç ele almaması",
-        "İbadet kurallarını belirlemesi"
+        "Ateizm",
+        "Deizm",
+        "Agnostisizm",
+        "Teizm",
+        "Monoteizm"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Teoloji belirli bir dinin inançlarından yola çıkar; din felsefesi bunları dışarıdan ve eleştirel biçimde sorgular."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Agnostisizm (bilinemezcilik) Tanrı'nın varlığı ya da yokluğu konusunda bilgi sahibi olunamayacağını savunur."
     },
     {
       "id": 12,
-      "difficulty": "medium",
-      "category": "Din Felsefesi",
-      "question": "Tanrı'nın evreni yarattığını ve peygamberler aracılığıyla insanlarla iletişim kurduğunu kabul eden kişi hangi görüştedir?",
+      "question": "Ateizm ile agnostisizm arasındaki fark aşağıdakilerin hangisinde doğru verilmiştir?",
       "options": [
-        "Deizm",
-        "Ateizm",
-        "Agnostisizm",
-        "Teizm",
-        "Panteizm"
+        "Ateizm Tanrı'nın bilinemeyeceğini savunur, agnostisizm Tanrı'nın varlığını reddeder.",
+        "Ateizm birden çok tanrıyı kabul eder, agnostisizm yalnızca tek Tanrı'yı kabul eder.",
+        "Ateizm vahyi kabul eder, agnostisizm ise yalnızca peygamberleri kabul eder.",
+        "Ateizm Tanrı ile doğayı özdeş sayar, agnostisizm onları birbirinden ayırır.",
+        "Ateizm Tanrı'nın varlığını reddeder, agnostisizm bunun bilinemeyeceğini savunur."
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Vahyi ve Tanrı'nın evrene müdahalesini kabul etmek teizmi deizmden ayırır."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Ateizm bir reddediştir; agnostisizm bilginin sınırına ilişkin bir görüştür."
     },
     {
       "id": 13,
-      "difficulty": "medium",
-      "category": "Din Felsefesi",
-      "question": "\"Dünyadaki acılar, iyi ve güçlü bir yaratıcının var olmadığını gösterir.\" diyen kişi hangi görüşü savunur?",
+      "question": "\"Evrende bunca acı ve kötülük varken iyi ve her şeye gücü yeten bir Tanrı nasıl var olabilir?\"\nBu soru din felsefesinin hangi problemiyle ilgilidir?",
       "options": [
-        "Teizm",
-        "Ateizm",
-        "Deizm",
-        "Panteizm",
-        "Panenteizm"
+        "Ruhun ölümsüzlüğü",
+        "Kötülük problemi",
+        "Vahyin olanağı",
+        "Evrenin yaratılması",
+        "İlk neden problemi"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Kötülüğün varlığını gerekçe göstererek Tanrı'nın varlığını reddetmek ateist bir savunmadır."
+      "solution": "Kötülük problemi, Tanrı'nın nitelikleriyle kötülüğün varlığının nasıl bağdaştırılacağını tartışır."
     },
     {
       "id": 14,
-      "difficulty": "medium",
-      "category": "Din Felsefesi",
-      "question": "\"Tanrı'nın var olup olmadığını bilemem; insan aklı buna yetmez.\" sözü hangi görüşü yansıtır?",
+      "question": "Kötülük problemine \"Kötülük, insana verilen özgür iradenin yanlış kullanılmasının sonucudur.\" diyerek yanıt veren bir düşünürün amacı aşağıdakilerden hangisidir?",
       "options": [
-        "Ateizm",
-        "Teizm",
-        "Deizm",
-        "Panteizm",
-        "Agnostisizm"
+        "İnsanın hiçbir biçimde özgür olmadığını kanıtlamak",
+        "Evrende kötülük olmadığını göstermek",
+        "Tanrı'nın var olmadığını savunmak",
+        "Ahlak kurallarını gereksiz saymak",
+        "Tanrı inancı ile kötülüğün varlığını bağdaştırmak"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Agnostik kişi Tanrı'yı kabul de reddetmez; bunun bilinemeyeceğini söyler."
+      "solution": "Kötülüğe karşın Tanrı'nın iyiliğini ve adaletini savunan bu yaklaşımlara teodise denir."
     },
     {
       "id": 15,
-      "difficulty": "hard",
-      "category": "Din Felsefesi",
-      "question": "Tanrı'yı, saati kurup çalışmaya bırakan bir saatçiye benzeten görüş hangisidir?",
+      "question": "Farabi ve İbn-i Sina'ya göre mümkün varlıklar, varlığını kendinden alan bir varlığa dayanmalıdır.\nBu düşüncede Tanrı aşağıdakilerden hangisidir?",
       "options": [
-        "Teizm",
-        "Panteizm",
-        "Deizm",
-        "Ateizm",
-        "Agnostisizm"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Deizmde Tanrı evreni ve yasalarını yaratmış, sonra işleyişine karışmamıştır."
-    },
-    {
-      "id": 16,
-      "difficulty": "hard",
-      "category": "Din Felsefesi",
-      "question": "\"Tanrı ya da Doğa\" diyerek Tanrı ile evreni aynı töz sayan filozof kimdir?",
-      "options": [
-        "Spinoza",
-        "Hume",
-        "Gazali",
-        "Aquinolu Thomas",
-        "Sartre"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Spinoza'nın bu anlayışı panteizmin en bilinen örneğidir."
-    },
-    {
-      "id": 17,
-      "difficulty": "hard",
-      "category": "Din Felsefesi",
-      "question": "\"Gözün yapısındaki kusursuz uyum, bilinçli bir tasarımcıyı gösterir.\" akıl yürütmesi Tanrı'nın varlığına ilişkin hangi kanıta örnektir?",
-      "options": [
-        "Ontolojik kanıt",
-        "Ahlak kanıtı",
-        "Hudus kanıtı",
-        "Düzen ve amaç (teleolojik) kanıtı",
-        "Dinî tecrübe kanıtı"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Doğadaki düzenden ve amaçlılıktan yola çıkan kanıt teleolojik kanıttır."
-    },
-    {
-      "id": 18,
-      "difficulty": "hard",
-      "category": "Din Felsefesi",
-      "question": "Anselmus'un \"En yetkin varlık kavramı, onun var olmasını da gerektirir.\" düşüncesi hangi kanıttır?",
-      "options": [
-        "Kozmolojik kanıt",
-        "Ontolojik kanıt",
-        "Teleolojik kanıt",
-        "Ahlak kanıtı",
-        "İmkân kanıtı"
+        "Mümkün varlık",
+        "Zorunlu varlık",
+        "Olanaksız varlık",
+        "Maddi varlık",
+        "Bileşik varlık"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Ontolojik kanıt, deneye başvurmadan yalnızca Tanrı kavramından yola çıkar."
+      "solution": "Zorunlu varlık (vacibü'l-vücud) var olmak için başka bir nedene gereksinim duymaz."
     },
     {
-      "id": 19,
-      "difficulty": "hard",
-      "category": "Din Felsefesi",
-      "question": "\"Dünyadaki acıların kaynağı, insanın özgür iradesini yanlış kullanmasıdır.\" savunması hangi probleme cevap olarak geliştirilmiştir?",
+      "id": 16,
+      "question": "Gazali, filozofların bazı görüşlerini \"Tehâfütü'l-Felâsife\" adlı eserinde eleştirmiş; İbn Rüşd ona \"Tehâfütü't-Tehâfüt\" ile yanıt vermiştir.\nBu durum aşağıdakilerden hangisini gösterir?",
       "options": [
-        "Tümeller problemine",
-        "Bilginin kaynağı problemine",
-        "Arkhe problemine",
-        "Güzellik problemine",
-        "Kötülük problemine"
+        "İslam düşüncesinde eleştirel tartışma geleneği bulunduğunu",
+        "İslam düşünürlerinin hepsinin aynı görüşü savunduğunu",
+        "İslam dünyasında felsefeyle hiç ilgilenilmediğini",
+        "Akıl ile inanç konusunun hiç tartışılmadığını",
+        "Felsefenin yalnızca Batı'da geliştiğini"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "İki eser akıl – vahiy ilişkisi üzerine karşılıklı ve gerekçeli bir tartışmadır."
+    },
+    {
+      "id": 17,
+      "question": "Augustinus'un \"Anlamak için inanıyorum.\" sözü inanç ile akıl arasındaki ilişki hakkında aşağıdakilerden hangisini dile getirir?",
+      "options": [
+        "Aklın inancı ortadan kaldırdığını",
+        "İnanç ile aklın aynı şey olduğunu",
+        "Aklın inançtan önce geldiğini",
+        "İnancın gereksiz olduğunu",
+        "İnancın anlamaya temel oluşturduğunu"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Özgür irade savunması, iyi bir Tanrı ile dünyadaki kötülüğün nasıl bağdaştığını açıklamaya çalışır."
+      "solution": "Augustinus'a göre inanç, aklın hakikati kavramasının başlangıcıdır."
+    },
+    {
+      "id": 18,
+      "question": "Tek Tanrı inancına ve birden çok tanrıya inanmaya sırasıyla ne ad verilir?",
+      "options": [
+        "Monoteizm – Politeizm",
+        "Politeizm – Monoteizm",
+        "Deizm – Ateizm",
+        "Teizm – Agnostisizm",
+        "Panteizm – Deizm"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Mono \"tek\", poli \"çok\" anlamındadır."
+    },
+    {
+      "id": 19,
+      "question": "Din felsefesiyle uğraşan bir düşünürün tutumu aşağıdakilerden hangisi olmalıdır?",
+      "options": [
+        "Yalnızca kendi inancını doğru ve üstün göstermeye çalışmak",
+        "Dinlerin bütününü incelemeden reddetmek",
+        "Dinî kuralları topluma uygulatmak",
+        "Farklı görüşleri gerekçeleriyle ve nesnel biçimde incelemek",
+        "Kutsal metinleri sorgulamadan aktarmak"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Din felsefesi hiçbir görüşü baştan doğru saymadan, akılcı ve tutarlı biçimde değerlendirir."
     },
     {
       "id": 20,
-      "difficulty": "hard",
-      "category": "Din Felsefesi",
-      "question": "Aşağıdakilerden hangisi din felsefesinin sorularından biri değildir?",
+      "question": "Yunus Emre'nin \"Yaratılanı severiz Yaratan'dan ötürü.\" düşüncesi, vahdet-i vücut anlayışındaki \"varlığın tek kaynağı Tanrı'dır\" görüşüyle ilişkilendirilir.\nBu yaklaşımın insan ilişkilerine yansıması aşağıdakilerden hangisidir?",
       "options": [
-        "Tanrı var mıdır?",
-        "Vahyin imkânı nedir?",
-        "Namaz kaç rekâttır?",
-        "Evren yaratılmış mıdır?",
-        "Ruh ölümsüz müdür?"
+        "Bütün varlıklara sevgi ve saygı gösterilmesi",
+        "İnsanlar arasında üstünlük kurulması",
+        "Dünyadan nefret edilmesi",
+        "Farklı inançların küçümsenmesi",
+        "Doğanın yalnızca araç sayılması"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "İbadetin nasıl yapılacağı dinin kendi alanıdır; din felsefesi temel kavramları akılla sorgular."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Varlıklarda yaratıcının izini görmek, onlara sevgiyle yaklaşmayı gerektirir."
     }
   ]
 }

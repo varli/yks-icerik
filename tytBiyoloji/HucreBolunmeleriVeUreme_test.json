@@ -9,323 +9,283 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Hücre Bölünmeleri ve Üreme",
-      "question": "Bir hücrenin birbirinin genetik olarak büyük ölçüde aynı iki hücre oluşturduğu bölünme hangisidir?",
+      "question": "2n = 46 kromozomlu bir insan deri hücresi iki kez art arda mitoz geçiriyor.\nOluşan hücre sayısı ve her hücredeki kromozom sayısı aşağıdakilerden hangisidir?",
       "options": [
-        "Konjugasyon",
-        "Tomurcuklanma",
-        "Mitoz",
-        "Mayoz",
-        "Döllenme"
+        "2 hücre, 46 kromozom",
+        "4 hücre, 23 kromozom",
+        "8 hücre, 46 kromozom",
+        "4 hücre, 46 kromozom",
+        "2 hücre, 23 kromozom"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Mitoz sonucunda ana hücreyle aynı kromozom sayısına sahip iki hücre oluşur."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "n mitoz sonunda 2ⁿ hücre oluşur: 2² = 4. Mitozda kromozom sayısı değişmez."
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Hücre Bölünmeleri ve Üreme",
-      "question": "Mitoz bölünmenin çok hücreli canlılardaki görevlerinden biri hangisidir?",
+      "question": "Mitoz bölünmede kromozomların hücrenin ekvatoral düzleminde tek sıra hâlinde dizildiği evre aşağıdakilerden hangisidir?",
       "options": [
-        "Büyüme ve onarım",
-        "Kromozom sayısını yarıya indirmek",
-        "Genetik çeşitliliği zorunlu olarak artırmak",
-        "Gamet oluşturmak",
-        "Döllenme yapmak"
+        "Profaz",
+        "Anafaz",
+        "Metafaz",
+        "Telofaz",
+        "İnterfaz"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Mitoz büyüme, gelişme ve doku onarımında görev alır."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Metafazda kromozomlar ortada dizilir; en iyi bu evrede gözlenir ve sayılır."
     },
     {
       "id": 3,
-      "difficulty": "easy",
-      "category": "Hücre Bölünmeleri ve Üreme",
-      "question": "Mayoz bölünme sonucunda kromozom sayısı nasıl değişir?",
+      "question": "Mitozun anafaz evresinde gerçekleşen olay aşağıdakilerden hangisidir?",
       "options": [
-        "Değişmez",
-        "Dört katına çıkar",
-        "Sıfırlanır",
-        "Yarıya iner",
-        "İki katına çıkar"
+        "Kardeş kromatitlerin ayrılması",
+        "DNA'nın kendini eşlemesi",
+        "Homolog kromozomların ayrılması",
+        "Çekirdek zarının oluşması",
+        "Krossing-over gerçekleşmesi"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Mayozda diploit kromozom sayısı haploit sayıya iner."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Anafazda kardeş kromatitler ayrılıp zıt kutuplara çekilir. DNA eşlenmesi interfazda olur."
     },
     {
       "id": 4,
-      "difficulty": "easy",
-      "category": "Hücre Bölünmeleri ve Üreme",
-      "question": "Mayoz bölünmede genetik çeşitliliğe katkı sağlayan olaylardan biri hangisidir?",
+      "question": "Hücre döngüsünün interfaz evresinde aşağıdakilerden hangisi gerçekleşmez?",
       "options": [
-        "Hücre büyümesi",
-        "Crossing-over",
-        "Sitokinez",
-        "DNA eşlenmesi",
-        "İğ ipliği oluşumu"
+        "DNA'nın eşlenmesi",
+        "ATP üretilmesi",
+        "Protein sentezlenmesi",
+        "Organel sayısının artması",
+        "Kromozomların kutuplara çekilmesi"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Crossing-over homolog kromozomlar arasında parça değişimidir ve çeşitliliğe katkı sağlar."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Kromozomların kutuplara çekilmesi anafazda gerçekleşir."
     },
     {
       "id": 5,
-      "difficulty": "easy",
-      "category": "Hücre Bölünmeleri ve Üreme",
-      "question": "Homolog kromozomların birbirinden ayrılması mayozun hangi bölümünde gerçekleşir?",
+      "question": "Hayvan ve bitki hücrelerindeki sitoplazma bölünmesi arasındaki fark aşağıdakilerin hangisinde doğru verilmiştir?",
       "options": [
-        "Mayoz II",
-        "Mitoz",
-        "İnterfaz",
-        "Sitokinez",
-        "Mayoz I"
+        "Hayvanda boğumlanma, bitkide ara lamel oluşumu",
+        "Hayvanda ara lamel, bitkide boğumlanma",
+        "İkisinde de yalnızca boğumlanma",
+        "İkisinde de yalnızca ara lamel oluşumu",
+        "Hayvanda bölünme olmaz, bitkide boğumlanma"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Homolog kromozomlar Mayoz I sırasında ayrılır."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Hücre duvarı boğumlanmayı engellediği için bitkide ortadan kenara doğru ara lamel (hücre plağı) oluşur."
     },
     {
       "id": 6,
-      "difficulty": "easy",
-      "category": "Hücre Bölünmeleri ve Üreme",
-      "question": "Eşeysiz üremenin temelinde hangi hücre bölünmesi bulunur?",
+      "question": "Aşağıdaki olaylardan hangisi mitoz sayesinde gerçekleşir?",
       "options": [
-        "Crossing-over",
-        "Sinapsis",
-        "Mitoz",
-        "Mayoz",
-        "Döllenme"
+        "Sperm oluşması",
+        "Yumurta oluşması",
+        "Homolog kromozomların ayrılması",
+        "Kromozom sayısının yarıya inmesi",
+        "Yaranın iyileşmesi"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Eşeysiz üremenin temel hücresel mekanizması mitozdur."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Mitoz çok hücrelilerde büyüme ve onarımı sağlar. Diğerleri mayozla ilgilidir."
     },
     {
       "id": 7,
-      "difficulty": "medium",
-      "category": "Hücre Bölünmeleri ve Üreme",
-      "question": "Bir canlının vücudundan oluşan çıkıntının gelişerek yeni birey oluşturmasına ne denir?",
+      "question": "Bakterinin ikiye bölünmesi, hidranın tomurcuklanması ve çileğin sürünücü gövdesiyle çoğalmasının ortak özelliği aşağıdakilerden hangisidir?",
       "options": [
-        "Tomurcuklanma",
-        "Bölünerek üreme",
-        "Döllenme",
-        "Partenogenez",
-        "Sporlanma"
+        "Döllenme görülmesi",
+        "Gamet oluşturulması",
+        "Tek bir atadan yeni bireyler oluşması",
+        "Mayoz bölünmeyle gerçekleşmesi",
+        "Kalıtsal çeşitliliğin çok artması"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Tomurcuklanmada ana canlı üzerinde gelişen çıkıntı yeni bireyi oluşturur."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Eşeysiz üremede tek ata vardır, döllenme olmaz; mutasyon dışında yavrular ataya kalıtsal olarak benzerdir."
     },
     {
       "id": 8,
-      "difficulty": "medium",
-      "category": "Hücre Bölünmeleri ve Üreme",
-      "question": "Dişi ve erkek üreme hücrelerinin birleşmesine ne denir?",
+      "question": "Söğüt dalının kesilip toprağa dikilmesiyle yeni bitki elde edilmesi hangi üreme biçimine örnektir?",
       "options": [
-        "Mayoz",
-        "Rejenerasyon",
-        "Tomurcuklanma",
-        "Döllenme",
-        "Mitoz"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Gametlerin birleşmesiyle zigot oluşmasına döllenme denir."
-    },
-    {
-      "id": 9,
-      "difficulty": "medium",
-      "category": "Hücre Bölünmeleri ve Üreme",
-      "question": "Mayoz sonucunda bir ana hücreden genel olarak kaç hücre oluşur?",
-      "options": [
-        "8",
-        "4",
-        "1",
-        "2",
-        "3"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Mayoz I ve Mayoz II sonucunda dört haploit hücre meydana gelir."
-    },
-    {
-      "id": 10,
-      "difficulty": "medium",
-      "category": "Hücre Bölünmeleri ve Üreme",
-      "question": "Mitozda kardeş kromatitlerin ayrıldığı evre hangisidir?",
-      "options": [
-        "Profaz",
-        "Metafaz",
-        "Telofaz",
-        "İnterfaz",
-        "Anafaz"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Anafazda kardeş kromatitler zıt kutuplara çekilir."
-    },
-    {
-      "id": 11,
-      "difficulty": "medium",
-      "category": "Hücre Bölünmeleri ve Üreme",
-      "question": "2n=8 kromozomlu bir hücre art arda üç mitoz geçirirse sonuç ne olur?",
-      "options": [
-        "4 kromozomlu 8 hücre",
-        "8 kromozomlu 6 hücre",
-        "8 kromozomlu 8 hücre",
-        "8 kromozomlu 3 hücre",
-        "16 kromozomlu 4 hücre"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Üç mitozda 2³=8 hücre oluşur ve mitozda kromozom sayısı değişmez."
-    },
-    {
-      "id": 12,
-      "difficulty": "medium",
-      "category": "Hücre Bölünmeleri ve Üreme",
-      "question": "Aşağıdaki olaylardan hangisi mitozla gerçekleşmez?",
-      "options": [
-        "İnsanda sperm oluşması",
-        "Kesilen derinin iyileşmesi",
-        "Zigottan embriyo gelişmesi",
-        "Bitki kökünün uzaması",
-        "Amibin çoğalması"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Sperm, mayoz bölünme ile oluşan haploit bir hücredir; diğerleri mitozla gerçekleşir."
-    },
-    {
-      "id": 13,
-      "difficulty": "medium",
-      "category": "Hücre Bölünmeleri ve Üreme",
-      "question": "İnsanın vücut hücresinde 46 kromozom vardır. Sağlıklı bir yumurta hücresinde kaç kromozom bulunur?",
-      "options": [
-        "22",
-        "46",
-        "92",
-        "23",
-        "44"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Yumurta mayozla oluşur; kromozom sayısı yarıya inerek 23 olur."
-    },
-    {
-      "id": 14,
-      "difficulty": "medium",
-      "category": "Hücre Bölünmeleri ve Üreme",
-      "question": "Aşağıdakilerden hangisi mayozda görülüp mitozda görülmez?",
-      "options": [
-        "DNA'nın eşlenmesi",
-        "Homolog kromozomların ayrılması",
-        "İğ ipliklerinin oluşması",
-        "Kardeş kromatitlerin ayrılması",
-        "Sitoplazmanın bölünmesi"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Homolog kromozomlar yalnızca Mayoz I'de ayrılır."
-    },
-    {
-      "id": 15,
-      "difficulty": "hard",
-      "category": "Hücre Bölünmeleri ve Üreme",
-      "question": "Eşeyli üremenin eşeysiz üremeye göre üstünlüğü hangisidir?",
-      "options": [
-        "Daha hızlı olması",
-        "Tek canlıyla gerçekleşmesi",
-        "Eş bulmayı gerektirmemesi",
-        "Ata canlının aynısını oluşturması",
-        "Kalıtsal çeşitliliği artırması"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Mayoz ve döllenme yeni gen birleşimleri oluşturur; bu, değişen ortamda türün yaşama şansını artırır."
-    },
-    {
-      "id": 16,
-      "difficulty": "hard",
-      "category": "Hücre Bölünmeleri ve Üreme",
-      "question": "Bir çilek bitkisinin sürünücü gövdesiyle yeni bitkiler oluşturması hangi üreme biçimine örnektir?",
-      "options": [
-        "Eşeyli üreme",
-        "Sporla üreme",
         "Vejetatif üreme",
+        "Sporla üreme",
+        "Partenogenez",
         "Tomurcuklanma",
         "Bölünerek üreme"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Bitkinin kök, gövde veya yaprak gibi parçalarından yeni bitki oluşmasına vejetatif üreme denir."
-    },
-    {
-      "id": 17,
-      "difficulty": "hard",
-      "category": "Hücre Bölünmeleri ve Üreme",
-      "question": "Tek bir atadan eşeysiz üremeyle oluşan yavrular için, mutasyon olmadığı kabul edilirse, hangisi söylenebilir?",
-      "options": [
-        "Kalıtsal yapıları aynıdır",
-        "Kromozom sayıları atanın yarısıdır",
-        "Her birinin genotipi farklıdır",
-        "Döllenme sonucu oluşmuşlardır",
-        "Kromozom sayıları atanın iki katıdır"
-      ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Eşeysiz üreme mitoza dayanır; yavrular birbirinin ve atanın genetik kopyasıdır."
+      "solution": "Kök, gövde, yaprak gibi organlardan yeni bitki oluşması vejetatif üremedir; çelikleme bunun bir yoludur."
     },
     {
-      "id": 18,
-      "difficulty": "hard",
-      "category": "Hücre Bölünmeleri ve Üreme",
-      "question": "n=12 kromozomlu iki gametin birleşmesiyle oluşan zigotta kaç kromozom bulunur?",
+      "id": 9,
+      "question": "Bir deniz yıldızının, merkezî diskin bir bölümünü taşıyan kopmuş kolundan yeni bir birey gelişebilir.\nBu olaya ne ad verilir?",
       "options": [
-        "12",
-        "6",
-        "36",
-        "24",
-        "48"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Döllenmede n+n=2n olur: 12+12=24."
-    },
-    {
-      "id": 19,
-      "difficulty": "hard",
-      "category": "Hücre Bölünmeleri ve Üreme",
-      "question": "Hücre döngüsünde DNA'nın eşlenmesi hangi evrede gerçekleşir?",
-      "options": [
-        "Profaz",
-        "İnterfaz",
-        "Metafaz",
-        "Anafaz",
-        "Telofaz"
+        "Sporla üreme",
+        "Rejenerasyonla üreme",
+        "Eşeyli üreme",
+        "Konjugasyon",
+        "Çelikleme"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "DNA, bölünme başlamadan önce interfazda kendini eşler."
+      "solution": "Kopan parçadan tam birey oluşması rejenerasyonla (parçalanarak) üremedir. Kertenkelenin kuyruğunu yenilemesi ise üreme değil onarımdır."
     },
     {
-      "id": 20,
-      "difficulty": "hard",
-      "category": "Hücre Bölünmeleri ve Üreme",
-      "question": "Mitoz geçiren bir hücrede kromozomların hücrenin ortasında tek sıra hâlinde dizildiği evre hangisidir?",
+      "id": 10,
+      "question": "Bal arılarında döllenmemiş yumurtadan erkek arıların gelişmesine ne ad verilir?",
       "options": [
-        "Profaz",
-        "Telofaz",
-        "İnterfaz",
-        "Sitokinez",
-        "Metafaz"
+        "Metagenez",
+        "Hermafroditlik",
+        "Konjugasyon",
+        "Rejenerasyon",
+        "Partenogenez"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Metafazda kromozomlar ekvatoral düzleme dizilir ve en belirgin hâldedir."
+      "solution": "Yumurtanın döllenmeden gelişerek birey oluşturması partenogenezdir. Erkek arılar bu nedenle haploittir (n)."
+    },
+    {
+      "id": 11,
+      "question": "2n = 24 kromozomlu bir hücre mayoz geçiriyor.\nOluşan hücrelerin her birinde kaç kromozom bulunur?",
+      "options": [
+        "6",
+        "12",
+        "24",
+        "36",
+        "48"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Mayozda kromozom sayısı yarıya iner: 24/2 = 12."
+    },
+    {
+      "id": 12,
+      "question": "Mayoz bölünmeyle ilgili,\nI. DNA bir kez eşlenir.\nII. Çekirdek art arda iki kez bölünür.\nIII. Sonunda 4 hücre oluşur.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Mayoz I ve mayoz II arasında DNA eşlenmez; bir hücreden kromozom sayısı yarıya inmiş 4 hücre oluşur."
+    },
+    {
+      "id": 13,
+      "question": "Homolog kromozomların kardeş olmayan kromatitleri arasındaki parça değişimi (krossing-over) hangi evrede gerçekleşir?",
+      "options": [
+        "Metafaz II",
+        "Anafaz I",
+        "Telofaz II",
+        "Profaz I",
+        "Profaz II"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Tetrat oluşturan homolog kromozomlar arasında mayoz I'in profazında parça değişimi olabilir."
+    },
+    {
+      "id": 14,
+      "question": "Mayozda homolog kromozomların birbirinden ayrıldığı evre aşağıdakilerden hangisidir?",
+      "options": [
+        "Anafaz II",
+        "Anafaz I",
+        "Profaz I",
+        "Metafaz II",
+        "Telofaz II"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Anafaz I'de homolog kromozomlar, anafaz II'de kardeş kromatitler ayrılır."
+    },
+    {
+      "id": 15,
+      "question": "Aşağıdakilerden hangisi eşeyli üremede kalıtsal çeşitliliği sağlayan olaylardan biri değildir?",
+      "options": [
+        "Krossing-over",
+        "Homologların rastgele dağılması",
+        "DNA'nın eksiksiz eşlenmesi",
+        "Döllenme",
+        "Gametlerin rastgele birleşmesi"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "DNA'nın hatasız eşlenmesi kalıtsal bilginin aynen korunmasını sağlar; çeşitlilik oluşturmaz."
+    },
+    {
+      "id": 16,
+      "question": "Eşeyli üremenin eşeysiz üremeye göre en önemli üstünlüğü aşağıdakilerden hangisidir?",
+      "options": [
+        "Daha kısa sürede gerçekleşmesi",
+        "Tek canlının yeterli olması",
+        "Değişen ortam koşullarına uyum olasılığını artırması",
+        "Daha az enerji harcanması",
+        "Bütün yavruların aynı olması"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Kalıtsal çeşitlilik, koşullar değiştiğinde bazı bireylerin yaşama şansını artırır."
+    },
+    {
+      "id": 17,
+      "question": "Bir türde sperm hücresi 20 kromozom taşımaktadır.\nBu türün zigotunda ve karaciğer hücresinde sırasıyla kaç kromozom bulunur?",
+      "options": [
+        "20 – 40",
+        "40 – 40",
+        "40 – 20",
+        "20 – 20",
+        "80 – 40"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Döllenmeyle n + n = 2n = 40 olur. Vücut hücreleri zigottan mitozla oluştuğundan 40 kromozomludur."
+    },
+    {
+      "id": 18,
+      "question": "Mitoz ve mayoz için ortak olan özellik aşağıdakilerden hangisidir?",
+      "options": [
+        "Öncesinde DNA'nın eşlenmesi",
+        "Homolog kromozomların ayrılması",
+        "Tetrat oluşması",
+        "Kromozom sayısının korunması",
+        "İki hücre oluşması"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "İki bölünmeden önce de interfazda DNA eşlenir. Tetrat ve homologların ayrılması mayoza özgüdür."
+    },
+    {
+      "id": 19,
+      "question": "Kontrol noktalarındaki bozukluk nedeniyle hücrelerin kontrolsüz bölünmesi aşağıdakilerden hangisine yol açabilir?",
+      "options": [
+        "Partenogenez",
+        "Rejenerasyon",
+        "Döllenme",
+        "Kanser",
+        "Homeostazi"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Hücre döngüsünün denetimi bozulursa hücreler sürekli bölünerek tümör oluşturabilir."
+    },
+    {
+      "id": 20,
+      "question": "Bir hücrenin yüzeyi hacmine göre daha az arttığından hücre belirli büyüklüğe ulaşınca bölünür.\nBölünmenin bu açıdan sağladığı yarar aşağıdakilerden hangisidir?",
+      "options": [
+        "Hücrenin DNA'sının azalıp yok olması",
+        "Madde alışverişinin durması",
+        "Çekirdeğin yönetim gücünün kalkması",
+        "Yüzey / hacim oranının artması",
+        "Toplam hücre sayısının azalması"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Küçük hücrelerde yüzey/hacim oranı büyüktür; madde alışverişi yeterli olur."
     }
   ]
 }

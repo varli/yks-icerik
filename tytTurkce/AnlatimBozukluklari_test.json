@@ -8,323 +8,283 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Gereksiz sözcük kullanımı",
       "question": "Aşağıdaki cümlelerin hangisinde gereksiz sözcük kullanımından kaynaklanan bir anlatım bozukluğu vardır?",
       "options": [
-        "Bu konuyu yarın yeniden konuşuruz.",
-        "Toplantıya bütün herkes katıldı.",
-        "Kardeşim bugün erkenden uyandı.",
-        "Soruları dikkatlice çözmelisin.",
-        "Bu konuyu yarın sınıfta ayrıntılı biçimde konuşacağız."
+        "İki arkadaş uzun süre mektuplaştı.",
+        "Karşılıklı oturup çay içtiler.",
+        "Mektupları bir kutuda sakladı.",
+        "Arkadaşına uzun bir mektup yazdı.",
+        "İki arkadaş karşılıklı mektuplaştı."
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "\"Bütün\" ve \"herkes\" aynı kapsamı bildirdiği için birlikte kullanılmaları gereksizdir. Doğru kullanım: \"Toplantıya herkes katıldı.\""
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "\"Mektuplaşmak\" zaten karşılıklı yapılır; \"karşılıklı\" sözcüğü gereksizdir."
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Gereksiz sözcük kullanımı",
-      "question": "Aşağıdaki cümlelerin hangisinde anlatım bozukluğu vardır?",
+      "question": "Aşağıdaki cümlelerin hangisinde bir sözcük yanlış anlamda kullanılmıştır?",
       "options": [
-        "Geri geri çekilerek kapıdan çıktı.",
-        "Yarın sabah erkenden yola çıkacağız.",
-        "Bu kitabı iki günde bitirdim.",
-        "Seni uzun zamandır görmüyorum.",
-        "Kardeşim sabah erkenden okula gitti."
+        "Senin sayende işi bitirdik.",
+        "Yağmur yüzünden maç ertelendi.",
+        "Kar nedeniyle yollar kapandı.",
+        "Dikkati sayesinde kazayı önledi.",
+        "Sel sayesinde köprü yıkıldı."
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "\"Çekilmek\" fiili zaten geriye doğru hareket anlamı taşıdığı için \"geri geri\" sözü gereksizdir."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "\"Sayesinde\" olumlu sonuçlar için kullanılır; burada \"yüzünden\" ya da \"nedeniyle\" denmelidir."
     },
     {
       "id": 3,
-      "difficulty": "easy",
-      "category": "Çelişen sözlerin kullanımı",
-      "question": "Aşağıdaki cümlelerin hangisinde anlamca çelişen sözler bir arada kullanılmıştır?",
+      "question": "Aşağıdaki cümlelerin hangisinde birbiriyle çelişen sözlerin bir arada kullanılmasından kaynaklanan bir bozukluk vardır?",
       "options": [
-        "Kesinlikle belki yarın gelir.",
-        "Yarın seni arayabilirim.",
-        "Bu konuyu mutlaka öğreneceğim.",
-        "Sanırım toplantı biraz gecikecek.",
-        "Öğrenciler soruları dikkatle çözdü."
+        "Bu işi o yapmış olabilir.",
+        "Bu işi kesinlikle o yaptı.",
+        "Belki bu işi o yapmıştır.",
+        "Kesinlikle bu işi o yapmış olabilir.",
+        "Sanırım bu işi o yaptı."
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "\"Kesinlikle\" kesinlik, \"belki\" olasılık bildirir. Aynı yargıda birlikte kullanılamaz."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "\"Kesinlikle\" kesinlik, \"olabilir\" olasılık bildirir; birlikte kullanılamaz."
     },
     {
       "id": 4,
-      "difficulty": "medium",
-      "category": "Sözcüğün yanlış anlamda kullanılması",
-      "question": "Aşağıdaki cümlelerin hangisinde bir sözcük yanlış anlamda kullanılmıştır?",
+      "question": "Aşağıdaki cümlelerin hangisinde tamlama yanlışı vardır?",
       "options": [
-        "Bu davranışıyla arkadaşlarını küçümsedi.",
-        "Yaptığı hatayı telafi etmek için çok çalıştı.",
-        "Yeni düzenleme çalışanların haklarını kısıtladı.",
-        "Bu tedbirler kazaların oluşmasını sağlayacaktır.",
-        "Toplantı saat üçte başlayacak."
+        "Kültür ve sanat etkinlikleri düzenlendi.",
+        "Kültürel etkinlikler düzenlendi.",
+        "Sanat etkinlikleri ertelendi.",
+        "Kültürel ve sanat etkinlikleri düzenlendi.",
+        "Kültürel ve sanatsal etkinlikler arttı."
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "\"Sağlamak\" olumlu bir sonucu anlatır. Burada \"Bu tedbirler kazaları önleyecektir.\" denmelidir."
+      "solution": "\"Kültürel etkinlikleri\" denemez; sıfat ile isim aynı tamlanana bağlanmıştır. \"Kültür ve sanat etkinlikleri\" olmalıdır."
     },
     {
       "id": 5,
-      "difficulty": "medium",
-      "category": "Deyim yanlışlığı",
-      "question": "Aşağıdaki cümlelerin hangisinde deyim yanlış kullanılmıştır?",
+      "question": "Aşağıdaki cümlelerin hangisinde nesne eksikliğinden kaynaklanan bir anlatım bozukluğu vardır?",
       "options": [
-        "Bu olaydan sonra onun gözünden düştüm.",
-        "Sınav yaklaşınca etekleri tutuştu.",
-        "Bize yardım etmek için elinden geleni ardına koymadı.",
-        "Haberi duyunca sevinçten havalara uçtu.",
-        "Yazar, kitabını okurları için imzaladı."
+        "Kardeşini çok seviyor, her yerde övüyordu.",
+        "Kardeşine güveniyor, ona destek oluyordu.",
+        "Kardeşini özlüyor, onu sık sık arıyordu.",
+        "Kardeşine mektup yazdı, hemen gönderdi.",
+        "Kardeşine çok güveniyor, her yerde övüyordu."
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "\"Elinden geleni ardına koymamak\" kötülük yapmak anlamındadır. Yardım bağlamında \"elinden geleni yaptı\" denmelidir."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "\"Kimi övüyordu?\" sorusunun cevabı yoktur; \"onu her yerde övüyordu\" denmelidir."
     },
     {
       "id": 6,
-      "difficulty": "easy",
-      "category": "Özne-yüklem uyumsuzluğu",
-      "question": "Aşağıdaki cümlelerin hangisinde özne-yüklem uyumsuzluğu vardır?",
+      "question": "Aşağıdaki cümlelerin hangisinde özne eksikliğinden kaynaklanan bir anlatım bozukluğu vardır?",
       "options": [
-        "Öğrencilerin çoğu sınava zamanında girdi.",
-        "Çocuklar bahçede neşeyle oynuyordu.",
-        "Herkes sorularını dikkatle çözmeliler.",
-        "Kardeşimle ben yarın yola çıkacağız.",
-        "Bahçedeki çiçekler ilkbaharda açtı."
+        "Kimse konuşmuyor, kimse gülmüyordu.",
+        "Herkes susmuş, öğretmeni dinliyordu.",
+        "Kimse konuşmuyor, öğretmeni dinliyordu.",
+        "Öğrenciler susmuş, öğretmeni dinliyordu.",
+        "Kimse konuşmuyor, herkes öğretmeni dinliyordu."
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "\"Herkes\" tekil bir öznedir. Yüklem \"çözmeli\" olmalıdır."
+      "solution": "\"Kimse … dinliyordu\" denemez; ikinci cümleye \"herkes\" öznesi getirilmelidir."
     },
     {
       "id": 7,
-      "difficulty": "medium",
-      "category": "Özne eksikliği",
-      "question": "Aşağıdaki cümlelerin hangisinde özne eksikliğinden kaynaklanan bir anlatım bozukluğu vardır?",
+      "question": "Aşağıdaki cümlelerin hangisinde özne ile yüklem arasında tekillik-çoğulluk uyumsuzluğu vardır?",
       "options": [
-        "Toplantıya geç geldi ve hemen başladı.",
-        "Eve geldi, üstünü değiştirdi.",
-        "Kitabı okudu ve arkadaşına verdi.",
-        "Pencereyi açtı, odayı havalandırdı.",
-        "Arkadaşım bu haberi dün bana anlattı."
+        "Kuşlar bu dallarda ötüyorlar.",
+        "Kuşlar bu dallarda ötüyor.",
+        "Çocuklar bahçede oynuyorlar.",
+        "Ağaçlar erkenden çiçek açtı.",
+        "Öğrenciler sıraya girdi."
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "İlk yüklemin öznesi gizli \"o\", ikinci yüklemin öznesi ise \"toplantı\" olmalıdır. Doğru kullanım: \"Toplantıya geç geldi, toplantı da hemen başladı.\""
+      "solution": "İnsan dışındaki çoğul öznelerin yüklemi tekil olur: \"Kuşlar ötüyor.\" İnsanlar için yüklem tekil de çoğul da olabilir."
     },
     {
       "id": 8,
-      "difficulty": "medium",
-      "category": "Nesne / tümleç eksikliği",
-      "question": "Aşağıdaki cümlelerin hangisinde tümleç eksikliği vardır?",
+      "question": "Aşağıdaki cümlelerin hangisinde çatı uyuşmazlığından kaynaklanan bir anlatım bozukluğu vardır?",
       "options": [
-        "Kitabı aldı ve masanın üzerine bıraktı.",
-        "Arkadaşını aradı ve uzun süre konuştu.",
-        "Bu öneriyi düşündü ve kabul etti.",
-        "Soruları çözdü ve öğretmenine verdi.",
-        "Çocuklar teneffüste bahçede oynadı."
+        "Kapıyı çalıp içeri girdi.",
+        "Kapıyı çalıp içeri girildi.",
+        "Kapı çalınıp içeri girildi.",
+        "Kapı çalınınca ayağa kalktı.",
+        "Kapıyı açıp dışarı baktı."
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "\"Konuşmak\" fiili \"arkadaşıyla\" tümlecini ister. Cümle \"Arkadaşını aradı ve onunla uzun süre konuştu.\" biçiminde olmalıdır."
+      "solution": "\"Çalıp\" etken, \"girildi\" edilgendir. İkisi aynı çatıda olmalıdır."
     },
     {
       "id": 9,
-      "difficulty": "hard",
-      "category": "Dolaylı tümleç eksikliği",
-      "question": "Aşağıdaki cümlelerin hangisinde dolaylı tümleç eksikliğinden kaynaklanan bir anlatım bozukluğu vardır?",
+      "question": "Aşağıdaki cümlelerin hangisinde mantık (sıralama) yanlışlığı vardır?",
       "options": [
-        "Çocuklara değer verir, her zaman ilgilenirdi.",
-        "Bu haberi duyunca çok sevindi.",
-        "Arkadaşlarıyla sinemaya gitti.",
-        "Bize uğradı ve biraz dinlendi.",
-        "Bu sorunun çözümünü defterime yazdım."
+        "Bırakın koşmayı, yürüyemiyor bile.",
+        "Koşmayı da yürümeyi de seviyor.",
+        "Önce yürüdü, sonra koştu.",
+        "Koşamıyor ama yürüyebiliyor.",
+        "Bırakın yürümeyi, koşamıyor bile."
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "\"İlgilenmek\" fiili \"çocuklarla\" tümlecini ister. Doğru kullanım: \"Çocuklara değer verir, onlarla her zaman ilgilenirdi.\""
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Koşmak yürümekten zordur. \"Bırakın koşmayı, yürüyemiyor bile.\" denmelidir."
     },
     {
       "id": 10,
-      "difficulty": "medium",
-      "category": "Tamlama yanlışlığı",
-      "question": "Aşağıdaki cümlelerin hangisinde tamlama yanlışlığı vardır?",
+      "question": "Aşağıdaki cümlelerin hangisinde ek eksikliğinden kaynaklanan bir anlatım bozukluğu vardır?",
       "options": [
-        "Okulun bahçesi bugün çok kalabalıktı.",
-        "Öğrenci ve öğretmenlerin sorunları konuşuldu.",
-        "Bu kitabın kapağı oldukça ilgi çekici.",
-        "Şehrin sokakları yağmurdan sonra temizlendi.",
-        "Öğretmen konuyu örneklerle açıkladı."
+        "Öğrencilerin formu bugün doldurması gerekiyor.",
+        "Öğrenciler formu bugün dolduracak.",
+        "Öğrenciler formu bugün doldurması gerekiyor.",
+        "Öğrenciler formu bugün doldurmalı.",
+        "Öğrenciler bugün form dolduruyor."
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "\"Öğrenci\" sözcüğü de tamlayan eki almalıdır. Doğru kullanım: \"Öğrencilerin ve öğretmenlerin sorunları konuşuldu.\""
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "\"Doldurması\" sözcüğü tamlayan ister; \"öğrencilerin\" denmelidir."
     },
     {
       "id": 11,
-      "difficulty": "medium",
-      "category": "Ek yanlışlığı",
-      "question": "Aşağıdaki cümlelerin hangisinde ekin yanlış kullanılmasından kaynaklanan anlatım bozukluğu vardır?",
-      "options": [
-        "Onunla görüşmeyeli uzun zaman oldu.",
-        "Bu davranışından dolayı seni kutluyorum.",
-        "Seni görmekten çok mutlu oldum.",
-        "Başarılı olmasının nedeni düzenli çalışmasındandır.",
-        "Sınav sonuçları gelecek hafta açıklanacak."
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "\"Nedeni\" ve \"-dandır\" aynı nedensellik görevini üstlenir. Doğrusu: \"Başarılı olmasının nedeni düzenli çalışmasıdır.\""
-    },
-    {
-      "id": 12,
-      "difficulty": "medium",
-      "category": "Mantık hatası",
-      "question": "Aşağıdaki cümlelerin hangisinde mantık hatası vardır?",
-      "options": [
-        "Bırakın yüksek sesle konuşmayı, fısıldamıyordu bile.",
-        "Bırakın koşmayı, yürümekte bile zorlanıyordu.",
-        "Bırakın roman yazmayı, kısa bir öykü bile yazamıyor.",
-        "Bırakın onu tanımayı, adını bile duymadım.",
-        "Kütüphaneden iki yeni kitap aldım."
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "\"Bırakın..., ... bile\" yapısında ikinci eylem daha kolay olmalıdır. Burada sıralama mantıksızdır."
-    },
-    {
-      "id": 13,
-      "difficulty": "easy",
-      "category": "Anlam belirsizliği",
-      "question": "Aşağıdaki cümlelerin hangisinde anlam belirsizliği vardır?",
-      "options": [
-        "Ali, kardeşini öğretmenine götürdü.",
-        "Ali, öğretmeniyle uzun süre konuştu.",
-        "Ali, kitabını masanın üzerine bıraktı.",
-        "Ali, sabah erkenden okula gitti.",
-        "Annem akşam yemeğini hazırladı."
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "\"Öğretmenine\" sözü Ali'nin mi yoksa kardeşinin mi öğretmeni olduğunu açıkça belirtmemektedir."
-    },
-    {
-      "id": 14,
-      "difficulty": "medium",
-      "category": "Zamir eksikliği",
-      "question": "Aşağıdaki cümlelerin hangisinde zamir eksikliği anlam belirsizliğine yol açmıştır?",
-      "options": [
-        "Arkadaşına kitabını getirmesini söyledi.",
-        "Arkadaşına kendi kitabını getirmesini söyledi.",
-        "Arkadaşının kitabını masaya bıraktı.",
-        "Kitabını çantasına koydu.",
-        "Bu görüşü daha önce de savunmuştu."
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "\"Kitabını\" sözcüğünün kimin kitabı olduğu belirsizdir. \"Kendi kitabını\" ya da \"onun kitabını\" denmelidir."
-    },
-    {
-      "id": 15,
-      "difficulty": "medium",
-      "category": "Yanlış bağlaç kullanımı",
-      "question": "Aşağıdaki cümlelerin hangisinde bağlaç yanlış kullanılmıştır?",
-      "options": [
-        "Çok çalıştı fakat başarılı oldu.",
-        "Çok çalıştı ve başarılı oldu.",
-        "Çok çalışmasına rağmen başarılı olamadı.",
-        "Hem çalıştı hem de dinlendi.",
-        "Sporcular yarışmaya düzenli çalıştı."
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "\"Fakat\" karşıtlık bildirir. Çok çalışmak ile başarılı olmak arasında karşıtlık olmadığı için \"ve\" kullanılmalıdır."
-    },
-    {
-      "id": 16,
-      "difficulty": "hard",
-      "category": "Yüklem eksikliği",
       "question": "Aşağıdaki cümlelerin hangisinde yüklem eksikliğinden kaynaklanan bir anlatım bozukluğu vardır?",
       "options": [
-        "Kimi öğrenciler kitap, kimileri dergi okuyordu.",
-        "Bazıları erken, bazıları geç geldi.",
-        "Kardeşim matematiği, ben ise Türkçeyi seviyorum.",
-        "Bir kısmı salonda, diğerleri bahçedeydi.",
-        "Yağmurdan sonra hava serinledi."
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "İlk bölümün yüklemi eksiktir. Doğru kullanım: \"Bir kısmı salondaydı, diğerleri bahçedeydi.\""
-    },
-    {
-      "id": 17,
-      "difficulty": "medium",
-      "category": "Olay sıralaması",
-      "question": "Aşağıdaki cümlelerin hangisinde olayların sıralanışında yanlışlık vardır?",
-      "options": [
-        "Eve geldi, ellerini yıkadı ve yemeğe oturdu.",
-        "Kitabı bitirdi, okumaya başladı ve notlar aldı.",
-        "Sabah uyandı, kahvaltı yaptı ve evden çıktı.",
-        "Dosyayı açtı, bilgileri kontrol etti ve kaydetti.",
-        "Kardeşim müzik dinlemeyi çok sever."
+        "Eti az yer, balığı hiç yemezdi.",
+        "Eti az, balığı hiç yemezdi.",
+        "Eti de balığı da severdi.",
+        "Eti az, balığı çok yerdi.",
+        "Ne et ne balık yerdi."
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Bir kitabın önce okunmaya başlanması, sonra not alınması ve en sonunda bitirilmesi gerekir."
+      "solution": "\"Eti az yemezdi\" anlamı çıkar. İlk bölüme \"yer\" yüklemi getirilmelidir."
     },
     {
-      "id": 18,
-      "difficulty": "medium",
-      "category": "Sözcüğün yanlış yerde kullanılması",
-      "question": "Aşağıdaki cümlelerin hangisinde bir sözcüğün yanlış yerde kullanılmasından kaynaklanan anlatım bozukluğu vardır?",
+      "id": 12,
+      "question": "Aşağıdaki cümlelerin hangisinde ek fiil eksikliğinden kaynaklanan bir anlatım bozukluğu vardır?",
       "options": [
-        "Yeni okula başlayan öğrenciler için toplantı yapıldı.",
-        "Okula yeni başlayan öğrenciler için toplantı yapıldı.",
-        "Toplantı yarın okulda yapılacak.",
-        "Öğrenciler toplantıya zamanında geldi.",
-        "Yolculuk sabah erken saatlerde başladı."
+        "Ev büyüktü ama kullanışlı değildi.",
+        "Ev hem büyük hem kullanışlıydı.",
+        "Ev büyük ama kullanışlı değildi.",
+        "Ev büyük ve kullanışlıydı.",
+        "Ev ne büyüktü ne kullanışlıydı."
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "\"Büyük değildi\" anlamı doğar. İlk yargı \"büyüktü\" biçiminde tamamlanmalıdır."
+    },
+    {
+      "id": 13,
+      "question": "Aşağıdaki cümlelerin hangisinde bir deyim anlamına uygun kullanılmamıştır?",
+      "options": [
+        "Çalışkanlığıyla müdürün gözüne girdi.",
+        "Çalışkanlığıyla müdürün gözünden düştü.",
+        "Olayı duyunca kulak kesildi.",
+        "Yalanı ortaya çıkınca gözden düştü.",
+        "Bu işin altından kalkmayı başardı."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "\"Gözden düşmek\" değerini yitirmektir. Çalışkanlık için \"gözüne girdi\" denmelidir."
+    },
+    {
+      "id": 14,
+      "question": "(I) Kasabada eski bir sinema vardı. (II) Her cumartesi oraya giderdik. (III) Işıklar sönünce salon sessizleşirdi. (IV) O sinemaya çok bağlıydık, yıllarca unutamadık. (V) Şimdi yerinde bir otopark var.\nBu parçadaki numaralanmış cümlelerin hangisinde anlatım bozukluğu vardır?",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "\"Neyi unutamadık?\" sorusunun cevabı eksiktir; \"onu yıllarca unutamadık\" denmelidir."
+    },
+    {
+      "id": 15,
+      "question": "\"Törene yaklaşık üç yüz kadar kişi katıldı.\"\nBu cümledeki anlatım bozukluğu aşağıdakilerin hangisiyle giderilebilir?",
+      "options": [
+        "\"kadar\" sözcüğü atılarak",
+        "\"kişi\" sözcüğü atılarak",
+        "\"katıldı\" yerine \"geldi\" getirilerek",
+        "\"törene\" yerine \"törende\" getirilerek",
+        "\"kişi\" yerine \"kişiler\" getirilerek"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "\"Yeni\" sözcüğü \"okul\"u değil \"başlama\" eylemini nitelemelidir. Doğru kullanım: \"Okula yeni başlayan öğrenciler...\""
+      "solution": "\"Yaklaşık\" ile \"kadar\" aynı anlamı verir; birinin atılması yeterlidir."
+    },
+    {
+      "id": 16,
+      "question": "Aşağıdaki cümlelerin hangisinde kişi zamirinin eksikliği nedeniyle anlam belirsizliği vardır?",
+      "options": [
+        "Senin ödülü kazandığını dün öğrendim.",
+        "Onun ödülü kazandığını dün öğrendim.",
+        "Ödülü kazandığını dün öğrendim.",
+        "Ödülü kazandığımı dün öğrendim.",
+        "Ödülü kazandığımızı dün öğrendim."
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Kazananın \"sen\" mi \"o\" mu olduğu anlaşılmamaktadır. \"Kazandığımı\" ve \"kazandığımızı\" sözcüklerinde kişi bellidir."
+    },
+    {
+      "id": 17,
+      "question": "Aşağıdaki cümlelerin hangisinde anlatım bozukluğu yoktur?",
+      "options": [
+        "Kitabı kütüphaneye geri iade etti.",
+        "Hem çalışıyor hem okuyor.",
+        "Aşağı yukarı on kadar kişi geldi.",
+        "Kardeşimin yaşı benden küçük.",
+        "Kuşkusuz belki o haklıdır."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Diğerlerinde \"geri\" ve \"kadar\" gereksizdir; \"benimkinden\" denmelidir; \"kuşkusuz\" ile \"belki\" çelişir."
+    },
+    {
+      "id": 18,
+      "question": "Aşağıdaki cümlelerin hangisinde karşılaştırmadan kaynaklanan bir anlam belirsizliği vardır?",
+      "options": [
+        "Beni kardeşimden çok sever.",
+        "Beni de kardeşimi de çok sever.",
+        "Kardeşim beni çok sever.",
+        "Kitapları filmlerden çok sever.",
+        "Bizi en çok dedem severdi."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "\"Kardeşimi sevdiğinden çok\" mu, \"kardeşimin beni sevdiğinden çok\" mu denmek istendiği belli değildir."
     },
     {
       "id": 19,
-      "difficulty": "hard",
-      "category": "Çatı uyuşmazlığı",
-      "question": "Aşağıdaki cümlelerin hangisinde çatı uyuşmazlığı vardır?",
+      "question": "Aşağıdaki cümlelerin hangisinde yer tamlayıcısı eksikliğinden kaynaklanan bir anlatım bozukluğu vardır?",
       "options": [
-        "Toplantıda sorunlar tartışıldı ve çözüm yolları arandı.",
-        "Eve gidildi ve biraz dinlenildi.",
-        "Ödevler tamamlandı ve öğretmene teslim ettik.",
-        "Kitaplar toplandı ve raflara yerleştirildi.",
-        "Bu karar herkes tarafından desteklendi."
+        "Köyünü çok seviyor, her yaz gidiyordu.",
+        "Köyünü çok seviyor, her yaz özlüyordu.",
+        "Köyüne her yaz gidiyor, orada kalıyordu.",
+        "Köyünü çok seviyor, oraya sık gidiyordu.",
+        "Köyünden ayrılmış, kente yerleşmişti."
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "İlk yüklem edilgen, ikinci yüklem etken çatılıdır. Doğrusu: \"Ödevler tamamlandı ve öğretmene teslim edildi.\""
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "\"Nereye gidiyordu?\" sorusunun cevabı eksiktir; \"oraya her yaz gidiyordu\" denmelidir."
     },
     {
       "id": 20,
-      "difficulty": "medium",
-      "category": "Anlatım bozukluğu yoktur",
-      "question": "Aşağıdaki cümlelerin hangisinde anlatım bozukluğu yoktur?",
+      "question": "I. Ödünç aldığı kitabı geri iade etti.\nII. Kitabı kütüphaneye bıraktı.\nIII. Otobüs henüz daha gelmedi.\nBu cümlelerin hangilerinde gereksiz sözcük kullanılmıştır?",
       "options": [
-        "Bütün öğrencilerin hepsi salona girdi.",
-        "Bu işi kesinlikle belki yarın bitiririz.",
-        "Sınava düzenli çalıştığı için başarılı oldu.",
-        "Onun görüşlerine katılıyor ve saygı duyuyorum.",
-        "Soruların tamamını zamanında cevapladı."
+        "Yalnız I",
+        "Yalnız III",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "C seçeneğinde anlatım bozukluğu yoktur. A'da gereksiz sözcük, B'de çelişen sözler, D'de ise tümleç eksikliği vardır."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "\"İade etmek\" geri vermektir, \"geri\" gereksizdir. \"Henüz\" ile \"daha\" aynı anlamdadır."
     }
   ],
   "optionCount": 5

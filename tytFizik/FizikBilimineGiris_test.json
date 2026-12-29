@@ -9,323 +9,283 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Fizik Bilimine Giriş",
-      "question": "Madde, enerji ve bunların etkileşimlerini inceleyen temel bilim hangisidir?",
-      "options": [
-        "Sosyoloji",
-        "Fizik",
-        "Biyoloji",
-        "Tarih",
-        "Coğrafya"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Fizik madde, enerji, hareket ve etkileşimleri inceler."
-    },
-    {
-      "id": 2,
-      "difficulty": "easy",
-      "category": "Fizik Bilimine Giriş",
-      "question": "Uzunluğun SI temel birimi hangisidir?",
-      "options": [
-        "Saniye",
-        "Kelvin",
-        "Amper",
-        "Metre",
-        "Kilogram"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "SI sisteminde uzunluk birimi metredir."
-    },
-    {
-      "id": 3,
-      "difficulty": "easy",
-      "category": "Fizik Bilimine Giriş",
-      "question": "Kütlenin SI temel birimi hangisidir?",
-      "options": [
-        "Kilogram",
-        "Gram",
-        "Newton",
-        "Joule",
-        "Metre"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "SI sisteminde kütle birimi kilogramdır."
-    },
-    {
-      "id": 4,
-      "difficulty": "easy",
-      "category": "Fizik Bilimine Giriş",
-      "question": "Zamanın SI temel birimi hangisidir?",
-      "options": [
-        "Gün",
-        "Hertz",
-        "Saniye",
-        "Dakika",
-        "Saat"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "SI sisteminde zaman birimi saniyedir."
-    },
-    {
-      "id": 5,
-      "difficulty": "easy",
-      "category": "Fizik Bilimine Giriş",
-      "question": "Aşağıdakilerden hangisi temel büyüklüktür?",
-      "options": [
-        "Hız",
-        "Kuvvet",
-        "Enerji",
-        "Basınç",
-        "Sıcaklık"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Sıcaklık SI'daki temel büyüklüklerden biridir."
-    },
-    {
-      "id": 6,
-      "difficulty": "easy",
-      "category": "Fizik Bilimine Giriş",
-      "question": "Aşağıdakilerden hangisi türetilmiş büyüklüktür?",
-      "options": [
-        "Sıcaklık",
-        "Hız",
-        "Kütle",
-        "Zaman",
-        "Uzunluk"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Hız uzunluk ve zamandan türetilir."
-    },
-    {
-      "id": 7,
-      "difficulty": "medium",
-      "category": "Fizik Bilimine Giriş",
-      "question": "Yalnız büyüklük ve birimle ifade edilen niceliğe ne denir?",
-      "options": [
-        "Temel",
-        "Boyutsuz",
-        "Mekanik",
-        "Skaler",
-        "Vektörel"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Skaler niceliklerin yönü yoktur."
-    },
-    {
-      "id": 8,
-      "difficulty": "medium",
-      "category": "Fizik Bilimine Giriş",
-      "question": "Büyüklük yanında yön ve doğrultuya da sahip niceliğe ne denir?",
-      "options": [
-        "Vektörel",
-        "Skaler",
-        "Temel",
-        "Standart",
-        "Boyutsuz"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Vektörel nicelikler büyüklük, yön ve doğrultuyla tanımlanır."
-    },
-    {
-      "id": 9,
-      "difficulty": "medium",
-      "category": "Fizik Bilimine Giriş",
-      "question": "Aşağıdakilerden hangisi vektörel büyüklüktür?",
-      "options": [
-        "Sıcaklık",
-        "Zaman",
-        "Kuvvet",
-        "Sürat",
-        "Enerji"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Kuvvet yönlü bir büyüklüktür."
-    },
-    {
-      "id": 10,
-      "difficulty": "medium",
-      "category": "Fizik Bilimine Giriş",
-      "question": "Fizikte ölçümlerin ortak standartlarla ifade edilmesinin temel yararı nedir?",
-      "options": [
-        "Deneyleri gereksiz kılması",
-        "Hataları tamamen yok etmesi",
-        "Tüm büyüklükleri skaler yapması",
-        "Birimleri ortadan kaldırması",
-        "Sonuçların karşılaştırılabilmesi"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Standart birimler ölçümlerin evrensel olarak karşılaştırılmasını sağlar."
-    },
-    {
-      "id": 11,
-      "difficulty": "medium",
-      "category": "Fizik Bilimine Giriş",
-      "question": "Gökkuşağının oluşumu ve merceklerin çalışması fiziğin hangi alt dalının konusudur?",
+      "question": "Bir mühendis, buzdolabının iç kısmından dış ortama ısı aktarılırken harcanan enerjiyi azaltmaya çalışmaktadır.\nBu çalışma öncelikle fiziğin hangi alt dalıyla ilgilidir?",
       "options": [
         "Termodinamik",
         "Optik",
-        "Mekanik",
+        "Atom fiziği",
         "Nükleer fizik",
-        "Katıhâl fiziği"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Işığın kırılması, yansıması ve renklere ayrılması optiğin konusudur."
-    },
-    {
-      "id": 12,
-      "difficulty": "medium",
-      "category": "Fizik Bilimine Giriş",
-      "question": "Aşağıdaki büyüklük–SI birimi eşleştirmelerinden hangisi yanlıştır?",
-      "options": [
-        "Kütle – Kilogram",
-        "Zaman – Saniye",
-        "Akım şiddeti – Amper",
-        "Sıcaklık – Celsius",
-        "Işık şiddeti – Kandela"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Sıcaklığın SI temel birimi kelvindir."
-    },
-    {
-      "id": 13,
-      "difficulty": "medium",
-      "category": "Fizik Bilimine Giriş",
-      "question": "2,5 kg kaç gramdır?",
-      "options": [
-        "2500",
-        "25",
-        "250",
-        "25.000",
-        "0,25"
+        "Yüksek enerji ve plazma fiziği"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "1 kg = 1000 g olduğundan 2,5×1000 = 2500 g'dır."
+      "solution": "Isı aktarımı, sıcaklık ve ısı ile iş arasındaki ilişki termodinamiğin konusudur."
     },
     {
-      "id": 14,
-      "difficulty": "medium",
-      "category": "Fizik Bilimine Giriş",
-      "question": "1 saat 15 dakika kaç saniyedir?",
+      "id": 2,
+      "question": "I. Teleskopta mercek kullanılarak görüntü elde edilmesi\nII. Köprü ayaklarına etki eden kuvvetlerin hesaplanması\nIII. Atom çekirdeğinin bölünmesiyle enerji üretilmesi\nBu olaylarla ilgili fizik alt dalları aşağıdakilerin hangisinde sırasıyla doğru verilmiştir?",
       "options": [
-        "3600",
-        "3615",
-        "4500",
-        "4200",
-        "7500"
+        "Mekanik – Optik – Atom fiziği",
+        "Optik – Termodinamik – Katıhâl fiziği",
+        "Atom fiziği – Mekanik – Optik",
+        "Optik – Mekanik – Nükleer fizik",
+        "Optik – Mekanik – Termodinamik"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "3600 + 15×60 = 3600 + 900 = 4500 s'dir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Mercek ve görüntü optiğin, kuvvet ve denge mekaniğin, çekirdek olayları nükleer fiziğin konusudur."
     },
     {
-      "id": 15,
-      "difficulty": "hard",
-      "category": "Fizik Bilimine Giriş",
-      "question": "Aşağıdakilerin hangisinde verilenlerin tümü temel büyüklüktür?",
+      "id": 3,
+      "question": "Yarı iletken malzemelerin yapısını inceleyerek daha hızlı çalışan bilgisayar çipleri geliştiren bir fizikçinin uzmanlık alanı aşağıdakilerden hangisidir?",
       "options": [
-        "Hız, kütle, zaman",
-        "Kuvvet, uzunluk, ışık şiddeti",
-        "Enerji, sıcaklık, kütle",
-        "Hacim, kütle, madde miktarı",
-        "Uzunluk, kütle, zaman"
+        "Optik",
+        "Mekanik",
+        "Termodinamik",
+        "Katıhâl fiziği",
+        "Nükleer fizik"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Kristal yapılı maddelerin ve yarı iletkenlerin özelliklerini katıhâl fiziği inceler."
+    },
+    {
+      "id": 4,
+      "question": "Aşağıdaki büyüklüklerden hangisi SI'da temel büyüklüktür?",
+      "options": [
+        "Kuvvet",
+        "Elektrik akımı",
+        "Enerji",
+        "Özkütle",
+        "Sürat"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Yedi temel büyüklük uzunluk, kütle, zaman, sıcaklık, elektrik akımı, ışık şiddeti ve madde miktarıdır. Diğerleri bunlardan türetilir."
+    },
+    {
+      "id": 5,
+      "question": "Bir öğrenci deney raporuna şu ölçümleri yazmıştır:\nI. Cismin kütlesi 2 kg'dır.\nII. Cisim doğuya doğru 5 m yer değiştirmiştir.\nIII. Ortamın sıcaklığı 293 K'dir.\nBu ölçümlerin hangilerinde vektörel bir büyüklük belirtilmiştir?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "Yalnız III",
+        "I ve II",
+        "II ve III"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Yer değiştirmenin hem büyüklüğü hem yönü vardır. Kütle ve sıcaklık yalnızca sayı ve birimle ifade edilen skaler büyüklüklerdir."
+    },
+    {
+      "id": 6,
+      "question": "Aşağıdaki büyüklüklerden hangisinin SI'daki birimi yanlış verilmiştir?",
+      "options": [
+        "Kütle – Kilogram",
+        "Uzunluk – Metre",
+        "Işık şiddeti – Candela",
+        "Madde miktarı – Mol",
+        "Sıcaklık – Celsius"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Hız, kuvvet, enerji ve hacim temel büyüklüklerden türetilir."
+      "solution": "SI'da sıcaklığın birimi kelvindir (K)."
     },
     {
-      "id": 16,
-      "difficulty": "hard",
-      "category": "Fizik Bilimine Giriş",
-      "question": "Kuvvetin birimi olan newton, temel birimler cinsinden nasıl yazılır?",
+      "id": 7,
+      "question": "Bir büyüklüğün türetilmiş olması, temel büyüklükler kullanılarak ifade edilebilmesi demektir.\nBuna göre aşağıdakilerin hangisinde verilen büyüklüklerin tümü türetilmiştir?",
+      "options": [
+        "Hız, kuvvet, enerji",
+        "Hız, zaman, kuvvet",
+        "Kütle, ağırlık, enerji",
+        "Hacim, sıcaklık, hız",
+        "Özkütle, uzunluk, güç"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Zaman, kütle, sıcaklık ve uzunluk temel büyüklüktür. Hız, kuvvet ve enerji temel büyüklüklerden türetilir."
+    },
+    {
+      "id": 8,
+      "question": "Aşağıdakilerden hangisi hem türetilmiş hem de vektörel bir büyüklüktür?",
+      "options": [
+        "Kütle",
+        "Kuvvet",
+        "Sıcaklık",
+        "Enerji",
+        "Güç"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Kuvvet kütle, uzunluk ve zamandan türetilir; ayrıca yönü vardır. Enerji ve güç türetilmiştir ama skalerdir."
+    },
+    {
+      "id": 9,
+      "question": "Bir bisikletli önce doğuya 300 m, sonra kuzeye 400 m gitmiştir.\nBisikletlinin yer değiştirmesinin büyüklüğü kaç metredir?",
+      "options": [
+        "100",
+        "350",
+        "500",
+        "600",
+        "700"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Dik iki yer değiştirmenin bileşkesi Pisagor bağıntısıyla bulunur: √(300² + 400²) = 500 m."
+    },
+    {
+      "id": 10,
+      "question": "Aynı doğrultuda ve zıt yönlü iki kuvvetin büyüklükleri 12 N ve 7 N'dur.\nBu kuvvetlerin bileşkesinin büyüklüğü kaç newtondur?",
+      "options": [
+        "5",
+        "7",
+        "9,5",
+        "12",
+        "19"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Zıt yönlü kuvvetlerin bileşkesi büyüklüklerinin farkıdır: 12 − 7 = 5 N. Yönü büyük olanın yönündedir."
+    },
+    {
+      "id": 11,
+      "question": "Fizikte bazı büyüklükler yalnızca sayı ve birimle, bazıları ise ayrıca yönle ifade edilir.\nBuna göre, \"Rüzgâr saatte 40 kilometre hızla esiyor.\" cümlesine aşağıdakilerden hangisi eklenirse rüzgârın hızı eksiksiz ifade edilmiş olur?",
+      "options": [
+        "Havanın sıcaklığı",
+        "Ölçümün saati",
+        "Havanın kütlesi",
+        "Rüzgârın estiği yön",
+        "Ölçüm yerinin yükseltisi"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Hız vektörel bir büyüklüktür; büyüklüğünün yanında yönü de belirtilmelidir."
+    },
+    {
+      "id": 12,
+      "question": "I. CERN: Parçacık fiziği alanında araştırma yapar.\nII. NASA: Uzay ve havacılık araştırmaları yürütür.\nIII. TÜBİTAK: Türkiye'de bilimsel araştırmaları destekler.\nBilim araştırma merkezleriyle ilgili bu bilgilerden hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Üç bilgi de doğrudur."
+    },
+    {
+      "id": 13,
+      "question": "SI'da kuvvetin birimi newton (N) olup kütle (kg), uzunluk (m) ve zaman (s) birimleri cinsinden yazılabilir.\nBuna göre newton aşağıdakilerden hangisine eşittir?",
       "options": [
         "kg·m/s",
         "kg·m/s²",
         "kg·m²/s²",
-        "kg/m·s",
-        "g·m/s"
+        "kg/m·s²",
+        "kg·m²/s³"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "F = m·a olduğundan birimi kg·(m/s²)'dir."
+      "solution": "F = m·a bağıntısında kütlenin birimi kg, ivmenin birimi m/s² olduğundan N = kg·m/s²'dir."
     },
     {
-      "id": 17,
-      "difficulty": "hard",
-      "category": "Fizik Bilimine Giriş",
-      "question": "Aşağıdaki niceliklerden hangisi skalerdir?",
+      "id": 14,
+      "question": "Bir cismin özkütlesi 2,7 g/cm³ olarak ölçülmüştür.\nBu değer SI birimiyle kaç kg/m³'tür?",
       "options": [
-        "Kuvvet",
-        "Yer değiştirme",
-        "İvme",
-        "Sürat",
-        "Hız"
+        "0,27",
+        "27",
+        "270",
+        "2700",
+        "27 000"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Sürat yalnızca büyüklükle belirtilir; diğerlerinde yön de gerekir."
+      "solution": "1 g/cm³ = 1000 kg/m³ olduğundan 2,7 g/cm³ = 2700 kg/m³ olur."
     },
     {
-      "id": 18,
-      "difficulty": "hard",
-      "category": "Fizik Bilimine Giriş",
-      "question": "Birbirine dik 3 N ve 4 N'luk iki kuvvetin bileşkesi kaç N'dur?",
+      "id": 15,
+      "question": "72 km/h süratle giden bir otomobilin sürati kaç m/s'dir?",
       "options": [
-        "5",
-        "7",
-        "1",
-        "12",
-        "25"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Dik vektörlerde bileşke √(3²+4²) = √25 = 5 N'dur."
-    },
-    {
-      "id": 19,
-      "difficulty": "hard",
-      "category": "Fizik Bilimine Giriş",
-      "question": "Aynı doğrultulu ve zıt yönlü 10 N ile 6 N'luk iki kuvvetin bileşkesi kaç N'dur?",
-      "options": [
-        "16",
-        "8",
-        "4",
-        "60",
-        "2"
+        "7,2",
+        "10",
+        "20",
+        "36",
+        "72"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Zıt yönlü kuvvetler çıkarılır: 10−6 = 4 N, büyük kuvvetin yönündedir."
+      "solution": "72 000 m ÷ 3600 s = 20 m/s."
     },
     {
-      "id": 20,
-      "difficulty": "hard",
-      "category": "Fizik Bilimine Giriş",
-      "question": "CERN'de yürütülen çalışmaların temel konusu aşağıdakilerden hangisidir?",
+      "id": 16,
+      "question": "Bir bilim insanı, aynı koşullarda tekrarladığı deneylerde kuramının öngördüğü sonuçtan sürekli farklı bir değer bulmaktadır. Başka laboratuvarlar da aynı farkı ölçmüştür.\nBilimsel bilginin doğasına göre bu durumda yapılması en uygun olan aşağıdakilerden hangisidir?",
       "options": [
-        "Hava tahmini yapılması",
-        "İlaç üretilmesi",
-        "Uydu fırlatılması",
-        "Deprem ölçülmesi",
-        "Parçacık fiziği araştırmaları"
+        "Kuramın gözden geçirilmesi",
+        "Deney sonuçlarının yok sayılması",
+        "Deneylere son verilmesi",
+        "Ölçümlerin kurama göre değiştirilmesi",
+        "Kuramın yasa olarak kabul edilmesi"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Bilimsel bilgi kanıtlarla sınanır. Güvenilir ve tekrarlanabilir veriler kuramla çelişiyorsa kuram gözden geçirilir."
+    },
+    {
+      "id": 17,
+      "question": "Bir öğrenci, ipin uzunluğunun sarkacın bir tam salınım süresini etkileyip etkilemediğini araştırmaktadır.\nBu deneyde öğrencinin değiştirmesi gereken nicelik (bağımsız değişken) aşağıdakilerden hangisidir?",
+      "options": [
+        "Salınım süresi",
+        "Sarkacın kütlesi",
+        "Kronometrenin türü",
+        "Ortamın sıcaklığı",
+        "İpin uzunluğu"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "CERN, hızlandırıcılarda parçacıkları çarpıştırarak maddenin temel yapısını araştırır."
+      "solution": "Etkisi araştırılan nicelik bağımsız değişkendir; burada ipin uzunluğudur. Salınım süresi ölçülen (bağımlı) değişkendir."
+    },
+    {
+      "id": 18,
+      "question": "Bir eczacı, 0,5 gramlık bir ilaç tozunu eşit olarak 250 kapsüle bölmüştür.\nHer kapsülde kaç miligram toz bulunur?",
+      "options": [
+        "0,2",
+        "0,5",
+        "2",
+        "5",
+        "20"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "0,5 g = 500 mg'dır. 500 ÷ 250 = 2 mg."
+    },
+    {
+      "id": 19,
+      "question": "Fiziğin diğer bilimlerle ilişkisi düşünüldüğünde aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+      "options": [
+        "Sinir hücrelerindeki elektriksel iletim – Biyofizik",
+        "Yıldızların ışımasının incelenmesi – Astrofizik",
+        "Bitkilerin sınıflandırılması – Jeofizik",
+        "Tepkimelerde enerji değişimi – Fizikokimya",
+        "MR ile vücudun görüntülenmesi – Tıbbi fizik"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Bitkilerin sınıflandırılması biyolojinin konusudur. Jeofizik, Yer'in yapısını fizik yöntemleriyle inceler."
+    },
+    {
+      "id": 20,
+      "question": "I. Sürat\nII. İvme\nIII. Ağırlık\nBu büyüklüklerden hangileri vektöreldir?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "II ve III"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "İvme ve ağırlık yönlü büyüklüklerdir. Sürat skalerdir; vektörel olan hızdır."
     }
   ]
 }

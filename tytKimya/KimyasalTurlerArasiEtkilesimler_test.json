@@ -9,323 +9,283 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Kimyasal Türler Arası Etkileşimler",
-      "question": "Zıt yüklü iyonlar arasındaki elektrostatik çekime dayalı bağ hangisidir?",
+      "question": "Kimyasal tür; atom, molekül, iyon ve radikal gibi tanecikleri kapsar.\nBuna göre aşağıdakilerin hangisinde kimyasal türün cinsi yanlış verilmiştir?",
       "options": [
-        "London kuvveti",
-        "İyonik bağ",
-        "Kovalent bağ",
-        "Metalik bağ",
-        "Hidrojen bağı"
+        "NH₄⁺ – Molekül",
+        "He – Atom",
+        "CO₂ – Molekül",
+        "Cl⁻ – İyon",
+        "NO₃⁻ – Çok atomlu iyon"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "İyonik bağ katyon ve anyonlar arasındaki elektrostatik çekimdir."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "NH₄⁺ (amonyum) çok atomlu bir iyondur."
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Kimyasal Türler Arası Etkileşimler",
-      "question": "Atomların elektronlarını ortaklaşa kullanmasıyla oluşan bağ hangisidir?",
+      "question": "₁₂Mg ve ₁₇Cl elementleri arasında oluşan bileşiğin formülü aşağıdakilerden hangisidir?",
       "options": [
-        "Metalik bağ",
-        "Hidrojen bağı",
-        "İyon-dipol",
-        "Kovalent bağ",
-        "İyonik bağ"
+        "MgCl",
+        "Mg₂Cl",
+        "Mg₂Cl₃",
+        "MgCl₂",
+        "MgCl₇"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Kovalent bağ ortak elektron çiftleriyle oluşur."
+      "solution": "Mg 2 elektron vererek Mg²⁺, Cl 1 elektron alarak Cl⁻ olur. Yük denkliği için MgCl₂ oluşur."
     },
     {
       "id": 3,
-      "difficulty": "easy",
-      "category": "Kimyasal Türler Arası Etkileşimler",
-      "question": "Metal atomları arasındaki bağ türü hangisidir?",
+      "question": "Al³⁺ ve SO₄²⁻ iyonlarından oluşan bileşiğin formülü aşağıdakilerden hangisidir?",
       "options": [
-        "Metalik bağ",
-        "İyonik bağ",
-        "Kovalent bağ",
-        "Hidrojen bağı",
-        "Dipol-dipol"
+        "AlSO₄",
+        "Al₃(SO₄)₂",
+        "Al(SO₄)₂",
+        "Al₂(SO₄)₃",
+        "Al₂SO₄"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Metallerde değerlik elektronlarının delokalizasyonu metalik bağ oluşturur."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "2 × (+3) + 3 × (−2) = 0 olduğundan Al₂(SO₄)₃'tür."
     },
     {
       "id": 4,
-      "difficulty": "easy",
-      "category": "Kimyasal Türler Arası Etkileşimler",
-      "question": "Moleküller arası etkileşimler kimyasal bağlara göre genel olarak nasıldır?",
+      "question": "Fe₂O₃ bileşiğinin sistematik adı aşağıdakilerden hangisidir?",
       "options": [
-        "Yoktur",
-        "Sadece iyonlarda vardır",
-        "Daha zayıftır",
-        "Daha güçlüdür",
-        "Her zaman eşittir"
+        "Demir(II) oksit",
+        "Demir(III) oksit",
+        "Didemir trioksit",
+        "Demir oksitür",
+        "Demir(VI) oksit"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Moleküller arası etkileşimler genellikle atomlar arası güçlü bağlardan zayıftır."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Oksijen −2 değerliklidir: 3 × (−2) = −6. İki demirin toplam yükü +6, her biri +3'tür."
     },
     {
       "id": 5,
-      "difficulty": "easy",
-      "category": "Kimyasal Türler Arası Etkileşimler",
-      "question": "Hidrojen bağı oluşumunda hidrojen genellikle hangi atomlardan biriyle bağlıdır?",
+      "question": "N₂O₅ bileşiğinin adı aşağıdakilerden hangisidir?",
       "options": [
-        "Na, K veya Li",
-        "Fe, Cu veya Zn",
-        "He, Ne veya Ar",
-        "Ca, Mg veya Ba",
-        "F, O veya N"
+        "Azot(II) oksit",
+        "Azot dioksit",
+        "Pentaazot dioksit",
+        "Diazot pentaoksit",
+        "Diazot trioksit"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Hidrojen bağı için H'nin yüksek elektronegatif F, O veya N ile bağlı olması tipiktir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Ametal-ametal bileşikleri Latince sayılarla adlandırılır: di (2) azot, penta (5) oksit."
     },
     {
       "id": 6,
-      "difficulty": "easy",
-      "category": "Kimyasal Türler Arası Etkileşimler",
-      "question": "Apolar moleküller arasında baskın olabilen zayıf etkileşim hangisidir?",
+      "question": "Aşağıdaki bileşiklerin hangisinde atomlar arasında iyonik bağ bulunur?",
       "options": [
-        "İyon-dipol",
-        "London kuvvetleri",
-        "İyonik bağ",
-        "Hidrojen bağı",
-        "Metalik bağ"
+        "KCl",
+        "CO₂",
+        "HCl",
+        "NH₃",
+        "CH₄"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Geçici dipollerden doğan London kuvvetleri tüm taneciklerde, özellikle apolarlarda önemlidir."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "K metal, Cl ametaldir; aralarında elektron alışverişiyle iyonik bağ oluşur. Diğerleri kovalent bağlıdır."
     },
     {
       "id": 7,
-      "difficulty": "medium",
-      "category": "Kimyasal Türler Arası Etkileşimler",
-      "question": "Polar moleküller arasında görülen etkileşimlerden biri hangisidir?",
+      "question": "Aşağıdaki moleküllerin hangisinde apolar kovalent bağ vardır?",
       "options": [
-        "İyonik kristal bağı",
-        "Yalnız London yokluğu",
-        "Nükleer kuvvet",
-        "Dipol-dipol",
-        "Metalik bağ"
+        "N₂",
+        "HF",
+        "H₂O",
+        "NH₃",
+        "CO₂"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Kalıcı dipollere sahip polar moleküller dipol-dipol etkileşimi gösterebilir."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Aynı cins atomlar elektronları eşit çeker; N₂'deki bağ apolardır. Diğerlerinde atomlar farklıdır ve bağlar polardır."
     },
     {
       "id": 8,
-      "difficulty": "medium",
-      "category": "Kimyasal Türler Arası Etkileşimler",
-      "question": "NaCl bileşiğinde baskın güçlü etkileşim hangisidir?",
+      "question": "₁H ve ₈O atomlarından oluşan H₂O molekülünde kaç tane ortaklanmamış (bağ yapmayan) elektron çifti bulunur?",
       "options": [
-        "İyonik bağ",
-        "Kovalent bağ",
-        "Metalik bağ",
-        "Hidrojen bağı",
-        "London kuvveti"
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Na⁺ ve Cl⁻ iyonları iyonik bağla bir arada tutulur."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Oksijenin 6 değerlik elektronundan 2'si bağ yapımına katılır, kalan 4'ü 2 ortaklanmamış çift oluşturur."
     },
     {
       "id": 9,
-      "difficulty": "medium",
-      "category": "Kimyasal Türler Arası Etkileşimler",
-      "question": "H₂ molekülünde atomları bir arada tutan bağ hangisidir?",
-      "options": [
-        "Hidrojen bağı",
-        "İyon-dipol",
-        "Kovalent bağ",
-        "İyonik bağ",
-        "Metalik bağ"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "İki hidrojen atomu elektron çiftini paylaşarak kovalent bağ oluşturur."
-    },
-    {
-      "id": 10,
-      "difficulty": "medium",
-      "category": "Kimyasal Türler Arası Etkileşimler",
-      "question": "Kimyasal türler arası etkileşimlerin gücü maddenin hangi özelliğini etkileyebilir?",
-      "options": [
-        "Atom numarası",
-        "Proton sayısı",
-        "Element sembolü",
-        "Nötronun yükü",
-        "Kaynama noktası"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Tanecikler arası çekim kuvvetleri arttıkça kaynama gibi fiziksel özellikler değişebilir."
-    },
-    {
-      "id": 11,
-      "difficulty": "medium",
-      "category": "Kimyasal Türler Arası Etkileşimler",
-      "question": "Atom numaraları 12 ve 17 olan magnezyum ile klor arasında oluşan bileşiğin formülü hangisidir?",
-      "options": [
-        "MgCl",
-        "MgCl₂",
-        "Mg₂Cl",
-        "Mg₂Cl₃",
-        "MgCl₃"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Mg 2 elektron verir, her Cl 1 elektron alır; bu nedenle 2 klor gerekir."
-    },
-    {
-      "id": 12,
-      "difficulty": "medium",
-      "category": "Kimyasal Türler Arası Etkileşimler",
-      "question": "Aşağıdakilerden hangisi polar kovalent bağ içerir?",
-      "options": [
-        "H₂",
-        "O₂",
-        "NaCl",
-        "HCl",
-        "N₂"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Farklı ametaller arasındaki bağda elektronlar eşit paylaşılmaz; aynı atomlar arasındaki bağ apolardır, NaCl iyoniktir."
-    },
-    {
-      "id": 13,
-      "difficulty": "medium",
-      "category": "Kimyasal Türler Arası Etkileşimler",
-      "question": "Metallerin elektriği iletmesinin nedeni hangisidir?",
-      "options": [
-        "Serbest hareket eden değerlik elektronları",
-        "Moleküllerden oluşmaları",
-        "Anyon içermeleri",
-        "Özkütlelerinin büyük olması",
-        "Elektron alma eğilimleri"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Metalik bağda değerlik elektronları bir \"elektron denizi\" oluşturur."
-    },
-    {
-      "id": 14,
-      "difficulty": "medium",
-      "category": "Kimyasal Türler Arası Etkileşimler",
-      "question": "Aşağıdaki değişimlerden hangisinde güçlü etkileşimler kopar?",
-      "options": [
-        "Buzun erimesi",
-        "Suyun buharlaşması",
-        "Suyun elektrolizle H₂ ve O₂'ye ayrışması",
-        "İyodun süblimleşmesi",
-        "Kuru buzun gaza dönüşmesi"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Elektrolizde H–O kovalent bağları kopar; moleküllü maddelerin hâl değişiminde zayıf etkileşimler yenilir."
-    },
-    {
-      "id": 15,
-      "difficulty": "hard",
-      "category": "Kimyasal Türler Arası Etkileşimler",
-      "question": "H₂O'nun kaynama noktasının H₂S'den çok yüksek olmasının nedeni hangisidir?",
-      "options": [
-        "Suyun mol kütlesinin daha büyük olması",
-        "H₂S'nin iyonik olması",
-        "Suyun apolar olması",
-        "H₂S'nin metalik bağ içermesi",
-        "Su molekülleri arasında hidrojen bağı bulunması"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Oksijene bağlı hidrojen, komşu su molekülüyle hidrojen bağı kurar."
-    },
-    {
-      "id": 16,
-      "difficulty": "hard",
-      "category": "Kimyasal Türler Arası Etkileşimler",
-      "question": "Soy gaz atomları arasında yalnızca hangi etkileşim bulunur?",
-      "options": [
-        "Hidrojen bağı",
-        "London kuvvetleri",
-        "Dipol-dipol etkileşimi",
-        "İyonik bağ",
-        "İyon-dipol etkileşimi"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Soy gazlar tek atomlu ve apolardır; aralarında yalnızca geçici dipoller oluşur."
-    },
-    {
-      "id": 17,
-      "difficulty": "hard",
-      "category": "Kimyasal Türler Arası Etkileşimler",
-      "question": "Sofra tuzu suda çözündüğünde Na⁺ iyonları ile su molekülleri arasında hangi etkileşim oluşur?",
-      "options": [
-        "London kuvvetleri",
-        "Metalik bağ",
-        "Hidrojen bağı",
-        "İyon-dipol",
-        "Dipol-dipol"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "İyon ile polar molekül arasındaki etkileşim iyon-dipoldür."
-    },
-    {
-      "id": 18,
-      "difficulty": "hard",
-      "category": "Kimyasal Türler Arası Etkileşimler",
-      "question": "İyonik bileşikler için aşağıdakilerden hangisi yanlıştır?",
-      "options": [
-        "Katı hâlde elektriği iyi iletirler",
-        "Erime noktaları yüksektir",
-        "Kristal yapılıdırlar",
-        "Sert ve kırılgandırlar",
-        "Sulu çözeltileri elektriği iletir"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Katı hâlde iyonlar sabittir, akım iletilmez; sıvı hâlde veya suda iyonlar serbest kalır."
-    },
-    {
-      "id": 19,
-      "difficulty": "hard",
-      "category": "Kimyasal Türler Arası Etkileşimler",
-      "question": "N₂ molekülünde iki azot atomu arasında kaç çift elektron paylaşılır? (₇N)",
+      "question": "O₂ molekülündeki oksijen atomları arasında kaç elektron çifti ortaklaşa kullanılır? (₈O)",
       "options": [
         "1",
         "2",
         "3",
-        "5",
+        "4",
         "6"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Azotun 5 değerlik elektronu vardır; oktet için her atom 3 elektron ortaklaşa kullanır (üçlü bağ)."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Her oksijen oktede ulaşmak için 2 elektrona gereksinim duyar; aralarında ikili bağ (2 ortak çift) oluşur."
     },
     {
-      "id": 20,
-      "difficulty": "hard",
-      "category": "Kimyasal Türler Arası Etkileşimler",
-      "question": "F₂, Cl₂, Br₂ ve I₂'den kaynama noktası en yüksek olan hangisidir?",
+      "id": 10,
+      "question": "Moleküllerle ilgili,\nI. CO₂ molekülünde bağlar polar, molekül apolardır.\nII. H₂O polar bir moleküldür.\nIII. CH₄ apolar bir moleküldür.\nyargılarından hangileri doğrudur?",
       "options": [
-        "F₂",
-        "Cl₂",
-        "Br₂",
-        "Hepsi eşittir",
-        "I₂"
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Apolar moleküllerde elektron sayısı arttıkça London kuvvetleri güçlenir ve kaynama noktası yükselir."
+      "solution": "CO₂ doğrusal, CH₄ düzgün dörtyüzlü olduğundan bağ polarlıkları birbirini yok eder. Su kırık doğru biçimindedir ve polardır."
+    },
+    {
+      "id": 11,
+      "question": "Metallerin elektriği iyi iletmesi aşağıdakilerden hangisiyle açıklanır?",
+      "options": [
+        "Atomlar arasında elektron ortaklaşması olmasıyla",
+        "Katı hâlde iyonların serbestçe hareket etmesiyle",
+        "Değerlik elektronlarının serbestçe hareket etmesiyle",
+        "Moleküller arasında hidrojen bağı bulunmasıyla",
+        "Anyon ve katyonların birbirini çekmesiyle"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Metalik bağda pozitif iyonlar bir elektron denizi içindedir; serbest elektronlar akımı iletir."
+    },
+    {
+      "id": 12,
+      "question": "Aşağıdaki maddelerden,\nI. katı NaCl,\nII. erimiş NaCl,\nIII. NaCl'nin sulu çözeltisi\nhangileri elektrik akımını iletir?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "II ve III"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Katı tuzda iyonlar serbest hareket edemez. Erimiş hâlde ve suda iyonlar hareketlidir, akım iletilir."
+    },
+    {
+      "id": 13,
+      "question": "Aşağıdaki maddelerden hangisinin molekülleri arasında hidrojen bağı bulunur?",
+      "options": [
+        "CH₄",
+        "H₂S",
+        "NH₃",
+        "HCl",
+        "CO₂"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Hidrojen bağı, hidrojenin F, O veya N atomuna bağlı olduğu moleküller arasında görülür."
+    },
+    {
+      "id": 14,
+      "question": "Benzer büyüklükteki moleküllerden H₂O'nun kaynama noktasının H₂S'ninkinden çok yüksek olmasının nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Suyun mol kütlesinin daha büyük olması",
+        "Su molekülleri arasında hidrojen bağı bulunması",
+        "H₂S'nin iyonik yapılı olması",
+        "Suyun apolar yapılı olması",
+        "H₂S'de London kuvvetlerinin bulunmaması"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Su molekülleri arasındaki hidrojen bağları, H₂S molekülleri arasındaki etkileşimlerden güçlüdür."
+    },
+    {
+      "id": 15,
+      "question": "F₂, Cl₂, Br₂ ve I₂ moleküllerinin kaynama noktası bu sırada artmaktadır.\nBunun nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Elektron sayısı arttıkça London kuvvetlerinin güçlenmesi",
+        "Molekül içindeki bağın türünün değişmesi",
+        "Moleküllerin polarlığının giderek artması",
+        "Hidrojen bağı sayısının giderek artması",
+        "Moleküllerin iyonik yapıya dönüşmesi"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Bunlar apolar moleküllerdir; aralarında yalnızca London kuvvetleri vardır. Elektron sayısı arttıkça bu kuvvetler güçlenir."
+    },
+    {
+      "id": 16,
+      "question": "NaCl'nin suda çözünmesi sırasında Na⁺ ve Cl⁻ iyonlarıyla su molekülleri arasında oluşan etkileşim aşağıdakilerden hangisidir?",
+      "options": [
+        "Dipol – dipol",
+        "Hidrojen bağı",
+        "London kuvvetleri",
+        "Metalik bağ",
+        "İyon – dipol"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "İyonlar ile polar su molekülleri arasında iyon – dipol etkileşimi oluşur."
+    },
+    {
+      "id": 17,
+      "question": "Aşağıdaki olaylardan hangisi kimyasal değişimdir?",
+      "options": [
+        "Buzun erimesi",
+        "Şekerin suda çözünmesi",
+        "Camın kırılması",
+        "Demirin paslanması",
+        "Naftalinin süblimleşmesi"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Paslanmada demir oksijen ve suyla tepkimeye girer, yeni madde oluşur. Diğerlerinde maddenin kimliği değişmez."
+    },
+    {
+      "id": 18,
+      "question": "Zayıf etkileşimler genellikle 40 kJ/mol'den az, güçlü etkileşimler ise daha çok enerjiyle koparılır.\nSuyun buharlaşması ve suyun elektrolizi ile ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "İkisinde de yalnızca zayıf etkileşimler kopar.",
+        "Buharlaşmada zayıf, elektrolizde güçlü etkileşimler kopar.",
+        "İkisinde de yalnızca güçlü etkileşimler kopar.",
+        "Buharlaşmada güçlü, elektrolizde zayıf etkileşimler kopar.",
+        "İkisi de aynı enerjiyi gerektirir."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Buharlaşmada moleküller birbirinden ayrılır (hidrojen bağları), elektrolizde molekül içindeki O–H kovalent bağları kopar."
+    },
+    {
+      "id": 19,
+      "question": "Lewis elektron nokta gösteriminde ₇N atomunun çevresine kaç nokta konur?",
+      "options": [
+        "2",
+        "3",
+        "5",
+        "7",
+        "8"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Azotun dağılımı 2-5'tir; değerlik elektronları nokta ile gösterilir."
+    },
+    {
+      "id": 20,
+      "question": "Aşağıda verilen iyon adlarından hangisi yanlıştır?",
+      "options": [
+        "OH⁻ – Hidroksit",
+        "NO₃⁻ – Nitrat",
+        "PO₄³⁻ – Fosfat",
+        "NH₄⁺ – Amonyum",
+        "CO₃²⁻ – Sülfat"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "CO₃²⁻ karbonat iyonudur. Sülfat SO₄²⁻'dir."
     }
   ]
 }

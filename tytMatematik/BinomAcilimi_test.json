@@ -9,8 +9,6 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Binom Açılımı",
       "question": "(x + y)⁷ açılımında kaç terim vardır?",
       "options": [
         "5",
@@ -25,8 +23,6 @@
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Binom Açılımı",
       "question": "(2x + 1)⁵ açılımındaki katsayılar toplamı kaçtır?",
       "options": [
         "162",
@@ -41,8 +37,6 @@
     },
     {
       "id": 3,
-      "difficulty": "easy",
-      "category": "Katsayılar",
       "question": "(x + 2)⁴ açılımında x² li terimin katsayısı kaçtır?",
       "options": [
         "12",
@@ -57,8 +51,6 @@
     },
     {
       "id": 4,
-      "difficulty": "easy",
-      "category": "Binom Katsayısı",
       "question": "(x − 1)⁶ açılımında x³ lü terimin katsayısı kaçtır?",
       "options": [
         "−20",
@@ -73,8 +65,6 @@
     },
     {
       "id": 5,
-      "difficulty": "easy",
-      "category": "Sabit Terim",
       "question": "(3x − 2)⁴ açılımındaki sabit terim kaçtır?",
       "options": [
         "16",
@@ -89,8 +79,6 @@
     },
     {
       "id": 6,
-      "difficulty": "medium",
-      "category": "Binom Katsayısı",
       "question": "(x + 1/x)⁶ açılımındaki sabit terim kaçtır?",
       "options": [
         "1",
@@ -105,8 +93,6 @@
     },
     {
       "id": 7,
-      "difficulty": "medium",
-      "category": "Terim Bulma",
       "question": "(x² + 2)⁵ açılımında x⁶ lı terimin katsayısı kaçtır?",
       "options": [
         "10",
@@ -121,8 +107,6 @@
     },
     {
       "id": 8,
-      "difficulty": "medium",
-      "category": "Binom Katsayıları",
       "question": "(x + a)³ açılımında x² li terimin katsayısı 15 olduğuna göre a kaçtır?",
       "options": [
         "2",
@@ -137,8 +121,6 @@
     },
     {
       "id": 9,
-      "difficulty": "medium",
-      "category": "Binom Katsayıları",
       "question": "99³ sayısını hesaplamak için (100 − 1)³ açılımı kullanılıyor.\nBuna göre 99³ kaçtır?",
       "options": [
         "960 099",
@@ -153,8 +135,6 @@
     },
     {
       "id": 10,
-      "difficulty": "medium",
-      "category": "Ortanca Terim",
       "question": "(x + y)ⁿ açılımında baştan 3. terimin katsayısı 28 olduğuna göre n kaçtır?",
       "options": [
         "4",
@@ -169,8 +149,6 @@
     },
     {
       "id": 11,
-      "difficulty": "medium",
-      "category": "Terim Bulma",
       "question": "(x + 3y)⁴ açılımında x³y li terimin katsayısı kaçtır?",
       "options": [
         "4",
@@ -185,8 +163,6 @@
     },
     {
       "id": 12,
-      "difficulty": "medium",
-      "category": "Binom Katsayısı",
       "question": "(2x − y)³ açılımı aşağıdakilerden hangisidir?",
       "options": [
         "8x³ − 6x²y + 12xy² − y³",
@@ -201,8 +177,6 @@
     },
     {
       "id": 13,
-      "difficulty": "medium",
-      "category": "Pascal Üçgeni",
       "question": "(1 + x)⁵ ile (1 − x)⁵ açılımlarının toplamında sabit terim kaçtır?",
       "options": [
         "1",
@@ -217,8 +191,6 @@
     },
     {
       "id": 14,
-      "difficulty": "medium",
-      "category": "Katsayı Bulma",
       "question": "Bir dikdörtgenler prizmasının ayrıtları eşit ve (x + 2) cm uzunluğundadır.\nBu küpün hacminin açılımında x li terimin katsayısı kaçtır?",
       "options": [
         "6",
@@ -233,8 +205,6 @@
     },
     {
       "id": 15,
-      "difficulty": "hard",
-      "category": "Sabit Terim",
       "question": "(x − 2y)⁵ açılımındaki katsayılar toplamı kaçtır?",
       "options": [
         "−94",
@@ -249,8 +219,6 @@
     },
     {
       "id": 16,
-      "difficulty": "hard",
-      "category": "Belirli Terim",
       "question": "Pascal üçgeninin 6. satırı 1, 5, 10, 10, 5, 1 sayılarından oluşmaktadır.\n7. satırdaki en büyük sayı kaçtır?",
       "options": [
         "5",
@@ -265,8 +233,6 @@
     },
     {
       "id": 17,
-      "difficulty": "hard",
-      "category": "Binom Katsayıları",
       "question": "(x + 1)⁸ açılımında x³ lü terimin katsayısı, x⁵ li terimin katsayısının kaç katıdır?",
       "options": [
         "1",
@@ -281,8 +247,6 @@
     },
     {
       "id": 18,
-      "difficulty": "hard",
-      "category": "Tek-Çift Dereceli Terimler",
       "question": "(x + 2)ⁿ açılımındaki sabit terim 64 olduğuna göre katsayılar toplamı kaçtır?",
       "options": [
         "512",
@@ -297,8 +261,6 @@
     },
     {
       "id": 19,
-      "difficulty": "hard",
-      "category": "Terim Katsayısı",
       "question": "C(5, 0) + C(5, 1) + C(5, 2) + C(5, 3) + C(5, 4) + C(5, 5) toplamı kaçtır?",
       "options": [
         "10",
@@ -313,8 +275,6 @@
     },
     {
       "id": 20,
-      "difficulty": "hard",
-      "category": "Binom ve Katsayı",
       "question": "(x − 3)(x + 1)⁴ çarpımının açılımında x² li terimin katsayısı kaçtır?",
       "options": [
         "−14",

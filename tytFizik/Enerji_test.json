@@ -9,323 +9,285 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Enerji",
-      "question": "İş yapabilme yeteneğine ne denir?",
+      "question": "Yatay zeminde duran bir sandığa hareket doğrultusunda 40 N büyüklüğünde yatay kuvvet uygulanarak sandık 5 m kaydırılıyor.\nBu kuvvetin yaptığı iş kaç jouledür?",
       "options": [
-        "Momentum",
-        "Enerji",
-        "Kuvvet",
-        "Basınç",
-        "İvme"
+        "8",
+        "45",
+        "100",
+        "200",
+        "400"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Enerji iş yapabilme yeteneğidir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "W = F·Δx = 40 × 5 = 200 J."
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Enerji",
-      "question": "Enerjinin SI birimi hangisidir?",
+      "question": "Aşağıdaki kuvvetlerden hangisi fiziksel anlamda iş yapar?",
       "options": [
-        "Watt",
-        "Pascal",
-        "Amper",
-        "Joule",
-        "Newton"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Enerjinin SI birimi joule'dür."
-    },
-    {
-      "id": 3,
-      "difficulty": "easy",
-      "category": "Enerji",
-      "question": "Hareket hâlindeki cismin sahip olduğu enerji hangisidir?",
-      "options": [
-        "Kinetik enerji",
-        "Potansiyel enerji",
-        "Isı",
-        "Kimyasal bağ enerjisi",
-        "Nükleer enerji"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Hareketten kaynaklanan enerji kinetik enerjidir."
-    },
-    {
-      "id": 4,
-      "difficulty": "easy",
-      "category": "Enerji",
-      "question": "Kütlesi m, hızı v olan cismin kinetik enerjisi hangi ifadeyle bulunur?",
-      "options": [
-        "Fv",
-        "mg/v",
-        "mv²/2",
-        "mgh",
-        "mv"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Kinetik enerji Ek=mv²/2'dir."
-    },
-    {
-      "id": 5,
-      "difficulty": "easy",
-      "category": "Enerji",
-      "question": "Yer çekimi alanında yüksekte bulunan cismin sahip olduğu enerji hangisidir?",
-      "options": [
-        "Kinetik enerji",
-        "Elektrik akımı",
-        "Momentum",
-        "Basınç enerjisi",
-        "Çekim potansiyel enerjisi"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Yükseklik nedeniyle depolanan enerji çekim potansiyel enerjisidir."
-    },
-    {
-      "id": 6,
-      "difficulty": "easy",
-      "category": "Enerji",
-      "question": "Çekim potansiyel enerjisi hangi bağıntıyla hesaplanır?",
-      "options": [
-        "mv",
-        "mgh",
-        "mv²/2",
-        "F/t",
-        "P/V"
+        "Duvarı itip hareket ettiremeyen işçinin uyguladığı kuvvet",
+        "Yerdeki çantayı kaldıran öğrencinin uyguladığı kuvvet",
+        "Halteri başının üstünde sabit tutan sporcunun kuvveti",
+        "Yatay yolda yürürken çantayı taşıyan kolun düşey kuvveti",
+        "Duran aracı itip oynatamayan sürücünün kuvveti"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Yer yüzeyine yakın bölgede Ep=mgh'dir."
+      "solution": "İş yapılması için cismin kuvvet doğrultusunda yer değiştirmesi gerekir. Çanta yukarı kaldırılırken kuvvet ve yer değiştirme aynı doğrultudadır."
     },
     {
-      "id": 7,
-      "difficulty": "medium",
-      "category": "Enerji",
-      "question": "Sürtünmenin olmadığı sistemde mekanik enerji için hangisi doğrudur?",
+      "id": 3,
+      "question": "Kütlesi 50 kg olan bir öğrenci, yüksekliği 6 m olan merdiveni 10 saniyede çıkıyor.\nÖğrencinin yer çekimine karşı harcadığı ortalama güç kaç watttır? (g = 10 m/s²)",
       "options": [
-        "Sürekli azalır",
-        "Sıfırdır",
-        "Kütleye bağlı değildir",
-        "Korunur",
-        "Sürekli artar"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Sürtünmesiz sistemlerde toplam mekanik enerji korunur."
-    },
-    {
-      "id": 8,
-      "difficulty": "medium",
-      "category": "Enerji",
-      "question": "Gücün tanımı hangisidir?",
-      "options": [
-        "Birim zamanda yapılan iş",
-        "Kuvvet ile zamanın çarpımı",
-        "Enerjinin karesi",
-        "Kütlenin hıza oranı",
-        "Basıncın hacme oranı"
+        "300",
+        "500",
+        "600",
+        "3000",
+        "5000"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Güç yapılan işin zamana oranıdır."
+      "solution": "P = mgh/t = 50 × 10 × 6 / 10 = 300 W."
     },
     {
-      "id": 9,
-      "difficulty": "medium",
-      "category": "Enerji",
-      "question": "Gücün SI birimi hangisidir?",
+      "id": 4,
+      "question": "Kütlesi 1000 kg olan bir otomobilin hızı 10 m/s'den 20 m/s'ye çıkıyor.\nOtomobilin kinetik enerjisindeki artış kaç kilojouledür?",
       "options": [
-        "Pascal",
-        "Metre",
-        "Watt",
-        "Joule",
-        "Newton"
+        "50",
+        "100",
+        "150",
+        "200",
+        "300"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Gücün birimi watt'tır."
+      "solution": "ΔEk = ½·1000·(20² − 10²) = 500 × 300 = 150 000 J = 150 kJ."
     },
     {
-      "id": 10,
-      "difficulty": "medium",
-      "category": "Enerji",
-      "question": "100 J işi 5 saniyede yapan bir sistemin gücü kaç W'tır?",
+      "id": 5,
+      "question": "Bir aracın sürati 3 katına çıkarsa kinetik enerjisi kaç katına çıkar?",
+      "options": [
+        "1,5",
+        "3",
+        "6",
+        "9",
+        "12"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Kinetik enerji süratin karesiyle orantılıdır: 3² = 9."
+    },
+    {
+      "id": 6,
+      "question": "Yerden 20 m yükseklikten serbest bırakılan bir cismin yere çarpma hızı kaç m/s'dir? (Hava direnci önemsizdir, g = 10 m/s²)",
       "options": [
         "5",
         "10",
-        "50",
-        "500",
+        "14",
+        "15",
         "20"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "P=W/t=100/5=20 W."
+      "solution": "mgh = ½mv² olduğundan v = √(2gh) = √400 = 20 m/s. Kütleye bağlı değildir."
     },
     {
-      "id": 11,
-      "difficulty": "medium",
-      "category": "Enerji",
-      "question": "Bir kişi elindeki çantayla yatay yolda sabit hızla yürüyor. Çantayı taşıyan düşey kuvvetin yaptığı iş için hangisi doğrudur?",
+      "id": 7,
+      "question": "Sürtünmesiz bir rayda, 5 m yükseklikteki K noktasından serbest bırakılan 2 kg kütleli cisim, yerdeki L noktasından geçip 3 m yükseklikteki M noktasına çıkıyor.\nCismin M noktasındaki kinetik enerjisi kaç jouledür? (g = 10 m/s²)",
       "options": [
-        "Çantanın ağırlığına eşittir",
-        "Sıfırdır",
-        "Yolun uzunluğuna eşittir",
-        "Kinetik enerjiye eşittir",
-        "Sürekli artar"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Kuvvet düşey, yer değiştirme yataydır; birbirine dik olduklarından bu kuvvet fiziksel anlamda iş yapmaz."
-    },
-    {
-      "id": 12,
-      "difficulty": "medium",
-      "category": "Enerji",
-      "question": "Bir cisme yatay doğrultuda uygulanan 20 N'luk kuvvet, cismi kuvvet yönünde 6 m hareket ettiriyor. Yapılan iş kaç J'dür?",
-      "options": [
-        "26",
-        "14",
-        "60",
-        "120",
-        "3,3"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "W = F·x = 20×6 = 120 J."
-    },
-    {
-      "id": 13,
-      "difficulty": "medium",
-      "category": "Enerji",
-      "question": "Bir cismin sürati 3 katına çıkarsa kinetik enerjisi kaç katına çıkar?",
-      "options": [
-        "9",
-        "3",
-        "6",
-        "27",
-        "1,5"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Kinetik enerji süratin karesiyle orantılıdır: 3² = 9."
-    },
-    {
-      "id": 14,
-      "difficulty": "medium",
-      "category": "Enerji",
-      "question": "Kütlesi 2 kg, sürati 10 m/s olan cismin kinetik enerjisi kaç J'dür?",
-      "options": [
+        "0",
+        "10",
         "20",
-        "200",
-        "100",
-        "50",
-        "40"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "E = ½·m·v² = ½×2×100 = 100 J."
-    },
-    {
-      "id": 15,
-      "difficulty": "hard",
-      "category": "Enerji",
-      "question": "Aşağıdakilerin hangisinde esneklik potansiyel enerjisi depolanmıştır?",
-      "options": [
-        "Yatay yolda giden otomobil",
-        "Durgun suyun yüzeyi",
-        "Yerde duran taş",
-        "Yanan mum",
-        "Gerilmiş yay"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Gerilen veya sıkıştırılan esnek cisimlerde esneklik potansiyel enerjisi birikir."
-    },
-    {
-      "id": 16,
-      "difficulty": "hard",
-      "category": "Enerji",
-      "question": "3 kg kütleli cisim yerden 4 m yüksekliğe çıkarılıyor. Yere göre potansiyel enerjisi kaç J olur? (g = 10 m/s²)",
-      "options": [
-        "12",
-        "120",
-        "70",
         "30",
         "40"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "E = m·g·h = 3×10×4 = 120 J."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Mekanik enerji korunur: 2·10·5 = 100 J. M'de potansiyel enerji 60 J, kinetik enerji 100 − 60 = 40 J'dür."
     },
     {
-      "id": 17,
-      "difficulty": "hard",
-      "category": "Enerji",
-      "question": "Sürtünmesiz ortamda serbest bırakılan cisim düşerken enerjisi nasıl değişir?",
+      "id": 8,
+      "question": "Yay sabiti 200 N/m olan bir yay 0,2 m sıkıştırılıyor.\nYayda depolanan esneklik potansiyel enerjisi kaç jouledür?",
       "options": [
-        "Potansiyel enerji artar, kinetik enerji azalır",
-        "İkisi de artar",
-        "İkisi de azalır",
-        "Potansiyel enerji azalır, kinetik enerji artar",
-        "Toplam mekanik enerji azalır"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Azalan potansiyel enerji kinetik enerjiye dönüşür; toplamları sabit kalır."
-    },
-    {
-      "id": 18,
-      "difficulty": "hard",
-      "category": "Enerji",
-      "question": "Aynı yükü aynı yüksekliğe A vinci 10 s'de, B vinci 20 s'de çıkarıyor. Yükler sabit hızla kaldırıldığına göre hangisi doğrudur?",
-      "options": [
-        "İşler eşit, A'nın gücü B'nin 2 katıdır",
-        "İşler eşit, B'nin gücü A'nın 2 katıdır",
-        "A'nın işi ve gücü daha büyüktür",
-        "B'nin işi daha büyüktür",
-        "Hem işler hem güçler eşittir"
+        "4",
+        "8",
+        "16",
+        "20",
+        "40"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Yapılan iş aynıdır; güç işin zamana oranı olduğundan yarı sürede yapan iki kat güçlüdür."
+      "solution": "E = ½kx² = ½ × 200 × 0,04 = 4 J."
     },
     {
-      "id": 19,
-      "difficulty": "hard",
-      "category": "Enerji",
-      "question": "Verimi %40 olan bir motora 500 J enerji veriliyor. Motorun yaptığı yararlı iş kaç J'dür?",
+      "id": 9,
+      "question": "Bir elektrik motoruna 500 J enerji verildiğinde motor 400 J'lük yararlı iş yapmaktadır.\nMotorun verimi yüzde kaçtır?",
       "options": [
-        "40",
-        "300",
-        "200",
-        "460",
-        "540"
+        "%20",
+        "%50",
+        "%75",
+        "%80",
+        "%125"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Verim = yararlı iş / verilen enerji = 400/500 = %80."
+    },
+    {
+      "id": 10,
+      "question": "Hava direncinin önemsenmediği bir ortamda düşey yukarı atılan bir top yükselirken,\nI. kinetik enerjisi,\nII. yer çekimi potansiyel enerjisi,\nIII. mekanik enerjisi\nniceliklerinden hangileri değişir?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Yararlı iş = 500×0,40 = 200 J; kalanı çoğunlukla ısıya dönüşür."
+      "solution": "Yükselirken hız azaldığı için kinetik enerji azalır, potansiyel enerji aynı miktarda artar. Toplamları olan mekanik enerji değişmez."
     },
     {
-      "id": 20,
-      "difficulty": "hard",
-      "category": "Enerji",
-      "question": "Aşağıdaki enerji kaynaklarından hangisi yenilenebilir değildir?",
+      "id": 11,
+      "question": "Kuvvet – yol grafiğinde, yatay düzlemde duran bir cisme uygulanan yatay kuvvetin 0-4 m arasında 10 N, 4-10 m arasında 5 N olduğu görülmektedir.\nKuvvetin 0-10 m arasında yaptığı iş kaç jouledür?",
       "options": [
-        "Jeotermal",
-        "Rüzgâr",
-        "Güneş",
-        "Biyokütle",
-        "Doğal gaz"
+        "70",
+        "75",
+        "100",
+        "140",
+        "150"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Yapılan iş grafiğin altındaki alandır: 10 × 4 + 5 × 6 = 70 J.",
+      "image": "gorseller/tytFizik/enerji-11.png",
+      "imageQuestion": "Yatay düzlemde duran cisme uygulanan yatay kuvvetin yola göre değişimi verilmiştir. Kuvvetin 0-10 m arasında yaptığı iş kaç jouledür?"
+    },
+    {
+      "id": 12,
+      "question": "I. Rüzgâr\nII. Doğal gaz\nIII. Jeotermal\nIV. Uranyum\nBu enerji kaynaklarından hangileri yenilenebilirdir?",
+      "options": [
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "II ve IV",
+        "III ve IV"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Rüzgâr ve jeotermal enerji doğal süreçlerle sürekli yenilenir. Doğal gaz fosil yakıttır; uranyum da tükenebilir bir kaynaktır."
+    },
+    {
+      "id": 13,
+      "question": "Bir hidroelektrik santralinde barajdaki sudan elektrik üretilene kadar gerçekleşen enerji dönüşümü aşağıdakilerin hangisinde doğru sıralanmıştır?",
+      "options": [
+        "Kimyasal → Isı → Elektrik",
+        "Potansiyel → Kinetik → Elektrik",
+        "Kinetik → Kimyasal → Elektrik",
+        "Nükleer → Potansiyel → Elektrik",
+        "Isı → Kinetik → Elektrik"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Yüksekteki suyun potansiyel enerjisi akarken kinetik enerjiye, türbin ve jeneratörde elektrik enerjisine dönüşür."
+    },
+    {
+      "id": 14,
+      "question": "Gücü 2000 W olan bir elektrikli ısıtıcı günde 3 saat çalıştırılıyor.\nIsıtıcı 30 günde kaç kilowattsaat (kWh) enerji harcar?",
+      "options": [
+        "6",
+        "60",
+        "90",
+        "120",
+        "180"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Doğal gaz fosil yakıttır; oluşumu milyonlarca yıl sürer ve kullanıldıkça tükenir."
+      "solution": "2 kW × 3 h × 30 = 180 kWh."
+    },
+    {
+      "id": 15,
+      "question": "Sürtünmeli yatay yolda 10 m/s hızla kaymakta olan 4 kg kütleli cisim bir süre sonra duruyor.\nBu süreçte sürtünme nedeniyle ısıya dönüşen enerji kaç jouledür?",
+      "options": [
+        "40",
+        "100",
+        "200",
+        "400",
+        "800"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Cismin kinetik enerjisinin tümü ısıya dönüşür: ½ × 4 × 10² = 200 J."
+    },
+    {
+      "id": 16,
+      "question": "Aynı yükü aynı yüksekliğe K vinci 10 saniyede, L vinci 20 saniyede çıkarmaktadır. Kayıplar önemsizdir.\nBuna göre aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Yapılan işler eşit, K'nin gücü daha büyüktür.",
+        "K'nin yaptığı iş ve gücü daha büyüktür.",
+        "Yapılan işler ve güçler eşittir.",
+        "L'nin yaptığı iş daha büyük, güçler eşittir.",
+        "Yapılan işler eşit, L'nin gücü daha büyüktür."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "İş mgh olduğundan eşittir. Güç = iş/süre; işi kısa sürede yapan K'nin gücü 2 kattır."
+    },
+    {
+      "id": 17,
+      "question": "Kütlesi 3 kg olan bir cisim yerden 4 m yükseklikteki rafa sabit hızla çıkarılıyor.\nCisme bu sırada uygulanan kaldırma kuvvetinin yaptığı iş kaç jouledür? (g = 10 m/s²)",
+      "options": [
+        "0",
+        "12",
+        "60",
+        "120",
+        "240"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Sabit hızla kaldırılırken kuvvet ağırlığa eşittir: W = mgh = 3 × 10 × 4 = 120 J."
+    },
+    {
+      "id": 18,
+      "question": "Enerji tasarrufu etiketine göre aynı işi yapan iki buzdolabından K yılda 200 kWh, L yılda 350 kWh enerji harcamaktadır.\nBu bilgiye göre aşağıdakilerden hangisine ulaşılabilir?",
+      "options": [
+        "L daha fazla yararlı iş yapmaktadır.",
+        "K'de enerji kaybı hiç yoktur.",
+        "K'nin verimi L'ninkinden yüksektir.",
+        "L'nin iç hacmi daha büyüktür.",
+        "K, enerjinin korunumuna uymaz."
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "İki dolap aynı işi yaptığına göre daha az enerji harcayanın verimi yüksektir. Hiçbir makinede kayıp tümüyle sıfır değildir."
+    },
+    {
+      "id": 19,
+      "question": "Serbest düşen bir cismin h yüksekliğinden bırakıldıktan sonra kinetik enerjisinin, yer çekimi potansiyel enerjisine eşit olduğu anda yerden yüksekliği kaç h'dir? (Hava direnci önemsizdir.)",
+      "options": [
+        "1/4",
+        "1/2",
+        "1/3",
+        "2/3",
+        "3/4"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Mekanik enerji mgh'dir. Kinetik = potansiyel ise her biri mgh/2 olur; yükseklik h/2'dir."
+    },
+    {
+      "id": 20,
+      "question": "Bir cisme etki eden net kuvvetin yaptığı iş 60 J'dür. Cismin ilk kinetik enerjisi 40 J ise son kinetik enerjisi kaç jouledür?",
+      "options": [
+        "20",
+        "40",
+        "60",
+        "80",
+        "100"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Net kuvvetin yaptığı iş kinetik enerjideki değişime eşittir: 40 + 60 = 100 J."
     }
   ]
 }

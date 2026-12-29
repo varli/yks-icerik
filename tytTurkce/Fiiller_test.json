@@ -9,323 +9,283 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Fiilde Anlam",
-      "question": "Aşağıdaki cümlelerin hangisinde durum fiili vardır?",
+      "question": "Öznenin yaptığı işten nesnenin etkilendiği fiillere iş (kılış) fiili denir.\nAşağıdaki cümlelerin hangisinin yüklemi iş fiilidir?",
       "options": [
-        "Çocuk bütün gece uyudu.",
-        "Babam kapıyı açtı.",
-        "Öğrenci ödevini tamamladı.",
-        "Annem masayı sildi.",
-        "Bahçıvan çiçekleri suladı."
+        "Annem camları sildi.",
+        "Bebek bütün gün uyudu.",
+        "Çocuk içtenlikle güldü.",
+        "Yapraklar erkenden sarardı.",
+        "Dedem çok yaşlandı."
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "'Uyumak' nesne almayan ve öznenin içinde bulunduğu durumu bildiren bir durum fiilidir."
+      "solution": "\"Camları\" nesnesi eylemden etkilenmiştir. \"Uyu-, gül-\" durum; \"sarar-, yaşlan-\" oluş fiilidir."
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Fiilde Anlam",
-      "question": "Aşağıdaki cümlelerin hangisinde iş (kılış) fiili vardır?",
+      "question": "Kendiliğinden gerçekleşen bir değişimi anlatan fiillere oluş fiili denir.\nAşağıdaki cümlelerin hangisinin yüklemi oluş fiilidir?",
       "options": [
-        "Çocuk biraz önce uyandı.",
-        "Çiçekler baharda açtı.",
-        "Öğretmen tahtaya bir cümle yazdı.",
-        "Yaşlı adam uzun süre oturdu.",
-        "Bebek bütün gece uyudu."
+        "Kapıyı yavaşça kapattı.",
+        "Sahilde uzun süre yürüdü.",
+        "Mektubu dün gece yazdı.",
+        "Kanepeye uzandı.",
+        "Domatesler güneşte kızardı."
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "'Yazmak' nesne alabilen ve öznenin bir varlık üzerinde gerçekleştirdiği işi bildiren kılış fiilidir."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Kızarmak zamanla, kendiliğinden gerçekleşen bir değişimdir."
     },
     {
       "id": 3,
-      "difficulty": "easy",
-      "category": "Fiilde Anlam",
-      "question": "Aşağıdaki cümlelerin hangisinde oluş fiili vardır?",
+      "question": "Aşağıdaki cümlelerin hangisinde geniş zaman eki, geçmiş zaman anlamında kullanılmıştır?",
       "options": [
-        "Çocuk kapıyı kapattı.",
-        "Yapraklar sonbaharda sarardı.",
-        "Öğrenciler soruları çözdü.",
-        "Babam gazeteyi okudu.",
-        "Annem yemeği hazırladı."
+        "Mustafa Kemal, 19 Mayıs 1919'da Samsun'a çıkar.",
+        "Her sabah bir bardak süt içer.",
+        "Buralara kışın çok kar yağar.",
+        "Kardeşim erken uyur.",
+        "Belki akşam bize gelirler."
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "'Sararmak', öznenin iradesi dışında zaman içinde gerçekleşen bir değişimi bildirdiği için oluş fiilidir."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Olay geçmişte gerçekleşmiştir ama yüklem geniş zamanla çekimlenmiştir. Buna zaman (anlam) kayması denir."
     },
     {
       "id": 4,
-      "difficulty": "easy",
-      "category": "Kip",
-      "question": "Aşağıdaki cümlelerin hangisinde görülen geçmiş zaman kullanılmıştır?",
+      "question": "Aşağıdaki cümlelerin hangisinin yüklemi dilek kiplerinden biriyle çekimlenmiştir?",
       "options": [
-        "Yarın seni arayacağım.",
-        "Dün akşam eve geç geldim.",
-        "Her sabah erken kalkarım.",
-        "Şimdi kitap okuyorum.",
-        "Birazdan dışarı çıkmalıyım."
+        "Dün akşam erken yattı.",
+        "Bu akşam erken yatacak.",
+        "Kardeşim şimdi yatıyor.",
+        "Dedem hep erken yatar.",
+        "Bu akşam erken yatmalısın."
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "'Geldim' fiilindeki '-di' eki görülen geçmiş zaman ekidir."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "\"-malı\" gereklilik kipidir ve dilek kiplerindendir. Diğerleri haber (bildirme) kipleridir."
     },
     {
       "id": 5,
-      "difficulty": "easy",
-      "category": "Kip",
-      "question": "Aşağıdaki cümlelerin hangisinde geniş zaman kullanılmıştır?",
+      "question": "Aşağıdaki cümlelerin hangisinin yüklemi istek kipiyle çekimlenmiştir?",
       "options": [
-        "Her hafta sonu dedemi ziyaret ederim.",
-        "Dün sinemaya gittik.",
-        "Şu anda ders çalışıyor.",
-        "Yarın toplantıya katılacak.",
-        "Bu kitabı mutlaka okumalısın."
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "'Ederim' fiilindeki '-er' eki geniş zaman anlamı taşır."
-    },
-    {
-      "id": 6,
-      "difficulty": "medium",
-      "category": "Kip",
-      "question": "Aşağıdaki cümlelerin hangisinde gelecek zaman kullanılmıştır?",
-      "options": [
-        "Sabah erkenden yola çıktık.",
-        "Her gün düzenli yürür.",
-        "Akşam seni mutlaka arayacağım.",
-        "Şimdi biraz dinleniyorum.",
-        "Geçen hafta bu kitabı okumuş."
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "'Arayacağım' fiilindeki '-acak/-ecek' eki gelecek zaman ekidir."
-    },
-    {
-      "id": 7,
-      "difficulty": "medium",
-      "category": "Kip",
-      "question": "Aşağıdaki cümlelerin hangisinde öğrenilen geçmiş zaman kullanılmıştır?",
-      "options": [
-        "Dün seni okulda gördüm.",
-        "Bu kitabı geçen yıl okudum.",
-        "Ahmet sınavı kazanmış.",
-        "Yarın erkenden yola çıkacağız.",
-        "Her akşam yürüyüş yapar."
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "'Kazanmış' fiilindeki '-mış' eki öğrenilen geçmiş zamanı bildirir."
-    },
-    {
-      "id": 8,
-      "difficulty": "medium",
-      "category": "Dilek Kipleri",
-      "question": "Aşağıdaki cümlelerin hangisinde gereklilik kipi vardır?",
-      "options": [
-        "Biraz daha dikkatli olmalısın.",
-        "Keşke bize de gelsen.",
-        "Kapıyı hemen kapat.",
-        "Yarın bize gelecek.",
-        "Her sabah erken kalkar."
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "'Olmalısın' fiilindeki '-malı/-meli' eki gereklilik kipidir."
-    },
-    {
-      "id": 9,
-      "difficulty": "medium",
-      "category": "Dilek Kipleri",
-      "question": "Aşağıdaki cümlelerin hangisinde şart kipi kullanılmıştır?",
-      "options": [
-        "Derslerine düzenli çalışırsan başarılı olursun.",
-        "Keşke biraz daha erken gelseydin.",
-        "Bu kitabı mutlaka oku.",
-        "Yarın seni arayacağım.",
-        "Şimdi eve gidiyorum."
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "'Çalışırsan' fiilindeki '-sa/-se' eki şart kipidir."
-    },
-    {
-      "id": 10,
-      "difficulty": "medium",
-      "category": "Dilek Kipleri",
-      "question": "Aşağıdaki cümlelerin hangisinde istek kipi vardır?",
-      "options": [
-        "Biraz dinlenelim.",
-        "Dün seni aradım.",
-        "Yarın buraya geleceğim.",
-        "Her gün kitap okurum.",
-        "Bu işi hemen bitirmelisin."
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "'Dinlenelim' fiilindeki '-e/-a' istek kipi eki, bir isteği bildirir."
-    },
-    {
-      "id": 11,
-      "difficulty": "medium",
-      "category": "Kişi Ekleri",
-      "question": "'Yarın erkenden yola çıkacağız.' cümlesindeki fiil kaçıncı çoğul kişiyle çekimlenmiştir?",
-      "options": [
-        "Birinci tekil kişi",
-        "İkinci tekil kişi",
-        "Üçüncü tekil kişi",
-        "Birinci çoğul kişi",
-        "Üçüncü çoğul kişi"
+        "Sen biraz dinlen.",
+        "Keşke biraz dinlense.",
+        "Biraz dinlenmelisin.",
+        "Hadi, biraz dinlenelim.",
+        "Birazdan dinlenecek."
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "'Çıkacağız' fiilindeki '-ız' kişi eki birinci çoğul kişiyi, yani 'biz'i bildirir."
+      "solution": "\"-elim\" istek kipinin birinci çoğul kişisidir. Diğerleri sırasıyla emir, dilek-şart, gereklilik ve gelecek zamandır."
+    },
+    {
+      "id": 6,
+      "question": "\"Siz bu konuda yanılmazsınız.\"\nBu cümlenin yükleminin kipi ve kişisi aşağıdakilerin hangisinde doğru verilmiştir?",
+      "options": [
+        "Geniş zaman – ikinci çoğul kişi",
+        "Şimdiki zaman – ikinci çoğul kişi",
+        "Geniş zaman – üçüncü çoğul kişi",
+        "Gereklilik – ikinci çoğul kişi",
+        "Geniş zaman – ikinci tekil kişi"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "\"-maz\" geniş zamanın olumsuzu, \"-sınız\" ikinci çoğul kişi ekidir."
+    },
+    {
+      "id": 7,
+      "question": "Aşağıdaki cümlelerin hangisinin yüklemi geçişsiz (nesne almayan) bir fiildir?",
+      "options": [
+        "Kitabı bir günde okudu.",
+        "Pencereyi sonuna kadar açtı.",
+        "Kuşlar gökyüzünde süzüldü.",
+        "Akşama güzel bir yemek pişirdi.",
+        "Arkadaşını parkta gördü."
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "\"Süzül-\" fiiline \"neyi, kimi\" soruları yöneltilemez. Diğer fiiller nesne almıştır."
+    },
+    {
+      "id": 8,
+      "question": "Aşağıdaki cümlelerin hangisinin yüklemi edilgen çatılıdır?",
+      "options": [
+        "Çocuk sabah erkenden giyindi.",
+        "Köyün yolu geçen yıl yapıldı.",
+        "İki dost sıkıca kucaklaştı.",
+        "Annem kapıyı açtı.",
+        "Kardeşim aynada tarandı."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Yolu yapan belli değildir. \"Giyindi, tarandı\" dönüşlü; \"kucaklaştı\" işteş; \"açtı\" etkendir."
+    },
+    {
+      "id": 9,
+      "question": "Aşağıdaki cümlelerin hangisinin yüklemi işteş çatılıdır?",
+      "options": [
+        "Hava bugün güzelleşti.",
+        "Çocuk bütün gün çalıştı.",
+        "Amcam köye yerleşti.",
+        "Eski dostlar yıllarca mektuplaştı.",
+        "Gölün yüzeyi katılaştı."
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Mektuplaşmak karşılıklı yapılır. Diğerlerinde sözcük \"-ş\" sesi içerse de karşılıklı ya da birlikte yapma anlamı yoktur."
+    },
+    {
+      "id": 10,
+      "question": "Öznenin işi başkasına yaptırdığını bildiren fiillere ettirgen fiil denir.\nAşağıdaki cümlelerin hangisinin yüklemi ettirgendir?",
+      "options": [
+        "Tamirci saati onardı.",
+        "Saat yere düşünce kırıldı.",
+        "Saat dün gece durdu.",
+        "Saat bir haftada onarıldı.",
+        "Babam saatini tamirciye onarttı."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "İşi yapan tamirci, yaptıran babadır: onar-t-."
+    },
+    {
+      "id": 11,
+      "question": "Aşağıdaki cümlelerin hangisinde tezlik fiili kullanılmıştır?",
+      "options": [
+        "Kapıyı kendisi açabilir.",
+        "Kapıyı bir açıver.",
+        "Merdivenden düşeyazdı.",
+        "Sen burada bekleyedur.",
+        "Kapıyı yavaşça açtı."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "\"-ıver\" tezlik (çabukluk) bildirir. Diğerlerinde yeterlik, yaklaşma ve sürerlik fiilleri ile basit bir fiil vardır."
     },
     {
       "id": 12,
-      "difficulty": "medium",
-      "category": "Olumsuzluk",
-      "question": "Aşağıdaki cümlelerin hangisinde fiil olumsuz çekimlenmiştir?",
+      "question": "Aşağıdaki cümlelerin hangisinde gelecek zaman eki, emir anlamında kullanılmıştır?",
       "options": [
-        "Dün akşam seni aradım.",
-        "Bu sabah kahvaltı yapmadım.",
-        "Yarın erkenden çıkacağım.",
-        "Her gün kitap okurum.",
-        "Şimdi seni dinliyorum."
+        "Yarın yağmur yağacak.",
+        "Bu oda akşama kadar toplanacak!",
+        "Okul haftaya açılacak.",
+        "Gelecek yıl mezun olacak.",
+        "Tren birazdan kalkacak."
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "'Yapmadım' fiili '-ma' olumsuzluk ekiyle çekimlenmiştir."
+      "solution": "Cümle bir bildirim değil, buyruk taşımaktadır: \"Toplansın!\""
     },
     {
       "id": 13,
-      "difficulty": "medium",
-      "category": "Soru",
-      "question": "Aşağıdaki cümlelerin hangisinde fiilin soru biçimi kullanılmıştır?",
+      "question": "Aşağıdaki cümlelerin hangisinde şimdiki zaman eki, geniş zaman (alışkanlık) anlamında kullanılmıştır?",
       "options": [
-        "Dün seni okulda gördüm.",
-        "Yarın bizimle gelecek misin?",
-        "Bu kitabı çok beğendim.",
-        "Her sabah yürüyüş yaparım.",
-        "Şimdi biraz dinleniyorum."
+        "Bak, kar yağıyor.",
+        "Şu an yemek yiyor.",
+        "Her yaz köye gidiyoruz.",
+        "Şimdi ders çalışıyorum.",
+        "Birisi kapıyı çalıyor."
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "'Gelecek misin?' yapısında soru anlamı 'mi' soru edatıyla sağlanmıştır."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "\"Her yaz\" sözü işin alışkanlık olduğunu gösterir: \"Her yaz köye gideriz.\""
     },
     {
       "id": 14,
-      "difficulty": "medium",
-      "category": "Birleşik Zaman",
-      "question": "Aşağıdaki cümlelerin hangisinde fiil birleşik zamanlıdır?",
+      "question": "Aşağıdaki cümlelerin hangisinin yüklemi emir kipiyle çekimlenmiştir?",
       "options": [
-        "Her sabah erken kalkarım.",
-        "Dün seni aradım.",
-        "Çocukken burada oynardık.",
-        "Yarın Ankara'ya gideceğim.",
-        "Şimdi ders çalışıyorum."
+        "Kapıyı kimse açmamalı.",
+        "Kapıyı kimse açmasın.",
+        "Keşke kapıyı açsa.",
+        "Kapıyı birlikte açalım.",
+        "Kapıyı kimse açmıyor."
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "'Oynardık' fiili geniş zamanın hikâyesi biçimindedir ve birleşik zamanlıdır."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "\"-sın\" emir kipinin üçüncü tekil kişi ekidir."
     },
     {
       "id": 15,
-      "difficulty": "hard",
-      "category": "Kip Anlamı",
-      "question": "Aşağıdaki cümlelerin hangisinde geniş zaman eki, gelecek zaman anlamında kullanılmıştır?",
+      "question": "Sabah erkenden (I) kalktı. Yüzünü (II) yıkadı. Aynanın karşısında (III) tarandı. Kahvaltısını (IV) hazırladı. Sonra yola (V) çıktı.\nBu parçadaki numaralanmış fiillerden hangisi dönüşlü çatılıdır?",
       "options": [
-        "Her sabah saat yedide kalkarım.",
-        "Yarın seni okul çıkışında alırım.",
-        "Su yüz derecede kaynar.",
-        "Babam hafta sonları gazete okur.",
-        "Bu otobüs her saat başı kalkar."
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "'Alırım' biçim olarak geniş zamanla çekimlenmiş, ancak 'yarın' sözcüğü nedeniyle gelecek zaman anlamı kazanmıştır."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "\"Taran-\" fiilinde özne hem işi yapmakta hem işten etkilenmektedir."
     },
     {
       "id": 16,
-      "difficulty": "hard",
-      "category": "Kip Anlamı",
-      "question": "Aşağıdaki cümlelerin hangisinde şimdiki zaman eki, gelecek zaman anlamında kullanılmıştır?",
+      "question": "Aşağıdaki cümlelerin hangisinde eylemin, konuşan tarafından görülmediği ve sonradan öğrenildiği anlaşılmaktadır?",
       "options": [
-        "Şimdi odasında ders çalışıyor.",
-        "Her gün okula yürüyerek gidiyor.",
-        "Yarın sabah Ankara'ya gidiyorum.",
-        "Çocuk bahçede oynuyor.",
-        "Annem mutfakta yemek hazırlıyor."
+        "Dün gece buraya kar yağmış.",
+        "Dün gece buraya kar yağdı.",
+        "Buraya her kış kar yağar.",
+        "Şu an kar yağıyor.",
+        "Yarın kar yağacak."
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "'Gidiyorum' şimdiki zamanla çekimlenmiş olsa da 'yarın sabah' ifadesi nedeniyle gelecek zaman anlamındadır."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "\"-mış\" öğrenilen (duyulan) geçmiş zaman ekidir; konuşan, kar yağarken olaya tanık olmamıştır."
     },
     {
       "id": 17,
-      "difficulty": "hard",
-      "category": "Birleşik Zaman",
-      "question": "'Seni daha önce de burada görmüştüm.' cümlesindeki fiilin birleşik zamanı aşağıdakilerden hangisidir?",
+      "question": "Geçişsiz bir fiil \"-t, -r, -dır\" ekleriyle geçişli yapılırsa oldurgan fiil oluşur.\nBuna göre aşağıdaki cümlelerin hangisinin yüklemi oldurgandır?",
       "options": [
-        "Geniş zamanın hikâyesi",
-        "Şimdiki zamanın hikâyesi",
-        "Öğrenilen geçmiş zamanın hikâyesi",
-        "Gelecek zamanın hikâyesi",
-        "Gereklilik kipinin hikâyesi"
+        "Mektubu kardeşine yazdırdı.",
+        "Metni öğrenciye okuttu.",
+        "Duvarı ustaya boyattı.",
+        "Perdeyi terziye diktirdi.",
+        "Annem bebeği uyuttu."
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "'Görmüştüm' fiili '-miş' öğrenilen geçmiş zaman eki ile '-di' hikâye ekinin birleşmesiyle oluşmuştur."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "\"Uyu-\" geçişsizdir, \"uyut-\" geçişli olmuştur. \"Yaz-, oku-, boya-, dik-\" zaten geçişlidir; ek alınca ettirgen olurlar."
     },
     {
       "id": 18,
-      "difficulty": "hard",
-      "category": "Fiilde Yapı",
-      "question": "Aşağıdaki fiillerden hangisi türemiş fiildir?",
+      "question": "\"Kapıyı açtı, ışığı yaktı, koltuğa oturup uyudu.\"\nBu cümlede kaç çekimli fiil vardır?",
       "options": [
-        "gelmek",
-        "bakmak",
-        "temizlemek",
-        "almak",
-        "görmek"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "'Temizlemek' fiili 'temiz' isminden '-le' yapım ekiyle türetilmiştir."
+      "solution": "\"Açtı, yaktı, uyudu\" kip ve kişi bildirir. \"Oturup\" fiilimsidir, çekimli fiil değildir."
     },
     {
       "id": 19,
-      "difficulty": "hard",
-      "category": "Fiilde Yapı",
-      "question": "Aşağıdaki cümlelerin hangisinde birleşik fiil vardır?",
+      "question": "Aşağıdaki cümlelerin hangisinde geniş zaman eki, cümleye olasılık anlamı katmıştır?",
       "options": [
-        "Çocuk bahçede koştu.",
-        "Soruyu sonunda fark etti.",
-        "Babam gazeteyi okudu.",
-        "Öğrenciler sınıfa girdi.",
-        "Annem yemeği hazırladı."
+        "Dünya, Güneş'in çevresinde döner.",
+        "Her sabah sahilde yürür.",
+        "Dedem çayı şekersiz içer.",
+        "Bakarsın, akşama doğru yağmur yağar.",
+        "Ay, Dünya'nın çevresinde dolanır."
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "'Fark etti' isim + yardımcı fiil biçiminde kurulmuş birleşik fiildir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "\"Bakarsın\" sözüyle birlikte yağmurun yağması olasılık olarak dile getirilmiştir. Diğerleri genel gerçek ya da alışkanlıktır."
     },
     {
       "id": 20,
-      "difficulty": "hard",
-      "category": "Fiil Bilgisi",
-      "question": "Aşağıdaki cümlelerin hangisinde hem birleşik zamanlı hem de olumsuz çekimlenmiş bir fiil vardır?",
+      "question": "I. Çocuk koştu.\nII. Elindeki kalemdi.\nIII. Hava güzelleşti.\nBu cümlelerin hangilerinin yüklemi fiildir?",
       "options": [
-        "Dün seni aramadım.",
-        "Eskiden bu kadar geç kalmazdı.",
-        "Yarın bizimle gelmeyecek.",
-        "Şimdi hiç konuşmuyor.",
-        "Her sabah erken kalkmaz."
+        "Yalnız I",
+        "Yalnız III",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "'Kalmazdı' fiili geniş zamanın olumsuzu üzerine hikâye eki almıştır; bu nedenle hem olumsuz hem birleşik zamanlıdır."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "\"Koştu\" ve \"güzelleşti\" fiildir. \"Kalemdi\", ek fiil almış bir isimdir."
     }
   ]
 }

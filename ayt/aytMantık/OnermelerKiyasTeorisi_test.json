@@ -6,25 +6,285 @@
   "questionCount": 20,
   "version": 1,
   "questions": [
-    {"id":1,"difficulty":"orta","category":"Basit önerme","question":"Tek bir yargı bildiren ve başka önermelere bağlanmayan önermeye ne ad verilir?","options":["Basit önerme","Bileşik önerme","Kıyas","Çıkarım","Safsata"],"answer":0,"answerLetter":"A","solution":"Tek bir yargı içeren ve bağlaçla birleşmemiş önermeler basit önermedir."},
-    {"id":2,"difficulty":"orta","category":"Bileşik önerme","question":"İki veya daha fazla basit önermenin bağlaçlarla birleştirilmesiyle oluşan önerme hangisidir?","options":["Bileşik önerme","Tekil önerme","Tümel önerme","Tanım","Terim"],"answer":0,"answerLetter":"A","solution":"Birden fazla önermenin mantıksal bağlaçlarla birleşmesi bileşik önerme oluşturur."},
-    {"id":3,"difficulty":"orta","category":"Değilleme","question":"Bir önermenin doğruluk değerini tersine çeviren işlem aşağıdakilerden hangisidir?","options":["Değilleme","Birleşme","Ayrılma","Koşul","Özdeşlik"],"answer":0,"answerLetter":"A","solution":"Değilleme, doğru önermeyi yanlışa; yanlış önermeyi doğruya dönüştürür."},
-    {"id":4,"difficulty":"orta","category":"Değilleme","question":"p önermesi doğruysa ‘p değil’ önermesinin doğruluk değeri nedir?","options":["Yanlış","Doğru","Belirsiz","Hem doğru hem yanlış","Önerme değildir"],"answer":0,"answerLetter":"A","solution":"Bir önermenin değili, önermenin doğruluk değerinin tersidir; p doğruysa p değil yanlıştır."},
-    {"id":5,"difficulty":"orta","category":"Ve bağlacı","question":"‘p ve q’ bileşik önermesi hangi durumda doğrudur?","options":["p ve q birlikte doğruysa","En az biri doğruysa","İkisi de yanlışsa","p yanlış q doğruysa","Her durumda"],"answer":0,"answerLetter":"A","solution":"Ve bağlacında bileşik önermenin doğru olması için iki öncülün de doğru olması gerekir."},
-    {"id":6,"difficulty":"orta","category":"Veya bağlacı","question":"‘p veya q’ önermesi hangi durumda yanlıştır?","options":["p ve q ikisi de yanlışsa","p doğru q yanlışsa","p yanlış q doğruysa","İkisi de doğruysa","Hiçbir durumda"],"answer":0,"answerLetter":"A","solution":"Kapsayıcı veya bağlacında yalnızca iki önermenin de yanlış olduğu durumda bileşik önerme yanlıştır."},
-    {"id":7,"difficulty":"orta","category":"Koşullu önerme","question":"‘p ise q’ koşullu önermesi hangi durumda yanlıştır?","options":["p doğru, q yanlışsa","p ve q doğruysa","p yanlış, q doğruysa","İkisi de yanlışsa","Her durumda"],"answer":0,"answerLetter":"A","solution":"Koşullu önerme yalnızca öncül doğru ve sonuç yanlış olduğunda yanlıştır."},
-    {"id":8,"difficulty":"orta","category":"Karşılıklı koşul","question":"‘p ancak ve ancak q’ önermesi hangi durumda doğrudur?","options":["p ve q aynı doğruluk değerine sahipse","p doğru q yanlışsa","p yanlış q doğruysa","İkisi de yanlış olamazsa","Sadece p doğruysa"],"answer":0,"answerLetter":"A","solution":"Karşılıklı koşulda iki önerme aynı doğruluk değerine sahip olduğunda bileşik önerme doğrudur."},
-    {"id":9,"difficulty":"orta","category":"Totoloji","question":"Doğruluk tablosundaki bütün durumlarda doğru olan bileşik önermeye ne ad verilir?","options":["Totoloji","Çelişki","Olanaklı önerme","Safsata","Tikel önerme"],"answer":0,"answerLetter":"A","solution":"Her doğruluk durumunda doğru olan önerme totolojidir."},
-    {"id":10,"difficulty":"orta","category":"Çelişki","question":"Doğruluk tablosundaki bütün durumlarda yanlış olan önermeye ne ad verilir?","options":["Çelişki","Totoloji","Özdeşlik","Kıyas","Analoji"],"answer":0,"answerLetter":"A","solution":"Her durumda yanlış olan bileşik önerme çelişkidir."},
-    {"id":11,"difficulty":"orta","category":"Kıyas","question":"Kıyas aşağıdakilerden hangisini ifade eder?","options":["İki öncülden zorunlu bir sonuç çıkarma","Tek örnekten genelleme yapma","Kavramı açıklama","Soru sorma","Tanım yapma"],"answer":0,"answerLetter":"A","solution":"Kıyas, iki öncül ve bunlardan zorunlu olarak çıkan sonuçtan oluşan tümdengelimsel akıl yürütmedir."},
-    {"id":12,"difficulty":"orta","category":"Kıyas unsurları","question":"Kıyasın sonucuna ulaşmayı sağlayan önermelere ne ad verilir?","options":["Öncül","Sonuç","Terim","Kavram","Tanım"],"answer":0,"answerLetter":"A","solution":"Sonucu destekleyen ve sonuçtan önce verilen önermeler öncül olarak adlandırılır."},
-    {"id":13,"difficulty":"orta","category":"Kıyas unsurları","question":"‘Bütün insanlar ölümlüdür. Sokrates insandır. O hâlde Sokrates ölümlüdür.’ kıyasında orta terim hangisidir?","options":["İnsan","Sokrates","Ölümlü","Bütün","O hâlde"],"answer":0,"answerLetter":"A","solution":"İnsan terimi iki öncülde bulunur, sonuçta bulunmaz; bu nedenle orta terimdir."},
-    {"id":14,"difficulty":"orta","category":"Kıyas türü","question":"Genel önermelerden özel bir sonuca ulaşan kıyas türü hangisidir?","options":["Tümdengelim","Tümevarım","Analoji","Benzetme","Tanım"],"answer":0,"answerLetter":"A","solution":"Tümdengelim, genelden özele doğru zorunlu çıkarım yapar."},
-    {"id":15,"difficulty":"orta","category":"Kıyas geçerliliği","question":"Bir kıyasın geçerli olması neye bağlıdır?","options":["Sonucun öncüllerden zorunlu olarak çıkmasına","Sonucun uzun olmasına","Öncüllerin çok sayıda olmasına","Kişisel kanaate","Konunun ilginç olmasına"],"answer":0,"answerLetter":"A","solution":"Geçerli kıyasta biçimsel yapı, öncüller doğru kabul edildiğinde sonucu zorunlu kılmalıdır."},
-    {"id":16,"difficulty":"orta","category":"Önermelerin karşıtlığı","question":"Tümel olumlu ve tümel olumsuz önermeler arasındaki ilişki aşağıdakilerden hangisidir?","options":["Karşıtlık","Altıklık","Çelişiklik","Eşdeğerlik","Özdeşlik"],"answer":0,"answerLetter":"A","solution":"A ve E tipi önermeler, ikisi birlikte doğru olamasa da birlikte yanlış olabilir; bu ilişki karşıtlıktır."},
-    {"id":17,"difficulty":"orta","category":"Önermelerin karşıtlığı","question":"Tümel olumlu ile tikel olumsuz önermeler arasındaki ilişki nedir?","options":["Çelişiklik","Karşıtlık","Altıklık","Eşdeğerlik","Bağımsızlık"],"answer":0,"answerLetter":"A","solution":"A tipi tümel olumlu ile O tipi tikel olumsuz önermeler çelişiktir; biri doğruysa diğeri yanlıştır."},
-    {"id":18,"difficulty":"orta","category":"Doğruluk tablosu","question":"İki basit önermeden oluşan bir doğruluk tablosunda kaç farklı durum bulunur?","options":["4","2","3","6","8"],"answer":0,"answerLetter":"A","solution":"n önerme için durum sayısı 2^n’dir. İki önerme için 2²=4 durum vardır."},
-    {"id":19,"difficulty":"orta","category":"Mantıksal eşdeğerlik","question":"p ve p önermesinin eşdeğeri aşağıdakilerden hangisidir?","options":["p","p değil","Doğruluk değeri olmayan ifade","Her zaman yanlış","q"],"answer":0,"answerLetter":"A","solution":"Aynı önerme ile yapılan ‘ve’ işlemi önermenin kendisine eşdeğerdir: p ve p = p."},
-    {"id":20,"difficulty":"zor","category":"Önermeler ve kıyas","question":"Aşağıdakilerden hangisi yanlıştır?","options":["Koşullu önerme yalnızca öncül doğru sonuç yanlışken yanlıştır","Totoloji her durumda doğrudur","Çelişki her durumda yanlıştır","Kıyas öncül ve sonuçtan oluşur","Ve bağlacı en az bir önerme doğruysa doğrudur"],"answer":4,"answerLetter":"E","solution":"Ve bağlacı ancak iki önerme de doğruysa doğrudur; en az birinin doğru olması veya bağlacının özelliğidir. Bu nedenle E yanlıştır."}
+    {
+      "id": 1,
+      "question": "\"Bazı kitaplar resimli değildir.\" önermesinin nicelik ve nitelik bakımından türü ve sembolü aşağıdakilerin hangisinde doğru verilmiştir?",
+      "options": [
+        "Tikel olumlu - I",
+        "Tümel olumsuz - E",
+        "Tümel olumlu - A",
+        "Tikel olumsuz - E",
+        "Tikel olumsuz - O"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "\"Bazı\" tikelliği, \"değildir\" olumsuzluğu gösterir. Tikel olumsuz önermenin sembolü O'dur."
+    },
+    {
+      "id": 2,
+      "question": "\"Her öğrenci bu soruyu çözmüştür.\" önermesinin yanlış olduğu bilinmektedir.\n\nBuna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+      "options": [
+        "Hiçbir öğrenci bu soruyu çözmemiştir.",
+        "Bazı öğrenciler bu soruyu çözmüştür.",
+        "Bazı öğrenciler bu soruyu çözmemiştir.",
+        "Yalnızca bir öğrenci bu soruyu çözmüştür.",
+        "Çözenler çözmeyenlerden fazladır."
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "A yanlışsa çelişiği olan O doğrudur: En az bir öğrenci çözmemiştir. Hiç kimsenin çözmediği ya da bazılarının çözdüğü ise kesin değildir."
+    },
+    {
+      "id": 3,
+      "question": "\"Bazı metaller sıvıdır.\" önermesi doğrudur.\n\nBuna göre aşağıdaki önermelerden hangisi kesinlikle yanlıştır?",
+      "options": [
+        "Bazı metaller sıvı değildir.",
+        "Bütün metaller sıvıdır.",
+        "Bazı sıvılar metaldir.",
+        "Cıva bir metaldir.",
+        "Hiçbir metal sıvı değildir."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "I önermesinin çelişiği E'dir. I doğruysa E kesinlikle yanlıştır. O ve A önermelerinin doğruluğu ise yalnızca bu bilgiden bilinemez."
+    },
+    {
+      "id": 4,
+      "question": "\"Hiçbir kuş memeli değildir.\" (E) önermesi doğru olduğuna göre karşı olum karesindeki öteki önermelerin değerleri aşağıdakilerin hangisinde doğru verilmiştir?",
+      "options": [
+        "A yanlış, I doğru, O doğru",
+        "A belirsiz, I yanlış, O doğru",
+        "A yanlış, I belirsiz, O belirsiz",
+        "A yanlış, I yanlış, O doğru",
+        "A doğru, I yanlış, O yanlış"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "E doğruysa karşıtı A yanlış, çelişiği I yanlış, altığı O doğrudur."
+    },
+    {
+      "id": 5,
+      "question": "Karşı olum karesinde iki önermenin ikisi birden doğru olabilmekte, ama ikisi birden yanlış olamamaktadır.\n\nBu iki önerme aşağıdakilerden hangisidir?",
+      "options": [
+        "I ile O",
+        "A ile E",
+        "A ile O",
+        "E ile I",
+        "A ile I"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Bu ilişki alt karşıtlıktır ve iki tikel önerme arasında bulunur. A ile E ise ikisi birden yanlış olabilir, doğru olamaz. A ile I (altıklık) ikisi de yanlış olabilir."
+    },
+    {
+      "id": 6,
+      "question": "\"Bütün sınıf gezide eğlendi.\" önermesiyle \"Sınıftan hiç kimse gezide eğlenmedi.\" önermesini tartışan iki öğrenciden biri, ikisinin de yanlış olabileceğini söylemiştir.\n\nBu öğrencinin dayandığı ilişki aşağıdakilerden hangisidir?",
+      "options": [
+        "Çelişiklik",
+        "Alt karşıtlık",
+        "Altıklık",
+        "Üst karşıtlık",
+        "Eşdeğerlik"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "A ile E arasında üst karşıtlık vardır. Öğrencilerin bir bölümü eğlenip bir bölümü eğlenmediyse iki önerme de yanlış olur."
+    },
+    {
+      "id": 7,
+      "question": "\"Hiçbir balık kuş değildir.\" önermesinin düz döndürmesi aşağıdakilerden hangisidir?",
+      "options": [
+        "Bazı kuşlar balık değildir.",
+        "Hiçbir kuş balık değildir.",
+        "Bazı kuşlar balıktır.",
+        "Her kuş balık olmayandır.",
+        "Bazı balıklar kuş değildir."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "E önermesinin düz döndürmesi yine E'dir: Özne ile yüklem yer değiştirir, nicelik ve nitelik korunur."
+    },
+    {
+      "id": 8,
+      "question": "\"Her gül çiçektir.\" önermesinin düz döndürmesinin \"Her çiçek güldür.\" olmamasının nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Önermenin olumsuz hâle gelmesi",
+        "Çiçeğin kaplamının gülden geniş olması",
+        "Gülün içleminin çiçekten yoksul olması",
+        "İki kavramın ayrık olması",
+        "Önermenin tekil olması"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Çiçek, gül olmayan bireyleri de içine alır. Bu nedenle A önermesinin düz döndürmesi tikeldir: \"Bazı çiçekler güldür.\""
+    },
+    {
+      "id": 9,
+      "question": "\"Her sporcu disiplinlidir.\" önermesinin ters döndürmesi aşağıdakilerden hangisidir?",
+      "options": [
+        "Her disiplinli sporcudur.",
+        "Bazı disiplinliler sporcudur.",
+        "Her sporcu olmayan disiplinli olmayandır.",
+        "Her disiplinli olmayan sporcu olmayandır.",
+        "Bazı disiplinli olmayanlar sporcudur."
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "A'nın ters döndürmesi yine A'dır. Yüklemin olumsuzu özne, öznenin olumsuzu yüklem olur. Disiplinli olmayan biri sporcu olamaz."
+    },
+    {
+      "id": 10,
+      "question": "Aşağıdaki önerme türlerinden hangisinin düz döndürmesi yapılamaz, ama ters döndürmesi yapılabilir?",
+      "options": [
+        "Tümel olumlu",
+        "Tümel olumsuz",
+        "Tikel olumsuz",
+        "Tikel olumlu",
+        "Tekil olumlu"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "O önermesinin düz döndürmesi yoktur, ters döndürmesi yine O'dur. I önermesinde ise durum tersidir: Düz döndürmesi vardır, ters döndürmesi yoktur."
+    },
+    {
+      "id": 11,
+      "question": "Bütün memeliler omurgalıdır.\nBütün yunuslar memelidir.\nO hâlde bütün yunuslar omurgalıdır.\n\nBu kıyasın büyük, küçük ve orta terimleri sırasıyla aşağıdakilerden hangisidir?",
+      "options": [
+        "Omurgalı - yunus - memeli",
+        "Yunus - omurgalı - memeli",
+        "Memeli - yunus - omurgalı",
+        "Omurgalı - memeli - yunus",
+        "Yunus - memeli - omurgalı"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Sonucun yüklemi büyük terim (omurgalı), öznesi küçük terim (yunus), sonuçta yer almayan ortak terim ise orta terimdir (memeli)."
+    },
+    {
+      "id": 12,
+      "question": "Her kedi canlıdır.\nHer köpek canlıdır.\nO hâlde her köpek kedidir.\n\nBu kıyasın geçersiz olmasının nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "İki öncülün de olumsuz olması",
+        "İki öncülün de tikel olması",
+        "Orta terimin hiçbir öncülde bütün kaplamıyla alınmaması",
+        "Sonucun öncüllerden zayıf olması",
+        "Orta terimin sonuçta yer alması"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "\"Canlı\" iki öncülde de olumlu önermenin yüklemidir, yani kaplamının yalnızca bir bölümüyle alınmıştır. Kediler ve köpekler canlıların farklı bölümleri olabilir."
+    },
+    {
+      "id": 13,
+      "question": "Hiçbir sürüngen memeli değildir.\nHiçbir kuş sürüngen değildir.\n\nBu öncüllerle ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Hiçbir kuş memeli değildir sonucu çıkar.",
+        "İki olumsuz öncülden sonuç çıkmaz.",
+        "Bazı kuşlar memelidir sonucu çıkar.",
+        "İki tikel öncülden sonuç çıkmaz.",
+        "Her kuş memelidir sonucu çıkar."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Kıyas kuralına göre öncüllerin en az biri olumlu olmalıdır. \"Hiçbir kuş memeli değildir\" doğru bir önermedir, ama bu öncüllerden zorunlu olarak çıkmaz."
+    },
+    {
+      "id": 14,
+      "question": "Hiçbir tembel başarılı değildir.\nBazı öğrenciler tembeldir.\n\nBu öncüllerden zorunlu olarak çıkan sonuç aşağıdakilerden hangisidir?",
+      "options": [
+        "Hiçbir öğrenci başarılı değildir.",
+        "Bazı öğrenciler başarılı değildir.",
+        "Bazı öğrenciler başarılıdır.",
+        "Bütün başarılılar öğrencidir.",
+        "Bazı tembeller başarılıdır."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Öncüllerden biri olumsuz, biri tikeldir; sonuç zayıf olana uyar ve tikel olumsuz olur."
+    },
+    {
+      "id": 15,
+      "question": "- Hiçbir M P değildir.\n- Bütün S'ler M'dir.\n\nBu öncüllerdeki orta terimin yeri ve sonuç aşağıdakilerin hangisinde doğru verilmiştir?",
+      "options": [
+        "1. şekil - Hiçbir S P değildir.",
+        "2. şekil - Hiçbir S P değildir.",
+        "1. şekil - Bütün S'ler P'dir.",
+        "3. şekil - Bazı S'ler P'dir.",
+        "4. şekil - Bazı P'ler S'dir."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Orta terim (M) büyük öncülde özne, küçük öncülde yüklemdir: 1. şekil. Öncüllerden biri olumsuz olduğu için sonuç olumsuzdur."
+    },
+    {
+      "id": 16,
+      "question": "\"Alüminyum metaldir, o hâlde iletkendir.\" diyen kişi, \"Bütün metaller iletkendir.\" öncülünü söylememiştir.\n\nBu kıyas türü aşağıdakilerden hangisidir?",
+      "options": [
+        "Sorit",
+        "Dilem",
+        "Entimem",
+        "Zincirleme kıyas",
+        "Seçmeli kıyas"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Öncüllerinden biri ya da sonucu söylenmeyen kıyasa entimem (örtük kıyas) denir. Günlük konuşmada sık kullanılır."
+    },
+    {
+      "id": 17,
+      "question": "Yağmur yağarsa maç ertelenir.\nMaç ertelenmedi.\n\nBu öncüllerden zorunlu olarak çıkan sonuç aşağıdakilerden hangisidir?",
+      "options": [
+        "Yağmur yağdı.",
+        "Maç yarın oynanacak.",
+        "Yağmur yağsa da maç oynanır.",
+        "Maç başka nedenle ertelenebilir.",
+        "Yağmur yağmadı."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Art bileşen (maçın ertelenmesi) değillenmiştir. Bu durumda ön bileşen de değillenir: Yağmur yağsaydı maç ertelenirdi."
+    },
+    {
+      "id": 18,
+      "question": "Bir öğrenci şöyle akıl yürütmüştür:\n\"Çalışırsam sınavı geçerim. Sınavı geçtim. O hâlde çalışmışım.\"\n\nBu çıkarımla ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Geçerlidir; art bileşen onaylanmıştır.",
+        "Geçersizdir; ön bileşen onaylanmıştır.",
+        "Geçerlidir; art bileşen değillenmiştir.",
+        "Geçersizdir; başka bir nedenle de geçmiş olabilir.",
+        "Geçersizdir; öncüllerin ikisi de yanlıştır."
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Koşul önermesinde art bileşenin doğru olması ön bileşenin doğru olduğunu göstermez. Öğrenci soruların kolay olması gibi bir nedenle de geçmiş olabilir."
+    },
+    {
+      "id": 19,
+      "question": "\"Doğruyu söylersem arkadaşım kırılır, söylemezsem vicdanım rahatsız olur. Ya söyleyeceğim ya söylemeyeceğim. Her durumda üzüleceğim.\"\n\nBu akıl yürütme aşağıdakilerden hangisidir?",
+      "options": [
+        "Dilem",
+        "Sorit",
+        "Entimem",
+        "Analoji",
+        "Tam tümevarım"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "İki seçenek sunulup ikisinin de istenmeyen bir sonuca götürdüğü gösterilmiştir. Bu kıyas türüne dilem (ikilem) denir."
+    },
+    {
+      "id": 20,
+      "question": "Bütün insanlar taştır.\nBütün taşlar canlıdır.\nO hâlde bütün insanlar canlıdır.\n\nBu çıkarımla ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Geçersizdir; çünkü öncülleri yanlıştır.",
+        "Geçerlidir; çünkü sonucu doğrudur.",
+        "Geçersizdir; çünkü sonucu yanlıştır.",
+        "Geçerlidir; öncülleri de sonucu da yanlıştır.",
+        "Geçerlidir; öncülleri yanlış, sonucu doğrudur."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Geçerlilik biçime bağlıdır: Her A B ise, her B C ise, her A C'dir. Öncüllerin gerçekte yanlış olması biçimi bozmaz. Sonucun doğru olması ise geçerliliğin nedeni değildir."
+    }
   ]
 }

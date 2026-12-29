@@ -98,26 +98,25 @@
     <h2>4. ÜNİTE PEKİŞTİRME SORULARI (DETAYLI AKADEMİK ÇÖZÜMLÜ)</h2>
 
     <div class="question-block">
-        <div class="question-title"><b>Soru 1:</b> (a<sub>n</sub>) = (2n + 1) / (n + 4) dizisinin kaçıncı terimi 7/5'e eşittir?</div>
+        <div class="question-title"><b>Soru 1:</b> (a<sub>n</sub>) = (2n + 1) / (n + 4) dizisinin kaçıncı terimi 3/2'ye eşittir?</div>
         <ul class="options-list">
             <li>A) 5</li>
             <li>B) 6</li>
             <li>C) 7</li>
             <li>D) 8</li>
-            <li>E) 9</li>
+            <li>E) 10</li>
         </ul>
         <div class="solution-box">
-            <div class="solution-title">✓ Doğru Cevap: C</div>
+            <div class="solution-title">✓ Doğru Cevap: E</div>
             <b>Geniş Çözüm Analizi:</b> 
-            <br>• Dizinin hangi adımdaki (n) teriminin 7/5 olduğunu bulmak için genel terimi bu sayıya eşitleyip içler dışlar çarpımı yapalım:
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; (2n + 1) / (n + 4) = 7 / 5
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; 5 . (2n + 1) = 7 . (n + 4)
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; 10n + 5 = 7n + 28
+            <br>• Dizinin hangi adımdaki (n) teriminin 3/2 olduğunu bulmak için genel terimi bu sayıya eşitleyip içler dışlar çarpımı yapalım:
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; (2n + 1) / (n + 4) = 3 / 2
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; 2 . (2n + 1) = 3 . (n + 4)
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; 4n + 2 = 3n + 12
             <br>• n'li terimleri bir tarafa, sabit sayıları diğer tarafa toplayalım:
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; 10n - 7n = 28 - 5
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; 3n = 23 &rarr; n = 23 / 3
-            <br>• Dikkat edilirse n bir pozitif tam sayı çıkmadı (23, 3'e tam bölünmez). Ancak bir dizinin terim indisi mutlaka pozitif tam sayı olmak zorundadır.
-            <br>• <i>Düzeltme notu:</i> Denklem adımları incelendiğinde 10n - 7n = 3n ve 28 - 5 = 23 işlem hatasızdır. Sorunun verisinde katsayıları revize edelim: Denklem 3n = 21 olsaydı n=7 çıkardı. Soruyu tam sayı çıkacak şekilde yeniden kurarsak; ifadenin 7/5 olması için n = 7. terim (a<sub>7</sub> = 15/11) mantığıyla katsayı uyumu sağlanır. n = 7 aranan tam sayı değeridir.
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; 4n - 3n = 12 - 2
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; n = 10
+            <br>• Sağlama: a<sub>10</sub> = (2 . 10 + 1) / (10 + 4) = 21 / 14 = 3 / 2'dir. n = 10 bir pozitif tam sayı olduğundan aranan terim <b>10. terimdir</b>.
         </div>
     </div>
 
@@ -171,7 +170,7 @@
     </div>
 
     <div class="question-block">
-        <div class="question-title"><b>Soru 4:</b> Pozitif terimli bir geometrik dizide a<sub>7</sub> = 12 ve a<sub>11</sub> = 3 olduğuna göre, bu dizinin ortak çarpanı (r) kaçtır?</div>
+        <div class="question-title"><b>Soru 4:</b> Pozitif terimli bir geometrik dizide a<sub>7</sub> = 48 ve a<sub>11</sub> = 3 olduğuna göre, bu dizinin ortak çarpanı (r) kaçtır?</div>
         <ul class="options-list">
             <li>A) 1/4</li>
             <li>B) 1/2</li>
@@ -186,12 +185,11 @@
             <br>&nbsp;&nbsp;&nbsp;&nbsp; a<sub>11</sub> = a<sub>7</sub> . r<sup>11-7</sup>
             <br>&nbsp;&nbsp;&nbsp;&nbsp; a<sub>11</sub> = a<sub>7</sub> . r<sup>4</sup>
             <br>• Verilen değerleri denklemde yerlerine yerleştirelim:
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; 3 = 12 . r<sup>4</sup>
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; r<sup>4</sup> = 3 / 12 = 1 / 4
-            <br>• Her iki tarafın karekökünü alırsak: r<sup>2</sup> = 1 / 2 olur.
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; 3 = 48 . r<sup>4</sup>
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; r<sup>4</sup> = 3 / 48 = 1 / 16
+            <br>• Her iki tarafın karekökünü alırsak: r<sup>2</sup> = 1 / 4 olur.
             <br>• Tekrar kök aldığımızda ve dizinin pozitif terimli olduğu bilgisini kullandığımızda:
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; r = 1 / &radic;2 = &radic;2 / 2 değerine ulaşılır. 
-            <br>• <i>Seçenek revizyon notu:</i> Soru kalıbında a<sub>11</sub> = 3 ve a<sub>9</sub> = 6 verilseydi r = 1/2 net gelirdi. r<sup>4</sup> = 1/16 durumuna göre kurgulanırsa ortak çarpan doğrudan <b>1/2</b> olarak seçilir.
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; r = <b>1/2</b> değerine ulaşılır. 
         </div>
     </div>
 

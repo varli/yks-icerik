@@ -9,323 +9,283 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Nokta",
-      "question": "Aşağıdaki cümlelerin hangisinde nokta (.) doğru kullanılmıştır?",
+      "question": "Çantasında ne ararsan vardı ( ) kalem ( ) defter ( ) pusula ( )\nBu cümlede ayraçla gösterilen yerlere sırasıyla aşağıdaki noktalama işaretlerinden hangisi getirilmelidir?",
       "options": [
-        "Toplantı saat 14.30'da başlayacak.",
-        "Toplantı saat 14:30.da başlayacak.",
-        "Toplantı saat 14,30'da başlayacak.",
-        "Toplantı saat 14.30,da başlayacak.",
-        "Toplantı saat 14;30'da başlayacak."
+        "(;) (,) (,) (.)",
+        "(:) (,) (,) (…)",
+        "(,) (;) (;) (…)",
+        "(:) (;) (,) (?)",
+        "(.) (,) (,) (!)"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Saat ve dakika gösteren sayıları birbirinden ayırmak için nokta kullanılabilir: 14.30."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Açıklama ve örnek verilecek cümleden sonra iki nokta, eş görevli sözcükler arasında virgül, örneklerin sürdüğünü göstermek için üç nokta konur."
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Virgül",
-      "question": "Aşağıdaki cümlelerin hangisinde virgül (,) eş görevli sözcükleri ayırmak için kullanılmıştır?",
+      "question": "Aşağıdaki cümlelerin hangisinde soru işareti yanlış kullanılmıştır?",
       "options": [
-        "Ali, buraya gelir misin?",
-        "Pazardan elma, armut, portakal aldık.",
-        "Evet, seni dinliyorum.",
-        "Ankara, Türkiye'nin başkentidir.",
-        "Arkadaşım, sanırım, yarın gelecek."
+        "Bu işi kimin yaptığını bilmiyorum?",
+        "Dün akşam neredeydin?",
+        "Sana bu kitabı kim verdi?",
+        "Yunus Emre (1240?-1321) sade bir dil kullandı.",
+        "Yarın hava nasıl olacak acaba?"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "'Elma, armut, portakal' aynı görevdeki sözcüklerdir ve virgülle ayrılmıştır."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "İçinde soru sözcüğü bulunsa da soru sormayan cümlenin sonuna nokta konur. Bilinmeyen ya da kesin olmayan tarihler için soru işareti kullanılabilir."
     },
     {
       "id": 3,
-      "difficulty": "easy",
-      "category": "Soru İşareti",
-      "question": "Aşağıdaki cümlelerin hangisinin sonuna soru işareti (?) getirilmelidir?",
+      "question": "Aşağıdaki cümlelerin hangisinin sonuna ünlem işareti getirilmelidir?",
       "options": [
-        "Bana neden haber vermedin",
-        "Keşke sen de bizimle gelsen",
-        "Bugün hava ne kadar güzel",
-        "Sakın buradan ayrılma",
-        "Yarın erkenden yola çıkacağız"
+        "Sütü ocağa kim koydu",
+        "Sütü ocaktan almayı unutmuş",
+        "Süt taşınca ocağı sildi",
+        "Eyvah, süt taştı",
+        "Sütün neden taştığını sordu"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Doğrudan soru anlamı taşıyan 'Bana neden haber vermedin?' cümlesinin sonuna soru işareti getirilir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "\"Eyvah\" telaş ve korku bildirir; bu tür cümlelerin sonuna ünlem konur."
     },
     {
       "id": 4,
-      "difficulty": "easy",
-      "category": "Ünlem",
-      "question": "Aşağıdaki cümlelerin hangisinde ünlem işareti (!) kullanılması uygundur?",
+      "question": "Aşağıdaki cümlelerin hangisinde virgül, eş görevli sözcükleri ayırmak için kullanılmıştır?",
       "options": [
-        "Eyvah, otobüsü kaçırdık",
-        "Yarın seni arayacağım",
-        "Kitabı masaya bıraktım",
-        "Bugün hava serin",
-        "Toplantı saat üçte başlayacak"
+        "Pazardan elma, üzüm ve incir aldık.",
+        "Evet, seni dün gördüm.",
+        "Sevgili Arkadaşım, mektubunu aldım.",
+        "Kapı açıldı, içeri bir çocuk girdi.",
+        "O, bu konuyu herkesten iyi bilir."
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "'Eyvah' korku, kaygı ve üzüntü bildiren bir ünlem olduğu için cümlenin sonunda ünlem işareti kullanılabilir."
+      "solution": "\"Elma, üzüm, incir\" aynı görevdeki (nesne) sözcüklerdir. Diğerlerinde virgülün görevi farklıdır."
     },
     {
       "id": 5,
-      "difficulty": "easy",
-      "category": "İki Nokta",
-      "question": "Aşağıdaki cümlelerin hangisinde iki nokta (:) kendisinden sonra örnekler verileceğini göstermek için kullanılmıştır?",
+      "question": "Aşağıdaki cümlelerin hangisinde iki nokta (:), kendisinden önceki cümleyi açıklayan bir sözden önce kullanılmıştır?",
       "options": [
-        "Çantamda üç şey vardı: kitap, defter ve kalem.",
-        "Saat 09.30'da okulda ol.",
-        "Bana şöyle dedi: Yarın geliyorum.",
-        "Ankara'ya gittik; ancak onu göremedik.",
-        "Sevgili Arkadaşım, seni çok özledim."
+        "Öğretmen sordu: \"Kim anlatacak?\"",
+        "Tarhana için şunlar gerekir: yoğurt, un, domates.",
+        "Ayşe: Kapıyı açar mısın?",
+        "Atatürk diyor ki: \"Yurtta sulh, cihanda sulh.\"",
+        "Tek bir isteği vardı: köyüne dönmek."
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "İki noktadan sonra 'kitap, defter ve kalem' örnekleri sıralanmıştır."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "\"Köyüne dönmek\" sözü, isteğin ne olduğunu açıklar. Diğerlerinde iki nokta aktarılan sözden, sıralanan örneklerden ve konuşan kişinin adından sonra kullanılmıştır."
     },
     {
       "id": 6,
-      "difficulty": "medium",
-      "category": "Noktalı Virgül",
-      "question": "Aşağıdaki cümlelerin hangisinde noktalı virgül (;) doğru kullanılmıştır?",
+      "question": "Aşağıdaki cümlelerin hangisinde nokta, sıra bildirmek için kullanılmıştır?",
       "options": [
-        "Pazardan elma, armut; marketten süt, ekmek aldık.",
-        "Bugün; okula erken gittim.",
-        "Ali; ve Ayşe bize geldi.",
-        "Kitabı okudum; çünkü çok merak ediyordum.",
-        "Sabah; erkenden uyandım."
+        "Yazar, 3. kitabını tamamladı.",
+        "Dr. Ayla Hanım izinliymiş.",
+        "Tören 19.05.2025 tarihinde yapıldı.",
+        "Uçak saat 07.45'te indi.",
+        "Bu akşam bize gelecekler."
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Kendi içinde virgüller bulunan iki grubu birbirinden ayırmak için noktalı virgül kullanılmıştır."
+      "solution": "\"3. kitap\", üçüncü kitap demektir. Diğerlerinde nokta kısaltma, tarih, saat ve cümle bitişi için kullanılmıştır."
     },
     {
       "id": 7,
-      "difficulty": "medium",
-      "category": "Üç Nokta",
-      "question": "Aşağıdaki cümlelerin hangisinde üç nokta (...) tamamlanmamış bir cümlenin sonunda kullanılmıştır?",
+      "question": "Ne güzel bir sabah ( ) Kuşlar, çiçekler, bulutlar ( ) Her şey yerli yerinde ( ) Peki sen neredesin ( )\nBu parçada ayraçla gösterilen yerlere sırasıyla aşağıdakilerden hangisi getirilmelidir?",
       "options": [
-        "Sana o kadar çok şey anlatacaktım ki...",
-        "Toplantı 12.05'te başladı.",
-        "Ankara, İstanbul, İzmir... büyük şehirlerimizdendir.",
-        "Kim bilir şimdi nerede?",
-        "Eyvah! Anahtarımı unuttum."
+        "(?) (.) (,) (!)",
+        "(,) (;) (?) (.)",
+        "(!) (…) (.) (?)",
+        "(.) (:) (!) (…)",
+        "(;) (!) (…) (,)"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Cümle tamamlanmadan kesildiği için sonunda üç nokta kullanılmıştır."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Coşku bildiren cümleden sonra ünlem, örneklerin süreceğini gösteren eksiltili cümleden sonra üç nokta, yargı cümlesinden sonra nokta, soru cümlesinden sonra soru işareti konur."
     },
     {
       "id": 8,
-      "difficulty": "medium",
-      "category": "Kısa Çizgi",
-      "question": "Aşağıdakilerin hangisinde kısa çizginin (-) kullanım amacı diğerlerinden farklıdır?",
+      "question": "Dedem erkenden kalkar (I), bahçeye iner. Gülleri, karanfilleri sular (II); domatesleri, biberleri toplar. Bir gün ona sordum (III): \"Neden bu kadar erken kalkıyorsun?\" Dedem, \"Toprak uykucuyu sevmez (IV).\" dedi. Sonra gülümseyerek bana bir domates uzattı (V)?\nBu parçadaki numaralanmış noktalama işaretlerinden hangisi yanlış kullanılmıştır?",
       "options": [
-        "Türkçe-İngilizce sözlük",
-        "Ankara-İstanbul yolu",
-        "Türkiye-Almanya maçı",
-        "Ural-Altay dilleri",
-        "2025-2026 eğitim yılı"
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "İlk dört örnekte kısa çizgi iki kavram arasında ilişki/bağlantı kurarken '2025-2026' ifadesinde iki tarih arasındaki süreyi gösterir."
+      "solution": "Son cümle soru sormaz, bir olayı bildirir; sonuna nokta konmalıdır."
     },
     {
       "id": 9,
-      "difficulty": "medium",
-      "category": "Uzun Çizgi",
-      "question": "Karşılıklı konuşmalarda konuşan kişinin sözünden önce aşağıdaki noktalama işaretlerinden hangisi kullanılır?",
+      "question": "Aşağıdaki cümlelerin hangisinde noktalı virgül doğru kullanılmıştır?",
       "options": [
-        "Kısa çizgi (-)",
-        "Uzun çizgi (—)",
-        "Eğik çizgi (/)",
-        "İki nokta (:)",
-        "Noktalı virgül (;)"
+        "Bugün; hava çok güzel.",
+        "Manavdan elma, armut; fırından ekmek, simit aldım.",
+        "Kitabı; masanın üzerine bıraktı.",
+        "Annem; ve babam yola çıktı.",
+        "Yarın; erkenden kalkacağım."
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Metinlerde konuşma satırlarının başında uzun çizgi (konuşma çizgisi) kullanılır."
+      "solution": "Virgülle ayrılmış tür ya da takımları birbirinden ayırmak için noktalı virgül konur."
     },
     {
       "id": 10,
-      "difficulty": "medium",
-      "category": "Tırnak İşareti",
-      "question": "Aşağıdaki cümlelerin hangisinde tırnak işareti (\") doğru kullanılmıştır?",
+      "question": "Aşağıdaki cümlelerin hangisinde, anlam karışıklığını önlemek için özneden sonra virgül konması gerekir?",
       "options": [
-        "Atatürk, \"Hayatta en hakiki mürşit ilimdir.\" demiştir.",
-        "\"Ankara Türkiye'nin başkentidir.",
-        "Bu kitabın adı \"Çalıkuşu dur.",
-        "Öğretmen \"yarın sınav var dedi.",
-        "\"Bugün hava güzel\" dedi\"."
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Başkasından olduğu gibi aktarılan sözler tırnak içine alınır."
-    },
-    {
-      "id": 11,
-      "difficulty": "medium",
-      "category": "Kesme İşareti",
-      "question": "Aşağıdaki cümlelerin hangisinde kesme işareti (') doğru kullanılmıştır?",
-      "options": [
-        "Ankara'ya yarın gideceğiz.",
-        "Türkçe'nin kurallarını öğreniyoruz.",
-        "Ahmetler'in evi buradadır.",
-        "Okul'a erkenden gittim.",
-        "Türkiye Cumhuriyeti'nin kuruluşu kutlandı."
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Özel ada getirilen yönelme hâli eki kesme işaretiyle ayrılır: Ankara'ya."
-    },
-    {
-      "id": 12,
-      "difficulty": "medium",
-      "category": "Kesme İşareti",
-      "question": "Aşağıdaki cümlelerin hangisinde kesme işareti yanlış kullanılmıştır?",
-      "options": [
-        "İstanbul'un nüfusu oldukça fazladır.",
-        "Mehmet'e kitabı verdim.",
-        "TBMM'nin açılışı 23 Nisan'dadır.",
-        "Türk Dil Kurumu'nun sözlüğüne baktım.",
-        "2026'nın ilk ayında buradaydık."
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Kurum, kuruluş, kurul ve iş yeri adlarına gelen ekler kesme işaretiyle ayrılmaz; doğru kullanım 'Türk Dil Kurumunun' şeklindedir."
-    },
-    {
-      "id": 13,
-      "difficulty": "medium",
-      "category": "Yay Ayraç",
-      "question": "Aşağıdaki cümlelerin hangisinde yay ayraç ( ) bir bilginin açıklamasını vermek için kullanılmıştır?",
-      "options": [
-        "Yunus Emre (1240?-1320?) Türk şiirinin önemli isimlerindendir.",
-        "Beni dinliyor musun (?)",
-        "Bu işi o yaptı (!)",
-        "Sınava üç ders (Türkçe, matematik, tarih) çalıştım.",
-        "Kitabı okudu (ama anlamadı)."
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Parantez içinde, cümlede geçen 'üç ders'in hangileri olduğu açıklanmıştır."
-    },
-    {
-      "id": 14,
-      "difficulty": "medium",
-      "category": "Eğik Çizgi",
-      "question": "Aşağıdakilerin hangisinde eğik çizgi (/) tarihlerin yazılışında kullanılmıştır?",
-      "options": [
-        "2026/2027 eğitim yılı",
-        "20/08/2026",
-        "ve/veya",
-        "km/s",
-        "https://example.com"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Gün, ay ve yılı rakamla gösterirken aralarına eğik çizgi konabilir: 20/08/2026."
-    },
-    {
-      "id": 15,
-      "difficulty": "hard",
-      "category": "Virgül",
-      "question": "Aşağıdaki cümlelerin hangisinde virgül kaldırılırsa cümlenin anlamında belirsizlik oluşabilir?",
-      "options": [
-        "Genç, doktora sorularını yöneltti.",
-        "Sabah, erkenden yola çıktık.",
-        "Kitabı, dün kütüphaneden aldım.",
-        "Çocuklar, bahçede oynuyordu.",
-        "Akşam, eve geç döndük."
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "'Genç, doktora...' cümlesinde virgül 'genç' sözcüğünün özne olduğunu gösterir; kaldırılırsa 'genç doktora' biçiminde farklı bir anlam oluşabilir."
-    },
-    {
-      "id": 16,
-      "difficulty": "hard",
-      "category": "İki Nokta",
-      "question": "Aşağıdaki cümlelerin hangisinde iki nokta, kendisinden önceki ifadenin açıklamasını vermek için kullanılmıştır?",
-      "options": [
-        "Tek bir isteğim var: düzenli çalışmanız.",
-        "Marketten şunları aldım: süt, ekmek, peynir.",
-        "Öğretmen şöyle dedi: 'Yarın sınav var.'",
-        "Takımın renkleri şunlardır: sarı, lacivert.",
-        "Çantasında birçok eşya vardı: kalem, silgi, defter."
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "'Düzenli çalışmanız' ifadesi, önceki bölümde sözü edilen 'tek bir isteğin' ne olduğunu açıklamaktadır."
-    },
-    {
-      "id": 17,
-      "difficulty": "hard",
-      "category": "Noktalı Virgül",
-      "question": "Aşağıdaki cümlelerin hangisinde noktalı virgülün kullanımı yanlıştır?",
-      "options": [
-        "Erkek çocuklara Ali, Kerem; kız çocuklara Ece, Elif adları verildi.",
-        "İstanbul, Ankara, İzmir; Türkiye'nin büyük şehirlerindendir.",
-        "Meyvelerden elma, armut; sebzelerden domates, biber aldık.",
-        "Sınıfta Ayşe, Ece; bahçede Ali, Can vardı.",
-        "Takımın kalecileri Ali, Can; forvetleri Efe, Mert'ti."
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Özne durumundaki 'İstanbul, Ankara, İzmir' sıralamasından sonra yükleme geçerken burada noktalı virgül kullanılmasına gerek yoktur; virgüllü öge gruplarını karşılaştıran ikinci bir grup bulunmamaktadır."
-    },
-    {
-      "id": 18,
-      "difficulty": "hard",
-      "category": "Noktalama İşaretleri",
-      "question": "Aşağıdaki cümlelerin hangisinde noktalama yanlışı vardır?",
-      "options": [
-        "Sevgili Kardeşim, mektubunu dün aldım.",
-        "Saat 10.30'da toplantıya başladık.",
-        "Ahmet'e, Ayşe'ye ve Mehmet'e haber verdim.",
-        "Türk Dil Kurumu'nun sitesine baktım.",
-        "Eyvah! Cüzdanımı evde unuttum."
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Kurum ve kuruluş adlarına getirilen ekler kesme işaretiyle ayrılmaz. Doğrusu 'Türk Dil Kurumunun' biçimindedir."
-    },
-    {
-      "id": 19,
-      "difficulty": "hard",
-      "category": "Kesme İşareti",
-      "question": "Aşağıdakilerin hangisinde kesme işareti kullanılmamalıdır?",
-      "options": [
-        "İzmir'den",
-        "Atatürk'ün",
-        "Türkiye'nin",
-        "Millî Eğitim Bakanlığı'nın",
-        "Mehmet'in"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Kurum ve kuruluş adlarına gelen ekler kesmeyle ayrılmaz; 'Millî Eğitim Bakanlığının' yazılmalıdır."
-    },
-    {
-      "id": 20,
-      "difficulty": "hard",
-      "category": "Noktalama İşaretleri",
-      "question": "Aşağıdaki cümlelerin hangisinde parantezle belirtilen yere diğerlerinden farklı bir noktalama işareti getirilmelidir?",
-      "options": [
-        "Bana şunları getir( ) kalem, defter, silgi.",
-        "Tek bir amacı vardı( ) sınavı kazanmak.",
-        "Öğretmen şöyle dedi( ) 'Derslerinize çalışın.'",
-        "Çantasında her şey vardı( ) kitap, kalem, cetvel.",
-        "Saat kaçta geleceksin( )"
+        "Doktor hastaya ilaç verdi.",
+        "Hemşire odadan çıktı.",
+        "Annem kapıyı kapattı.",
+        "Hastanın ateşi düştü.",
+        "Genç doktora teşekkür etti."
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "İlk dört boşluğa iki nokta (:), son cümle doğrudan soru olduğu için soru işareti (?) getirilmelidir."
+      "solution": "\"Genç, doktora teşekkür etti.\" ile \"Genç doktora teşekkür etti.\" farklı anlamdadır. Teşekkür eden genç ise virgül konmalıdır."
+    },
+    {
+      "id": 11,
+      "question": "Aşağıdaki cümlelerin hangisinde üç nokta (…) bitmemiş bir düşünceyi göstermek için kullanılmıştır?",
+      "options": [
+        "Sınav saat onda başladı…",
+        "Kardeşim on beş yaşında…",
+        "Bir gün ben de o dağlara çıkabilsem…",
+        "Kitabın üç bölümü var…",
+        "Dün bütün gün evdeydik…"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "İlk cümlede dilek tamamlanmamış, okura bırakılmıştır. Diğerleri tamamlanmış yargılardır; nokta konmalıdır."
+    },
+    {
+      "id": 12,
+      "question": "Aşağıdaki cümlelerin hangisinde yay ayraç, bir sözcüğü açıklamak için kullanılmıştır?",
+      "options": [
+        "ALİ – (Kapıya yürüyerek) Ben gidiyorum.",
+        "Kasabada imece (topluca yapılan yardımlaşma) geleneği sürüyor.",
+        "Seçenekleri a), b), c) diye sıraladı.",
+        "Bu görüş yaygındır (Kaya, 2019).",
+        "Yaptığı büyük (!) iyiliği anlatıp durdu."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Ayraç içindeki söz \"imece\" sözcüğünü açıklar. Diğerlerinde hareket bildirme, sıralama, kaynak gösterme ve küçümseme için kullanılmıştır."
+    },
+    {
+      "id": 13,
+      "question": "\"Çok çalışkan (!) biri olduğu için ödevini hiç yapmamış.\"\nBu cümlede ünlem işaretinin ayraç içinde kullanılma nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Şaşkınlık bildirmek",
+        "Seslenme yapmak",
+        "Alay (küçümseme) anlamı katmak",
+        "Kesin olmayan bilgiyi göstermek",
+        "Önemli sözü vurgulamak"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Ödevini hiç yapmayan birine \"çalışkan\" denmesi, ayraç içindeki ünlemle alay anlamı kazanır."
+    },
+    {
+      "id": 14,
+      "question": "(I) Öğretmen, tahtaya bir soru yazdı. (II) Sınıfta kimse konuşmuyordu. (III) Ön sıradaki öğrenci parmağını kaldırdı, (IV) \"Ben çözebilirim\" dedi. (V) Öğretmen gülümseyerek tebeşiri uzattı.\nBu parçada numaralanmış bölümlerin hangisinde noktalama eksikliği vardır?",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Tırnak içindeki tamamlanmış cümlenin sonuna nokta konmalıdır: \"Ben çözebilirim.\" dedi."
+    },
+    {
+      "id": 15,
+      "question": "Aşağıdaki cümlelerin hangisinde kısa çizgi (-) yanlış kullanılmıştır?",
+      "options": [
+        "Türkçe-Fransızca sözlük aldım.",
+        "Yarın - okula gideceğim.",
+        "Ankara-İstanbul yolu kapandı.",
+        "2010-2015 yılları arasında çalıştı.",
+        "Fiil kökleri \"gel-\" biçiminde gösterilir."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Kısa çizgi; iki dil, iki yer ve iki tarih arasında, ayrıca fiil köklerini göstermede kullanılır. İlk cümlede gereksizdir."
+    },
+    {
+      "id": 16,
+      "question": "Yaşlı adam bankta oturuyordu ( ) Yanına yaklaşıp sordum ( )\n( ) Buralarda eski bir kütüphane varmış ( ) biliyor musunuz ( )\nBu parçada ayraçla gösterilen yerlere sırasıyla aşağıdakilerden hangisi getirilmelidir?",
+      "options": [
+        "(,) (.) (—) (;) (.)",
+        "(.) (,) (\") (:) (!)",
+        "(;) (:) (-) (.) (.)",
+        "(:) (.) (—) (,) (!)",
+        "(.) (:) (—) (,) (?)"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Cümle bitince nokta, konuşmaya geçilirken iki nokta, konuşmanın başında uzun çizgi, sıralı cümlede virgül, soru sonunda soru işareti kullanılır."
+    },
+    {
+      "id": 17,
+      "question": "Aşağıdaki cümlelerin hangisinde virgül gereksiz kullanılmıştır?",
+      "options": [
+        "Hayır, bu işi ben yapmadım.",
+        "Kapıyı açtı, ışığı yaktı.",
+        "Kırmızı, mavi ve yeşil kalemler aldı.",
+        "Akşam yemeğini yiyip, dışarı çıktık.",
+        "Sayın Müdürüm, belgeleri getirdim."
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "\"-ıp / -ip\" zarf-fiil ekinden sonra virgül konmaz: \"yemeğini yiyip dışarı çıktık\"."
+    },
+    {
+      "id": 18,
+      "question": "Dolapta iki şey kalmıştı ( ) bir parça peynir, yarım ekmek ( ) Peyniri, ekmeği kardeşim yedi ( ) çayı, sütü ben içtim ( )\nBu parçada ayraçla gösterilen yerlere sırasıyla aşağıdakilerden hangisi getirilmelidir?",
+      "options": [
+        "(:) (.) (;) (.)",
+        "(,) (;) (,) (.)",
+        "(.) (,) (:) (;)",
+        "(;) (?) (.) (:)",
+        "(:) (!) (?) (.)"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Açıklamadan önce iki nokta, cümle sonunda nokta, içinde virgül bulunan sıralı cümleler arasında noktalı virgül kullanılır."
+    },
+    {
+      "id": 19,
+      "question": "I. Sınav ne zaman başlayacak?\nII. Ne zaman geleceğini sormadım?\nIII. Kapıyı açtı, içeri girdi.\nBu cümlelerin hangilerinde noktalama işaretleri doğru kullanılmıştır?",
+      "options": [
+        "Yalnız I",
+        "Yalnız III",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "II. cümlede \"ne zaman\" sözü geçse de cümle soru sormaz; sonuna nokta konmalıdır."
+    },
+    {
+      "id": 20,
+      "question": "Aşağıdaki cümlelerin hangisinde tırnak işareti, bir sözcüğe dikkat çekmek için kullanılmıştır?",
+      "options": [
+        "\"Yarın erken gel.\" dedi.",
+        "Atatürk, \"Yurtta sulh, cihanda sulh.\" demiştir.",
+        "Bu yazıda \"özgürlük\" sözcüğü on kez geçiyor.",
+        "Öğretmen, \"Kim cevap verecek?\" diye sordu.",
+        "\"Beni bekleme!\" diye bağırdı."
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "İlk cümlede tırnak bir sözcüğü öne çıkarır. Diğerlerinde başkasının sözü aktarılmıştır."
     }
   ]
 }

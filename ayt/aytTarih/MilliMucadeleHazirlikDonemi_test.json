@@ -6,25 +6,285 @@
   "questionCount": 20,
   "version": 1,
   "questions": [
-    {"id":1,"difficulty":"orta","category":"Mondros","question":"Mondros Ateşkes Antlaşması hangi tarihte imzalanmıştır?","options":["30 Ekim 1918","19 Mayıs 1919","23 Nisan 1920","10 Ağustos 1920","24 Temmuz 1923"],"answer":0,"answerLetter":"A","solution":"Mondros Ateşkes Antlaşması 30 Ekim 1918’de imzalanmıştır."},
-    {"id":2,"difficulty":"orta","category":"Mondros","question":"Mondros Ateşkes Antlaşması’nın 7. maddesi İtilaf Devletlerine hangi imkânı vermiştir?","options":["Güvenliklerini tehdit eden yerleri işgal etme","Osmanlı ordusunu güçlendirme","Meclis açma","Saltanatı kaldırma","Kapitülasyonları kaldırma"],"answer":0,"answerLetter":"A","solution":"7. madde, İtilaf Devletlerine güvenliklerini tehdit eden stratejik noktaları işgal etme hakkı tanımıştır."},
-    {"id":3,"difficulty":"orta","category":"İşgaller","question":"İzmir’in işgali hangi tarihte gerçekleşmiştir?","options":["15 Mayıs 1919","19 Mayıs 1919","30 Ekim 1918","23 Nisan 1920","10 Ağustos 1920"],"answer":0,"answerLetter":"A","solution":"İzmir 15 Mayıs 1919’da Yunanistan tarafından işgal edilmiştir."},
-    {"id":4,"difficulty":"orta","category":"Mustafa Kemal","question":"Mustafa Kemal’in Millî Mücadele’yi başlatmak amacıyla Samsun’a çıktığı tarih hangisidir?","options":["19 Mayıs 1919","22 Haziran 1919","23 Temmuz 1919","4 Eylül 1919","27 Aralık 1919"],"answer":0,"answerLetter":"A","solution":"Mustafa Kemal 19 Mayıs 1919’da Samsun’a çıkarak Millî Mücadele’yi başlatmıştır."},
-    {"id":5,"difficulty":"orta","category":"Havza Genelgesi","question":"Havza Genelgesi’nin amacı aşağıdakilerden hangisidir?","options":["İşgallere karşı halkı protesto ve mitinglere çağırmak","Millî iradeyi sona erdirmek","Saltanatı kaldırmak","Ankara’yı başkent yapmak","Yeni anayasa hazırlamak"],"answer":0,"answerLetter":"A","solution":"Havza Genelgesi ile işgallere karşı mitingler düzenlenmesi ve protestolar yapılması istenmiştir."},
-    {"id":6,"difficulty":"orta","category":"Amasya Genelgesi","question":"Amasya Genelgesi’nde Millî Mücadele’nin dayandığı temel ilke hangisidir?","options":["Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır","Saltanatın güçlendirilmesi","İstanbul Hükûmeti’nin yeterli olması","İşgallerin kabul edilmesi","Mandater yönetim"],"answer":0,"answerLetter":"A","solution":"Amasya Genelgesi millî egemenlik ve bağımsızlık fikrini açıkça ortaya koymuştur."},
-    {"id":7,"difficulty":"orta","category":"Amasya Genelgesi","question":"Amasya Genelgesi’nin önemi aşağıdakilerden hangisidir?","options":["Millî Mücadele’nin gerekçe, amaç ve yöntemini açıklaması","Saltanatın kaldırılması","TBMM’nin açılması","Lozan’ın imzalanması","Cumhuriyetin ilanı"],"answer":0,"answerLetter":"A","solution":"Genelgede vatanın bütünlüğü, bağımsızlığın tehlikede olduğu ve çözümün millet iradesi olduğu belirtilmiştir."},
-    {"id":8,"difficulty":"orta","category":"Erzurum Kongresi","question":"Erzurum Kongresi’nde alınan kararlardan biri hangisidir?","options":["Vatan bir bütündür, parçalanamaz","Manda kesin olarak kabul edilmiştir","Saltanat kaldırılmıştır","TBMM açılmıştır","Cumhuriyet ilan edilmiştir"],"answer":0,"answerLetter":"A","solution":"Erzurum Kongresi’nde vatanın bütünlüğü ve bağımsızlığı vurgulanmıştır."},
-    {"id":9,"difficulty":"orta","category":"Erzurum Kongresi","question":"Erzurum Kongresi’nin bölgesel toplanmasına rağmen ulusal kararlar almasının sonucu nedir?","options":["Millî Mücadele’nin ulusal nitelik kazanması","İşgallerin sona ermesi","Saltanatın kaldırılması","Sevr’in imzalanması","İstanbul’un kurtarılması"],"answer":0,"answerLetter":"A","solution":"Kongrede alınan kararlar tüm vatanı ilgilendirdiği için mücadele bölgesellikten ulusallığa yönelmiştir."},
-    {"id":10,"difficulty":"orta","category":"Sivas Kongresi","question":"Sivas Kongresi’nin en önemli sonucu hangisidir?","options":["Tüm millî cemiyetlerin Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti adıyla birleşmesi","TBMM’nin açılması","Saltanatın kaldırılması","İzmir’in kurtarılması","Lozan’ın imzalanması"],"answer":0,"answerLetter":"A","solution":"Sivas Kongresi’nde millî cemiyetler tek çatı altında birleştirilmiştir."},
-    {"id":11,"difficulty":"orta","category":"Sivas Kongresi","question":"Sivas Kongresi’nde manda ve himaye konusunda hangi karar alınmıştır?","options":["Kesin olarak reddedilmiştir","Kabul edilmiştir","İngiltere’ye bırakılmıştır","Sadece doğuda uygulanmıştır","Oylama yapılmamıştır"],"answer":0,"answerLetter":"A","solution":"Tam bağımsızlık ilkesine aykırı olduğu için manda ve himaye reddedilmiştir."},
-    {"id":12,"difficulty":"orta","category":"Temsil Heyeti","question":"Temsil Heyeti’nin yürütme yetkisini kullanması hangi gelişmeyle belirginleşmiştir?","options":["Ali Fuat Paşa’nın Batı Cephesi komutanlığına atanması","Lozan’ın imzalanması","Cumhuriyetin ilanı","Saltanatın kaldırılması","Kapitülasyonların kaldırılması"],"answer":0,"answerLetter":"A","solution":"Temsil Heyeti’nin Ali Fuat Paşa’yı komutan ataması yürütme gücünü kullandığını gösterir."},
-    {"id":13,"difficulty":"orta","category":"Amasya Görüşmeleri","question":"Amasya Görüşmeleri’nin temel sonucu hangisidir?","options":["İstanbul Hükûmeti’nin Temsil Heyeti’ni tanıması","Sevr’in kabul edilmesi","TBMM’nin kapanması","İşgallerin başlaması","Saltanatın güçlenmesi"],"answer":0,"answerLetter":"A","solution":"Amasya Görüşmeleri’nde İstanbul Hükûmeti Temsil Heyeti’ni resmen tanımıştır."},
-    {"id":14,"difficulty":"orta","category":"Misakımillî","question":"Misakımillî kararları hangi mecliste kabul edilmiştir?","options":["Son Osmanlı Mebusan Meclisi","TBMM","Meclis-i Ayan","Erzurum Kongresi","Sivas Kongresi"],"answer":0,"answerLetter":"A","solution":"Misakımillî kararları Son Osmanlı Mebusan Meclisi’nde kabul edilmiştir."},
-    {"id":15,"difficulty":"orta","category":"Misakımillî","question":"Misakımillî’nin temel amacı aşağıdakilerden hangisidir?","options":["Türk vatanının sınırlarını ve bağımsızlık esaslarını belirlemek","Saltanatı kaldırmak","İtilaf Devletlerine teslim olmak","Kapitülasyonları genişletmek","Yeniçeri Ocağı’nı kurmak"],"answer":0,"answerLetter":"A","solution":"Misakımillî, Türk milletinin kabul edeceği vatan sınırlarını ve tam bağımsızlık hedefini ortaya koyar."},
-    {"id":16,"difficulty":"orta","category":"İstanbul’un işgali","question":"İstanbul’un resmen işgal edilmesi hangi gelişmeye ortam hazırlamıştır?","options":["TBMM’nin Ankara’da açılmasına","Saltanatın hemen kaldırılmasına","Lozan’ın imzalanmasına","İzmir’in işgaline","Sevr’in reddedilmesine"],"answer":0,"answerLetter":"A","solution":"İstanbul’un işgali ve Meclis-i Mebusan’ın dağıtılması Ankara’da yeni bir meclisin açılmasını hızlandırmıştır."},
-    {"id":17,"difficulty":"orta","category":"TBMM’ye hazırlık","question":"TBMM’nin açılmasıyla aşağıdakilerden hangisi gerçekleşmiştir?","options":["Millî iradeye dayalı yeni bir yönetim merkezi oluşmuştur","Saltanat kaldırılmıştır","Cumhuriyet ilan edilmiştir","Lozan imzalanmıştır","İşgaller sona ermiştir"],"answer":0,"answerLetter":"A","solution":"TBMM’nin açılmasıyla millî egemenliğe dayalı yeni bir siyasi merkez kurulmuştur."},
-    {"id":18,"difficulty":"orta","category":"Cemiyetler","question":"Müdafaa-i Hukuk cemiyetlerinin ortak amacı nedir?","options":["İşgallere karşı vatanı savunmak","İşgalleri desteklemek","Saltanatı güçlendirmek","Azınlık devletleri kurmak","Mandayı kabul etmek"],"answer":0,"answerLetter":"A","solution":"Millî cemiyetler işgallere karşı halkı örgütleyerek vatanın bütünlüğünü savunmuştur."},
-    {"id":19,"difficulty":"orta","category":"Millî egemenlik","question":"Millî Mücadele hazırlık döneminde millî egemenlik düşüncesini en açık ifade eden gelişme hangisidir?","options":["Amasya Genelgesi","Mondros Ateşkesi","Sevr Antlaşması","İzmir’in işgali","Kapitülasyonlar"],"answer":0,"answerLetter":"A","solution":"Amasya Genelgesi’nde kurtuluşun milletin azim ve kararıyla sağlanacağı belirtilmiştir."},
-    {"id":20,"difficulty":"zor","category":"Hazırlık dönemi","question":"Aşağıdaki eşleştirmelerden hangisi yanlıştır?","options":["Amasya Genelgesi – Millî egemenlik vurgusu","Erzurum Kongresi – Bölgesel toplanıp ulusal karar alma","Sivas Kongresi – Cemiyetlerin birleştirilmesi","Misakımillî – Tam bağımsızlık hedefi","Mondros – TBMM’nin açılması"],"answer":4,"answerLetter":"E","solution":"Mondros Ateşkes Antlaşması TBMM’nin açılmasına doğrudan yol açan hazırlık koşullarını oluşturmuştur; TBMM’yi açan gelişme İstanbul’un işgalinden sonra gerçekleşmiştir."}
+    {
+      "id": 1,
+      "question": "Mondros'tan sonra ilk silahlı direnişin Hatay'ın Dörtyol ilçesinde Fransızlara karşı, Batı Anadolu'daki direnişin ise İzmir'in işgalinden sonra başlaması aşağıdakilerden hangisini gösterir?",
+      "options": [
+        "Direnişin düzenli orduyla başlatıldığını",
+        "İstanbul Hükûmeti'nin direnişi yönettiğini",
+        "Direnişin önce bölgesel ve kendiliğinden doğduğunu",
+        "Direnişin TBMM kararıyla başladığını",
+        "İşgallerin yalnızca Ege'de yapıldığını"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "İşgale uğrayan yöre halkı kendi olanaklarıyla karşı koymuş, Kuvayı Milliye bu yolla oluşmuştur."
+    },
+    {
+      "id": 2,
+      "question": "Kuvayı Milliye ile ilgili aşağıdakilerden hangisi söylenemez?",
+      "options": [
+        "İşgallere karşı yerel direniş göstermiştir.",
+        "Düzenli ordu kurulana kadar zaman kazandırmıştır.",
+        "Düşmanı kesin olarak yurttan atacak güçteydi.",
+        "Tek bir merkezden yönetilmiyordu.",
+        "İhtiyaçları halktan karşılanıyordu."
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Kuvayı Milliye düşmanı yavaşlatmış, yıpratmış ancak dağınık ve düzensiz yapısı nedeniyle kesin sonuç alamamıştır."
+    },
+    {
+      "id": 3,
+      "question": "Amiral Bristol Raporu'nda İzmir'in işgalinin haksız olduğu, bölgede Türklerin çoğunlukta bulunduğu ve olayların sorumlusunun Yunanlar olduğu belirtilmiştir.\n\nBu raporun Millî Mücadele açısından önemi aşağıdakilerden hangisidir?",
+      "options": [
+        "İzmir'in işgaline hemen son verilmesini sağlaması",
+        "TBMM'nin ABD tarafından resmen tanınması",
+        "Mondros Ateşkes Antlaşması'nın geçersiz sayılması",
+        "Türklerin haklılığının uluslararası bir belgeyle ortaya konması",
+        "Yunanistan'ın savaş tazminatı ödemesini sağlaması"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Rapor işgali sona erdirmemiştir; ancak Türk halkının haklılığını gösteren uluslararası bir belge olmuştur."
+    },
+    {
+      "id": 4,
+      "question": "Aşağıdaki cemiyet - kuruluş amacı eşleştirmelerinden hangisi yanlıştır?",
+      "options": [
+        "Trakya-Paşaeli - Trakya'yı Yunan işgaline karşı savunmak",
+        "İzmir Müdafaa-i Hukuk-ı Osmaniye - İzmir'in Yunanistan'a verilmesini önlemek",
+        "Trabzon Muhafaza-i Hukuk - Bölgede Rum devleti kurulmasını önlemek",
+        "Millî Kongre - Türklerin haklılığını yayın yoluyla dünyaya duyurmak",
+        "Kilikyalılar - Doğu Karadeniz'i Pontus Rumlarına karşı korumak"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Kilikyalılar Cemiyeti, Adana ve çevresini Fransız ve Ermenilere karşı korumak için kurulmuştur."
+    },
+    {
+      "id": 5,
+      "question": "Millî cemiyetlerin ortak özellikleri arasında aşağıdakilerden hangisi yer almaz?",
+      "options": [
+        "Başından beri tek çatı altında çalışmaları",
+        "Bölgelerini işgalden korumayı amaçlamaları",
+        "Millî duygularla kurulmuş olmaları",
+        "Basın ve yayın yoluyla haklılıklarını duyurmaları",
+        "Gerektiğinde silahlı direnişi desteklemeleri"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Cemiyetler başlangıçta bölgesel ve birbirinden bağımsızdı. Sivas Kongresi'nde birleştirilmişlerdir."
+    },
+    {
+      "id": 6,
+      "question": "Mustafa Kemal'in Samsun'a 9. Ordu Müfettişi olarak geniş yetkilerle gönderilmesinin resmî gerekçesi aşağıdakilerden hangisidir?",
+      "options": [
+        "Batı Cephesi'nde Yunanlarla savaşmak",
+        "Anadolu'da yeni bir meclis toplamak",
+        "Doğu Anadolu'da Ermenilerle antlaşma yapmak",
+        "Karadeniz limanlarını İtilaf Devletleri'ne açmak",
+        "Bölgedeki asayişsizliği incelemek ve önlemek"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "İngilizler Karadeniz'deki karışıklıktan Türkleri sorumlu tutmuş, İstanbul Hükûmeti de durumu incelemek üzere Mustafa Kemal'i görevlendirmiştir."
+    },
+    {
+      "id": 7,
+      "question": "Mustafa Kemal'in 22 Mayıs 1919'da İstanbul'a gönderdiği Samsun Raporu'nda, Karadeniz'deki karışıklığa Rumların neden olduğu ve milletin tam bağımsızlığı amaçladığı belirtilmiştir.\n\nBu raporla ilgili aşağıdakilerden hangisi söylenebilir?",
+      "options": [
+        "İşgalleri haklı gösteren bir belge olarak kullanılmıştır.",
+        "Saltanatın kaldırılmasını açıkça istemiştir.",
+        "Verilen görevin beklentisinin dışında bir görüş ortaya koymuştur.",
+        "Mustafa Kemal'in askerlikten ayrıldığını duyurmuştur.",
+        "Ulusal kongrenin Sivas'ta toplanacağını ilk kez bildirmiştir."
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Rapor, İngiliz iddialarının tersine karışıklığın sorumlusunun Türkler olmadığını belirtmiş ve bağımsızlık vurgusu yapmıştır."
+    },
+    {
+      "id": 8,
+      "question": "Havza Genelgesi'nde mitinglerin düzenlenmesi istenmiş, ancak gösteriler sırasında Hristiyan halka kötü davranılmaması özellikle belirtilmiştir.\n\nBu uyarının amacı aşağıdakilerden hangisidir?",
+      "options": [
+        "İtilaf Devletleri'ne yeni işgal gerekçesi vermemek",
+        "Hristiyan halkın mitinglere katılmasını sağlamak",
+        "Azınlık cemiyetleriyle ittifak kurmak",
+        "İstanbul Hükûmeti'nin yetkilerini artırmak",
+        "Mitinglerin yapılmasını dolaylı olarak engellemek"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Mondros'un 7. maddesi güvenlik gerekçesiyle işgale olanak veriyordu. Taşkınlık yapılması bu maddenin uygulanmasına bahane olabilirdi."
+    },
+    {
+      "id": 9,
+      "question": "Amasya Genelgesi'nde yer alan \"Her sancaktan milletin güvenini kazanmış üç delege Sivas'a gönderilecektir. Bu durum millî bir sır olarak tutulmalıdır.\" ifadeleri sırasıyla aşağıdakilerin hangilerini gösterir?",
+      "options": [
+        "Millî iradeye önem verildiğini - güvenlik kaygısı bulunduğunu",
+        "Saltanatın kaldırıldığını - işgallerin sona erdiğini",
+        "Manda yönetiminin istendiğini - İstanbul'a güvenildiğini",
+        "Bölgesel direnişin yeterli görüldüğünü - ordunun kurulduğunu",
+        "Meclisin açıldığını - hükûmetin kurulduğunu"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Temsilcilerin halkın güvenini kazanmış kişilerden seçilmesi millî iradeyi, gizlilik ise engellenme kaygısını yansıtır."
+    },
+    {
+      "id": 10,
+      "question": "Mustafa Kemal'in Erzurum Kongresi'nden önce, 8 Temmuz 1919'da askerlik görevinden ayrılması üzerine Kâzım Karabekir'in \"Ben ve kolordum emrinizdeyiz.\" demesi aşağıdakilerden hangisini sağlamıştır?",
+      "options": [
+        "İstanbul Hükûmeti'nce yeniden göreve atanmasını",
+        "Millî Mücadele'deki liderliğinin sürmesini",
+        "Batı Cephesi komutanlığına getirilmesini",
+        "Kongrenin Ankara'ya alınmasını",
+        "Erzurum valiliğine seçilmesini"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Resmî yetkisi kalmayan Mustafa Kemal, ordunun ve halkın desteğiyle mücadeleyi sivil bir önder olarak sürdürmüştür."
+    },
+    {
+      "id": 11,
+      "question": "Erzurum Kongresi'nde alınan \"Osmanlı Hükûmeti vatanı koruyamazsa geçici bir hükûmet kurulacaktır. Bu hükûmet millî kongrece seçilecektir.\" kararı aşağıdakilerden hangisinin göstergesidir?",
+      "options": [
+        "İstanbul Hükûmeti'nin bütünüyle ortadan kaldırıldığının",
+        "Manda yönetiminin geçici olarak benimsendiğinin",
+        "Cumhuriyetin kongrede resmen ilan edildiğinin",
+        "Doğu illerinin ayrı bir devlet kuracağının",
+        "Yeni bir devlet yapısının ilk kez gündeme geldiğinin"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Millet adına hareket edecek yeni bir hükûmetten ilk kez söz edilmiştir; ancak kongrede bu hükûmet kurulmamıştır."
+    },
+    {
+      "id": 12,
+      "question": "Erzurum Kongresi'nde \"Azınlıklara siyasi egemenliğimizi ve toplumsal dengemizi bozacak ayrıcalıklar verilemez.\" kararının alınması öncelikle aşağıdakilerden hangisiyle ilgilidir?",
+      "options": [
+        "Ekonomik kalkınmayla",
+        "Tam bağımsızlıkla",
+        "Din ve vicdan özgürlüğüyle",
+        "Eğitimde birlikle",
+        "Yönetimde halkçılıkla"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Ayrıcalıklar yabancı devletlerin iç işlerine karışmasına yol açıyordu. Karar siyasi egemenliği ve bağımsızlığı korumaya yöneliktir."
+    },
+    {
+      "id": 13,
+      "question": "Sivas Kongresi'yle ilgili,\n\nI. manda ve himayenin ilk kez reddedilmesi,\nII. millî cemiyetlerin tek çatı altında birleştirilmesi,\nIII. Temsil Heyeti'nin bütün yurdu temsil eder duruma gelmesi\n\nbilgilerinden hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "II ve III"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Manda ve himaye ilk kez Erzurum Kongresi'nde reddedilmiştir; Sivas'ta ise kesin olarak reddedilmiştir."
+    },
+    {
+      "id": 14,
+      "question": "Sivas Kongresi'nden sonra Temsil Heyeti'nin İstanbul'la haberleşmeyi kesmesi ve bunun ardından Damat Ferit Hükûmeti'nin istifa etmesi aşağıdakilerden hangisini gösterir?",
+      "options": [
+        "İstanbul Hükûmeti'nin bütünüyle ortadan kalktığını",
+        "Temsil Heyeti'nin siyasi gücünün arttığını",
+        "İtilaf Devletleri'nin Anadolu'dan çekildiğini",
+        "Mebusan Meclisi'nin yeni bir hükûmet kurduğunu",
+        "Padişahın tahttan indirildiğini"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Millî Mücadele'nin İstanbul üzerindeki ilk siyasi başarısı sayılan bu olay, Temsil Heyeti'nin etkisini göstermiştir. Yerine Ali Rıza Paşa hükûmeti kurulmuştur."
+    },
+    {
+      "id": 15,
+      "question": "Amasya Görüşmeleri'nin (20-22 Ekim 1919) en önemli sonucu aşağıdakilerden hangisidir?",
+      "options": [
+        "İtilaf Devletleri'nin TBMM'yi resmen tanıması",
+        "İstanbul Hükûmeti'nin Temsil Heyeti'ni resmen tanıması",
+        "Düzenli ordunun kurulmasına karar verilmesi",
+        "Millî cemiyetlerin ilk kez kurulması",
+        "Sevr Antlaşması'nın reddedilmesi"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Bahriye Nazırı Salih Paşa'nın Mustafa Kemal'le görüşmesi, İstanbul Hükûmeti'nin Temsil Heyeti'ni tanıması anlamına gelmiştir."
+    },
+    {
+      "id": 16,
+      "question": "Temsil Heyeti'nin 27 Aralık 1919'da Ankara'yı merkez edinmesinde aşağıdakilerden hangisi etkili olmamıştır?",
+      "options": [
+        "Batı Cephesi'ne yakın bulunması",
+        "Demir yolu ve haberleşme olanaklarının olması",
+        "Anadolu'nun ortasında ve güvenli konumda olması",
+        "Ankara'nın işgal altındaki bir liman kenti olması",
+        "Halkın Millî Mücadele'yi desteklemesi"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Ankara denize kıyısı olmayan bir iç kenttir ve düşman işgali altında değildi."
+    },
+    {
+      "id": 17,
+      "question": "Misakımillî'de yer alan \"Arap topraklarının, Batı Trakya'nın ve Elviye-i Selase'nin geleceği halk oylamasıyla belirlenmelidir.\" görüşü aşağıdakilerden hangisine dayanır?",
+      "options": [
+        "Güçlü devletlerin koruması altına girme düşüncesine",
+        "Savaşı kazananların toprak alması kuralına",
+        "Ulusların kendi geleceğini belirlemesi ilkesine",
+        "Bütün Müslümanların tek devlette toplanması düşüncesine",
+        "Kapitülasyonların sürdürülmesi isteğine"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Halkın kendi kararını vermesi istenmiştir. Bu ilke Wilson İlkeleri'nde de yer almaktadır."
+    },
+    {
+      "id": 18,
+      "question": "23 Nisan 1920'de açılan I. TBMM'nin;\n\n- hem yasa yapması hem yürütmeyi üstlenmesi,\n- İstiklal Mahkemeleri aracılığıyla yargı yetkisi kullanması\n\nonun hangi özelliğini gösterir?",
+      "options": [
+        "Güçler birliği ilkesini benimsediğini",
+        "Çok partili bir meclis olduğunu",
+        "Padişaha bağlı bir danışma kurulu olduğunu",
+        "Güçler ayrılığı ilkesini uyguladığını",
+        "Yalnızca askerlerden oluştuğunu"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Yasama, yürütme ve gerektiğinde yargı yetkilerinin mecliste toplanması güçler birliğidir. Bu, savaş koşullarında hızlı karar almayı sağlamıştır."
+    },
+    {
+      "id": 19,
+      "question": "TBMM'nin ayaklanmalara karşı aldığı önlemler arasında aşağıdakilerden hangisi yer almaz?",
+      "options": [
+        "Hıyanet-i Vataniye Kanunu'nun çıkarılması",
+        "İstiklal Mahkemeleri'nin kurulması",
+        "Ankara Müftüsü'nün karşı fetva yayımlaması",
+        "Kuvayı İnzibatiye'nin kurulması",
+        "İstanbul Hükûmeti'yle resmî haberleşmenin kesilmesi"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Kuvayı İnzibatiye (Hilafet Ordusu), Millî Mücadele'ye karşı İstanbul Hükûmeti'nce kurulmuştur."
+    },
+    {
+      "id": 20,
+      "question": "Sevr Antlaşması'nın hukuken geçersiz sayılmasının nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Yunanistan'ın antlaşmayı reddetmesi",
+        "Antlaşmanın İstanbul'da imzalanmaması",
+        "Wilson İlkeleri'nden önce hazırlanması",
+        "Mebusan Meclisi'nde onaylanmamış olması",
+        "Osmanlı'nın savaşı kazanmış olması"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Kanun-ı Esasi'ye göre barış antlaşmalarını meclisin onaylaması gerekiyordu. Meclis kapalı olduğundan antlaşma onaylanmamıştır."
+    }
   ]
 }

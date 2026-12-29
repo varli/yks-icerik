@@ -45,19 +45,19 @@
         <li><b>Gauss Yasası (Elektrik İçin):</b> Elektrik yüklerinin çevrelerinde bir elektrik alan oluşturduğunu ve durgun elektrik yüklerinin izole edilebileceğini (tekil + veya - yük olabileceğini) söyler.</li>
         <li><b>Gauss Yasası (Manyetizma İçin):</b> Doğada asla tekil bir manyetik kutup (yalnızca N veya yalnızca S) bulunamayacağını, manyetik alan çizgilerinin daima kapalı eğriler olduğunu belirtir. Net manyetik akı sıfırdır.</li>
         <li><b>Faraday İndüksiyon Yasası:</b> Zamanla değişen bir manyetik alanın, ortamda bir elektrik alan indüklediğini (ürettiğini) söyler.</li>
-        <li><b>Ampere - Maxwell Yasası:</b> Akım geçen tellerin manyetik alan oluşturmasının yanı sıra, **zamanla değişen bir elektrik alanın (akı değişiminin) da ortamda bir manyetik alan ürettiğini** kanıtlar.</li>
+        <li><b>Ampere - Maxwell Yasası:</b> Akım geçen tellerin manyetik alan oluşturmasının yanı sıra, <strong>zamanla değişen bir elektrik alanın (akı değişiminin) da ortamda bir manyetik alan ürettiğini</strong> kanıtlar.</li>
     </ol>
-    <p><b>Oluşum Mekanizması:</b> Maxwell bu teoriden yola çıkarak şunu fark etmiştir: İvmeli hareket yapan (hızlanan, yavaşlayan veya titreşen) bir elektrik yükü, zamanla değişen bir elektrik alan yaratır. Bu değişken elektrik alan bir manyetik alan doğurur. Oluşan değişken manyetik alan da tekrar bir elektrik alan doğurur. Bu döngü, birbirini sürekli doğurarak uzayda ışık hızıyla yayılan **Elektromanyetik Dalgaları** meydana getirir. Dolayısıyla EM dalgaların kaynağı kesinlikle <b>yüklerin ivmeli hareketidir</b>.</p>
+    <p><b>Oluşum Mekanizması:</b> Maxwell bu teoriden yola çıkarak şunu fark etmiştir: İvmeli hareket yapan (hızlanan, yavaşlayan veya titreşen) bir elektrik yükü, zamanla değişen bir elektrik alan yaratır. Bu değişken elektrik alan bir manyetik alan doğurur. Oluşan değişken manyetik alan da tekrar bir elektrik alan doğurur. Bu döngü, birbirini sürekli doğurarak uzayda ışık hızıyla yayılan <strong>Elektromanyetik Dalgaları</strong> meydana getirir. Dolayısıyla EM dalgaların kaynağı kesinlikle <b>yüklerin ivmeli hareketidir</b>.</p>
 
     <h2>2. ELEKTROMANYETİK DALGALARIN GENEL ÖZELLİKLERİ</h2>
     <p>Tüm elektromanyetik dalgalar, enerjilerine veya frekanslarına bakılmaksızın evrende ortak fiziksel kurallara tabidirler:</p>
     <ul>
         <li>Yüklerin ivmeli hareketi sonucu üretilirler ancak kendileri kesinlikle <b>nötrdür (yüksüzdür)</b>. Bu yüzden elektrik ve manyetik alanlardan geçerken sapmaya uğramazlar.</li>
         <li>Mekanik dalgaların (Ses, deprem, su) aksine yayılabilmek için maddesel bir ortama ihtiyaç duymazlar; <b>boşlukta da yayılabilirler</b>.</li>
-        <li>Boşlukta (vakumda) tamamı **ışık hızıyla (c &asymp; 3.10<sup>8</sup> m/s)** yayılırlar. Maddesel bir ortama (cam, su vb.) girdiklerinde ortalama süratleri azalır.</li>
-        <li>Tamamı <b>enine dalgalardır</b>. Elektrik alan ($\vec{E}$), manyetik alan ($\vec{B}$) ve dalganın yayılma yönü ($\vec{c}$) vektörleri **birbirine daima diktir**.</li>
+        <li>Boşlukta (vakumda) tamamı <strong>ışık hızıyla (c &asymp; 3.10<sup>8</sup> m/s)</strong> yayılırlar. Maddesel bir ortama (cam, su vb.) girdiklerinde ortalama süratleri azalır.</li>
+        <li>Tamamı <b>enine dalgalardır</b>. Elektrik alan ($\vec{E}$), manyetik alan ($\vec{B}$) ve dalganın yayılma yönü ($\vec{c}$) vektörleri <strong>birbirine daima diktir</strong>.</li>
         <li>Herhangi bir t anında elektrik alan şiddetinin manyetik alan şiddetine oranı sabittir ve ışık hızına eşittir: <b>E / B = c</b></li>
-        <li>Enerji, momentum ve basınç taşırlar. Yüzeylere çarptıklarında **radyasyon basıncı** uygularlar. Doğrusal olarak yayılırlar, yansıma, kırılma, girişim ve polarlanma (kutuplanma) yapabilirler.</li>
+        <li>Enerji, momentum ve basınç taşırlar. Yüzeylere çarptıklarında <strong>radyasyon basıncı</strong> uygularlar. Doğrusal olarak yayılırlar, yansıma, kırılma, girişim ve polarlanma (kutuplanma) yapabilirler.</li>
     </ul>
 
     <div class="highlight-box">
@@ -103,7 +103,7 @@
             </tr>
             <tr>
                 <td><b>Gama Işınları (&gamma;)</b></td>
-                <td>En büyük frekansa, en yüksek enerjiye ve en küçük dalga boyuna sahiptir. **Çekirdek tepkimeleri (radyoaktivite)** sonucu üretilir. Kanser tedavisinde (radyoterapi) ve nükleer sanayide kullanılır. İyonlaştırıcı ve ölümcül etkisi en yüksek dalgadır.</td>
+                <td>En büyük frekansa, en yüksek enerjiye ve en küçük dalga boyuna sahiptir. <strong>Çekirdek tepkimeleri (radyoaktivite)</strong> sonucu üretilir. Kanser tedavisinde (radyoterapi) ve nükleer sanayide kullanılır. İyonlaştırıcı ve ölümcül etkisi en yüksek dalgadır.</td>
             </tr>
         </tbody>
     </table>
@@ -117,16 +117,16 @@
             <li>B) Durgun bir protonu yalıtkan bir zemin üzerinde bekletmek</li>
             <li>C) Bir elektronu paralel levhalar arasında sabit ivmeyle hızlandırmak</li>
             <li>D) Bir nötronu yüksek hızda düzgün doğrusal harekete geçirmek</li>
-            <li>E) Akım geçen teli sabit hızla döndürmek</li>
+            <li>E) Yüksüz bir cismi sabit hızla hareket ettirmek</li>
         </ul>
         <div class="solution-box">
             <div class="solution-title">✓ Doğru Cevap: C</div>
             <b>Geniş Çözüm Analizi:</b> 
-            <br>• Elektromanyetik dalgaların üretilebilmesi için temel ve mutlak şart, **yüklü bir parçacığın ivmeli hareket yapmasıdır** (hızlanması, yavaşlaması veya titreşmesi).
+            <br>• Elektromanyetik dalgaların üretilebilmesi için temel ve mutlak şart, <strong>yüklü bir parçacığın ivmeli hareket yapmasıdır</strong> (hızlanması, yavaşlaması veya titreşmesi).
             <br>&nbsp;&nbsp;&nbsp;&nbsp; - A şıkkında sabit akım durgun manyetik alan üretir, dalga üretmez.
             <br>&nbsp;&nbsp;&nbsp;&nbsp; - B şıkkında durgun proton sadece sabit elektrik alan üretir.
             <br>&nbsp;&nbsp;&nbsp;&nbsp; - D şıkkında nötron yüksüz (nötr) bir parçacık olduğundan ivmelense bile EM dalga üretemez.
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; - C şıkkında ise elektron yüklü bir parçacıktır ve paralel levhalar arasında elektriksel kuvvetten dolayı **sabit ivmeli hareket (hızlanma)** yapmaktadır. Bu ivmeli hareket zamanla değişen alanlar doğurarak EM dalgayı doğrudan var eder.
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; - C şıkkında ise elektron yüklü bir parçacıktır ve paralel levhalar arasında elektriksel kuvvetten dolayı <strong>sabit ivmeli hareket (hızlanma)</strong> yapmaktadır. Bu ivmeli hareket zamanla değişen alanlar doğurarak EM dalgayı doğrudan var eder.
         </div>
     </div>
 
@@ -136,7 +136,7 @@
             <li>A) +x</li>
             <li>B) -x</li>
             <li>C) +y</li>
-            <li>=D) -z</li>
+            <li>D) -z</li>
             <li>E) +z</li>
         </ul>
         <div class="solution-box">
@@ -164,8 +164,8 @@
             <div class="solution-title">✓ Doğru Cevap: D</div>
             <b>Geniş Çözüm Analizi:</b> 
             <br>• Elektromanyetik spektrum kurallarını hatırlayalım. Radyo dalgalarından gama ışınlarına doğru gidildikçe frekans ve enerji artarken, dalga boyu azalır.
-            <br>• Morötesi (UV) ışınlar spektrumda radyo dalgalarına göre çok daha sağda (gamaya yakın) yer alır. Bu yüzden morötesi ışınların **frekansı (II) ve taşıdığı enerji (III)** radyo dalgalarından kesinlikle daha büyüktür.
-            <br>• Ancak I. öncüldeki "Boşluktaki yayılma hızları" tüm EM dalgalar için sabit bir evrensel değerdir ve tamamı boşlukta istisnasız **ışık hızıyla (c)** yayılır. Hızları birbirine eşittir, bu yüzden I. öncül yanlıştır. Cevap II ve III olur.
+            <br>• Morötesi (UV) ışınlar spektrumda radyo dalgalarına göre çok daha sağda (gamaya yakın) yer alır. Bu yüzden morötesi ışınların <strong>frekansı (II) ve taşıdığı enerji (III)</strong> radyo dalgalarından kesinlikle daha büyüktür.
+            <br>• Ancak I. öncüldeki "Boşluktaki yayılma hızları" tüm EM dalgalar için sabit bir evrensel değerdir ve tamamı boşlukta istisnasız <strong>ışık hızıyla (c)</strong> yayılır. Hızları birbirine eşittir, bu yüzden I. öncül yanlıştır. Cevap II ve III olur.
         </div>
     </div>
 

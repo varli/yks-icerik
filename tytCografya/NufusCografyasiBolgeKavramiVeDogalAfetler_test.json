@@ -9,323 +9,297 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Nüfus Coğrafyası, Bölge Kavramı ve Doğal Afetler",
-      "question": "Belirli bir alanda yaşayan insan sayısına ne denir?",
+      "question": "Nüfusu 2 400 000, yüz ölçümü 30 000 km² olan bir ilin aritmetik nüfus yoğunluğu kaç kişi/km²'dir?",
       "options": [
-        "Bölge",
-        "Demografi",
-        "Nüfus",
-        "Göç",
-        "Yerleşme"
+        "8",
+        "72",
+        "80",
+        "125",
+        "240"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Nüfus belirli bir zamanda belirli bir alanda yaşayan insan sayısıdır."
+      "solution": "2 400 000 ÷ 30 000 = 80 kişi/km²."
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Nüfus Coğrafyası, Bölge Kavramı ve Doğal Afetler",
-      "question": "Aritmetik nüfus yoğunluğu nasıl hesaplanır?",
+      "question": "Bir ülkenin nüfus piramidi geniş tabanlıdır ve yukarı doğru hızla daralmaktadır.\nBu ülke için aşağıdakilerden hangisi söylenebilir?",
       "options": [
-        "Toplam nüfusun yüz ölçümüne bölünmesiyle",
-        "Yüz ölçümünün nüfusa bölünmesiyle",
-        "Doğumların ölümlere bölünmesiyle",
-        "Göçmenlerin nüfusa eklenmesiyle",
-        "Çalışanların nüfusa bölünmesiyle"
+        "Doğum oranı yüksektir.",
+        "Yaşlı nüfus oranı fazladır.",
+        "Ortalama yaşam süresi uzundur.",
+        "Nüfus artış hızı düşüktür.",
+        "Çocuk nüfus oranı azdır."
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Aritmetik yoğunluk nüfus / alan formülüyle bulunur."
+      "solution": "Tabanın geniş olması çocuk nüfusun ve doğum oranının yüksek olduğunu, hızlı daralma yaşam süresinin kısa olduğunu gösterir.",
+      "image": "gorseller/tytCografya/nufus-02.png",
+      "imageQuestion": "Nüfus piramidi verilen ülke için aşağıdakilerden hangisi söylenebilir?"
     },
     {
       "id": 3,
-      "difficulty": "easy",
-      "category": "Nüfus Coğrafyası, Bölge Kavramı ve Doğal Afetler",
-      "question": "İnsanların sürekli veya geçici olarak yer değiştirmesine ne denir?",
+      "question": "Türkiye'de Hakkâri ve Tunceli çevresinde nüfus yoğunluğu düşüktür.\nBu durumun temel doğal nedeni aşağıdakilerden hangisidir?",
       "options": [
-        "Kentleşme",
-        "Bölgeleme",
-        "Erozyon",
-        "Göç",
-        "Nüfus artışı"
+        "Yer altı sularının tuzlu olması",
+        "Gündüz sürelerinin kısa olması",
+        "Kıyıya yakın olmaları",
+        "Yer şekillerinin çok engebeli olması",
+        "Delta ovalarının geniş olması"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Göç insanların yaşam yerlerini geçici veya kalıcı biçimde değiştirmesidir."
+      "solution": "Yüksek ve engebeli arazi tarımı, ulaşımı ve yerleşmeyi zorlaştırır."
     },
     {
       "id": 4,
-      "difficulty": "easy",
-      "category": "Nüfus Coğrafyası, Bölge Kavramı ve Doğal Afetler",
-      "question": "Aşağıdakilerden hangisi nüfusun seyrek olduğu alanlarda yaygın bir doğal etkendir?",
+      "question": "Aşağıdaki doğal afetlerden hangisi kökeni bakımından diğerlerinden farklıdır?",
       "options": [
-        "İş imkânlarının fazla olması",
-        "Sert iklim koşulları",
-        "Sanayinin gelişmiş olması",
-        "Ulaşımın kolay olması",
-        "Verimli ovaların bulunması"
+        "Hortum",
+        "Kuraklık",
+        "Dolu",
+        "Volkanik patlama",
+        "Tropikal fırtına"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Aşırı soğuk, sıcak veya kurak koşullar yerleşme ve nüfuslanmayı sınırlar."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Volkanik patlama yer içi kaynaklı (jeolojik) bir afettir. Diğerleri atmosfer kaynaklıdır."
     },
     {
       "id": 5,
-      "difficulty": "easy",
-      "category": "Nüfus Coğrafyası, Bölge Kavramı ve Doğal Afetler",
-      "question": "Benzer doğal veya beşerî özelliklere sahip alanların oluşturduğu mekânsal birime ne denir?",
+      "question": "Göçe yol açan nedenler, insanları bulundukları yerden uzaklaştıran itici ve başka yere yönelten çekici nedenler olarak ikiye ayrılır.\nAşağıdakilerden hangisi kırsal kesim için itici bir nedendir?",
       "options": [
-        "Meridyen",
-        "Paralel",
-        "Havza",
-        "Lejant",
-        "Bölge"
+        "Kentlerde sanayinin gelişmesi",
+        "Tarım arazilerinin mirasla parçalanması",
+        "Kentlerde eğitim olanaklarının fazlalığı",
+        "Kentlerde sağlık hizmetlerinin gelişmesi",
+        "Kentlerde sosyal yaşamın canlı olması"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Bölge belirli ölçütlere göre benzer özellik gösteren alanları ifade eder."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Toprağı küçülen aile geçinemez ve köyden ayrılır; bu itici nedendir. Diğerleri kentin çekici özellikleridir."
     },
     {
       "id": 6,
-      "difficulty": "easy",
-      "category": "Nüfus Coğrafyası, Bölge Kavramı ve Doğal Afetler",
-      "question": "Depremlerin oluşmasında en etkili doğal süreç hangisidir?",
+      "question": "Bir kentteki üniversite hastanesine çevre illerden de hasta gelmektedir. Hastanenin hizmet verdiği alan tek bir bölge olarak haritalanmıştır.\nBu bölge aşağıdakilerden hangisine örnektir?",
       "options": [
-        "Rüzgâr aşındırması",
-        "Fotosentez",
-        "Tektonik hareketler",
-        "Buharlaşma",
-        "Akarsu biriktirmesi"
+        "İklim bölgesi",
+        "Yer şekli bölgesi",
+        "Bitki örtüsü bölgesi",
+        "İşlevsel bölge",
+        "Toprak bölgesi"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Depremlerin büyük bölümü levha ve fay hareketleriyle ilişkilidir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Bir merkezle çevresi arasındaki hizmet ilişkisine göre belirlenen bölgelere işlevsel (fonksiyonel) bölge denir."
     },
     {
       "id": 7,
-      "difficulty": "medium",
-      "category": "Nüfus Coğrafyası, Bölge Kavramı ve Doğal Afetler",
-      "question": "Eğimli arazide toprak ve kaya kütlesinin aşağı doğru hareket etmesine ne denir?",
+      "question": "Beş ülkenin doğum ve ölüm oranları (binde) şöyledir:\nI: 30 – 12\nII: 22 – 5\nIII: 15 – 9\nIV: 35 – 20\nV: 12 – 10\nBuna göre doğal nüfus artış hızı en yüksek olan ülke hangisidir?",
       "options": [
-        "Heyelan",
-        "Çığ",
-        "Erozyon",
-        "Tsunami",
-        "Kuraklık"
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Heyelan yer çekimi etkisiyle yamaç malzemesinin kütle hâlinde hareketidir."
+      "solution": "Doğal artış, doğum ile ölüm arasındaki farktır: 18, 17, 6, 15, 2. En yüksek değer I. ülkededir.",
+      "image": "gorseller/tytCografya/nufus-07.png",
+      "imageQuestion": "Tabloda beş ülkenin doğum ve ölüm oranları verilmiştir. Doğal nüfus artış hızı en yüksek olan ülke hangisidir?"
     },
     {
       "id": 8,
-      "difficulty": "medium",
-      "category": "Nüfus Coğrafyası, Bölge Kavramı ve Doğal Afetler",
-      "question": "Bitki örtüsünün tahrip edilmesi hangi afet riskini özellikle artırabilir?",
+      "question": "Türkiye'nin yıllık nüfus artış hızı 1935-1940 arasında binde 17, 1940-1945 arasında binde 10,6, 1945-1950 arasında binde 21,7 olmuştur.\n1940-1945 arasındaki düşüşün temel nedeni aşağıdakilerden hangisidir?",
       "options": [
-        "Tsunami",
-        "Deprem",
-        "Gelgit",
-        "Erozyon",
-        "Volkanizma"
+        "II. Dünya Savaşı koşulları",
+        "Kentleşmenin hızlanması",
+        "Yurt dışına işçi göçü",
+        "Aile planlaması çalışmaları",
+        "Kadınların eğitim düzeyinin yükselmesi"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Bitki örtüsü toprağı koruduğu için tahribi erozyonu hızlandırabilir."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Türkiye savaşa girmese de çok sayıda genç erkek silah altına alınmış, evlilikler ve doğumlar azalmıştır.",
+      "image": "gorseller/tytCografya/nufus-08.png",
+      "imageQuestion": "Grafikte Türkiye'nin yıllık nüfus artış hızı verilmiştir. 1940-1945 arasındaki düşüşün temel nedeni aşağıdakilerden hangisidir?"
     },
     {
       "id": 9,
-      "difficulty": "medium",
-      "category": "Nüfus Coğrafyası, Bölge Kavramı ve Doğal Afetler",
-      "question": "Deniz tabanında gerçekleşen güçlü depremler hangi afete yol açabilir?",
+      "question": "Aritmetik nüfus yoğunlukları eşit olan K ve L illerinden K'de fizyolojik yoğunluk (nüfusun tarım alanlarına oranı) çok daha yüksektir.\nBuna göre K ili için aşağıdakilerden hangisi söylenebilir?",
       "options": [
-        "Çığ",
-        "Tsunami",
-        "Kuraklık",
-        "Erozyon",
-        "Heyelan"
+        "Toplam nüfusu daha azdır.",
+        "Tarım alanları daha dardır.",
+        "Yüz ölçümü daha geniştir.",
+        "Ovaları daha çoktur.",
+        "Çiftçi sayısı daha fazladır."
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Deniz tabanındaki ani yer değiştirmeler büyük dalgalar oluşturabilir."
+      "solution": "Fizyolojik yoğunluk, nüfusun tarım alanına bölünmesiyle bulunur. Tarım alanı daraldıkça bu değer yükselir."
     },
     {
       "id": 10,
-      "difficulty": "medium",
-      "category": "Nüfus Coğrafyası, Bölge Kavramı ve Doğal Afetler",
-      "question": "Çığ riskinin yüksek olduğu yerlerin ortak özelliği hangisidir?",
+      "question": "Beş ülkede çalışan nüfusun tarım, sanayi ve hizmet sektörlerine dağılışı (%) şöyledir:\nI: 62 – 12 – 26\nII: 35 – 25 – 40\nIII: 48 – 18 – 34\nIV: 22 – 28 – 50\nV: 3 – 25 – 72\nBuna göre ekonomik gelişmişlik düzeyi en yüksek olan ülke hangisidir?",
       "options": [
-        "Düz ve kurak ovalar",
-        "Alçak kıyı düzlükleri",
-        "Sıcak çöller",
-        "Yoğun ormanlarla kaplı düz alanlar",
-        "Eğimli ve yoğun kar örtülü yamaçlar"
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Eğimli yamaçlarda biriken kar kütlesinin hareketi çığ oluşturabilir."
+      "solution": "Gelişmiş ülkelerde tarımda çalışanların oranı düşük, hizmet sektöründe çalışanların oranı yüksektir.",
+      "image": "gorseller/tytCografya/nufus-10.png",
+      "imageQuestion": "Tabloda beş ülkede çalışan nüfusun sektörlere dağılışı verilmiştir. Ekonomik gelişmişlik düzeyi en yüksek olan ülke hangisidir?"
     },
     {
       "id": 11,
-      "difficulty": "medium",
-      "category": "Nüfus Coğrafyası, Bölge Kavramı ve Doğal Afetler",
-      "question": "Nüfus belirli bir zamanda belirli bir alanda yaşayan insan sayısıdır. Bu bilgi dikkate alındığında doğru kavram/sonuç hangisidir?",
+      "question": "Doğu Karadeniz'de heyelanların sık görülmesinde,\nI. eğimin fazla olması,\nII. yağışın bol olması,\nIII. killi toprakların yaygın olması\netkenlerinden hangileri rol oynar?",
       "options": [
-        "Bölge",
-        "Demografi",
-        "Nüfus",
-        "Göç",
-        "Yerleşme"
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Nüfus belirli bir zamanda belirli bir alanda yaşayan insan sayısıdır."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Suyu emen killi toprak ağırlaşır ve kayganlaşır; eğimli yamaçta aşağı kayar. Üç etken birlikte rol oynar."
     },
     {
       "id": 12,
-      "difficulty": "medium",
-      "category": "Nüfus Coğrafyası, Bölge Kavramı ve Doğal Afetler",
-      "question": "Aritmetik yoğunluk nüfus / alan formülüyle bulunur. Verilen açıklamanın karşılığı aşağıdakilerden hangisidir?",
+      "question": "Kıyıdaki bir ilçede bulunan kişi sayısı ocak ayında 60 bin iken ağustos ayında 400 bine çıkmakta, ekimden sonra yeniden azalmaktadır.\nBu değişimin temel nedeni aşağıdakilerden hangisidir?",
       "options": [
-        "Toplam nüfusun yüz ölçümüne bölünmesiyle",
-        "Yüz ölçümünün nüfusa bölünmesiyle",
-        "Doğumların ölümlere bölünmesiyle",
-        "Göçmenlerin nüfusa eklenmesiyle",
-        "Çalışanların nüfusa bölünmesiyle"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Aritmetik yoğunluk nüfus / alan formülüyle bulunur."
-    },
-    {
-      "id": 13,
-      "difficulty": "medium",
-      "category": "Nüfus Coğrafyası, Bölge Kavramı ve Doğal Afetler",
-      "question": "Göç insanların yaşam yerlerini geçici veya kalıcı biçimde değiştirmesidir. Bu bilgi dikkate alındığında doğru kavram/sonuç hangisidir?",
-      "options": [
-        "Kentleşme",
-        "Bölgeleme",
-        "Erozyon",
-        "Göç",
-        "Nüfus artışı"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Göç insanların yaşam yerlerini geçici veya kalıcı biçimde değiştirmesidir."
-    },
-    {
-      "id": 14,
-      "difficulty": "medium",
-      "category": "Nüfus Coğrafyası, Bölge Kavramı ve Doğal Afetler",
-      "question": "Aşırı soğuk, sıcak veya kurak koşullar yerleşme ve nüfuslanmayı sınırlar. Verilen açıklamanın karşılığı aşağıdakilerden hangisidir?",
-      "options": [
-        "İş imkânlarının fazla olması",
-        "Sert iklim koşulları",
-        "Sanayinin gelişmiş olması",
-        "Ulaşımın kolay olması",
-        "Verimli ovaların bulunması"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Aşırı soğuk, sıcak veya kurak koşullar yerleşme ve nüfuslanmayı sınırlar."
-    },
-    {
-      "id": 15,
-      "difficulty": "hard",
-      "category": "Nüfus Coğrafyası, Bölge Kavramı ve Doğal Afetler",
-      "question": "Bölge belirli ölçütlere göre benzer özellik gösteren alanları ifade eder. Bu bilgi dikkate alındığında doğru kavram/sonuç hangisidir?",
-      "options": [
-        "Meridyen",
-        "Paralel",
-        "Havza",
-        "Lejant",
-        "Bölge"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Bölge belirli ölçütlere göre benzer özellik gösteren alanları ifade eder."
-    },
-    {
-      "id": 16,
-      "difficulty": "hard",
-      "category": "Nüfus Coğrafyası, Bölge Kavramı ve Doğal Afetler",
-      "question": "Depremlerin büyük bölümü levha ve fay hareketleriyle ilişkilidir. Verilen açıklamanın karşılığı aşağıdakilerden hangisidir?",
-      "options": [
-        "Rüzgâr aşındırması",
-        "Fotosentez",
-        "Tektonik hareketler",
-        "Buharlaşma",
-        "Akarsu biriktirmesi"
+        "Doğum oranının artması",
+        "Sanayinin gelişmesi",
+        "Yaz turizmi",
+        "Zorunlu göçler",
+        "Kentleşme"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Depremlerin büyük bölümü levha ve fay hareketleriyle ilişkilidir."
+      "solution": "Nüfusun yalnızca yaz aylarında artıp sonra eski hâline dönmesi deniz turizmine bağlı mevsimlik harekettir.",
+      "image": "gorseller/tytCografya/nufus-12.png",
+      "imageQuestion": "Grafikte kıyıdaki bir ilçede aylara göre bulunan kişi sayısı verilmiştir. Bu değişimin temel nedeni aşağıdakilerden hangisidir?"
     },
     {
-      "id": 17,
-      "difficulty": "hard",
-      "category": "Nüfus Coğrafyası, Bölge Kavramı ve Doğal Afetler",
-      "question": "Heyelan yer çekimi etkisiyle yamaç malzemesinin kütle hâlinde hareketidir. Bu bilgi dikkate alındığında doğru kavram/sonuç hangisidir?",
+      "id": 13,
+      "question": "Bir ülkede 0-14 yaş arası nüfus 18 milyon, 65 yaş ve üzeri nüfus 8 milyon, 15-64 yaş arası nüfus 52 milyondur.\nBağımlı nüfusun çalışma çağındaki nüfusa oranı yüzde kaçtır?",
       "options": [
-        "Heyelan",
-        "Çığ",
-        "Erozyon",
-        "Tsunami",
-        "Kuraklık"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Heyelan yer çekimi etkisiyle yamaç malzemesinin kütle hâlinde hareketidir."
-    },
-    {
-      "id": 18,
-      "difficulty": "hard",
-      "category": "Nüfus Coğrafyası, Bölge Kavramı ve Doğal Afetler",
-      "question": "Bitki örtüsü toprağı koruduğu için tahribi erozyonu hızlandırabilir. Verilen açıklamanın karşılığı aşağıdakilerden hangisidir?",
-      "options": [
-        "Tsunami",
-        "Deprem",
-        "Gelgit",
-        "Erozyon",
-        "Volkanizma"
+        "%26",
+        "%33",
+        "%40",
+        "%50",
+        "%66"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Bitki örtüsü toprağı koruduğu için tahribi erozyonu hızlandırabilir."
+      "solution": "Bağımlı nüfus 18 + 8 = 26 milyondur. 26 ÷ 52 × 100 = %50."
     },
     {
-      "id": 19,
-      "difficulty": "hard",
-      "category": "Nüfus Coğrafyası, Bölge Kavramı ve Doğal Afetler",
-      "question": "Deniz tabanındaki ani yer değiştirmeler büyük dalgalar oluşturabilir. Bu bilgi dikkate alındığında doğru kavram/sonuç hangisidir?",
+      "id": 14,
+      "question": "Bölgelerin sınırları zamanla değişebilir. Ancak bazı bölgelerin sınırları diğerlerine göre çok daha yavaş değişir.\nAşağıdakilerden hangisinin sınırları en yavaş değişir?",
       "options": [
-        "Çığ",
-        "Tsunami",
-        "Kuraklık",
-        "Erozyon",
-        "Heyelan"
+        "Sanayi bölgesi",
+        "Yoğun nüfuslu bölge",
+        "Dağlık alanlar bölgesi",
+        "Turizm bölgesi",
+        "Pamuk ekim bölgesi"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Yer şekilleri çok uzun sürede değişir. Beşerî ve ekonomik ölçütlere göre belirlenen bölgeler kısa sürede değişebilir."
+    },
+    {
+      "id": 15,
+      "question": "Bir ülkenin nüfus piramidinde taban dar, orta yaş grupları geniş, yaşlı nüfusun oranı ise yüksektir.\nBu ülke için aşağıdakilerden hangisi söylenemez?",
+      "options": [
+        "Doğum oranı düşüktür.",
+        "Genç nüfus oranı yüksektir.",
+        "Ortalama yaşam süresi uzundur.",
+        "Gelecekte iş gücü açığı oluşabilir.",
+        "Sağlık hizmetleri gelişmiştir."
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Deniz tabanındaki ani yer değiştirmeler büyük dalgalar oluşturabilir."
+      "solution": "Dar taban, doğumların ve genç nüfusun az olduğunu gösterir.",
+      "image": "gorseller/tytCografya/nufus-15.png",
+      "imageQuestion": "Nüfus piramidi verilen ülke için aşağıdakilerden hangisi söylenemez?"
     },
     {
-      "id": 20,
-      "difficulty": "hard",
-      "category": "Nüfus Coğrafyası, Bölge Kavramı ve Doğal Afetler",
-      "question": "Eğimli yamaçlarda biriken kar kütlesinin hareketi çığ oluşturabilir. Verilen açıklamanın karşılığı aşağıdakilerden hangisidir?",
+      "id": 16,
+      "question": "Aşağıdaki depremlerin hangisinden sonra tsunami oluşma olasılığı en yüksektir?",
       "options": [
-        "Düz ve kurak ovalar",
-        "Alçak kıyı düzlükleri",
-        "Sıcak çöller",
-        "Yoğun ormanlarla kaplı düz alanlar",
-        "Eğimli ve yoğun kar örtülü yamaçlar"
+        "Deniz tabanının düşey yönde yer değiştirdiği güçlü deprem",
+        "Karanın iç kesimindeki orta büyüklükte deprem",
+        "Mağara çökmesine bağlı yerel deprem",
+        "Volkan çevresindeki küçük deprem",
+        "Karadaki yanal atımlı bir fayda oluşan deprem"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Deniz tabanının aniden yükselip alçalması üstündeki su kütlesini hareket ettirir ve dev dalgalar oluşturur."
+    },
+    {
+      "id": 17,
+      "question": "Kocaeli'de nüfus artış hızı, doğum ve ölümlere bağlı doğal artış hızının çok üzerindedir.\nBu durum aşağıdakilerden hangisiyle açıklanır?",
+      "options": [
+        "Ölüm oranının yüksek olmasıyla",
+        "Yer şekillerinin engebeli olmasıyla",
+        "Yüz ölçümünün küçük olmasıyla",
+        "Yazlarının yağışlı geçmesiyle",
+        "Sanayi nedeniyle göç almasıyla"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Eğimli yamaçlarda biriken kar kütlesinin hareketi çığ oluşturabilir."
+      "solution": "Doğal artışın üzerindeki fark göçten kaynaklanır. Kocaeli sanayi ve iş olanaklarıyla göç alır."
+    },
+    {
+      "id": 18,
+      "question": "Küçük bir ilçenin nüfus piramidinde 20-29 yaş grubundaki erkek nüfusun oranı, aynı yaştaki kadın nüfusun üç katından fazladır. Diğer yaş gruplarında kadın ve erkek nüfus birbirine yakındır.\nBu durumun en olası nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Doğum oranının artması",
+        "İlçede askerî birlik bulunması",
+        "Erkeklerin daha uzun yaşaması",
+        "İlçeden genç erkeklerin göç etmesi",
+        "Yaşlı nüfusun artması"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Yalnızca genç erkeklerin fazla olması, o yaş grubunun ilçe dışından geldiğini gösterir; askerî birlikler bunun tipik nedenidir.",
+      "image": "gorseller/tytCografya/nufus-18.png",
+      "imageQuestion": "Grafikte küçük bir ilçenin nüfus piramidi verilmiştir. 20-29 yaş grubundaki durumun en olası nedeni aşağıdakilerden hangisidir?"
+    },
+    {
+      "id": 19,
+      "question": "Bazı afetler günler öncesinden tahmin edilip halk uyarılabilir.\nBuna en uygun örnek aşağıdakilerden hangisidir?",
+      "options": [
+        "Deprem",
+        "Obruk oluşumu",
+        "Kaya düşmesi",
+        "Yıldırım düşmesi",
+        "Tropikal kasırga"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Kasırgalar uydularla izlenir, ilerlediği yön günler öncesinden tahmin edilir. Diğerlerinin yeri ve zamanı önceden kesin olarak bilinemez."
+    },
+    {
+      "id": 20,
+      "question": "Yıl başında nüfusu 500 000 olan bir ilde yıl içinde 9000 doğum, 3000 ölüm olmuş; il 14 000 göç almış, 8000 göç vermiştir.\nYıl sonunda ilin nüfusu kaç olur?",
+      "options": [
+        "494 000",
+        "506 000",
+        "512 000",
+        "518 000",
+        "524 000"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Doğal artış 9000 − 3000 = 6000, göç farkı 14 000 − 8000 = 6000'dir. 500 000 + 12 000 = 512 000."
     }
   ]
 }

@@ -1,22 +1,290 @@
-{"id":"ayt-matematik-toplam-fark-yarim-aci-trig-denklemler-test-1","title":"Toplam-Fark, Yarım Açı Formülleri ve Trigonometrik Denklemler Testi","lesson":"AYT Matematik","description":"Toplam-fark ve yarım açı formülleri ile trigonometrik denklem uygulamaları konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Toplam formülü","question":"sin(a+b) açılımı hangisidir?","options":["sin a cos b+cos a sin b","sin a cos b-cos a sin b","cos a cos b-sin a sin b","sin a+sin b","cos a+cos b"],"answer":0,"answerLetter":"A","solution":"Sinüs toplam formülü sin(a+b)=sin a cos b+cos a sin b’dir."},
-{"id":2,"difficulty":"easy","category":"Fark formülü","question":"sin(a-b) açılımı hangisidir?","options":["sin a cos b-cos a sin b","sin a cos b+cos a sin b","cos a cos b+sin a sin b","sin a-sin b","cos a-cos b"],"answer":0,"answerLetter":"A","solution":"Sinüs fark formülü sin(a−b)=sin a cos b−cos a sin b’dir."},
-{"id":3,"difficulty":"easy","category":"Kosinüs toplamı","question":"cos(a+b) açılımı hangisidir?","options":["cos a cos b-sin a sin b","cos a cos b+sin a sin b","sin a cos b+cos a sin b","cos a+cos b","sin a-sin b"],"answer":0,"answerLetter":"A","solution":"cos(a+b)=cos a cos b−sin a sin b’dir."},
-{"id":4,"difficulty":"medium","category":"Tanjant toplamı","question":"tan(a+b) hangi koşulda ve nasıl yazılır?","options":["(tan a+tan b)/(1-tan a tan b)","(tan a-tan b)/(1+tan a tan b)","tan a+tan b","tan a tan b","1/(tan a+tan b)"],"answer":0,"answerLetter":"A","solution":"Tanjant toplam formülü tan(a+b)=(tan a+tan b)/(1−tan a tan b)’dir."},
-{"id":5,"difficulty":"medium","category":"İki kat açı","question":"sin2x için doğru ifade hangisidir?","options":["2sin x cos x","sin²x+cos²x","sin x+cos x","2sin x","sin²x-cos²x"],"answer":0,"answerLetter":"A","solution":"İki kat açı formülü sin2x=2sin x cos x’tir."},
-{"id":6,"difficulty":"medium","category":"Yarım açı","question":"sin²(x/2) için doğru ifade hangisidir?","options":["(1-cos x)/2","(1+cos x)/2","sin x/2","cos x/2","1-cos²x"],"answer":0,"answerLetter":"A","solution":"Yarım açı formülü sin²(x/2)=(1−cos x)/2’dir."},
-{"id":7,"difficulty":"medium","category":"Yarım açı","question":"cos²(x/2) için doğru ifade hangisidir?","options":["(1+cos x)/2","(1-cos x)/2","cos x/2","sin x/2","1+sin²x"],"answer":0,"answerLetter":"A","solution":"Yarım açı formülü cos²(x/2)=(1+cos x)/2’dir."},
-{"id":8,"difficulty":"easy","category":"Denklem","question":"0≤x<2π aralığında sin x=0 denkleminin çözümleri hangileridir?","options":["0 ve π","π/2 ve 3π/2","π/4 ve 5π/4","0 ve 2π","π/3 ve 4π/3"],"answer":0,"answerLetter":"A","solution":"Bu aralıkta sinüs 0 değerini 0 ve π’de alır."},
-{"id":9,"difficulty":"medium","category":"Denklem","question":"0≤x<2π aralığında cos x=1/2 denkleminin çözümleri hangileridir?","options":["π/3 ve 5π/3","π/6 ve 5π/6","π/4 ve 7π/4","0 ve π","2π/3 ve 4π/3"],"answer":0,"answerLetter":"A","solution":"Kosinüsün 1/2 olduğu I ve IV. bölgelerde x=π/3,5π/3’tür."},
-{"id":10,"difficulty":"hard","category":"Denklem","question":"0≤x<2π aralığında tan x=1 denkleminin çözümleri hangileridir?","options":["π/4 ve 5π/4","π/4 ve 3π/4","π/3 ve 4π/3","π/2 ve 3π/2","0 ve π"],"answer":0,"answerLetter":"A","solution":"tan x=1 için x=π/4+kπ; aralıkta π/4 ve 5π/4 vardır."},
-{"id":11,"difficulty":"hard","category":"Denklem dönüşümü","question":"2sin x cos x=sin x denklemi için aşağıdakilerden hangisi çözüm adımlarından biridir?","options":["sin x(2cos x-1)=0 yazılır","Her iki taraf cos x’e bölünür zorunlu olarak","sin x+cos x=1 olur","2sin x=cos x olur","Denklem tanımsızdır"],"answer":0,"answerLetter":"A","solution":"Terimler bir tarafa alınarak sin x(2cos x−1)=0 elde edilir."},
-{"id":12,"difficulty":"medium","category":"Özel açı","question":"sin15° kaçtır?","options":["(√6-√2)/4","(√6+√2)/4","√3/2","1/2","√2/2"],"answer":0,"answerLetter":"A","solution":"sin(45−30)=sin45 cos30−cos45 sin30=(√6−√2)/4."},
-{"id":13,"difficulty":"hard","category":"Özel açı","question":"cos75° kaçtır?","options":["(√6-√2)/4","(√6+√2)/4","1/2","√3/2","√2/2"],"answer":0,"answerLetter":"A","solution":"cos(45+30)=cos45 cos30−sin45 sin30=(√6−√2)/4."},
-{"id":14,"difficulty":"medium","category":"Özdeşlik","question":"(sin x+cos x)² ifadesi hangisine eşittir?","options":["1+sin2x","1-sin2x","sin²x+cos²x","2sin x cos x","1"],"answer":0,"answerLetter":"A","solution":"Açılım sin²x+cos²x+2sin x cos x=1+sin2x’tir."},
-{"id":15,"difficulty":"hard","category":"Özdeşlik","question":"(sin x-cos x)² ifadesi hangisine eşittir?","options":["1-sin2x","1+sin2x","cos2x","sin2x","0"],"answer":0,"answerLetter":"A","solution":"Açılım sin²x+cos²x−2sin x cos x=1−sin2x’tir."},
-{"id":16,"difficulty":"medium","category":"Denklem","question":"sin x=cos x koşulunu sağlayan genel çözüm hangisidir?","options":["x=π/4+kπ","x=π/2+kπ","x=kπ","x=π/6+kπ","x=2kπ"],"answer":0,"answerLetter":"A","solution":"cos x sıfır değilken tan x=1 olur; genel çözüm π/4+kπ’dir."},
-{"id":17,"difficulty":"hard","category":"Denklem","question":"sin2x=0 denkleminin genel çözümü hangisidir?","options":["x=kπ/2","x=kπ","x=π/4+kπ","x=π/2+2kπ","x=2kπ"],"answer":0,"answerLetter":"A","solution":"2x=kπ olduğundan x=kπ/2 elde edilir."},
-{"id":18,"difficulty":"medium","category":"Denklem çözüm sayısı","question":"0≤x<2π aralığında cos2x=1 denkleminin çözümleri hangileridir?","options":["0 ve π","π/2 ve 3π/2","π/4 ve 5π/4","π/3 ve 4π/3","Yalnızca 0"],"answer":0,"answerLetter":"A","solution":"2x=2kπ ⇒ x=kπ; aralıkta 0 ve π bulunur."},
-{"id":19,"difficulty":"hard","category":"Toplam-fark uygulaması","question":"sin75°+sin15° işleminin sonucu nedir?","options":["√2","√3","1","2","√6"],"answer":0,"answerLetter":"A","solution":"Toplamı çarpıma dönüştürerek 2sin45 cos30=√2 elde edilir."},
-{"id":20,"difficulty":"hard","category":"Genel uygulama","question":"Trigonometrik denklem çözümünde hangi işlem mutlaka kontrol edilmelidir?","options":["Tanım koşulları ve verilen aralık","Yalnızca katsayıların toplamı","Köklerin çarpımı","Polinom derecesi","Logaritma tabanı"],"answer":0,"answerLetter":"A","solution":"Çözümler tanım koşulları ve soruda verilen aralıkla birlikte değerlendirilmelidir."
-}]}
+{
+  "id": "ayt-matematik-toplam-fark-yarim-aci-trig-denklemler-test-1",
+  "title": "Toplam-Fark, Yarım Açı Formülleri ve Trigonometrik Denklemler Testi",
+  "lesson": "AYT Matematik",
+  "description": "Toplam-fark ve yarım açı formülleri ile trigonometrik denklem uygulamaları konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "sin75° değeri aşağıdakilerden hangisine eşittir?",
+      "options": [
+        "(√6 + √2)/4",
+        "(√6 − √2)/4",
+        "(√3 + 1)/4",
+        "(√3 − 1)/2",
+        "√6/4"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "sin(45° + 30°) = (√2/2)(√3/2) + (√2/2)(1/2) = (√6 + √2)/4."
+    },
+    {
+      "id": 2,
+      "question": "cos70°·cos10° + sin70°·sin10° işleminin sonucu kaçtır?",
+      "options": [
+        "√3/2",
+        "√2/2",
+        "1",
+        "1/2",
+        "0"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "İfade cos(70° − 10°) = cos60° = 1/2'dir."
+    },
+    {
+      "id": 3,
+      "question": "a ve b dar açılardır. tana = 1/2 ve tanb = 1/3 olduğuna göre a + b kaç derecedir?",
+      "options": [
+        "30",
+        "45",
+        "60",
+        "75",
+        "90"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "tan(a + b) = (1/2 + 1/3)/(1 − 1/6) = (5/6)/(5/6) = 1."
+    },
+    {
+      "id": 4,
+      "question": "x dar açı ve sinx = 3/5 olduğuna göre sin2x kaçtır?",
+      "options": [
+        "12/25",
+        "7/25",
+        "6/5",
+        "24/25",
+        "16/25"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "cosx = 4/5'tir. sin2x = 2·(3/5)·(4/5) = 24/25."
+    },
+    {
+      "id": 5,
+      "question": "cosx = 1/3 olduğuna göre cos2x kaçtır?",
+      "options": [
+        "7/9",
+        "−1/9",
+        "−7/9",
+        "2/3",
+        "−8/9"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "cos2x = 2cos²x − 1 = 2/9 − 1 = −7/9."
+    },
+    {
+      "id": 6,
+      "question": "(1 + cos2x)/sin2x ifadesinin en sade biçimi aşağıdakilerden hangisidir?",
+      "options": [
+        "tanx",
+        "cosx",
+        "2cotx",
+        "sinx",
+        "cotx"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "1 + cos2x = 2cos²x ve sin2x = 2sinx·cosx olduğundan sonuç cosx/sinx = cotx'tir."
+    },
+    {
+      "id": 7,
+      "question": "sin15°·cos15° çarpımı kaçtır?",
+      "options": [
+        "1/4",
+        "1/2",
+        "√3/4",
+        "√3/2",
+        "1/8"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "(1/2)·sin30° = 1/4."
+    },
+    {
+      "id": 8,
+      "question": "cos²22,5° − sin²22,5° işleminin sonucu kaçtır?",
+      "options": [
+        "√2/2",
+        "1/2",
+        "√3/2",
+        "√2",
+        "√2/4"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "cos(2·22,5°) = cos45° = √2/2."
+    },
+    {
+      "id": 9,
+      "question": "0 ≤ x < 2π olmak üzere, sinx = 1/2 denkleminin köklerinin toplamı aşağıdakilerden hangisidir?",
+      "options": [
+        "π/6",
+        "5π/6",
+        "2π",
+        "π",
+        "3π/2"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Kökler π/6 ve π − π/6 = 5π/6'dır; toplam π."
+    },
+    {
+      "id": 10,
+      "question": "0 ≤ x < 2π olmak üzere, 2cos²x − 3cosx + 1 = 0 denkleminin kaç farklı kökü vardır?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "(2cosx − 1)(cosx − 1) = 0. cosx = 1 için x = 0; cosx = 1/2 için x = π/3 ve 5π/3."
+    },
+    {
+      "id": 11,
+      "question": "0 ≤ x < 2π olmak üzere, tanx = √3 denkleminin köklerinin toplamı aşağıdakilerden hangisidir?",
+      "options": [
+        "π/3",
+        "4π/3",
+        "2π",
+        "5π/3",
+        "7π/3"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Tanjantın periyodu π'dir: kökler π/3 ve 4π/3, toplam 5π/3."
+    },
+    {
+      "id": 12,
+      "question": "0° < x < 90° olmak üzere, sin2x = cosx denklemini sağlayan x kaç derecedir?",
+      "options": [
+        "15",
+        "30",
+        "45",
+        "60",
+        "75"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "2sinx·cosx = cosx ve cosx ≠ 0 olduğundan sinx = 1/2, x = 30°."
+    },
+    {
+      "id": 13,
+      "question": "sinx + cosx = 4/3 olduğuna göre sin2x kaçtır?",
+      "options": [
+        "4/9",
+        "7/9",
+        "5/9",
+        "16/9",
+        "7/18"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Karesi alınır: 1 + sin2x = 16/9, sin2x = 7/9."
+    },
+    {
+      "id": 14,
+      "question": "tanx = 1/3 olduğuna göre tan2x kaçtır?",
+      "options": [
+        "3/4",
+        "2/3",
+        "4/3",
+        "3/5",
+        "3/8"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "tan2x = (2/3)/(1 − 1/9) = (2/3)·(9/8) = 3/4."
+    },
+    {
+      "id": 15,
+      "question": "a ve b dar açılardır. sina = 3/5 ve cosb = 5/13 olduğuna göre cos(a − b) kaçtır?",
+      "options": [
+        "16/65",
+        "33/65",
+        "63/65",
+        "48/65",
+        "56/65"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "cosa = 4/5, sinb = 12/13'tür: 20/65 + 36/65 = 56/65."
+    },
+    {
+      "id": 16,
+      "question": "cos20°·cos40°·cos80° çarpımı kaçtır?",
+      "options": [
+        "1/4",
+        "1/16",
+        "√3/8",
+        "1/2",
+        "1/8"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "İfade sin20° ile çarpılıp bölünür; art arda sin2x formülüyle sin160°/(8sin20°) = 1/8 bulunur."
+    },
+    {
+      "id": 17,
+      "question": "k bir tam sayı olmak üzere, cosx = cos(π/5) denkleminin çözüm kümesi aşağıdakilerden hangisiyle ifade edilir?",
+      "options": [
+        "x = π/5 + kπ",
+        "x = ±π/5 + kπ",
+        "x = ±π/5 + 2kπ",
+        "x = π/5 + 2kπ",
+        "x = 4π/5 + 2kπ"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Kosinüsü eşit olan açılar α + 2kπ ve −α + 2kπ'dir."
+    },
+    {
+      "id": 18,
+      "question": "(sin15° − cos15°)² işleminin sonucu kaçtır?",
+      "options": [
+        "1/4",
+        "3/4",
+        "1",
+        "3/2",
+        "1/2"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "1 − 2sin15°·cos15° = 1 − sin30° = 1/2."
+    },
+    {
+      "id": 19,
+      "question": "0° ≤ x < 360° olmak üzere, sin3x = 1 denkleminin kaç farklı kökü vardır?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "3x = 90° + 360°k ise x = 30° + 120°k: 30°, 150°, 270°."
+    },
+    {
+      "id": 20,
+      "question": "x bir gerçel sayı olmak üzere, 4sinx·cosx ifadesinin alabileceği en büyük değer kaçtır?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "8"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "4sinx·cosx = 2sin2x'tir ve sin2x en çok 1 olur."
+    }
+  ]
+}

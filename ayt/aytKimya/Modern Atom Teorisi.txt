@@ -56,10 +56,10 @@
     <h2>2. ELEKTRON DİZİLİM İLKELERİ VE KÜRESEL SİMETRİ</h2>
     <p>Elektronlar orbitallere yerleşirken doğadaki minimum enerji ve maksimum kararlılık eğilimine uygun olarak üç temel kurala göre dizilirler:</p>
     <ol>
-        <li><b>Aufbau İlkesi:</b> Elektronlar orbitallere daima en düşük enerjili orbitalden başlanarak yerleştirilir. Orbitallerin enerji seviyeleri **Madelung-Klechkowski İlkesi** uyarınca (n + &ell;) değerinin büyüklüğüne göre belirlenir. (n + &ell;) değeri eşit olan orbitallerden, baş kuantum sayısı (n) büyük olanın enerjisi daha yüksektir.
+        <li><b>Aufbau İlkesi:</b> Elektronlar orbitallere daima en düşük enerjili orbitalden başlanarak yerleştirilir. Orbitallerin enerji seviyeleri <strong>Madelung-Klechkowski İlkesi</strong> uyarınca (n + &ell;) değerinin büyüklüğüne göre belirlenir. (n + &ell;) değeri eşit olan orbitallerden, baş kuantum sayısı (n) büyük olanın enerjisi daha yüksektir.
         <br><i>Sıralama: 1s &lt; 2s &lt; 2p &lt; 3s &lt; 3p &lt; 4s &lt; 3d &lt; 4p &lt; 5s &lt; 4d...</i></li>
-        <li><b>Pauli Dışlama İlkesi:</b> Bir atomda bulunan herhangi iki elektronun 4 kuantum sayısının (n, &ell;, m<sub>&ell;</sub>, m<sub>s</sub>) dördü de **aynı olamaz**. Aynı orbitalde bulunan iki elektronun n, &ell; ve m<sub>&ell;</sub> değerleri aynı olsa bile m<sub>s</sub> değerleri kesinlikle zıt işaretli olmalıdır.</li>
-        <li><b>Hund Kuralı:</b> Elektronlar, eş enerjili orbitallere (örneğin 3 adet p orbitaline) yerleşirken önce orbitallere **teker teker ve aynı spinli (paralel)** olacak şekilde yerleşirler. Orbitallerin tamamı yarı dolmadan elektronlar eşleşmeye (ikilenmeye) başlayamaz.</li>
+        <li><b>Pauli Dışlama İlkesi:</b> Bir atomda bulunan herhangi iki elektronun 4 kuantum sayısının (n, &ell;, m<sub>&ell;</sub>, m<sub>s</sub>) dördü de <strong>aynı olamaz</strong>. Aynı orbitalde bulunan iki elektronun n, &ell; ve m<sub>&ell;</sub> değerleri aynı olsa bile m<sub>s</sub> değerleri kesinlikle zıt işaretli olmalıdır.</li>
+        <li><b>Hund Kuralı:</b> Elektronlar, eş enerjili orbitallere (örneğin 3 adet p orbitaline) yerleşirken önce orbitallere <strong>teker teker ve aynı spinli (paralel)</strong> olacak şekilde yerleşirler. Orbitallerin tamamı yarı dolmadan elektronlar eşleşmeye (ikilenmeye) başlayamaz.</li>
     </ol>
 
     <div class="highlight-box">
@@ -78,7 +78,7 @@
         <br><b>⚠️ Periyodik Değişim İstisnası (Üç Aşağı Beş Yukarı Kuralı):</b> Aynı periyotta sağa doğru gidildikçe İ.E sıralaması küresel simetri kararlılığından dolayı (2A > 3A ve 5A > 6A) sapma gösterir:
         <p style="text-align: center; font-weight: bold; margin: 8px 0;">1A &lt; 3A &lt; 2A &lt; 4A &lt; 6A &lt; 5A &lt; 7A &lt; 8A</p></li>
         <li><b>Elektron İlgisi (E.İ):</b> Gaz halindeki nötr bir atomun bir elektron alması sırasındaki enerji değişimidir. Genellikle soldan sağa gidildikçe <b>artar</b>. Periyodik cetvelde elektron ilgisi en yüksek olan element <b>Klor (₁₇Cl)</b> elementidir (Flor değildir, istisnadır).</li>
-        <li><b>Elektronegatiflik:</b> Bir atomun kimyasal bağ elektronlarını kendine doğru çekme yeteneğidir. Sağa doğru artar, aşağı doğru azalır. Elektronegatifliği en yüksek olan element <b>Flor (₉F)</b> elementidir. Soygazların bağ yapma eğilimi olmadığından elektronegatiflikleri ve elektron ilgileri yok kabul edilir.</li>
+        <li><b>Elektronegatiflik:</b> Bir atomun kimyasal bağ elektronlarını kendine doğru çekme yeteneğidir. Sağa doğru artar, aşağı doğru azalır. Elektronegatifliği en yüksek olan element <b>Flor (₉F)</b> elementidir. Soygazların bağ yapma eğilimi çok düşük olduğundan elektronegatiflik ve elektron ilgisi karşılaştırmalarına genellikle katılmazlar (ksenon gibi ağır soygazlar az sayıda bileşik oluşturur).</li>
     </ul>
 
     <h2>4. ÜNİTE PEKİŞTİRME SORULARI (DETAYLI AKADEMİK ÇÖZÜMLÜ)</h2>
@@ -102,7 +102,7 @@
     </div>
 
     <div class="question-block">
-        <div class="question-title"><b>Soru 2:</b> Temel haldeki X atomunun elektron diziliminde toplam 11 tane tam dolu ve 2 tane yarı dolu orbitali bulunmaktadır. Buna göre bu X atomunun proton sayısı (atom numarası) kaçtır?</div>
+        <div class="question-title"><b>Soru 2:</b> Temel haldeki X atomunun elektron diziliminde toplam 10 tane tam dolu ve 2 tane yarı dolu orbitali bulunmaktadır. Buna göre bu X atomunun proton sayısı (atom numarası) kaçtır?</div>
         <ul class="options-list">
             <li>A) 20</li>
             <li>B) 22</li>
@@ -120,15 +120,15 @@
             <br>&nbsp;&nbsp;&nbsp;&nbsp; - 3s² &rarr; 1 tam dolu orbital
             <br>&nbsp;&nbsp;&nbsp;&nbsp; - 3p⁶ &rarr; 3 tam dolu orbital
             <br>&nbsp;&nbsp;&nbsp;&nbsp; - 4s² &rarr; 1 tam dolu orbital
-            <br>• Buraya kadar olan tam dolu orbitalleri toplayalım: 1 + 1 + 3 + 1 + 3 + 1 = 11 tane tam dolu orbital elde ettik. Bu orbitallerde toplam 11 . 2 = 22 elektron yer almaktadır.
+            <br>• Buraya kadar olan tam dolu orbitalleri toplayalım: 1 + 1 + 3 + 1 + 3 + 1 = 10 tane tam dolu orbital elde ettik. Bu orbitallerde toplam 10 . 2 = 20 elektron yer almaktadır.
             <br>• Aufbau kuralına göre 4s'den sonra gelen orbital grubu <b>3d</b> alt kabuğudur. d kabuğu 5 adet eş enerjili orbitalden oluşur.
             <br>• Hund kuralı uyarınca bu 5 orbitalin içine 2 tane yarı dolu orbital yerleştirmeliyiz: Elektronlar önce tek tek yerleşeceğinden 3d alt kabuğunun dizilimi <b>3d²</b> şeklinde (2 elektron paralel spinli) son bulur.
-            <br>• Toplam elektron sayısını toplayalım: 22 (tam dolulardan) + 2 (yarı dolulardan) = <b>24</b> değil, en son 4s'e kadar olan elektron sayısı 20'dir. 20 + 2 = <b>22</b> proton sayısı olarak elde edilir.
+            <br>• Toplam elektron sayısını toplayalım: 20 (tam dolulardan) + 2 (yarı dolulardan) = <b>22</b>. Atom nötr olduğundan proton sayısı da 22'dir.
         </div>
     </div>
 
     <div class="question-block">
-        <div class="question-title"><b>Soru 3:</b> Temel haldeki ₂₄Cr (Krom) atomu ile ilgili; I. Elektron dizilimi küresel simetriktir, II. d alt kabuğunda toplam 5 elektron bulunur, III. En yüksek enerjili baş kuantum sayısı n = 4'tür yargılarından hangileri doğrudur?</div>
+        <div class="question-title"><b>Soru 3:</b> Temel haldeki ₂₄Cr (Krom) atomu ile ilgili; I. Elektron dizilimi küresel simetriktir, II. d alt kabuğunda toplam 5 elektron bulunur, III. En büyük baş kuantum sayısı n = 4'tür yargılarından hangileri doğrudur?</div>
         <ul class="options-list">
             <li>A) Yalnız I</li>
             <li>B) I ve II</li>
@@ -140,15 +140,15 @@
             <div class="solution-title">✓ Doğru Cevap: E</div>
             <b>Geniş Çözüm Analizi:</b> 
             <br>• ₂₄Cr atomu AYT Kimya'nın en meşhur küresel simetri istisnasıdır. Temel hal dizilimini dikkatle yazalım:
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; ₁s² 2s² 2p⁶ 3s² 3p⁶ <b>4s¹ 3d⁵</b>
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; - I. Öncül: En son alt kabuk olan 3d⁵ yarı dolu ve ondan önceki 4s¹ de yarı dolu olduğundan atom **küresel simetriktir**, atoma ekstra kararlılık verir. Doğrudur.
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; 1s² 2s² 2p⁶ 3s² 3p⁶ <b>4s¹ 3d⁵</b>
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; - I. Öncül: En son alt kabuk olan 3d⁵ yarı dolu ve ondan önceki 4s¹ de yarı dolu olduğundan atom <strong>küresel simetriktir</strong>, atoma ekstra kararlılık verir. Doğrudur.
             <br>&nbsp;&nbsp;&nbsp;&nbsp; - II. Öncül: Yazımdan görüleceği üzere d alt kabuğunda tam 5 elektron yer alır. (4s² 3d⁴ dizilimi kararsız olduğundan doğada oluşmaz). Doğrudur.
             <br>&nbsp;&nbsp;&nbsp;&nbsp; - III. Öncül: Elektron dizilimindeki en büyük baş kuantum sayısı (n), en dış katmanı belirleyen 4s'teki <b>4</b> sayısıdır (Periyodik cetvelde 4. periyot elementidir). Doğrudur.
         </div>
     </div>
 
     <div class="question-block">
-        <div class="question-title"><b>Soru 4:</b> Aynı periyotta bulunan baş grup (A grubu) elementlerinden olan X, Y ve Z atomlarının iyonlaşma enerjileri arasında X &gt; Z &gt; Y ilişkisi bulunmaktadır. Bu elementlerin atom numaraları ardışık olduğuna göre, X elementinin grup numarası aşağıdakilerden hangisi olabilir?</div>
+        <div class="question-title"><b>Soru 4:</b> Aynı periyotta bulunan baş grup (A grubu) elementlerinden olan X, Y ve Z atomlarının iyonlaşma enerjileri arasında X &gt; Z &gt; Y ilişkisi bulunmaktadır. Atom numaraları Y, X, Z sırasıyla birer birer arttığına göre, X elementinin grup numarası aşağıdakilerden hangisi olabilir?</div>
         <ul class="options-list">
             <li>A) 1A</li>
             <li>B) 2A</li>
@@ -164,12 +164,12 @@
             <br>&nbsp;&nbsp;&nbsp;&nbsp; İ.E sıralaması: 1A &lt; 3A &lt; 2A şeklindedir.
             <br>• Atom numarası sırasıyla (ardışık): Y(1A), X(2A), Z(3A) olarak yerleştirildiğinde iyonlaşma enerjileri:
             <br>&nbsp;&nbsp;&nbsp;&nbsp; X(2A) &gt; Z(3A) &gt; Y(1A) sıralamasını verir. Bu durum soruda verilen X &gt; Z &gt; Y şartıyla mükemmel uyuşmaktadır.
-            <br>• Demek ki ortada tepe yapan ve enerjisi en yüksek olan X elementi <b>2A grubu</b> (veya benzer mantıkla 5A grubu) elementidir. Options içinde 2A mevcut olduğundan cevap B'dir.
+            <br>• Demek ki ortada tepe yapan ve enerjisi en yüksek olan X elementi <b>2A grubu</b> (veya benzer mantıkla 5A grubu) elementidir. Seçenekler içinde 2A mevcut olduğundan cevap B'dir.
         </div>
     </div>
 
     <div class="question-block">
-        <div class="question-title"><b>Soru 5:</b> Periyodik cetvelde halojenler (7A grubu) grubunda yukarıdan aşağıya doğru inildikçe; I. Atom yarıçapı, II. Elektron ilgisi, III. Elektronegatiflik niceliklerinden hangilerinin **azalması** beklenir?</div>
+        <div class="question-title"><b>Soru 5:</b> Periyodik cetvelde halojenler (7A grubu) grubunda yukarıdan aşağıya doğru inildikçe; I. Atom yarıçapı, II. Elektron ilgisi, III. Elektronegatiflik niceliklerinden hangilerinin <strong>azalması</strong> beklenir?</div>
         <ul class="options-list">
             <li>A) Yalnız I</li>
             <li>B) I ve II</li>

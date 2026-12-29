@@ -6,25 +6,285 @@
   "questionCount": 20,
   "version": 1,
   "questions": [
-    {"id":1,"difficulty":"orta","category":"Yorum farklılıkları","question":"İslam düşüncesinde farklı yorumların ortaya çıkmasının temel sebeplerinden biri aşağıdakilerden hangisidir?","options":["İnsanların bilgi ve kültür çevrelerinin farklı olması","İslam’ın temel inançlarının değişmesi","Kur’an’ın farklı kitaplardan oluşması","İbadetlerin tamamen kaldırılması","Ahlakın gereksiz görülmesi"],"answer":0,"answerLetter":"A","solution":"İnsanların bilgi birikimi, yaşadığı çevre ve karşılaştığı problemlerin farklılığı yorum çeşitliliğine yol açmıştır."},
-    {"id":2,"difficulty":"orta","category":"Mezhep","question":"Dinî metinlerin anlaşılması ve yorumlanmasıyla oluşan düşünce ekollerine genel olarak ne ad verilir?","options":["Mezhep","Vahiy","Sure","Ayet","Kıraat"],"answer":0,"answerLetter":"A","solution":"Dinî konularda ortaya çıkan sistemli yorum ve anlayış ekollerine mezhep denir."},
-    {"id":3,"difficulty":"orta","category":"Mezhepler","question":"İslam düşüncesindeki mezheplerle ilgili aşağıdakilerden hangisi doğrudur?","options":["Mezhepler İslam’ın anlaşılma biçimleridir","Her mezhep ayrı bir dindir","Mezhep imamları peygamberdir","Mezhepler vahiy kaynağıdır","Mezhep farklılığı düşmanlık gerektirir"],"answer":0,"answerLetter":"A","solution":"Mezhepler, İslam’ın temel kaynaklarının farklı yorumlanmasıyla oluşan anlayış biçimleridir; ayrı dinler değildir."},
-    {"id":4,"difficulty":"orta","category":"İtikadi mezhepler","question":"İnanç esaslarıyla ilgili konuları açıklayan mezheplere ne ad verilir?","options":["İtikadi mezhepler","Fıkhi mezhepler","Tasavvufi ekoller","Siyasi oluşumlar","Dil ekolleri"],"answer":0,"answerLetter":"A","solution":"Allah’ın sıfatları, kader ve iman gibi inanç konularını ele alan mezhepler itikadi mezheplerdir."},
-    {"id":5,"difficulty":"orta","category":"Fıkhi mezhepler","question":"İbadet ve günlük hayatla ilgili uygulamalara dair yorumlar yapan mezhepler hangisidir?","options":["Fıkhi mezhepler","İtikadi mezhepler","Felsefi ekoller","Edebî akımlar","Siyasi partiler"],"answer":0,"answerLetter":"A","solution":"Amelî ve hukukî konulardaki yorumlar fıkhi mezhepler tarafından sistemleştirilmiştir."},
-    {"id":6,"difficulty":"orta","category":"Ehl-i sünnet","question":"Sünni itikadi mezhepler arasında aşağıdakilerden hangisi yer alır?","options":["Maturidilik","Haricilik","Şiilik","Mu'tezile","İsmaililik"],"answer":0,"answerLetter":"A","solution":"Maturidilik, Ehl-i sünnetin itikadi yorumlarından biridir."},
-    {"id":7,"difficulty":"orta","category":"Ehl-i sünnet","question":"Eşarilik aşağıdaki alanlardan hangisinde ortaya çıkan bir mezheptir?","options":["İtikadi düşünce","Fıkıh uygulaması","Tasavvuf musikisi","Dil bilgisi","Tarih yazıcılığı"],"answer":0,"answerLetter":"A","solution":"Eşarilik, inanç esaslarını açıklayan Ehl-i sünnet itikadi mezheplerindendir."},
-    {"id":8,"difficulty":"orta","category":"Maturidilik","question":"Maturidilik mezhebinin kurucusu olarak kabul edilen âlim kimdir?","options":["İmam Maturidi","İmam Şafii","İmam Malik","İmam Eşari","Cafer-i Sadık"],"answer":0,"answerLetter":"A","solution":"Maturidilik, İmam Ebu Mansur el-Maturidi’nin görüşleri çevresinde oluşmuştur."},
-    {"id":9,"difficulty":"orta","category":"Fıkıh mezhepleri","question":"Hanefilik mezhebinin kurucusu aşağıdakilerden hangisidir?","options":["İmam-ı Azam Ebu Hanife","İmam Malik","İmam Şafii","Ahmed b. Hanbel","Cafer-i Sadık"],"answer":0,"answerLetter":"A","solution":"Hanefilik, İmam-ı Azam Ebu Hanife’nin görüşleri etrafında oluşmuştur."},
-    {"id":10,"difficulty":"orta","category":"Fıkıh mezhepleri","question":"Aşağıdakilerden hangisi dört büyük Sünni fıkıh mezhebinden biridir?","options":["Şafiilik","Maturidilik","Eşarilik","Mu'tezile","Haricilik"],"answer":0,"answerLetter":"A","solution":"Hanefilik, Şafiilik, Malikilik ve Hanbelilik dört büyük Sünni fıkıh mezhebidir."},
-    {"id":11,"difficulty":"orta","category":"Şiilik","question":"Şiilikte Hz. Ali ve onun soyundan gelenlerin imametini esas alan anlayış hangisidir?","options":["İmamet anlayışı","İcma anlayışı","Kıyas anlayışı","Zühd anlayışı","İstişare anlayışı"],"answer":0,"answerLetter":"A","solution":"Şiilikte imamet, Hz. Ali ve Ehl-i beyt merkezli dinî-siyasi liderlik anlayışını ifade eder."},
-    {"id":12,"difficulty":"orta","category":"Alevilik-Bektaşilik","question":"Alevilik-Bektaşilik kültüründe toplu ibadet ve sohbetlerin yapıldığı mekân hangisidir?","options":["Cem evi","Medrese","Tekke-i ilmî","Manastır","Sinagog"],"answer":0,"answerLetter":"A","solution":"Alevilik-Bektaşilik geleneğinde cemlerin gerçekleştirildiği mekân cem evidir."},
-    {"id":13,"difficulty":"orta","category":"Tasavvuf","question":"Tasavvufun temel amacı aşağıdakilerden hangisidir?","options":["Ahlakı güzelleştirerek Allah’a yakınlaşmak","Maddi zenginliği artırmak","Siyasi üstünlük kurmak","Dünya nimetlerini çoğaltmak","İbadetleri terk etmek"],"answer":0,"answerLetter":"A","solution":"Tasavvuf, insanın nefsini arındırmasını ve güzel ahlak yoluyla Allah’a yakınlaşmasını amaçlar."},
-    {"id":14,"difficulty":"orta","category":"Mezhepler tarihi","question":"Haricilik hangi olay sonrasında ortaya çıkan siyasi-itikadi oluşumlardan biridir?","options":["Sıffin Savaşı ve hakem olayı","Bedir Savaşı","Hudeybiye Antlaşması","Mekke’nin fethi","Veda Haccı"],"answer":0,"answerLetter":"A","solution":"Haricilik, Sıffin Savaşı sonrasındaki hakem olayını kabul etmeyen grubun ayrılmasıyla ortaya çıkmıştır."},
-    {"id":15,"difficulty":"orta","category":"Mu'tezile","question":"Mu'tezile düşüncesinde akla verilen önem aşağıdakilerden hangisini gösterir?","options":["Akli delillerle inanç konularını açıklama çabası","Vahyi tamamen reddetme","İbadetleri kaldırma","Ahlakı önemsiz görme","Mezhepleri yok sayma"],"answer":0,"answerLetter":"A","solution":"Mu'tezile, inanç konularını akli delillerle açıklamaya önem veren itikadi bir ekoldür."},
-    {"id":16,"difficulty":"orta","category":"Hoşgörü","question":"Mezhep farklılıklarına yaklaşımda aşağıdakilerden hangisi İslam ahlakına uygundur?","options":["Farklı görüşlere saygı göstermek","Kendi görüşünü zorla kabul ettirmek","Diğerlerini dışlamak","Tartışmayı düşmanlığa çevirmek","Bilgiyi reddetmek"],"answer":0,"answerLetter":"A","solution":"Farklı yorumların varlığını kabul etmek ve insanlara saygılı davranmak hoşgörü ilkesinin gereğidir."},
-    {"id":17,"difficulty":"orta","category":"İçtihat","question":"Yeni karşılaşılan bir mesele hakkında dinî kaynaklara dayanarak hüküm çıkarma çabasına ne ad verilir?","options":["İçtihat","Taklit","İcazet","Hicret","Tebliğ"],"answer":0,"answerLetter":"A","solution":"Kur’an ve sünnet gibi kaynaklara dayanarak yeni meseleler hakkında hüküm üretme içtihattır."},
-    {"id":18,"difficulty":"orta","category":"İcma","question":"İslam hukukunda müçtehitlerin bir mesele üzerinde görüş birliğine varmasına ne denir?","options":["İcma","Kıyas","İçtihat","Fetva","İstihsan"],"answer":0,"answerLetter":"A","solution":"Müçtehitlerin bir konu hakkında görüş birliğine varması icma olarak adlandırılır."},
-    {"id":19,"difficulty":"orta","category":"Kıyas","question":"Hakkında açık hüküm bulunmayan bir meseleyi benzer bir meselenin hükmüne bağlama yöntemi hangisidir?","options":["Kıyas","İcma","İstişare","Rivayet","Tebliğ"],"answer":0,"answerLetter":"A","solution":"Benzerlik kurarak yeni meseleye hüküm verme yöntemi kıyastır."},
-    {"id":20,"difficulty":"zor","category":"Mezheplerin işlevi","question":"Mezheplerin İslam toplumlarına sağladığı katkılardan biri aşağıdakilerden hangisidir?","options":["Farklı şartlarda yaşama dair uygulanabilir yorumlar sunmak","İslam’ı farklı dinlere bölmek","Temel inançları değiştirmek","İnsanlar arasında düşmanlık oluşturmak","Kur’an’ı geçersiz kılmak"],"answer":0,"answerLetter":"A","solution":"Mezhepler, temel inanç esaslarını değiştirmeden farklı zaman ve çevrelerde karşılaşılan meselelere yorumlar sunar."}
+    {
+      "id": 1,
+      "question": "Hz. Muhammed'in vefatından sonra İslam toprakları genişlemiş, Müslümanlar yeni kültürlerle ve daha önce karşılaşılmamış sorunlarla yüz yüze gelmiştir. Bazı ayetlerin farklı anlaşılmaya elverişli olması da görüş ayrılıklarına yol açmıştır.\n\nBu parçada aşağıdakilerden hangisinin nedenleri anlatılmaktadır?",
+      "options": [
+        "Kur'an'ın çoğaltılmasının",
+        "Hadislerin yazıya geçirilmesinin",
+        "Medreselerin kurulmasının",
+        "Dinî yorum farklılıklarının ortaya çıkışının",
+        "Hilafetin sona ermesinin"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Yeni kültürler, yeni sorunlar ve metinlerin yoruma açık olması, İslam düşüncesinde farklı yorumların doğmasına yol açmıştır."
+    },
+    {
+      "id": 2,
+      "question": "İtikadi bir yoruma göre insan, kendisine peygamber gelmese bile aklıyla Allah'ın varlığını bulabilir. Bir başka yoruma göre ise peygamber çağrısı ulaşmayan kişi bundan sorumlu tutulmaz; iyi ve kötü ancak vahiyle bilinir.\n\nBu iki yorum sırasıyla aşağıdakilerden hangisidir?",
+      "options": [
+        "Mâtüridîlik - Eş'arîlik",
+        "Eş'arîlik - Mâtüridîlik",
+        "Hanefilik - Şafiilik",
+        "Mâtüridîlik - Malikilik",
+        "Haricilik - Eş'arîlik"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Mâtüridîlik aklın Allah'ın varlığını bulabileceğini savunur. Eş'arîlik ise sorumluluk için vahyi gerekli görür. Hanefilik, Şafiilik ve Malikilik fıkhi mezheplerdir."
+    },
+    {
+      "id": 3,
+      "question": "Aşağıdaki sorulardan hangisi itikadi mezheplerin değil, fıkhi mezheplerin inceleme alanına girer?",
+      "options": [
+        "Yolculukta namaz nasıl kılınır?",
+        "İman artar ve eksilir mi?",
+        "Allah'ın sıfatları nasıl anlaşılmalıdır?",
+        "İnsan fiillerinde özgür müdür?",
+        "Büyük günah işleyen mümin midir?"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "İbadetlerin nasıl yapılacağı fıkhın konusudur. İman, Allah'ın sıfatları, irade ve büyük günah inançla ilgilidir."
+    },
+    {
+      "id": 4,
+      "question": "Büyük günah işleyen kişinin ne mümin ne kâfir olduğunu, ikisi arasında bir yerde bulunduğunu söyleyen; aklı öne çıkaran ve ilkeleri arasında tevhid ile adalet bulunan itikadi yorum aşağıdakilerden hangisidir?",
+      "options": [
+        "Haricilik",
+        "Mürcie",
+        "Mu'tezile",
+        "Mâtüridîlik",
+        "Şia"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "\"İki yer arasında bir yer\" (el-menzile beyne'l-menzileteyn) görüşü ile tevhid ve adalet ilkeleri Mu'tezile'nin beş esasındandır."
+    },
+    {
+      "id": 5,
+      "question": "Sıffin Savaşı'ndan sonra sorunun hakemlere götürülmesine \"Hüküm ancak Allah'ındır.\" diyerek karşı çıkan ve Hz. Ali'den ayrılan topluluk, sonradan büyük günah işleyenleri dinden çıkmış saymıştır.\n\nBu topluluk aşağıdakilerden hangisidir?",
+      "options": [
+        "Hariciler",
+        "Mürciîler",
+        "Mu'tezilîler",
+        "Eş'arîler",
+        "Caferîler"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Hakem Olayı'nda Hz. Ali'den ayrılanlara Hariciler denir. Mürcie ise büyük günah işleyenin hükmünü Allah'a bırakır."
+    },
+    {
+      "id": 6,
+      "question": "Şiiliğin en yaygın kolu olan İmamiyye'nin inanç esasları arasında tevhid, nübüvvet, adalet ve ahiretin yanında bir ilke daha yer alır. Bu ilkeye göre Hz. Muhammed'den sonra toplumun önderliği Hz. Ali'nin ve onun soyundan gelenlerin hakkıdır.\n\nBu ilke aşağıdakilerden hangisidir?",
+      "options": [
+        "Musahiplik",
+        "İcma",
+        "İmamet",
+        "Rızalık",
+        "İstihsan"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "İmamet, Hz. Muhammed'den sonra önderliğin Hz. Ali ve soyuna ait olduğu inancıdır. İmamiyye (On İki İmam Şiiliği) buna inanç esasları arasında yer verir."
+    },
+    {
+      "id": 7,
+      "question": "Bir fıkıh öğrencisi şu notu almıştır: \"Bu imam, hadis ile re'y arasında denge kurdu; fıkıh usulünün ilk eseri sayılan er-Risâle'yi yazdı.\"\n\nNotta anlatılan imam aşağıdakilerden hangisidir?",
+      "options": [
+        "İmam Malik",
+        "Ahmed b. Hanbel",
+        "İmam Şafiî",
+        "Ebu Hanife",
+        "Cafer-i Sadık"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "er-Risâle, İmam Şafiî'nin fıkıh usulüne ilişkin eseridir. İmam Malik'in eseri el-Muvatta, Ahmed b. Hanbel'inki el-Müsned'dir."
+    },
+    {
+      "id": 8,
+      "question": "Bir müctehid, bir konuda hüküm verirken \"Medineliler Hz. Muhammed'in yanında yaşadı; onların kuşaktan kuşağa sürdürdüğü uygulama sünnetin tanığıdır.\" diyerek bu uygulamayı delil saymıştır.\n\nBu yöntemi benimseyen fıkhi mezhep aşağıdakilerden hangisidir?",
+      "options": [
+        "Hanefilik",
+        "Malikilik",
+        "Şafiilik",
+        "Hanbelilik",
+        "Caferilik"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Medine halkının uygulamasını (amel-i ehl-i Medine) delil saymak Malikiliğin ayırt edici özelliğidir."
+    },
+    {
+      "id": 9,
+      "question": "Kur'an'da şarap (hamr) yasaklanmıştır. Bilginler, şarabın sarhoş edici olduğu için yasaklandığını belirleyip aynı özelliği taşıyan başka içeceklerin de haram olduğuna hükmetmiştir.\n\nBu hüküm verme yöntemi aşağıdakilerden hangisidir?",
+      "options": [
+        "İcma",
+        "İstişare",
+        "Tevatür",
+        "Kıyas",
+        "Tefsir"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Hükmü bilinen bir konunun hükmünü, aralarındaki ortak gerekçe nedeniyle benzer bir konuya uygulamak kıyastır. İcma ise bilginlerin görüş birliğidir."
+    },
+    {
+      "id": 10,
+      "question": "Hz. Muhammed, Muâz b. Cebel'i Yemen'e gönderirken neyle hüküm vereceğini sormuş; o da önce Kur'an'a, orada bulamazsa sünnete başvuracağını, onda da bulamazsa kendi görüşüyle karar vereceğini söylemiştir.\n\nMuâz'ın en son başvuracağı yol aşağıdakilerden hangisidir?",
+      "options": [
+        "Tebliğ",
+        "Taklit",
+        "Keşif",
+        "Tevil",
+        "İçtihat"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Yetkin bir bilginin, hakkında açık hüküm bulunmayan konuda delillere dayanarak görüş belirtmesi içtihattır."
+    },
+    {
+      "id": 11,
+      "question": "Ebu Hanife bir görüşünü açıkladıktan sonra şöyle demiştir: \"Bu bizim görüşümüzdür ve ulaşabildiğimizin en iyisidir. Kim daha iyisini getirirse ona uyarız.\"\n\nBu söz mezheplerle ilgili,\nI. Yorumların insan ürünü olduğunu,\nII. Farklı görüşlere açık olunması gerektiğini,\nIII. Mezhep görüşlerinin değişmez olduğunu\ndüşüncelerinden hangilerini destekler?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Ebu Hanife görüşünü kesin doğru saymaz, daha iyi delile uyacağını söyler. Bu, yorumların insani ve değişebilir olduğunu gösterir."
+    },
+    {
+      "id": 12,
+      "question": "Mutasavvıflar insanın içindeki kötü eğilimleri denetlemesini, her adımda kendini sorgulayarak olgunlaşmasını önemser. Buna göre asıl büyük mücadele insanın kendisiyle yaptığı mücadeledir.\n\nBu parçada tasavvufun hangi yönü anlatılmaktadır?",
+      "options": [
+        "Kelam tartışmaları",
+        "Nefis terbiyesi",
+        "Hüküm çıkarma",
+        "Hadis derleme",
+        "Devlet yönetimi"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "İnsanın kötü eğilimlerini denetleyip olgunlaşması nefis terbiyesidir ve tasavvufun temel amacıdır."
+    },
+    {
+      "id": 13,
+      "question": "Tasavvufta manevi eğitim veren yol göstericiye I, onun rehberliğinde bu yola giren kişiye II, bu yolculuğa ise III denir.\n\nParçada I, II ve III ile gösterilen kavramlar sırasıyla aşağıdakilerden hangisidir?",
+      "options": [
+        "Mürit - mürşit - zikir",
+        "Mürşit - musahip - semah",
+        "Müderris - mürit - zühd",
+        "Mürşit - mürit - sema",
+        "Mürşit - mürit - seyr ü sülûk"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Mürşit yol gösteren, mürit yola giren kişidir. Müridin manevi yolculuğuna seyr ü sülûk denir."
+    },
+    {
+      "id": 14,
+      "question": "Bahaeddin Nakşibend'e dayandırılan, Allah'ı sessizce anmayı (hafi zikir) öne çıkaran ve \"halk içinde Hak ile beraber olma\" ilkesini benimseyen tasavvufi yol aşağıdakilerden hangisidir?",
+      "options": [
+        "Kadirilik",
+        "Mevlevilik",
+        "Yesevilik",
+        "Bektaşilik",
+        "Nakşibendilik"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Hafi (sessiz) zikir ve \"halvet der encümen\" (halk içinde Hak ile olma) ilkesi Nakşibendiliğin özelliklerindendir. Kadirilik Abdülkadir Geylani'ye dayanır."
+    },
+    {
+      "id": 15,
+      "question": "Mevlana'nın \"Hamdım, piştim, yandım.\" sözüyle anlattığı aşağıdakilerden hangisidir?",
+      "options": [
+        "Manevi olgunlaşma aşamaları",
+        "Yaşadığı savaşın yıkımı",
+        "Göç sırasında çekilen sıkıntılar",
+        "Şiirlerini yazma süreci",
+        "Fıkıh öğrenimindeki dereceler"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Sözde insanın ham hâlden aşkla pişip yanarak olgunlaşması anlatılır. Bu, tasavvuftaki manevi yolculuğun özetidir."
+    },
+    {
+      "id": 16,
+      "question": "Alevi-Bektaşi geleneğinde evli iki çift, dede huzurunda söz vererek yol kardeşi olur. Bundan sonra sevinçlerini, üzüntülerini ve gerektiğinde mallarını paylaşır, birbirlerinin davranışlarından sorumlu olurlar.\n\nBu uygulamanın topluma katkısı öncelikle aşağıdakilerden hangisidir?",
+      "options": [
+        "Ticareti yaygınlaştırmak",
+        "Dayanışmayı güçlendirmek",
+        "Okuryazarlığı artırmak",
+        "Göçü önlemek",
+        "Sınıf farkını belirginleştirmek"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Musahiplik, iki aile arasında kardeşlik ve sorumluluk bağı kurar. Böylece dayanışma ve toplumsal denetim güçlenir."
+    },
+    {
+      "id": 17,
+      "question": "Cemde dedenin ya da babanın okuduğu, \"Allah Allah\" sözleriyle karşılık verilen; iyilik, birlik ve sağlık dileklerini içeren dualara Alevi-Bektaşi geleneğinde ne ad verilir?",
+      "options": [
+        "Deyiş",
+        "Gülbank",
+        "Semah",
+        "Nefes",
+        "Mersiye"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Gülbank (gülbenk), belli bir düzenle okunan duadır. Deyiş ve nefes şiir, semah cemdeki dinî hareketler, mersiye ise ağıttır."
+    },
+    {
+      "id": 18,
+      "question": "Muharrem ayında Alevi-Bektaşiler oruç tutar, eğlenceden uzak durur; orucun sonunda aşure pişirip komşularına dağıtır.\n\nMuharrem orucuyla öncelikle aşağıdaki olaylardan hangisi anılır?",
+      "options": [
+        "Hz. Muhammed'in Medine'ye hicreti",
+        "Mekke'nin fethedilmesi",
+        "Hacı Bektaş Veli'nin Anadolu'ya gelişi",
+        "Kerbela'da Hz. Hüseyin'in şehit edilmesi",
+        "Hudeybiye Antlaşması'nın yapılması"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Muharrem orucu, 680 yılında Kerbela'da şehit edilen Hz. Hüseyin ve yakınlarının yasını tutmak amacıyla tutulur."
+    },
+    {
+      "id": 19,
+      "question": "Cemde \"on iki hizmet\" yürütülür. Dede cemi yönetir, rehber katılanlara yol gösterir, gözcü düzeni sağlar, zakir ise ----.\n\nBu parçada boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "options": [
+        "meydanı süpürür",
+        "çerağı uyandırır",
+        "kurbanı keser",
+        "saz çalıp deyiş söyler",
+        "kapıda nöbet tutar"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Zakir, bağlama eşliğinde deyiş, nefes ve düvazimam söyleyen kişidir. Süpürgeci, çerağcı, kurbancı ve kapıcı da on iki hizmettendir."
+    },
+    {
+      "id": 20,
+      "question": "\"Hanefi, Şafii, Caferi, Mevlevi ve Bektaşi yorumları arasında farklar vardır. Bununla birlikte hepsi Allah'ın birliğine, Kur'an'a ve Hz. Muhammed'in peygamberliğine inanır.\"\n\nBu sözle vurgulanan düşünce aşağıdakilerden hangisidir?",
+      "options": [
+        "Yorumlardan yalnızca biri geçerlidir.",
+        "Yorum farkları dini bozar.",
+        "Her yorum yeni bir dindir.",
+        "Yorumlar arasında hiçbir fark yoktur.",
+        "Yorumlar temel inançta birleşir."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Parçada farkların bulunduğu, ancak tevhid, kitap ve peygamberlik inancının ortak olduğu belirtilir."
+    }
   ]
 }

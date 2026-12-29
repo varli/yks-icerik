@@ -1,22 +1,294 @@
-{"id":"ayt-fizik-is-enerji-guc-test-1","title":"İş, Enerji ve Güç Testi","lesson":"AYT Fizik","description":"İş, enerji, güç ve enerji korunumu konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Mekanik iş","question":"Bir cisme uygulanan kuvvet, cismin yer değiştirmesine dik ise kuvvetin yaptığı iş kaçtır?","options":["0","F·d","F/d","d/F","mgh"],"answer":0,"answerLetter":"A","solution":"W=Fd cosθ bağıntısında θ=90° olduğundan cos90°=0 ve iş sıfırdır."},
-{"id":2,"difficulty":"easy","category":"İş","question":"10 N büyüklüğündeki kuvvet, cismi kuvvet yönünde 4 m hareket ettiriyor. Yapılan iş kaç joule olur?","options":["40","2,5","14","0","400"],"answer":0,"answerLetter":"A","solution":"W=Fd=10·4=40 J."},
-{"id":3,"difficulty":"medium","category":"Kinetik enerji","question":"Kütlesi 2 kg olan cismin hızı 3 m/s ise kinetik enerjisi kaç joule olur?","options":["9","6","18","3","4,5"],"answer":0,"answerLetter":"A","solution":"E_k=mv²/2=2·9/2=9 J."},
-{"id":4,"difficulty":"medium","category":"Kinetik enerji","question":"Bir cismin hızı iki katına çıkarılırsa kinetik enerjisi nasıl değişir?","options":["4 katına çıkar","2 katına çıkar","Yarıya iner","Değişmez","8 katına çıkar"],"answer":0,"answerLetter":"A","solution":"Kinetik enerji hızın karesiyle orantılıdır; 2²=4."},
-{"id":5,"difficulty":"easy","category":"Potansiyel enerji","question":"Kütlesi m olan cisim yerden h yüksekliğinde tutuluyor. Yer çekimi potansiyel enerjisi nedir?","options":["mgh","mg/h","mh/g","mv²/2","F/d"],"answer":0,"answerLetter":"A","solution":"Yer çekimi potansiyel enerjisi E_p=mgh bağıntısıyla bulunur."},
-{"id":6,"difficulty":"medium","category":"Enerji korunumu","question":"Sürtünmesiz ortamda serbest bırakılan cismin mekanik enerjisi için hangisi doğrudur?","options":["Kinetik ve potansiyel enerjilerin toplamı sabittir","Sadece kinetik enerji sabittir","Enerji sürekli azalır","Sadece potansiyel enerji sabittir","Enerji yok olur"],"answer":0,"answerLetter":"A","solution":"Sürtünme olmadığında mekanik enerji korunur."},
-{"id":7,"difficulty":"hard","category":"Enerji dönüşümü","question":"Bir cisim yükseklik kaybederek aşağı inerken, hava direnci yok sayılırsa hangisi gerçekleşir?","options":["Potansiyel enerji azalırken kinetik enerji artar","İki enerji de azalır","Kinetik enerji azalırken potansiyel artar","Mekanik enerji artar","Enerji oluşmaz"],"answer":0,"answerLetter":"A","solution":"Potansiyel enerjideki azalma kinetik enerjiye dönüşür."},
-{"id":8,"difficulty":"medium","category":"Güç","question":"Bir makine 600 J işi 20 saniyede yapıyor. Makinenin ortalama gücü kaç wattır?","options":["30","580","12 000","0,03","620"],"answer":0,"answerLetter":"A","solution":"P=W/t=600/20=30 W."},
-{"id":9,"difficulty":"easy","category":"Güç","question":"Aynı işi daha kısa sürede yapan makinenin hangi niceliği daha büyüktür?","options":["Gücü","Kütlesi kesinlikle","Yaptığı iş kesinlikle","Potansiyel enerjisi","Sürtünmesi kesinlikle"],"answer":0,"answerLetter":"A","solution":"Güç, yapılan işin zamana oranıdır; süre azalırsa güç artar."},
-{"id":10,"difficulty":"medium","category":"Verim","question":"Bir makineye 500 J enerji veriliyor ve makine 400 J yararlı iş yapıyor. Verimi yüzde kaçtır?","options":["80","20","125","90","40"],"answer":0,"answerLetter":"A","solution":"Verim=yararlı enerji/giren enerji=400/500=0,8=%80."},
-{"id":11,"difficulty":"hard","category":"Yay enerjisi","question":"Yay sabiti k olan yay x kadar sıkıştırılıyor. Yayda depolanan enerji nedir?","options":["kx²/2","kx","k/x²","2kx²","mgx"],"answer":0,"answerLetter":"A","solution":"Esneklik potansiyel enerjisi E=½kx² bağıntısıyla bulunur."},
-{"id":12,"difficulty":"medium","category":"Yay ve hız","question":"Sürtünmesiz düzlemde sıkıştırılmış yay serbest bırakıldığında yay enerjisi neye dönüşür?","options":["Cismin kinetik enerjisine","Yalnızca ısıya","Kütleye","Yer çekimi ivmesine","Yok olur"],"answer":0,"answerLetter":"A","solution":"Sürtünme yoksa yay potansiyel enerjisi kinetik enerjiye dönüşür."},
-{"id":13,"difficulty":"hard","category":"İş-enerji teoremi","question":"Bir cisme etki eden net kuvvetin yaptığı iş hangi niceliğin değişimine eşittir?","options":["Kinetik enerji değişimine","Potansiyel enerjiye her zaman","Kütle değişimine","Gücün kendisine","Momentumun karesine"],"answer":0,"answerLetter":"A","solution":"İş-enerji teoremine göre net iş, kinetik enerji değişimine eşittir."},
-{"id":14,"difficulty":"medium","category":"Sürtünme işi","question":"Yatay düzlemde hareket eden cisme zıt yönde sürtünme kuvveti etki ediyor. Sürtünmenin yaptığı iş için hangisi doğrudur?","options":["Negatiftir","Pozitiftir","Kesinlikle sıfırdır","Kinetik enerjiye eşittir","Potansiyel enerjiye dönüşmez"],"answer":0,"answerLetter":"A","solution":"Sürtünme kuvveti yer değiştirmeye zıt olduğundan yaptığı iş negatiftir."},
-{"id":15,"difficulty":"hard","category":"Eğik düzlem","question":"Sürtünmesiz eğik düzlemde aynı yüksekliğe çıkan iki cismin son hızları için hangisi doğrudur?","options":["Başlangıç koşulları aynıysa eğimden bağımsız olarak eşittir","Dik olanın hızı kesinlikle büyüktür","Uzun düzlemde hız sıfırdır","Kütlesi büyük olanın hızı büyüktür","Hız yalnızca yola bağlıdır"],"answer":0,"answerLetter":"A","solution":"Enerji korunumu nedeniyle hız, sürtünmesiz durumda yükseklik farkına bağlıdır."},
-{"id":16,"difficulty":"medium","category":"Çarpışma ve enerji","question":"Esnek olmayan çarpışmada hangi nicelik korunur?","options":["Toplam momentum","Her cismin kinetik enerjisi","Toplam kinetik enerji kesinlikle","Hızların toplamı","Mekanik enerji kesinlikle"],"answer":0,"answerLetter":"A","solution":"Dış kuvvet yoksa momentum korunur; esnek olmayan çarpışmada kinetik enerji korunmayabilir."},
-{"id":17,"difficulty":"hard","category":"Güç ve hız","question":"Sabit hızla hareket eden araca hareket yönünde sabit F kuvveti uygulanıyor. Motorun gücü hangi bağıntıyla verilir?","options":["P=Fv","P=F/v","P=mv²","P=Ft","P=F+m"],"answer":0,"answerLetter":"A","solution":"Kuvvet hızla aynı yöndeyse güç P=Fv olur."},
-{"id":18,"difficulty":"medium","category":"Enerji birimleri","question":"Aşağıdakilerden hangisi enerji birimidir?","options":["Joule","Watt/saniye","Newton/metre²","Pascal/saniye","Kilogram/metre"],"answer":0,"answerLetter":"A","solution":"Enerjinin SI birimi joule’dür; 1 J=1 N·m."},
-{"id":19,"difficulty":"hard","category":"Değişken kuvvet","question":"Kuvvet-yer değiştirme grafiğinde eğrinin altında kalan alan neyi verir?","options":["Kuvvetin yaptığı işi","Cismin gücünü","İvmenin değerini","Kütleyi","Momentumun yönünü"],"answer":0,"answerLetter":"A","solution":"F-x grafiğinin altında kalan alan W=∫F dx işini verir."},
-{"id":20,"difficulty":"hard","category":"Mekanik enerji","question":"Bir sistemde sürtünme nedeniyle mekanik enerji azalıyor. Bu enerji esas olarak neye dönüşür?","options":["İç enerji ve ısıya","Kütleye","Yer çekimine","Yokluğa","Sadece potansiyel enerjiye"],"answer":0,"answerLetter":"A","solution":"Sürtünme mekanik enerjinin bir bölümünü iç enerjiye, yani ısıya dönüştürür."}
-]}
+{
+  "id": "ayt-fizik-is-enerji-guc-test-1",
+  "title": "İş, Enerji ve Güç Testi",
+  "lesson": "AYT Fizik",
+  "description": "İş, enerji, güç ve enerji korunumu konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Yatay düzlemdeki bir cisim, yatayla 60° açı yapan 20 N'lik kuvvetle 5 m çekiliyor.\nBu kuvvetin yaptığı iş kaç J'dir? (cos60° = 0,5)",
+      "options": [
+        "25",
+        "50",
+        "75",
+        "100",
+        "120"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "W = F·x·cos60° = 20·5·0,5 = 50 J'dir."
+    },
+    {
+      "id": 2,
+      "question": "2 kg kütleli cismin hızı 4 m/s'den 10 m/s'ye çıkıyor.\nBu sırada cisme etki eden net kuvvetin yaptığı iş kaç J'dir?",
+      "options": [
+        "22",
+        "28",
+        "36",
+        "58",
+        "84"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "W = ½·2·(100 − 16) = 84 J'dir."
+    },
+    {
+      "id": 3,
+      "question": "60 kg kütleli bir öğrenci 10 m yüksekliğindeki merdiveni 20 saniyede çıkıyor.\nÖğrencinin yer çekimine karşı ortalama gücü kaç W'tır? (g = 10 m/s²)",
+      "options": [
+        "120",
+        "200",
+        "300",
+        "400",
+        "600"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "P = mgh/t = 60·10·10/20 = 300 W'tır."
+    },
+    {
+      "id": 4,
+      "question": "Sürtünmesiz bir rayda 5 m yükseklikten serbest bırakılan cisim yatay düzleme kaç m/s hızla ulaşır? (g = 10 m/s²)",
+      "options": [
+        "10",
+        "15",
+        "20",
+        "25",
+        "30"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "mgh = ½mv² eşitliğinden v = √(2·10·5) = 10 m/s bulunur."
+    },
+    {
+      "id": 5,
+      "question": "Sürtünmesiz rayda 5 m yükseklikten serbest bırakılan cisim, sürtünme katsayısı 0,5 olan yatay yola giriyor.\nCisim yatay yolda kaç m ilerleyip durur? (g = 10 m/s²)",
+      "options": [
+        "2,5",
+        "5",
+        "10",
+        "15",
+        "20"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "mgh = k·mg·x olduğundan x = 5/0,5 = 10 m'dir.",
+      "image": "gorseller/ayt/aytFizik/enerji-05.png",
+      "imageQuestion": "Ray sürtünmesizdir, yatay yolun sürtünme katsayısı 0,5'tir. K noktasından bırakılan cisim yatay yolda kaç m ilerler? (g = 10 m/s²)"
+    },
+    {
+      "id": 6,
+      "question": "Yay sabiti 200 N/m olan bir yay 20 cm sıkıştırılıyor.\nYayda depolanan esneklik potansiyel enerjisi kaç J'dir?",
+      "options": [
+        "2",
+        "4",
+        "8",
+        "20",
+        "40"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "E = ½kx² = ½·200·0,04 = 4 J'dir."
+    },
+    {
+      "id": 7,
+      "question": "Yay sabiti 200 N/m olan yay 10 cm sıkıştırılıp önüne 0,5 kg kütleli cisim konularak sürtünmesiz yatay düzlemde serbest bırakılıyor.\nCisim yaydan kaç m/s hızla ayrılır?",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "5",
+        "10"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "½·200·0,01 = 1 J enerji kinetik enerjiye dönüşür. ½·0,5·v² = 1 ise v = 2 m/s'dir."
+    },
+    {
+      "id": 8,
+      "question": "Doğrusal yolda hareket eden bir cisme hareket yönünde uygulanan kuvvet, ilk 4 m boyunca 10 N'dir; sonraki 4 m'de düzgün azalarak sıfır oluyor.\nBu kuvvetin 8 m boyunca yaptığı iş kaç J'dir?",
+      "options": [
+        "60",
+        "70",
+        "80",
+        "100",
+        "120"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Kuvvet-yol grafiğinin altındaki alan işi verir: 10·4 + ½·10·4 = 60 J.",
+      "image": "gorseller/ayt/aytFizik/enerji-08.png",
+      "imageQuestion": "Bir cisme hareket yönünde uygulanan kuvvetin yola bağlı grafiği verilmiştir. Kuvvetin 8 m boyunca yaptığı iş kaç J'dir?"
+    },
+    {
+      "id": 9,
+      "question": "Gücü 2000 W olan bir motor, 100 kg kütleli yükü 5 saniyede sabit hızla 8 m yükseltiyor.\nMotorun verimi yüzde kaçtır? (g = 10 m/s²)",
+      "options": [
+        "%40",
+        "%60",
+        "%75",
+        "%80",
+        "%90"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Yapılan iş 100·10·8 = 8000 J, verilen enerji 2000·5 = 10000 J'dür. Verim %80'dir."
+    },
+    {
+      "id": 10,
+      "question": "Bir vinç, yükü düşey doğrultuda sabit süratle yukarı çekiyor.\nBu sırada yük için,\nI. Kinetik enerjisi değişmez.\nII. Net kuvvetin yaptığı iş sıfırdır.\nIII. Mekanik enerjisi değişmez.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Sürat sabit olduğundan kinetik enerji değişmez ve net iş sıfırdır. Potansiyel enerji arttığından mekanik enerji artar."
+    },
+    {
+      "id": 11,
+      "question": "Hava direncinin önemsenmediği ortamda 40 m yükseklikten serbest bırakılan bir cismin kinetik enerjisi, yere göre potansiyel enerjisinin 3 katı olduğunda cisim yerden kaç m yüksektedir?",
+      "options": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "30"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Toplam enerji 4Eₚ olur. mg·40 = 4mgh ise h = 10 m'dir."
+    },
+    {
+      "id": 12,
+      "question": "Yatay düzlemde ipe bağlı bir cisim düzgün çembersel hareket yapıyor.\nBir tam dönüşte ip gerilme kuvvetinin yaptığı iş için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Sıfırdır, çünkü kuvvet hıza her an diktir.",
+        "Pozitiftir, çünkü cisim sürekli yol alır.",
+        "Negatiftir, çünkü kuvvet merkeze doğrudur.",
+        "Yörüngenin çevresiyle doğru orantılıdır.",
+        "Cismin kinetik enerjisi kadardır."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Gerilme merkeze doğru, yer değiştirme ise yörüngeye teğettir. Aralarındaki açı 90° olduğundan iş yapılmaz."
+    },
+    {
+      "id": 13,
+      "question": "Yatay yolda 20 m/s sabit hızla giden bir araca etki eden toplam direnç kuvveti 800 N'dir.\nAraç motorunun harekete aktardığı güç kaç kW'tır?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "8",
+        "16"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Hız sabitken motorun sağladığı kuvvet 800 N'dir. P = F·v = 16000 W = 16 kW olur."
+    },
+    {
+      "id": 14,
+      "question": "4 kg kütleli cisim 3 m yükseklikteki eğik düzlemin tepesinden serbest bırakılıyor ve en alt noktaya 6 m/s hızla ulaşıyor.\nSürtünme nedeniyle ısıya dönüşen enerji kaç J'dir? (g = 10 m/s²)",
+      "options": [
+        "16",
+        "20",
+        "24",
+        "36",
+        "48"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "İlk enerji 4·10·3 = 120 J, son kinetik enerji ½·4·36 = 72 J'dir. Isı 48 J olur."
+    },
+    {
+      "id": 15,
+      "question": "2 kg kütleli bir cisim, düşey duran yayın üst ucundan 80 cm yukarıdan serbest bırakılıyor ve yayı en fazla 20 cm sıkıştırıyor.\nYay sabiti kaç N/m'dir? (g = 10 m/s², enerji kaybı yoktur.)",
+      "options": [
+        "400",
+        "500",
+        "800",
+        "1000",
+        "2000"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Cisim toplam 1 m alçalır: mg·1 = 20 J. ½k·0,04 = 20 ise k = 1000 N/m'dir."
+    },
+    {
+      "id": 16,
+      "question": "Yatay yolda v hızıyla giden bir araç frenlendiğinde x kadar yol alıp duruyor.\nAynı araç, aynı sabit fren kuvvetiyle 2v hızından kaç x yol alarak durur?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "8"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "F·x = ½mv² olduğundan durma yolu hızın karesiyle doğru orantılıdır. 2² = 4 katına çıkar."
+    },
+    {
+      "id": 17,
+      "question": "Sürtünmesiz yatay düzlemde duran m ve 4m kütleli K ve L cisimlerine eşit yatay kuvvetler eşit yollar boyunca uygulanıyor.\nCisimlerin kazandığı kinetik enerjilerin K/L oranı kaçtır?",
+      "options": [
+        "1/4",
+        "1/2",
+        "2",
+        "4",
+        "1"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Kinetik enerji değişimi yapılan işe eşittir. Kuvvetler ve yollar eşit olduğundan enerjiler de eşittir."
+    },
+    {
+      "id": 18,
+      "question": "Sürtünmesiz bir ray, r yarıçaplı düşey çembersel halkaya bağlanmaktadır.\nBir cismin halkanın tepesinden raydan ayrılmadan geçebilmesi için en az hangi yükseklikten serbest bırakılması gerekir?",
+      "options": [
+        "2r",
+        "3r/2",
+        "3r",
+        "5r/2",
+        "4r"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Tepede en az v² = gr olmalıdır. mgh = mg·2r + ½mgr eşitliğinden h = 5r/2 bulunur."
+    },
+    {
+      "id": 19,
+      "question": "Bir pompa, 1 dakikada 600 kg suyu 10 m yukarı sabit hızla çıkarıyor.\nPompanın suya aktardığı güç kaç W'tır? (g = 10 m/s²)",
+      "options": [
+        "1000",
+        "1200",
+        "6000",
+        "7000",
+        "8000"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "P = mgh/t = 600·10·10/60 = 1000 W'tır."
+    },
+    {
+      "id": 20,
+      "question": "Boyu 2,5 m olan ipin ucundaki cisim, ip düşeyle 60° açı yaparken serbest bırakılıyor.\nCisim en alt noktadan kaç m/s hızla geçer? (g = 10 m/s², cos60° = 0,5; sürtünme yoktur.)",
+      "options": [
+        "2,5",
+        "4",
+        "5",
+        "7,5",
+        "10"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Alçalma miktarı 2,5·(1 − 0,5) = 1,25 m'dir. v = √(2·10·1,25) = 5 m/s olur."
+    }
+  ]
+}

@@ -9,323 +9,293 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Yerin İç Yapısı ve İç Kuvvetler",
-      "question": "Dünya'nın en dış katmanı hangisidir?",
+      "question": "Yer'in yapısında dıştan içe doğru yer kabuğu, manto ve çekirdek katmanları bulunur. Levhaları hareket ettiren konveksiyonel akımlar yer kabuğunun hemen altındaki katmanda oluşur.\nBu katman aşağıdakilerden hangisidir?",
       "options": [
-        "İç çekirdek",
-        "Magma odası",
-        "Yer kabuğu",
         "Manto",
-        "Dış çekirdek"
+        "Yer kabuğu",
+        "Çekirdek",
+        "Hidrosfer",
+        "Taş küre"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Yer kabuğu Dünya'nın en dıştaki katı katmanıdır."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Konveksiyonel akımlar mantoda oluşur ve üstteki levhaları sürükler.",
+      "image": "gorseller/tytCografya/ickuvvet-01.png",
+      "imageQuestion": "Şekilde Yer'in katmanları I (yer kabuğu), II ve III olarak gösterilmiştir. Levhaları hareket ettiren konveksiyonel akımların oluştuğu II numaralı katman hangisidir?"
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Yerin İç Yapısı ve İç Kuvvetler",
-      "question": "Yer kabuğunun altında bulunan kalın katman hangisidir?",
+      "question": "Bugüne kadar yapılan en derin sondaj yaklaşık 12 km'dir. Buna karşın bilim insanları Yer'in binlerce kilometre derinliğindeki yapısı hakkında bilgi sahibidir.\nBu bilgiler en çok aşağıdakilerden hangisinin incelenmesiyle elde edilmiştir?",
       "options": [
-        "Manto",
-        "Troposfer",
-        "Çekirdek",
-        "Hidrosfer",
-        "Stratosfer"
+        "Akarsuların taşıdığı alüvyonların",
+        "Rüzgârların esme yönünün",
+        "Yüzeydeki toprak örtüsünün",
+        "Denizlerin tuzluluk oranının",
+        "Deprem dalgalarının yayılışının"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Manto yer kabuğu ile çekirdek arasında bulunur."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Deprem dalgalarının hızı ve yönü geçtiği maddeye göre değişir; bu değişim iç yapıyı ortaya koyar."
     },
     {
       "id": 3,
-      "difficulty": "easy",
-      "category": "Yerin İç Yapısı ve İç Kuvvetler",
-      "question": "Aşağıdakilerden hangisi iç kuvvetlerden biridir?",
+      "question": "Ölçümler, Güney Amerika ile Afrika arasındaki uzaklığın her yıl birkaç santimetre arttığını göstermektedir.\nBunun nedeni aşağıdakilerden hangisidir?",
       "options": [
-        "Rüzgâr biriktirmesi",
-        "Buzul aşındırması",
-        "Dalga aşındırması",
-        "Orojenez",
-        "Akarsu aşındırması"
+        "Levhaların birbirinden uzaklaşması",
+        "Levhaların birbirine çarpması",
+        "Deniz seviyesinin yükselmesi",
+        "Dünya'nın çapının büyümesi",
+        "Kıyıların dalgalarla aşınması"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Orojenez enerjisini Dünya'nın içinden alan iç kuvvetlerdendir."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Atlas Okyanusu'nun ortasındaki sırtta levhalar birbirinden uzaklaşır, araya magma yerleşir."
     },
     {
       "id": 4,
-      "difficulty": "easy",
-      "category": "Yerin İç Yapısı ve İç Kuvvetler",
-      "question": "Dağ oluşumu hareketlerine ne ad verilir?",
+      "question": "Batı Anadolu'da yan basınç ve gerilmelerle sertleşmiş tabakalar kırılmış, fay hatları arasında kalan bazı bloklar çökerek Gediz ve Büyük Menderes ovalarını oluşturmuştur.\nÇöken bu bloklara ne ad verilir?",
       "options": [
-        "Buharlaşma",
-        "Orojenez",
-        "Epirojenez",
-        "Erozyon",
-        "Sedimantasyon"
+        "Horst",
+        "Antiklinal",
+        "Senklinal",
+        "Kaldera",
+        "Graben"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Orojenez kıvrılma ve kırılmalarla dağ oluşumunu ifade eder."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Fay hatları arasında çöken alanlara graben, yüksekte kalan alanlara horst denir.",
+      "image": "gorseller/tytCografya/ickuvvet-04.png",
+      "imageQuestion": "Şekilde fay hatları arasında çöken K bloğuna ne ad verilir?"
     },
     {
       "id": 5,
-      "difficulty": "easy",
-      "category": "Yerin İç Yapısı ve İç Kuvvetler",
-      "question": "Geniş kara parçalarının yükselip alçalması hareketlerine ne denir?",
+      "question": "Aşağıdaki dağlardan hangisi oluşumu bakımından diğerlerinden farklıdır?",
       "options": [
-        "Orojenez",
-        "Volkanizma",
-        "Erozyon",
-        "Gelgit",
-        "Epirojenez"
+        "Erciyes Dağı",
+        "Nemrut Dağı",
+        "Süphan Dağı",
+        "Bolkar Dağları",
+        "Hasan Dağı"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Epirojenez geniş alanlı dikey yer kabuğu hareketidir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Bolkar Dağları Torosların bir parçasıdır ve kıvrımlıdır. Diğerleri volkanik dağlardır."
     },
     {
       "id": 6,
-      "difficulty": "easy",
-      "category": "Yerin İç Yapısı ve İç Kuvvetler",
-      "question": "Magmanın yeryüzüne veya yeryüzüne yakın kesimlere çıkması olayına ne denir?",
+      "question": "İskandinavya Yarımadası, üzerindeki kalın buz örtüsünün erimesinden sonra yavaş yavaş ve geniş alanda yükselmektedir.\nBu olay aşağıdakilerden hangisine örnektir?",
       "options": [
+        "Epirojenez",
         "Orojenez",
-        "Çözünme",
         "Volkanizma",
-        "Erozyon",
+        "Kırılma",
         "Heyelan"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Volkanizma magmanın yer kabuğunda ve yüzeyde gerçekleştirdiği faaliyetlerdir."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Kara kütlelerinin geniş alanlı ve yavaş alçalıp yükselmesine epirojenez (kıta oluşumu) denir."
     },
     {
       "id": 7,
-      "difficulty": "medium",
-      "category": "Yerin İç Yapısı ve İç Kuvvetler",
-      "question": "Levhaların hareket etmesinin temel enerji kaynağı hangisidir?",
+      "question": "Yan basınçlarla kıvrılan esnek tabakalarda kubbe biçiminde yükselen bölümler ile tekne biçiminde alçalan bölümler oluşur.\nBu bölümlerin adları sırasıyla aşağıdakilerin hangisinde verilmiştir?",
       "options": [
-        "Dünya'nın iç ısısı",
-        "Güneş ışınları",
-        "Rüzgârlar",
-        "Ay'ın çekimi",
-        "Yağışlar"
+        "Senklinal – Antiklinal",
+        "Horst – Graben",
+        "Antiklinal – Senklinal",
+        "Graben – Horst",
+        "Fay – Kaldera"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Levha hareketlerinin temelinde Dünya'nın iç enerjisi ve mantodaki hareketler bulunur."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Kıvrımın yükselen bölümü antiklinal, alçalan bölümü senklinaldir. Horst ve graben kırılmayla oluşur.",
+      "image": "gorseller/tytCografya/ickuvvet-07.png",
+      "imageQuestion": "Şekilde kıvrılmış tabakalar gösterilmiştir. K ve L ile gösterilen bölümler sırasıyla hangisidir?"
     },
     {
       "id": 8,
-      "difficulty": "medium",
-      "category": "Yerin İç Yapısı ve İç Kuvvetler",
-      "question": "Fay hatlarının bulunduğu alanlarda hangi doğal olayın riski genellikle yüksektir?",
+      "question": "Türkiye'de deprem riski fay hatlarına yakın yerlerde yüksektir.\nBuna göre aşağıdaki illerin hangisinde deprem riski en azdır?",
       "options": [
-        "Gelgit",
-        "Çölleşme",
-        "Don",
-        "Deprem",
-        "Kuraklık"
+        "Erzincan",
+        "Karaman",
+        "İzmir",
+        "Bingöl",
+        "Düzce"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Aktif faylar boyunca biriken gerilimin boşalması depremlere yol açar."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Karaman, büyük fay hatlarından uzakta, Türkiye'nin deprem riski en düşük alanlarından birindedir."
     },
     {
       "id": 9,
-      "difficulty": "medium",
-      "category": "Yerin İç Yapısı ve İç Kuvvetler",
-      "question": "Volkanik faaliyetler sonucunda oluşan kayaçlara ne ad verilir?",
+      "question": "Kıtaların geçmişte bir arada olduğunu savunan bir bilim insanı,\nI. Güney Amerika'nın doğu kıyısı ile Afrika'nın batı kıyısının uyumlu olmasını,\nII. okyanusun iki yakasında aynı kara canlılarına ait fosillerin bulunmasını,\nIII. iki kıtada da bugün büyük kentlerin bulunmasını\nbilgilerinden hangilerini kanıt olarak kullanabilir?",
       "options": [
-        "Alüvyonlar",
-        "Püskürük kayaçlar",
-        "Tortul kayaçlar",
-        "Başkalaşım kayaçları",
-        "Organik topraklar"
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Magmanın veya lavın soğuyup katılaşması püskürük kayaçları oluşturur."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Kıyı uyumu ve ortak fosiller kıtaların kaymasına kanıttır. Kentlerin varlığı beşerî bir özelliktir."
     },
     {
       "id": 10,
-      "difficulty": "medium",
-      "category": "Yerin İç Yapısı ve İç Kuvvetler",
-      "question": "İç kuvvetlerin yeryüzündeki genel etkisi hangisidir?",
+      "question": "Büyüklükleri aynı olan iki depremden biri az, diğeri çok sayıda binanın yıkılmasına yol açmıştır.\nAşağıdakilerden hangisi bu farkın nedeni olamaz?",
       "options": [
-        "Tüm dağları aşındırmak",
-        "Yalnızca kıyıları şekillendirmek",
-        "Yeryüzünü tamamen düzleştirmek",
-        "Sadece iklimi değiştirmek",
-        "Yer şekillerinin oluşmasına ve yükselti farklarının artmasına katkı sağlamak"
+        "Zeminin yapısı",
+        "Odak derinliği",
+        "Binaların dayanıklılığı",
+        "Açığa çıkan enerji miktarı",
+        "Nüfusun yoğunluğu"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "İç kuvvetler dağ oluşumu, yükselme, volkanizma gibi süreçlerle reliefi oluşturur ve çeşitlendirir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Büyüklük, açığa çıkan enerjinin ölçüsüdür. Büyüklükler aynı olduğuna göre enerji de yaklaşık aynıdır."
     },
     {
       "id": 11,
-      "difficulty": "medium",
-      "category": "Yerin İç Yapısı ve İç Kuvvetler",
-      "question": "Yer kabuğu Dünya'nın en dıştaki katı katmanıdır. Bu bilgi dikkate alındığında doğru kavram/sonuç hangisidir?",
+      "question": "Bir kıyıda, bugünkü deniz seviyesinden 40 metre yukarıda deniz kabukluları ve eski kıyı izleri bulunmuştur.\nBu durum aşağıdakilerden hangisini gösterir?",
       "options": [
-        "İç çekirdek",
-        "Magma odası",
-        "Yer kabuğu",
-        "Manto",
-        "Dış çekirdek"
+        "Kıyının volkanik olduğunu",
+        "Kıyıda gelgitin güçlü olduğunu",
+        "Denizin karaya doğru ilerlediğini",
+        "Kıyının buzullarla kaplı olduğunu",
+        "Kıyının geçmişte yükseldiğini"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Yer kabuğu Dünya'nın en dıştaki katı katmanıdır."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Eski kıyı izlerinin yukarıda kalması karanın yükseldiğini ya da denizin çekildiğini (regresyon) gösterir. Deniz ilerleseydi izler su altında kalırdı."
     },
     {
       "id": 12,
-      "difficulty": "medium",
-      "category": "Yerin İç Yapısı ve İç Kuvvetler",
-      "question": "Manto yer kabuğu ile çekirdek arasında bulunur. Verilen açıklamanın karşılığı aşağıdakilerden hangisidir?",
+      "question": "Güney Amerika'nın batısında okyanus levhası, kıta levhasının altına dalmaktadır.\nBu levha sınırında,\nI. okyanus hendeği,\nII. volkanik dağlar,\nIII. okyanus ortası sırtı\noluşumlarından hangileri beklenir?",
       "options": [
-        "Manto",
-        "Troposfer",
-        "Çekirdek",
-        "Hidrosfer",
-        "Stratosfer"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Manto yer kabuğu ile çekirdek arasında bulunur."
-    },
-    {
-      "id": 13,
-      "difficulty": "medium",
-      "category": "Yerin İç Yapısı ve İç Kuvvetler",
-      "question": "Orojenez enerjisini Dünya'nın içinden alan iç kuvvetlerdendir. Bu bilgi dikkate alındığında doğru kavram/sonuç hangisidir?",
-      "options": [
-        "Rüzgâr biriktirmesi",
-        "Buzul aşındırması",
-        "Dalga aşındırması",
-        "Orojenez",
-        "Akarsu aşındırması"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Orojenez enerjisini Dünya'nın içinden alan iç kuvvetlerdendir."
-    },
-    {
-      "id": 14,
-      "difficulty": "medium",
-      "category": "Yerin İç Yapısı ve İç Kuvvetler",
-      "question": "Orojenez kıvrılma ve kırılmalarla dağ oluşumunu ifade eder. Verilen açıklamanın karşılığı aşağıdakilerden hangisidir?",
-      "options": [
-        "Buharlaşma",
-        "Orojenez",
-        "Epirojenez",
-        "Erozyon",
-        "Sedimantasyon"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Orojenez kıvrılma ve kırılmalarla dağ oluşumunu ifade eder."
-    },
-    {
-      "id": 15,
-      "difficulty": "hard",
-      "category": "Yerin İç Yapısı ve İç Kuvvetler",
-      "question": "Epirojenez geniş alanlı dikey yer kabuğu hareketidir. Bu bilgi dikkate alındığında doğru kavram/sonuç hangisidir?",
-      "options": [
-        "Orojenez",
-        "Volkanizma",
-        "Erozyon",
-        "Gelgit",
-        "Epirojenez"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Epirojenez geniş alanlı dikey yer kabuğu hareketidir."
-    },
-    {
-      "id": 16,
-      "difficulty": "hard",
-      "category": "Yerin İç Yapısı ve İç Kuvvetler",
-      "question": "Volkanizma magmanın yer kabuğunda ve yüzeyde gerçekleştirdiği faaliyetlerdir. Verilen açıklamanın karşılığı aşağıdakilerden hangisidir?",
-      "options": [
-        "Orojenez",
-        "Çözünme",
-        "Volkanizma",
-        "Erozyon",
-        "Heyelan"
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Volkanizma magmanın yer kabuğunda ve yüzeyde gerçekleştirdiği faaliyetlerdir."
+      "solution": "Dalma-batma sınırında hendek ve volkanik dağlar (And Dağları) oluşur. Okyanus ortası sırtı levhaların uzaklaştığı yerde oluşur.",
+      "image": "gorseller/tytCografya/ickuvvet-12.png",
+      "imageQuestion": "Şekildeki levha sınırında,\nI. okyanus hendeği,\nII. volkanik dağlar,\nIII. okyanus ortası sırtı\noluşumlarından hangileri beklenir?"
     },
     {
-      "id": 17,
-      "difficulty": "hard",
-      "category": "Yerin İç Yapısı ve İç Kuvvetler",
-      "question": "Levha hareketlerinin temelinde Dünya'nın iç enerjisi ve mantodaki hareketler bulunur. Bu bilgi dikkate alındığında doğru kavram/sonuç hangisidir?",
+      "id": 13,
+      "question": "Denizli, Aydın ve Manisa illerinde sıcak su kaynakları ve jeotermal santraller yaygındır.\nBu durum yörenin hangi özelliğiyle ilgilidir?",
       "options": [
-        "Dünya'nın iç ısısı",
-        "Güneş ışınları",
-        "Rüzgârlar",
-        "Ay'ın çekimi",
-        "Yağışlar"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Levha hareketlerinin temelinde Dünya'nın iç enerjisi ve mantodaki hareketler bulunur."
-    },
-    {
-      "id": 18,
-      "difficulty": "hard",
-      "category": "Yerin İç Yapısı ve İç Kuvvetler",
-      "question": "Aktif faylar boyunca biriken gerilimin boşalması depremlere yol açar. Verilen açıklamanın karşılığı aşağıdakilerden hangisidir?",
-      "options": [
-        "Gelgit",
-        "Çölleşme",
-        "Don",
-        "Deprem",
-        "Kuraklık"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Aktif faylar boyunca biriken gerilimin boşalması depremlere yol açar."
-    },
-    {
-      "id": 19,
-      "difficulty": "hard",
-      "category": "Yerin İç Yapısı ve İç Kuvvetler",
-      "question": "Magmanın veya lavın soğuyup katılaşması püskürük kayaçları oluşturur. Bu bilgi dikkate alındığında doğru kavram/sonuç hangisidir?",
-      "options": [
-        "Alüvyonlar",
-        "Püskürük kayaçlar",
-        "Tortul kayaçlar",
-        "Başkalaşım kayaçları",
-        "Organik topraklar"
+        "Akdeniz ikliminin görülmesiyle",
+        "Kırık hatlarının bulunmasıyla",
+        "Geniş ovalarının olmasıyla",
+        "Tarımın gelişmiş olmasıyla",
+        "Kireç taşlarının yaygın olmasıyla"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Magmanın veya lavın soğuyup katılaşması püskürük kayaçları oluşturur."
+      "solution": "Yer altındaki sular fay hatları boyunca ısınarak yüzeye çıkar."
     },
     {
-      "id": 20,
-      "difficulty": "hard",
-      "category": "Yerin İç Yapısı ve İç Kuvvetler",
-      "question": "İç kuvvetler dağ oluşumu, yükselme, volkanizma gibi süreçlerle reliefi oluşturur ve çeşitlendirir. Verilen açıklamanın karşılığı aşağıdakilerden hangisidir?",
+      "id": 14,
+      "question": "Magma, yerin derinliklerinde yavaş yavaş soğuduğunda iri kristalli kayaçlar oluşur.\nAşağıdakilerden hangisi bu şekilde oluşmuştur?",
       "options": [
-        "Tüm dağları aşındırmak",
-        "Yalnızca kıyıları şekillendirmek",
-        "Yeryüzünü tamamen düzleştirmek",
-        "Sadece iklimi değiştirmek",
-        "Yer şekillerinin oluşmasına ve yükselti farklarının artmasına katkı sağlamak"
+        "Bazalt",
+        "Granit",
+        "Obsidyen",
+        "Andezit",
+        "Tüf"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Granit derinlik (iç püskürük) kayacıdır. Diğerleri yüzeyde ya da yüzeye yakın hızlı soğumayla oluşan volkanik kayaçlardır."
+    },
+    {
+      "id": 15,
+      "question": "Taş kömürü yatakları Birinci Jeolojik Zaman'da, linyit yatakları ise büyük ölçüde Üçüncü Jeolojik Zaman'da oluşmuştur. Türkiye'de linyit yaygın, taş kömürü ise dar bir alandadır.\nBuna göre Türkiye için aşağıdakilerden hangisi söylenebilir?",
+      "options": [
+        "Tamamı Birinci Zaman'da oluşmuştur.",
+        "Volkanik arazisi bulunmaz.",
+        "Arazisinin büyük bölümü genç oluşumludur.",
+        "Hiç kıvrımlı dağı yoktur.",
+        "Yer kabuğu hareketleri sona ermiştir."
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Üçüncü Zaman'a ait linyitin yaygın olması arazinin büyük bölümünün genç olduğunu gösterir."
+    },
+    {
+      "id": 16,
+      "question": "Bir depremde enerjinin açığa çıktığı yer altındaki nokta K, bu noktanın tam üzerindeki yeryüzü noktası L'dir. M ise L'den uzakta bir yerleşmedir.\nBuna göre aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "K dış merkez, L iç merkezdir.",
+        "K iç merkez, L dış merkezdir.",
+        "Sarsıntı en güçlü M'de hissedilir.",
+        "M, depremin odağıdır.",
+        "L, fay hattının başlangıcıdır."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Yer altındaki başlangıç noktası iç merkez (odak), onun tam üzerindeki yer dış merkezdir. Sarsıntı genellikle dış merkezde en güçlüdür.",
+      "image": "gorseller/tytCografya/ickuvvet-16.png",
+      "imageQuestion": "Şekilde bir depremin enerjisinin açığa çıktığı K noktası, onun tam üzerindeki L noktası ve uzaktaki M yerleşmesi gösterilmiştir. Hangisi doğrudur?"
+    },
+    {
+      "id": 17,
+      "question": "İç kuvvetler ve oluşturdukları yer şekilleriyle ilgili aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+      "options": [
+        "Orojenez – Çukurova",
+        "Kıvrılma – Toros Dağları",
+        "Kırılma – Bozdağlar",
+        "Volkanizma – Erciyes Dağı",
+        "Kırılma – Gediz Ovası"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Çukurova, akarsuların biriktirmesiyle oluşan bir delta ovasıdır; dış kuvvetlerin eseridir."
+    },
+    {
+      "id": 18,
+      "question": "Büyük Okyanus'u çevreleyen kuşağa \"Ateş Çemberi\" denir.\nBu kuşakta,\nI. etkin volkanların yaygın olması,\nII. depremlerin sık görülmesi,\nIII. levha sınırlarının bulunması\nözelliklerinden hangileri görülür?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "İç kuvvetler dağ oluşumu, yükselme, volkanizma gibi süreçlerle reliefi oluşturur ve çeşitlendirir."
+      "solution": "Levha sınırları, volkanlar ve depremler aynı kuşakta toplanır."
+    },
+    {
+      "id": 19,
+      "question": "Yüksek dağlar aşınıp hafifledikçe yavaşça yükselir, kalın tortulların biriktiği alanlar ise ağırlaşarak çöker. Böylece yer kabuğu parçaları manto üzerinde dengede kalır.\nBu parçada anlatılan kavram aşağıdakilerden hangisidir?",
+      "options": [
+        "Kıvrılma",
+        "Başkalaşım",
+        "Seizma",
+        "İzostatik denge",
+        "Karstlaşma"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Yer kabuğunun ağırlığına göre alçalıp yükselerek dengede kalmasına izostatik denge denir."
+    },
+    {
+      "id": 20,
+      "question": "Anadolu levhası her yıl birkaç santimetre batıya doğru kaymaktadır.\nBu hareketin temel nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Akdeniz'in tuzluluk oranının artması",
+        "Batı Anadolu'daki akarsuların aşındırması",
+        "Karadeniz'in giderek derinleşmesi",
+        "Arap levhasının kuzeye doğru sıkıştırması",
+        "Doğu Anadolu'daki karların erimesi"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Kuzeye ilerleyen Arap levhası Anadolu'yu Avrasya levhasına doğru sıkıştırır; Anadolu batıya kaçar."
     }
   ]
 }

@@ -1,22 +1,292 @@
-{"id":"ayt-fizik-vektorler-bagil-hareket-test-1","title":"Vektörler ve Bağıl Hareket Testi","lesson":"AYT Fizik","description":"Vektörler ve bağıl hareket konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Vektör","question":"Aşağıdakilerden hangisi vektörel bir büyüklüktür?","options":["Kuvvet","Sıcaklık","Kütle","Zaman","Enerji"],"answer":0,"answerLetter":"A","solution":"Kuvvetin büyüklüğünün yanında yönü de vardır."},
-{"id":2,"difficulty":"easy","category":"Skaler","question":"Aşağıdakilerden hangisi skalerdir?","options":["Sürat","Hız","İvme","Kuvvet","Yer değiştirme"],"answer":0,"answerLetter":"A","solution":"Sürat yalnızca büyüklükle ifade edilir."},
-{"id":3,"difficulty":"medium","category":"Vektör toplamı","question":"Aynı doğrultu ve yöndeki 3 N ve 5 N kuvvetlerin bileşkesi kaç N olur?","options":["8","2","15","5","3"],"answer":0,"answerLetter":"A","solution":"Aynı yönlü vektörlerin büyüklükleri toplanır."},
-{"id":4,"difficulty":"medium","category":"Vektör toplamı","question":"Zıt yönlü 10 N ve 6 N kuvvetlerin bileşkesi kaç N ve hangi yöndedir?","options":["4 N, 10 N yönünde","16 N, 6 N yönünde","4 N, 6 N yönünde","60 N","0 N"],"answer":0,"answerLetter":"A","solution":"Büyük kuvvetten küçük çıkarılır; yön büyük kuvvetin yönüdür."},
-{"id":5,"difficulty":"medium","category":"Bileşen","question":"30 N büyüklüğündeki vektörün x bileşeni açı 60° ise kaç N’dir?","options":["15","30","26","10","60"],"answer":0,"answerLetter":"A","solution":"Vx=V cos60°=15 N."},
-{"id":6,"difficulty":"hard","category":"Bileşen","question":"Bir vektörün dik bileşenleri 3 ve 4 birimse büyüklüğü kaç birimdir?","options":["5","7","1","12","4"],"answer":0,"answerLetter":"A","solution":"Pisagor bağıntısıyla büyüklük 5 birimdir."},
-{"id":7,"difficulty":"medium","category":"Bağıl hareket","question":"A aracı doğuya 20 m/s, B aracı doğuya 12 m/s gidiyor. A’nın B’ye göre hızı nedir?","options":["8 m/s doğu","32 m/s doğu","8 m/s batı","12 m/s doğu","20 m/s batı"],"answer":0,"answerLetter":"A","solution":"VAB=VA−VB=8 m/s doğu."},
-{"id":8,"difficulty":"medium","category":"Bağıl hareket","question":"Biri doğuya 10, diğeri batıya 15 m/s giden iki aracın birbirine göre hızı kaçtır?","options":["25 m/s","5 m/s","15 m/s","10 m/s","150 m/s"],"answer":0,"answerLetter":"A","solution":"Zıt yönlü hızlarda büyüklükler toplanır."},
-{"id":9,"difficulty":"hard","category":"Nehir hareketi","question":"Akıntı yönünde 6 m/s hızla akan nehirde teknenin suya göre hızı 4 m/s ise yere göre hızı kaçtır?","options":["10 m/s","2 m/s","4 m/s","6 m/s","24 m/s"],"answer":0,"answerLetter":"A","solution":"Aynı yönlü hızlar toplanır: 6+4=10 m/s."},
-{"id":10,"difficulty":"hard","category":"Nehir hareketi","question":"Tekne suya göre akıntıya dik 4 m/s, akıntı 3 m/s ise yere göre hız büyüklüğü kaçtır?","options":["5 m/s","7 m/s","1 m/s","12 m/s","3 m/s"],"answer":0,"answerLetter":"A","solution":"Dik bileşenler için hız büyüklüğü √(4²+3²)=5 m/s olur."},
-{"id":11,"difficulty":"medium","category":"Yer değiştirme","question":"Bir cisim doğuya 6 m, sonra kuzeye 8 m giderse yer değiştirmesi kaç m olur?","options":["10","14","2","48","8"],"answer":0,"answerLetter":"A","solution":"Dik yer değiştirmelerin bileşkesi 10 m’dir."},
-{"id":12,"difficulty":"medium","category":"Hız","question":"Hız vektörünün yönü neyi gösterir?","options":["Hareket yönünü","Kütleyi","Sıcaklığı","Enerjiyi","Zamanı"],"answer":0,"answerLetter":"A","solution":"Hız vektörü cismin hareket yönünü gösterir."},
-{"id":13,"difficulty":"hard","category":"Göreli hareket","question":"Yağmur dikey yağarken koşan kişi yağmuru hangi doğrultuda görür?","options":["Hareket yönüne göre eğik","Her zaman dikey","Yatay ve ters yönde zorunlu olarak","Hareketsiz","Yukarı doğru"],"answer":0,"answerLetter":"A","solution":"Gözlemcinin yatay hızı yağmurun bağıl hızına yatay bileşen ekler."},
-{"id":14,"difficulty":"medium","category":"Birim vektör","question":"Birim vektörün büyüklüğü kaçtır?","options":["1","0","Vektöre bağlı","2","Sonsuz"],"answer":0,"answerLetter":"A","solution":"Birim vektör yön belirtir ve büyüklüğü 1’dir."},
-{"id":15,"difficulty":"hard","category":"Vektör açıları","question":"Eşit büyüklükte iki vektör arasındaki açı 90° ise bileşke büyüklüğü nasıl bulunur?","options":["Pisagor bağıntısıyla","Doğrudan çıkarılarak","Sadece toplanarak","Sıfır kabul edilerek","Açıdan bağımsız"],"answer":0,"answerLetter":"A","solution":"Dik vektörlerin bileşkesi Pisagor bağıntısıyla bulunur."},
-{"id":16,"difficulty":"medium","category":"Bağıl konum","question":"Bağıl hız hesabında temel bağıntı hangisidir?","options":["VAB=VA−VB","VAB=VA+VB her zaman","VAB=VA×VB","VAB=VA/VB","VAB=0"],"answer":0,"answerLetter":"A","solution":"A’nın B’ye göre hızı, A hızından B hızının çıkarılmasıyla bulunur."},
-{"id":17,"difficulty":"medium","category":"Vektör yönü","question":"Bir vektörün negatif işaretli olması neyi belirtir?","options":["Seçilen pozitif yöne zıt olduğunu","Büyüklüğünün negatif olduğunu","Skaler olduğunu","Yok olduğunu","Birim vektör olduğunu"],"answer":0,"answerLetter":"A","solution":"İşaret yön bilgisidir; vektör büyüklüğü negatif olmaz."},
-{"id":18,"difficulty":"hard","category":"Nehir geçişi","question":"Teknenin karşı kıyıya tam karşı noktadan çıkması için hangi hız bileşeni dengelenmelidir?","options":["Akıntı yönündeki bileşen","Dikey bileşen","Teknenin kütlesi","Yer çekimi","Sıcaklık"],"answer":0,"answerLetter":"A","solution":"Tekne akıntıya zıt bileşen oluşturarak akıntı hızını dengelemelidir."},
-{"id":19,"difficulty":"medium","category":"Vektör işlemleri","question":"Bir vektörün yönü değiştirilmeden iki katına çıkarılırsa ne olur?","options":["Büyüklüğü iki katına çıkar","Yönü tersine döner","Sıfırlanır","Skaler olur","Büyüklüğü yarıya iner"],"answer":0,"answerLetter":"A","solution":"Skaler çarpma vektörün büyüklüğünü değiştirir; pozitif katsayı yönü korur."},
-{"id":20,"difficulty":"hard","category":"Bağıl hareket","question":"Bağıl hareket problemlerinde ortak referans sistemi seçilmesinin amacı nedir?","options":["Hız ve konumları aynı çerçevede karşılaştırmak","Kütleyi değiştirmek","Zamanı yok etmek","Vektörleri skalere çevirmek","Yer çekimini kaldırmak"],"answer":0,"answerLetter":"A","solution":"Bağıl büyüklükler aynı referans sistemindeki vektör farklarıyla hesaplanır."}
-]}
+{
+  "id": "ayt-fizik-vektorler-bagil-hareket-test-1",
+  "title": "Vektörler ve Bağıl Hareket Testi",
+  "lesson": "AYT Fizik",
+  "description": "Vektörler ve bağıl hareket konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Birbirine dik iki kuvvetin büyüklükleri 6 N ve 8 N'dir.\nBu iki kuvvetin bileşkesinin büyüklüğü kaç N'dir?",
+      "options": [
+        "7",
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Dik kuvvetlerde R² = 6² + 8² = 100 olduğundan R = 10 N'dir."
+    },
+    {
+      "id": 2,
+      "question": "Aynı noktaya uygulanan 3 N ve 5 N büyüklüğündeki iki kuvvetin bileşkesi aşağıdakilerden hangisi olamaz?",
+      "options": [
+        "2 N",
+        "4 N",
+        "6 N",
+        "8 N",
+        "9 N"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Bileşkenin büyüklüğü 5 − 3 = 2 N ile 5 + 3 = 8 N arasındadır. 9 N bu aralıkta değildir."
+    },
+    {
+      "id": 3,
+      "question": "Büyüklükleri F olan iki kuvvet arasındaki açı 120°'dir.\nBu kuvvetlerin bileşkesinin büyüklüğü kaç F'dir?",
+      "options": [
+        "√2",
+        "√3",
+        "2",
+        "1/2",
+        "1"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "R² = F² + F² + 2F²·cos120° = F² olduğundan R = F'dir."
+    },
+    {
+      "id": 4,
+      "question": "Dik koordinat sisteminde K vektörünün bileşenleri (4, 1), L vektörünün bileşenleri (−1, 3) birimdir.\nBuna göre K + L vektörünün büyüklüğü kaç birimdir?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "10"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "K + L = (4 − 1, 1 + 3) = (3, 4) olur. Büyüklüğü √(9 + 16) = 5 birimdir."
+    },
+    {
+      "id": 5,
+      "question": "Yatayla 37° açı yapan 20 N büyüklüğündeki kuvvetin yatay bileşeni kaç N'dir? (sin37° = 0,6; cos37° = 0,8)",
+      "options": [
+        "10",
+        "12",
+        "15",
+        "16",
+        "18"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Fₓ = F·cos37° = 20·0,8 = 16 N'dir."
+    },
+    {
+      "id": 6,
+      "question": "Vektörlerle ilgili,\nI. Eşit iki vektörün büyüklükleri ve yönleri aynıdır.\nII. Bir vektör −2 ile çarpılırsa yönü ters döner, büyüklüğü 2 katına çıkar.\nIII. Başlangıç noktaları farklı olan iki vektör eşit olamaz.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Bir vektör, yönü ve büyüklüğü değiştirilmeden taşınabilir. Bu nedenle başlangıç noktaları farklı vektörler de eşit olabilir."
+    },
+    {
+      "id": 7,
+      "question": "Bir cisim, doğu yönünde 6 N, kuzey yönünde 8 N büyüklüğündeki iki kuvvet ile üçüncü bir kuvvetin etkisinde dengededir.\nÜçüncü kuvvetin büyüklüğü ve yönü aşağıdakilerden hangisidir?",
+      "options": [
+        "10 N, kuzey ile doğu arasında",
+        "10 N, güney ile batı arasında",
+        "14 N, güney ile batı arasında",
+        "2 N, güney ile doğu arasında",
+        "14 N, kuzey ile doğu arasında"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "İlk iki kuvvetin bileşkesi 10 N'dir ve kuzey ile doğu arasındadır. Dengeleyen kuvvet aynı büyüklükte ve zıt yöndedir."
+    },
+    {
+      "id": 8,
+      "question": "K aracı doğuya doğru 20 m/s, L aracı batıya doğru 30 m/s büyüklüğünde sabit hızlarla gitmektedir.\nK'deki gözlemci L aracını hangi yönde, kaç m/s hızla gidiyor görür?",
+      "options": [
+        "Batıya, 50 m/s",
+        "Batıya, 10 m/s",
+        "Doğuya, 50 m/s",
+        "Doğuya, 10 m/s",
+        "Batıya, 30 m/s"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Bağıl hız = vₗ − vₖ. Doğu pozitif seçilirse −30 − 20 = −50 m/s, yani batıya 50 m/s'dir."
+    },
+    {
+      "id": 9,
+      "question": "K aracı doğuya doğru 30 m/s, L aracı kuzeye doğru 40 m/s sabit hızla gitmektedir.\nL aracının K'deki gözlemciye göre hızının büyüklüğü kaç m/s'dir?",
+      "options": [
+        "10",
+        "35",
+        "50",
+        "60",
+        "70"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "vₗ − vₖ vektörünün dik bileşenleri 40 ve 30 m/s olduğundan büyüklüğü 50 m/s'dir."
+    },
+    {
+      "id": 10,
+      "question": "K aracı kuzeye, L aracı doğuya doğru eşit v süratiyle gitmektedir.\nK'deki gözlemciye göre L aracının hareket yönü ve sürati aşağıdakilerden hangisidir?",
+      "options": [
+        "Güneydoğu, √2v",
+        "Kuzeydoğu, √2v",
+        "Kuzeybatı, √2v",
+        "Güneydoğu, 2v",
+        "Güneybatı, v"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "vₗ − vₖ: doğuya v ile kuzeyin tersi olan güneye v vektörlerinin toplamıdır. Sonuç güneydoğuya √2v'dir."
+    },
+    {
+      "id": 11,
+      "question": "Akıntı hızının 3 m/s olduğu 120 m genişliğindeki bir nehirde yüzücü, suya göre 4 m/s hızla kıyıya dik doğrultuda yüzüyor.\nYüzücü karşı kıyıya vardığında akıntı yönünde kaç m sürüklenmiş olur?",
+      "options": [
+        "60",
+        "90",
+        "120",
+        "160",
+        "190"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Geçiş süresi 120/4 = 30 s'dir. Sürüklenme 3·30 = 90 m olur."
+    },
+    {
+      "id": 12,
+      "question": "Akıntı hızının 1,5 m/s olduğu bir nehirde suya göre 2 m/s hızla kıyıya dik doğrultuda ilerleyen kayığın yere göre hızının büyüklüğü kaç m/s'dir?",
+      "options": [
+        "0,5",
+        "1,5",
+        "2",
+        "2,5",
+        "3,5"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Yere göre hız, dik iki hızın toplamıdır: √(2² + 1,5²) = 2,5 m/s."
+    },
+    {
+      "id": 13,
+      "question": "Akıntı hızının 3 m/s olduğu 100 m genişliğindeki nehirde, suya göre hızı 5 m/s olan bir kayık tam karşı noktaya çıkmak istiyor.\nKayık karşı kıyıya kaç saniyede ulaşır?",
+      "options": [
+        "8",
+        "10",
+        "15",
+        "20",
+        "25"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Kayık akıntıya karşı 3 m/s'lik bileşen oluşturacak biçimde yönelir. Kıyıya dik bileşen √(25 − 9) = 4 m/s, süre 100/4 = 25 s'dir."
+    },
+    {
+      "id": 14,
+      "question": "Bir yüzücü, düzgün akan bir nehirde suya göre sabit hızla ve kıyıya dik doğrultuda yüzerek karşıya geçiyor.\nAkıntı hızı daha büyük olsaydı,\nI. Karşıya geçme süresi değişmezdi.\nII. Sürüklenme miktarı artardı.\nIII. Yüzücünün yere göre hızının büyüklüğü değişmezdi.\nyargılarından hangileri doğru olurdu?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Süre yalnızca dik hıza bağlıdır. Akıntı arttığında hem sürüklenme hem de yere göre hızın büyüklüğü artar."
+    },
+    {
+      "id": 15,
+      "question": "Suya göre sabit süratli bir motor, nehirde 300 m'lik yolu akıntı yönünde 30 s'de, akıntıya karşı 60 s'de alıyor.\nAkıntının hızı kaç m/s'dir?",
+      "options": [
+        "1,5",
+        "2",
+        "2,5",
+        "5",
+        "7,5"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "v + a = 10 ve v − a = 5 olduğundan a = 2,5 m/s'dir."
+    },
+    {
+      "id": 16,
+      "question": "Yağmur damlaları rüzgârsız havada düşey doğrultuda 8 m/s sabit hızla düşmektedir.\nYatay yolda 6 m/s sabit hızla giden otobüsteki yolcuya göre damlaların hızı kaç m/s'dir?",
+      "options": [
+        "2",
+        "7",
+        "8",
+        "10",
+        "14"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Bağıl hızın düşey bileşeni 8 m/s, yatay bileşeni 6 m/s'dir: √(64 + 36) = 10 m/s."
+    },
+    {
+      "id": 17,
+      "question": "50 m uzunluğundaki yürüyen bant 1 m/s hızla ilerlemektedir. Bir yolcu, bant üzerinde banda göre 1,5 m/s hızla aynı yönde yürüyor.\nYolcu bandın bir ucundan diğer ucuna kaç saniyede ulaşır?",
+      "options": [
+        "20",
+        "25",
+        "30",
+        "40",
+        "50"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Yere göre hız 1 + 1,5 = 2,5 m/s'dir. Süre 50/2,5 = 20 s olur."
+    },
+    {
+      "id": 18,
+      "question": "Akıntı hızının 2 m/s olduğu 80 m genişliğindeki nehirde bir kayığın suya göre hızının kıyıya dik bileşeni 8 m/s, akıntıya zıt yöndeki bileşeni 6 m/s'dir.\nKayık karşı kıyıya, başlangıç noktasının tam karşısından kaç m uzakta çıkar?",
+      "options": [
+        "20",
+        "40",
+        "50",
+        "60",
+        "80"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Süre 80/8 = 10 s'dir. Kıyı doğrultusundaki yere göre hız 6 − 2 = 4 m/s olduğundan uzaklık 40 m'dir."
+    },
+    {
+      "id": 19,
+      "question": "Aşağıdakilerin hangisinde verilen büyüklüklerin tamamı vektöreldir?",
+      "options": [
+        "Kuvvet, enerji, hız",
+        "İvme, sürat, tork",
+        "Kütle, hız, ivme",
+        "Yer değiştirme, iş, kuvvet",
+        "Kuvvet, ivme, momentum"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Enerji, sürat, kütle ve iş skaler büyüklüklerdir."
+    },
+    {
+      "id": 20,
+      "question": "Birim karelerden oluşan düzlemde aynı noktadan başlayan üç vektörün (sağa, yukarı) bileşenleri K(3, 1), L(−1, 2) ve M(2, 1) birimdir.\nBuna göre K + L + M vektörünün büyüklüğü kaç birimdir?",
+      "options": [
+        "4",
+        "5",
+        "3√2",
+        "4√2",
+        "8"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Yatay bileşen 3 − 1 + 2 = 4, düşey bileşen 1 + 2 + 1 = 4'tür. Büyüklük √(16 + 16) = 4√2 birimdir.",
+      "image": "gorseller/ayt/aytFizik/vektor-20.png",
+      "imageQuestion": "Birim karelere çizilen K, L ve M vektörlerinin bileşkesinin büyüklüğü kaç birimdir?"
+    }
+  ]
+}

@@ -42,7 +42,7 @@
     <h2>1. ÇARPIŞMA TEORİSİ VE AKTİFLEŞME ENERJİSİ</h2>
     <p>Kimyasal bir tepkimenin gerçekleşebilmesi için giren taneciklerin çarpışması gerekir. Ancak her çarpışma tepkimeyle sonuçlanmaz. Kimyasal bağların kopup yeni bağların oluşmasını sağlayan çarpışmalara <b>etkin çarpışma</b> denir. Bir çarpışmanın etkin olabilmesi için iki temel şart vardır:</p>
     <ul>
-        <li>Taneciklerin **uygun geometride (uygun doğrultu ve yönde)** çarpışması gerekir.</li>
+        <li>Taneciklerin <strong>uygun geometride (uygun doğrultu ve yönde)</strong> çarpışması gerekir.</li>
         <li>Taneciklerin tepkime için gerekli olan minimum kinetik enerjiye sahip olması gerekir.</li>
     </ul>
     <p>Giren taneciklerin tepkimeye girebilmesi için sahip olması gereken bu minimum enerji bariyerine <b>aktifleşme enerjisi (E<sub>a</sub> - eşik enerjisi)</b> denir. Aktifleşme enerjisi daima pozitif bir değerdir. Giren tanecikler maksimum enerji seviyesindeki kararsız tepe noktasına ulaştıklarında <b>aktifleşmiş kompleks</b> adı verilen yapıyı oluştururlar. Buradan ya ürünlere dönüşürler ya da tekrar girenlere geri bozunurlar. İleri aktifleşme enerjisi (E<sub>ai</sub>) ve geri aktifleşme enerjisi (E<sub>ag</sub>) biliniyorsa, tepkime entalpisi şöyle hesaplanır:</p>
@@ -51,7 +51,7 @@
     </p>
 
     <h2>2. TEPKİME HIZ BAĞINTISI (HIZ KANUNU)</h2>
-    <p>Bir kimyasal tepkimenin hızı, birim zamanda harcanan giren veya oluşan ürün miktarı ile ölçülür. Hız bağıntısı yazılırken sadece **girenlerin derişimleri** dikkate alınır. Saf katı ve saf sıvılar derişimleri sabit olduğundan hız bağıntısına <u>yazılmaz</u>. Sadece **gaz halindeki (g) ve sulu çözeltideki (suda / aq)** maddeler yazılır.</p>
+    <p>Bir kimyasal tepkimenin hızı, birim zamanda harcanan giren veya oluşan ürün miktarı ile ölçülür. Hız bağıntısı yazılırken sadece <strong>girenlerin derişimleri</strong> dikkate alınır. Saf katı ve saf sıvılar derişimleri sabit olduğundan hız bağıntısına <u>yazılmaz</u>. Sadece <strong>gaz halindeki (g) ve sulu çözeltideki (suda / aq)</strong> maddeler yazılır.</p>
     <p>Tek basamaklı reaksiyonlarda maddelerin katsayıları, hız bağıntısına üs olarak yansır. Örn: $aA(g) + bB(g) \rightarrow Ürün$ tepkimesinin hız bağıntısı:</p>
     <p style="text-align: center; font-size: 11pt; font-weight: bold; margin: 12px 0;">
         TH = k . [A]<sup>a</sup> . [B]<sup>b</sup>
@@ -60,15 +60,15 @@
 
     <div class="highlight-box">
         <strong>⚠️ MEKANİZMALI (BASAMAKLI) TEPKİMELERDE HIZ:</strong>
-        <br>Bir kimyasal tepkime birden fazla basamak üzerinden yürüyorsa (mekanizmalı ise), net tepkimenin hızını ve hız bağıntısını **aktifleşme enerjisi en büyük olan en yavaş basamak** belirler. 
+        <br>Bir kimyasal tepkime birden fazla basamak üzerinden yürüyorsa (mekanizmalı ise), net tepkimenin hızını ve hız bağıntısını <strong>aktifleşme enerjisi en büyük olan en yavaş basamak</strong> belirler. 
         <br>• Bir basamakta oluşup sonraki basamakta harcanan maddeye <b>ara ürün</b>, girenlerde girip hiçbir değişime uğramadan net tepkimeden çıkan maddeye ise <b>katalizör</b> denir.
     </div>
 
     <h2>3. TEPKİME HIZINA ETKİ EDEN FAKTÖRLER</h2>
     <ul>
         <li><b>Derişim (Konsantrasyon):</b> Girenlerin derişimi artırılırsa taneciklerin birim zamandaki çarpışma sayısı artar, dolayısıyla tepkime hızı <b>artar</b>. (Hız sabiti k'yı değiştirmez).</li>
-        <li><b>Sıcaklık:</b> Tepkime endotermik veya ekzotermik olsun, sıcaklık artışı taneciklerin ortalama kinetik enerjisini ve hızını artırır. Eşik enerjisini geçen tanecik sayısı artacağından **sıcaklık artışı tüm tepkimelerin hızını istisnasız artırır**. Hız sabiti k'nın değerini büyütür, ancak eşik enerjisini (E<sub>a</sub>) <u>değiştirmez</u>.</li>
-        <li><b>Katalizör:</b> Bir tepkimeye dışarıdan müdahale edip, tepkimenin mekanizmasını değiştirerek **aktifleşme enerjisini (E<sub>a</sub>) düşüren** ve tepkimeyi hızlandıran maddelerdir. Katalizör hem E<sub>ai</sub>'yi hem de E<sub>ag</sub>'yi aynı miktarda düşürdüğü için tepkimenin entalpi değerini (&Delta;H) kesinlikle <u>değiştirmez</u>. Hız sabiti k'yı artırır.</li>
+        <li><b>Sıcaklık:</b> Tepkime endotermik veya ekzotermik olsun, sıcaklık artışı taneciklerin ortalama kinetik enerjisini ve hızını artırır. Eşik enerjisini geçen tanecik sayısı artacağından <strong>sıcaklık artışı tüm tepkimelerin hızını istisnasız artırır</strong>. Hız sabiti k'nın değerini büyütür, ancak eşik enerjisini (E<sub>a</sub>) <u>değiştirmez</u>.</li>
+        <li><b>Katalizör:</b> Bir tepkimeye dışarıdan müdahale edip, tepkimenin mekanizmasını değiştirerek <strong>aktifleşme enerjisini (E<sub>a</sub>) düşüren</strong> ve tepkimeyi hızlandıran maddelerdir. Katalizör hem E<sub>ai</sub>'yi hem de E<sub>ag</sub>'yi aynı miktarda düşürdüğü için tepkimenin entalpi değerini (&Delta;H) kesinlikle <u>değiştirmez</u>. Hız sabiti k'yı artırır.</li>
         <li><b>Temas Yüzeyi:</b> Heterojen tepkimelerde (örn: katı-sıvı), katı haldeki girenlerin parçalanarak yüzey alanının genişletilmesi (toz haline getirilmesi) çarpışma frekansını artırır ve tepkimeyi <b>hızlandırır</b>. Hız sabiti k'yı artırır.</li>
     </ul>
 
@@ -127,7 +127,7 @@
             <div class="solution-title">✓ Doğru Cevap: C</div>
             <b>Geniş Çözüm Analizi:</b> 
             <br>• İlk olarak ara ürünü saptayalım: 1. basamağın ürünler kısmında oluşup, 2. basamağın girenler kısmında tamamen harcanan (tüketilen) madde <b>HI(g)</b> gazıdır. Bu yüzden HI maddesi <b>ara üründür</b>.
-            <br>• Mekanizmalı tepkimelerde net hız bağıntısı basamakların toplamına göre değil, her zaman **en yavaş basamağın girenlerine göre** yazılır.
+            <br>• Mekanizmalı tepkimelerde net hız bağıntısı basamakların toplamına göre değil, her zaman <strong>en yavaş basamağın girenlerine göre</strong> yazılır.
             <br>• Yavaş basamağın girenlerinde 1 mol H₂(g) ve 1 mol ICl(g) bulunmaktadır. Katsayılar 1 olduğu için üst olarak yansır: <b>TH = k . [H₂] . [ICl]</b> olarak hız bağıntısı elde edilir.
         </div>
     </div>

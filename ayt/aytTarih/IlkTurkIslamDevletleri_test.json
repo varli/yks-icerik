@@ -6,25 +6,285 @@
   "questionCount": 20,
   "version": 1,
   "questions": [
-    {"id":1,"difficulty":"orta","category":"Karahanlılar","question":"İslamiyet’i kabul eden ilk Türk devleti aşağıdakilerden hangisidir?","options":["Karahanlılar","Gazneliler","Büyük Selçuklular","Uygurlar","Harzemşahlar"],"answer":0,"answerLetter":"A","solution":"Karahanlılar, İslamiyet’i kabul eden ilk Türk devleti olarak kabul edilir."},
-    {"id":2,"difficulty":"orta","category":"Karahanlılar","question":"Karahanlılar döneminde yazılan ilk Türk-İslam eserlerinden biri hangisidir?","options":["Kutadgu Bilig","Siyasetname","Divan-ı Hikmet","Şehname","Muhakemetü’l-Lügateyn"],"answer":0,"answerLetter":"A","solution":"Yusuf Has Hacip’in Kutadgu Bilig’i ilk Türk-İslam eserlerindendir."},
-    {"id":3,"difficulty":"orta","category":"Karahanlılar","question":"Kutadgu Bilig’in yazarı aşağıdakilerden hangisidir?","options":["Yusuf Has Hacip","Kaşgarlı Mahmut","Edip Ahmet Yükneki","Ahmet Yesevi","Nizamülmülk"],"answer":0,"answerLetter":"A","solution":"Kutadgu Bilig, Yusuf Has Hacip tarafından yazılmıştır."},
-    {"id":4,"difficulty":"orta","category":"Karahanlılar","question":"Divanü Lügati’t-Türk adlı eserin yazarı kimdir?","options":["Kaşgarlı Mahmut","Yusuf Has Hacip","Ahmet Yesevi","Edip Ahmet","Gazneli Mahmut"],"answer":0,"answerLetter":"A","solution":"Kaşgarlı Mahmut, Türkçenin ilk sözlüğü kabul edilen Divanü Lügati’t-Türk’ü yazmıştır."},
-    {"id":5,"difficulty":"orta","category":"Karahanlılar","question":"Divan-ı Hikmet adlı eser aşağıdaki düşünürlerden hangisine aittir?","options":["Ahmet Yesevi","Kaşgarlı Mahmut","Yusuf Has Hacip","Nizamülmülk","Biruni"],"answer":0,"answerLetter":"A","solution":"Divan-ı Hikmet, Ahmet Yesevi’nin tasavvufi şiirlerini içeren eserdir."},
-    {"id":6,"difficulty":"orta","category":"Gazneliler","question":"Gazneli Mahmut’un Hindistan seferlerinin sonuçlarından biri hangisidir?","options":["İslamiyet’in Hindistan’da yayılması","Anadolu’nun fethedilmesi","Karahanlıların kurulması","Haçlı Seferlerinin başlaması","İstanbul’un fethedilmesi"],"answer":0,"answerLetter":"A","solution":"Gazneli Mahmut’un seferleriyle İslamiyet Hindistan’ın bazı bölgelerinde yayılmıştır."},
-    {"id":7,"difficulty":"orta","category":"Gazneliler","question":"Gaznelilerde sarayında birçok bilim insanını barındıran hükümdar kimdir?","options":["Gazneli Mahmut","Alp Arslan","Tuğrul Bey","Satuk Buğra Han","Melikşah"],"answer":0,"answerLetter":"A","solution":"Gazneli Mahmut bilim insanlarını desteklemiş, Biruni gibi bilginleri sarayında bulundurmuştur."},
-    {"id":8,"difficulty":"orta","category":"Büyük Selçuklu","question":"Büyük Selçuklu Devleti’nin kurucusu kabul edilen hükümdar kimdir?","options":["Tuğrul Bey","Alp Arslan","Melikşah","Sencer","Çağrı Bey"],"answer":0,"answerLetter":"A","solution":"Tuğrul Bey, Büyük Selçuklu Devleti’nin kuruluşunda başlıca hükümdardır."},
-    {"id":9,"difficulty":"orta","category":"Büyük Selçuklu","question":"Büyük Selçukluların Anadolu’nun kapılarını Türklere açan savaşı hangisidir?","options":["Malazgirt Savaşı","Dandanakan Savaşı","Miryokefalon Savaşı","Pasinler Savaşı","Kösedağ Savaşı"],"answer":0,"answerLetter":"A","solution":"1071 Malazgirt Savaşı, Anadolu’nun Türkleşme sürecini başlatmıştır."},
-    {"id":10,"difficulty":"orta","category":"Büyük Selçuklu","question":"Malazgirt Savaşı’nda Büyük Selçuklu hükümdarı kimdir?","options":["Alp Arslan","Tuğrul Bey","Melikşah","Sencer","Nizamülmülk"],"answer":0,"answerLetter":"A","solution":"Malazgirt Savaşı’nda Selçuklu ordusunun başında Sultan Alp Arslan bulunuyordu."},
-    {"id":11,"difficulty":"orta","category":"Nizamiye medreseleri","question":"Nizamiye medreseleri hangi devlet döneminde kurulmuştur?","options":["Büyük Selçuklu","Karahanlı","Gazneli","Osmanlı","Anadolu Selçuklu"],"answer":0,"answerLetter":"A","solution":"Nizamülmülk tarafından Büyük Selçuklu döneminde Nizamiye medreseleri kurulmuştur."},
-    {"id":12,"difficulty":"orta","category":"Nizamülmülk","question":"Siyasetname adlı eserin yazarı kimdir?","options":["Nizamülmülk","Yusuf Has Hacip","Kaşgarlı Mahmut","Biruni","Ömer Hayyam"],"answer":0,"answerLetter":"A","solution":"Siyasetname, Büyük Selçuklu veziri Nizamülmülk tarafından yazılmıştır."},
-    {"id":13,"difficulty":"orta","category":"İkta sistemi","question":"Büyük Selçuklularda devlet memurlarına maaş karşılığı vergi toplama hakkı verilmesine ne ad verilir?","options":["İkta sistemi","Dirlik sistemi","Tımar sistemi","Lonca sistemi","Devşirme"],"answer":0,"answerLetter":"A","solution":"İkta sisteminde belirli bölgelerin vergi gelirleri hizmet karşılığı görevlilere bırakılırdı."},
-    {"id":14,"difficulty":"orta","category":"Atabeylik","question":"Selçuklu şehzadelerini eğitmek ve yönetimde yetiştirmekle görevli kişilere ne denirdi?","options":["Atabey","Vezir","Sultan","Kadı","Subaşı"],"answer":0,"answerLetter":"A","solution":"Atabeyler, şehzadelerin eğitiminden ve devlet yönetimine hazırlanmasından sorumluydu."},
-    {"id":15,"difficulty":"orta","category":"Bilim ve kültür","question":"Ömer Hayyam aşağıdaki alanlardan hangisindeki çalışmalarıyla tanınır?","options":["Matematik ve astronomi","Denizcilik","Hukuk","Mimari yalnızca","Tıp yalnızca"],"answer":0,"answerLetter":"A","solution":"Ömer Hayyam matematik, astronomi ve edebiyat alanlarında eserler vermiştir."},
-    {"id":16,"difficulty":"orta","category":"Türk-İslam sanatı","question":"Türk-İslam devletlerinde eğitim ve öğretim faaliyetlerinin yürütüldüğü kurum hangisidir?","options":["Medrese","Kervansaray","Ribat","Darüşşifa","Bedesten"],"answer":0,"answerLetter":"A","solution":"Medreseler, dinî ve pozitif bilimlerin okutulduğu eğitim kurumlarıydı."},
-    {"id":17,"difficulty":"orta","category":"Kültür","question":"Türk-İslam devletlerinde hükümdarların kullandığı unvanlardan biri hangisidir?","options":["Sultan","Konsül","Firavun","Basileus","Şogun"],"answer":0,"answerLetter":"A","solution":"Türk-İslam devletlerinde sultan, hükümdarların kullandığı unvanlardan biridir."},
-    {"id":18,"difficulty":"orta","category":"Mimari","question":"Türk-İslam devletlerinde yolcuların konaklaması için yapılan yapılar hangisidir?","options":["Kervansaray","Medrese","Kümbet","Darüşşifa","Divan"],"answer":0,"answerLetter":"A","solution":"Kervansaraylar ticaret yollarında yolcuların ve tüccarların konaklaması için yapılmıştır."},
-    {"id":19,"difficulty":"orta","category":"İslamiyet ve Türkler","question":"Türklerin İslamiyet’i kabul etmesinde aşağıdakilerden hangisi etkili olmuştur?","options":["İslamiyet’in tek tanrı inancının eski Türk inancıyla benzerliği","Zorunlu göç","Deniz ticareti","Roma baskısı","Hristiyanlık etkisi"],"answer":0,"answerLetter":"A","solution":"Gök Tanrı inancı ile İslam’ın tevhid anlayışı arasındaki benzerlik kabul sürecini kolaylaştırmıştır."},
-    {"id":20,"difficulty":"zor","category":"İlk Türk-İslam devletleri","question":"Aşağıdaki eşleştirmelerden hangisi yanlıştır?","options":["Karahanlılar – İlk Türk-İslam devleti","Gazneliler – Gazneli Mahmut","Büyük Selçuklu – Nizamiye medreseleri","Kaşgarlı Mahmut – Divanü Lügati’t-Türk","Alp Arslan – Dandanakan Savaşı"],"answer":4,"answerLetter":"E","solution":"Dandanakan Savaşı’nda Selçukluların başında Tuğrul ve Çağrı beyler vardı; Alp Arslan Malazgirt Savaşı’yla ilişkilidir."}
+    {
+      "id": 1,
+      "question": "Karahanlılarla ilgili,\n\n- Tamgaç Buğra Han'ın Semerkant'ta medrese açması,\n- öğrencilere burs verilmesi,\n- hastane (bimarhane) kurulması\n\nbilgilerinden aşağıdakilerin hangisine ulaşılabilir?",
+      "options": [
+        "Ordunun gulamlardan oluşturulduğuna",
+        "Sosyal devlet anlayışının ve bilimin gözetildiğine",
+        "Resmî dilin Farsça olarak belirlendiğine",
+        "Yönetimin din adamlarına bırakıldığına",
+        "Ekonominin deniz ticaretine dayandığına"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Medrese ve burs bilime, hastane ise toplum yararına verilen önemi gösterir."
+    },
+    {
+      "id": 2,
+      "question": "Karahanlılar ile Gaznelilerin karşılaştırıldığı aşağıdaki ifadelerden hangisi doğrudur?",
+      "options": [
+        "Gaznelilerde resmî dil Türkçedir, Karahanlılarda ise yazışmalar Farsça yapılmıştır.",
+        "Karahanlılar Hindistan'a seferler düzenlemiş, Gazneliler Çin'le savaşmıştır.",
+        "Gaznelilerde ikili teşkilat uygulanmış, Karahanlılarda ise bu gelenek bırakılmıştır.",
+        "Karahanlılar Anadolu'da kurulmuş, Gazneliler Mısır'da egemen olmuştur.",
+        "Karahanlılarda halk çoğunlukla Türk'tür, Gaznelilerde ise çok uluslu bir yapı vardır."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Karahanlılar Türklerin yoğun yaşadığı Türkistan'da kurulmuştur. Gaznelilerin ülkesinde ise Türk, Fars, Afgan ve Hintli halklar yaşıyordu."
+    },
+    {
+      "id": 3,
+      "question": "Şehname'yi Gazneli Mahmut'a sunan İranlı şair aşağıdakilerden hangisidir?",
+      "options": [
+        "Ömer Hayyam",
+        "Nizamülmülk",
+        "Biruni",
+        "Firdevsî",
+        "Sadi Şirazi"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "İran destanı Şehname'yi yazan Firdevsî, eserini Gazneli Mahmut'a sunmuştur. Biruni de aynı sarayda bulunmuş bir bilim insanıdır."
+    },
+    {
+      "id": 4,
+      "question": "Yusuf Has Hacip, Kutadgu Bilig'de \"Bey, halkına karşı üç borcunu ödemelidir: parayı ayarında tutmalı, adil yasa koymalı, yolları güvenli kılmalıdır.\" düşüncesini işler.\n\nBu düşünceye göre aşağıdakilerden hangisi söylenemez?",
+      "options": [
+        "Yöneticinin halka karşı sorumlu olduğu",
+        "Ekonomik düzene önem verildiği",
+        "Adaletin yönetimin temeli sayıldığı",
+        "Halkın yöneticiyi seçimle belirlediği",
+        "Güvenliğin devletin görevi olduğu"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Parça para (ekonomi), yasa (adalet) ve yol güvenliğinden söz eder; hükümdarın seçimle belirlendiğine ilişkin bilgi yoktur."
+    },
+    {
+      "id": 5,
+      "question": "Büyük Selçuklularda Çağrı Bey'in 1015-1021 yılları arasında Anadolu'ya düzenlediği akınların temel amacı aşağıdakilerden hangisidir?",
+      "options": [
+        "İstanbul'u kuşatarak ele geçirmek",
+        "Yerleşmek üzere bölgeyi tanımak",
+        "Haçlı ordularını Anadolu'dan çıkarmak",
+        "Moğol istilasına karşı ittifak kurmak",
+        "Abbasi halifesini Mısır'a taşımak"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Çağrı Bey'in akınları keşif niteliğindedir; Anadolu'nun yerleşmeye elverişli olduğu ve savunmasının zayıflığı görülmüştür."
+    },
+    {
+      "id": 6,
+      "question": "Büyük Selçuklu Devleti ile Bizans arasında 1048'de yapılan Pasinler Savaşı'nın önemi aşağıdakilerden hangisidir?",
+      "options": [
+        "Anadolu'da Türk egemenliğini kesinleştirmesi",
+        "Bizans imparatorunun tutsak alınması",
+        "İki devlet arasındaki ilk büyük savaş olması",
+        "Haçlı Seferleri'ni doğrudan başlatması",
+        "Gaznelilerin yıkılış sürecine girmesi"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Pasinler, Selçukluların Bizans'a karşı kazandığı ilk büyük savaştır. İmparatorun tutsak alındığı savaş ise Malazgirt'tir."
+    },
+    {
+      "id": 7,
+      "question": "Malazgirt Savaşı'nın kazanılmasında,\n\nI. Alp Arslan'ın Turan (hilal) taktiğini uygulaması,\nII. Bizans ordusundaki Peçenek ve Uzların Selçuklu tarafına geçmesi,\nIII. Haçlı ordusunun Selçuklulara yardım etmesi\n\ndurumlarından hangileri etkili olmuştur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Haçlı Seferleri Malazgirt'ten yaklaşık 25 yıl sonra başlamıştır ve Türklere karşı düzenlenmiştir; III yanlıştır."
+    },
+    {
+      "id": 8,
+      "question": "Büyük Selçuklu Devleti'nde Vezir Nizamülmülk'ün Nizamiye Medreseleri'ni açtırmasında, Mısır'daki Fatımilerin El-Ezher aracılığıyla yaydığı görüşlere karşı koyma isteği de etkili olmuştur.\n\nBuna göre medreselerin açılmasında aşağıdaki amaçlardan hangisi öne çıkmaktadır?",
+      "options": [
+        "Şii-Batıni propagandaya karşı fikirle mücadele etmek",
+        "Yunan felsefesinin öğretimini yasaklamak",
+        "Konargöçer Türkmenlere tarım öğretmek",
+        "Ordu için paralı asker yetiştirmek",
+        "Arapça yerine Türkçeyi bilim dili yapmak"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Fatımiler Şii inancını savunuyordu. Nizamiye Medreseleri Sünni düşünceyi güçlendirerek bu yayılmaya bilim ve eğitim yoluyla karşı koymuştur."
+    },
+    {
+      "id": 9,
+      "question": "Büyük Selçuklu Devleti'nin merkez teşkilatında görev alan divanlar ile görevlerinin eşleştirildiği aşağıdaki seçeneklerden hangisi yanlıştır?",
+      "options": [
+        "Divan-ı İstifa - Mali işler",
+        "Divan-ı Tuğra - Yazışmalar",
+        "Divan-ı Mezalim - Yüksek yargı",
+        "Divan-ı İşraf - Ordu işleri",
+        "Divan-ı Saltanat - Genel devlet işleri"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Divan-ı İşraf denetim (teftiş) işlerine bakar. Ordu işleri Divan-ı Arz'ın görevidir."
+    },
+    {
+      "id": 10,
+      "question": "Selçuklularda melik adı verilen hanedan üyelerinin eyaletlere yönetici olarak gönderilmesi ve yanlarına atabey verilmesi, zamanla atabeylerin bağımsız devletler kurmasına yol açmıştır.\n\nBu durum aşağıdakilerden hangisini gösterir?",
+      "options": [
+        "Atabeylerin hükümdar tarafından hiç denetlenmediğini",
+        "Meliklerin yalnızca din işleriyle ilgilendiğini",
+        "Taşradaki geniş yetkilerin merkezî otoriteyi zayıflatabildiğini",
+        "Hanedan üyelerinin yönetimden tümüyle uzak tutulduğunu",
+        "Eyaletlerde seçimle yönetici belirlendiğini"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Atabeyler deneyimsiz melikler üzerinde etkili olmuş, merkez zayıflayınca Salgurlular ve Zengiler gibi atabeylikler kurmuştur."
+    },
+    {
+      "id": 11,
+      "question": "Büyük Selçuklu Devleti'nde Melikşah döneminde Hasan Sabbah'ın Alamut Kalesi'ni merkez edinerek yürüttüğü faaliyetler devleti aşağıdakilerin hangisi yönünden zayıflatmıştır?",
+      "options": [
+        "Deniz ticareti ve gümrük gelirleri",
+        "Tarım tekniklerinin gelişimi",
+        "İç güvenlik ve siyasi düzen",
+        "Orta Asya ile kültürel bağlar",
+        "Resmî yazışma dilinin korunması"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Batıniler suikastlarla devlet adamlarını öldürmüş (Nizamülmülk gibi), korku yaratarak iç düzeni sarsmıştır."
+    },
+    {
+      "id": 12,
+      "question": "Aşağıdakilerden hangisi, Selçuklu hanedanının üyeleri tarafından kurulan devletlerden biri değildir?",
+      "options": [
+        "Türkiye Selçukluları",
+        "Suriye Selçukluları",
+        "Kirman Selçukluları",
+        "Irak Selçukluları",
+        "Gazneliler"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Gazneliler, Alp Tigin tarafından Büyük Selçuklulardan önce (963) kurulmuştur. Diğerleri Selçuklu hanedanının farklı kollarının kurduğu devletlerdir."
+    },
+    {
+      "id": 13,
+      "question": "Türk-İslam devletlerinde hükümdarlık sembolleriyle ilgili aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+      "options": [
+        "Çetr - Saltanat şemsiyesi",
+        "Hilat - Hükümdarın mührü",
+        "Nevbet - Sarayda çalınan bando",
+        "Tıraz - Hükümdar adının işlendiği şerit",
+        "Tuğra - Hükümdarın imzası"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Hilat, halifenin hükümdara ya da hükümdarın devlet adamlarına giydirdiği değerli giysidir; mühür değildir."
+    },
+    {
+      "id": 14,
+      "question": "Tolunoğlu Ahmet, vali olarak gittiği Mısır'da bağımsızlığını ilan etmiş; tarımı geliştirmiş, hastane ve büyük bir cami yaptırmıştır.\n\nTolunoğulları'nın kurulmasını kolaylaştıran durum aşağıdakilerden hangisidir?",
+      "options": [
+        "Haçlıların Mısır'ı ele geçirmesi",
+        "Emevilerin mevali politikasını bırakması",
+        "Moğolların Bağdat'ı işgal etmesi",
+        "Osmanlıların Mısır'a sefer düzenlemesi",
+        "Abbasilerde merkezî otoritenin zayıflaması"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "9. yüzyılda Abbasilerin zayıflaması valilerin bağımsız davranmasına yol açmıştır. Moğol işgali 13, Osmanlı seferi 16. yüzyıldadır."
+    },
+    {
+      "id": 15,
+      "question": "Mısır'da Fatımi halifeliğine son vererek hutbeyi Abbasi halifesi adına okutan hükümdar aşağıdakilerden hangisidir?",
+      "options": [
+        "Sultan Baybars",
+        "Selahaddin Eyyubi",
+        "Gazneli Mahmut",
+        "Alaaddin Tekiş",
+        "İhşid Muhammed"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Selahaddin Eyyubi, 1171'de Fatımi Devleti'ne son vermiş ve Mısır'ı yeniden Abbasi halifesine bağlamıştır."
+    },
+    {
+      "id": 16,
+      "question": "Memlûk Devleti'nin Baharat Yolu üzerinde bulunması ve Hicaz'a egemen olması bu devlete sırasıyla aşağıdaki alanların hangilerinde güç kazandırmıştır?",
+      "options": [
+        "Ekonomik - dinî",
+        "Askerî - bilimsel",
+        "Dinî - ekonomik",
+        "Hukuki - askerî",
+        "Bilimsel - sanatsal"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Baharat Yolu'ndan alınan vergiler ekonomik, kutsal yerlerin korunması ise dinî saygınlık sağlamıştır."
+    },
+    {
+      "id": 17,
+      "question": "Harzemşah hükümdarı Alâeddin Muhammed döneminde Moğol ticaret kervanının Otrar'da yağmalanması ve elçinin öldürülmesi üzerine Cengiz Han 1219'da Harzemşah ülkesine sefer düzenlemiştir.\n\nBu gelişmenin sonuçlarından biri aşağıdakilerden hangisidir?",
+      "options": [
+        "Harzemşahların Anadolu'da birliği kurması",
+        "İpek Yolu'nun Türkler elinde güçlenmesi",
+        "Abbasi Devleti'nin yeniden güç kazanması",
+        "Karahitayların Selçukluları yenmesi",
+        "Moğol istilasının batıya doğru yayılması"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Harzemşahların yıkılmasıyla Moğolların İran ve Anadolu yönünde ilerlemesinin önündeki engel kalkmıştır."
+    },
+    {
+      "id": 18,
+      "question": "Türk-İslam devletlerinde hukuk şeri ve örfi olmak üzere ikiye ayrılmış; şeri davalara kadılar, örfi davalara emir-i dad bakmıştır.\n\nÖrfi hukukun varlığı aşağıdakilerden hangisini gösterir?",
+      "options": [
+        "İslamiyet öncesi Türk geleneğinin sürdürüldüğünü",
+        "Şeri hukukun bütünüyle kaldırıldığını",
+        "Hükümdarın yargıya karışmadığını",
+        "Hukuk kurallarının Bizans'tan alındığını",
+        "Mahkemelerin yalnızca askerleri yargıladığını"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Örfi hukuk, töre ve hükümdar buyruklarına dayanır. Eski Türk devlet geleneğinin İslamiyet'ten sonra da sürdüğünü gösterir."
+    },
+    {
+      "id": 19,
+      "question": "Türk-İslam mimarisinde görülen kümbetlerin biçimi, İslamiyet'ten önceki Türk yaşamından aşağıdakilerin hangisiyle ilişkilendirilir?",
+      "options": [
+        "Balbal",
+        "Kopuz",
+        "Tuğ",
+        "Çadır (otağ)",
+        "Yada taşı"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Silindirik ya da çokgen gövdeli, külahlı anıt mezarlar olan kümbetlerin çadır biçiminden esinlendiği kabul edilir."
+    },
+    {
+      "id": 20,
+      "question": "Büyük Selçuklularda resmî yazışmalarda Farsçanın, bilim dilinde Arapçanın, sarayda ve orduda ise Türkçenin kullanılması aşağıdakilerden hangisini gösterir?",
+      "options": [
+        "Farklı kültürlerden etkilenildiğini",
+        "Türkçenin konuşma dili olmaktan çıktığını",
+        "Halkın okuma yazma bilmediğini",
+        "Devletin tek uluslu bir yapıda olduğunu",
+        "İslamiyet'in benimsenmediğini"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Farklı alanlarda farklı dillerin kullanılması, İran ve Arap kültürleriyle etkileşimin ve çok uluslu yapının sonucudur."
+    }
   ]
 }

@@ -44,19 +44,18 @@
     <ul>
         <li><strong>Dalton Atom Modeli (Bilardo Topu Modeli):</strong> Atomu içi dolu, berk, bölünemez ve parçalanamaz küreler olarak tanımlamıştır. Bir elementin tüm atomlarının kütle ve şekil olarak birebir aynı olduğunu savunmuştur. <em>(Eksikleri: Atom parçalanabilir, içi boşlukludur ve izotop atomların varlığından ötürü aynı elementin tüm atomları aynı kütlede değildir.)</em></li>
         <li><strong>Thomson Atom Modeli (Üzümlü Kek Modeli):</strong> Atomun içinde negatif yüklerin ($\text{e}^-$), pozitif yüklü homojen bir küre içerisine dağıldığını söylemiştir. Atomun kendisi nötrdür ve elektronların kütlesi ihmal edilecek kadar küçüktür. <em>(Eksikleri: Pozitif ve negatif yükler atomda homojen dağılmaz, çekirdek kavramı yoktur.)</em></li>
-        <li><strong>Rutherford Atom Modeli (Gezegen Modeli):</strong> Altın levhaya gönderdiği pozitif yüklü alfa ($\alpha$) ışınlarının büyük kısmının sapmadan doğrudan geçtiğini görerek <strong>atomun büyük kısmının boşluklu olduğunu</strong> keşfetmiştir. Pozitif yüklerin çok dar ve yoğun bir merkezde toplandığını söyleyerek **Çekirdek** kavramını kimyaya kazandırmıştır. Elektronlar çekirdek çevresindeki boşlukta döner. Çekirdek kütlesinin yaklaşık yarısını protonlar oluşturur. <em>(Eksikleri: Elektronların neden çekirdeğe düşmediğini veya fırlamadığını, nötronların tam ne olduğunu açıklayamamıştır.)</em></li>
-        <li><strong>Bohr Atom Modeli (Yörünge Modeli):</strong> Elektronların çekirdek etrafında rastgele değil, belirli enerji düzeylerine sahip <strong>yörüngelerde (katman / kabuk)</strong> dairesel olarak döndüğünü savunmuştur. Temel haldeki bir elektron dışarıdan enerji alarak üst katmana geçerse buna **uyarılmış hal** denir (kararsızdır). Üst katmandaki elektron temel hale dönerken dışarıya ışık (foton) yayar. <em>(Eksikleri: Sadece tek elektronlu sistemlerin [$\text{H}$, $\text{He}^+$, $\text{Li}^{2+}$] spektrumunu açıklayabilmiş, çok elektronlu atomları ve elektronun dalga özelliğini açıklayamamıştır.)</em></li>
+        <li><strong>Rutherford Atom Modeli (Gezegen Modeli):</strong> Altın levhaya gönderdiği pozitif yüklü alfa ($\alpha$) ışınlarının büyük kısmının sapmadan doğrudan geçtiğini görerek <strong>atomun büyük kısmının boşluklu olduğunu</strong> keşfetmiştir. Pozitif yüklerin çok dar ve yoğun bir merkezde toplandığını söyleyerek <strong>Çekirdek</strong> kavramını kimyaya kazandırmıştır. Elektronlar çekirdek çevresindeki boşlukta döner. Çekirdek kütlesinin yaklaşık yarısını protonlar oluşturur. <em>(Eksikleri: Elektronların neden çekirdeğe düşmediğini veya fırlamadığını, nötronların tam ne olduğunu açıklayamamıştır.)</em></li>
+        <li><strong>Bohr Atom Modeli (Yörünge Modeli):</strong> Elektronların çekirdek etrafında rastgele değil, belirli enerji düzeylerine sahip <strong>yörüngelerde (katman / kabuk)</strong> dairesel olarak döndüğünü savunmuştur. Temel haldeki bir elektron dışarıdan enerji alarak üst katmana geçerse buna <strong>uyarılmış hal</strong> denir (kararsızdır). Üst katmandaki elektron temel hale dönerken dışarıya ışık (foton) yayar. <em>(Eksikleri: Sadece tek elektronlu sistemlerin [$\text{H}$, $\text{He}^+$, $\text{Li}^{2+}$] spektrumunu açıklayabilmiş, çok elektronlu atomları ve elektronun dalga özelliğini açıklayamamıştır.)</em></li>
     </ul>
 
     <h2>2. ATOMU OLUŞTURAN TEMEL TANECİKLER VE YERLEŞİM ŞEMASI</h2>
     <p>Atom; çekirdek ve elektron bulutu olmak üzere iki ana bölgeden oluşur. Çekirdekte protonlar ($\text{p}^+$) ve nötronlar ($\text{n}^0$) yer alırken, çekirdeğin dışındaki devasa boşlukta ise elektronlar ($\text{e}^-$) hareket eder. Bir element sembolü ($X$) etrafındaki taneciklerin yerleşim koordinatları ve matematiksel formülleri ÖSYM sorularının temel işlem alanıdır:</p>
 
     <div class="highlight-box font-mono" style="text-align: center; font-size: 14pt;">
-        $$_{\text{İyon Yükü}} \quad X \quad ^{\text{Kütle Numarası (A)}}$$
-        $$_{\text{Elektron Sayısı}} \quad X \quad _{\text{Proton Sayısı (Z) (Atom Numarası)}}^{\text{Nötron Sayısı (N)}}$$
+        $${}^{\text{Kütle Numarası (A)}}_{\text{Atom Numarası (Z)}}\,\text{X}^{\,\text{İyon Yükü}}$$
     </div>
 
-    <h3>Pratik Hesaplama Saat Yönü Kuralı:</h3>
+    <h3>Pratik Hesaplama Kuralları:</h3>
     <ul>
         <li><strong>Formül 1:</strong> $\text{Proton Sayısı (Z)} = \text{Elektron Sayısı} + \text{İyon Yükü}$</li>
         <li><strong>Formül 2:</strong> $\text{Kütle Numarası (A)} = \text{Proton Sayısı (Z)} + \text{Nötron Sayısı (N)}$</li>
@@ -80,7 +79,7 @@
                 <th>Terim Adı</th>
                 <th>Aynı Olan Tanecik</th>
                 <th>Farklı Olan Tanecik</th>
-                <th>Kritik Coğrafi / Kimyasal Özellik</th>
+                <th>Kritik Özellik</th>
             </tr>
         </thead>
         <tbody>
@@ -115,7 +114,7 @@
 
     <div class="question-block">
         <div class="question-title"><strong>Soru 1:</strong> Ernest Rutherford, ince bir altın levha üzerine pozitif yüklü alfa ($\alpha$) tanecikleri gönderdiğinde, ışınların %99.9'unun hiçbir sapmaya uğramadan levhadan doğrudan geçtiğini, çok az bir kısmının ise tam merkezden geriye yansıdığını gözlemlemiştir. <br><br>
-        Rutherford'un yaptığı bu deneyin sonuçları, atom yapısı hakkında aşağıdaki doğrulardan hangisinin felsefi ve bilimsel olarak <u>ilk kez</u> keşfedilmesini sağlamıştır?</div>
+        Rutherford'un yaptığı bu deneyin sonuçları, atom yapısı hakkında aşağıdaki doğrulardan hangisinin <u>ilk kez</u> keşfedilmesini sağlamıştır?</div>
         <ul class="options-list">
             <li>A) Elektronların belirli enerji seviyesindeki dairesel yörüngelerde döndüğünü</li>
             <li>B) Atomun parçalanamayan en küçük, içi dolu berk küre olduğunu</li>
@@ -125,7 +124,7 @@
         </ul>
         <div class="solution-box">
             <div class="solution-title">✓ Doğru Cevap: C</div>
-            <strong>Geniş Çözüm Analizi:</strong> Rutherford'un alfa ışınları gönderme deneyi, kimya tarihinde **Çekirdekli Atom Modeli**'nin doğuşudur. Işınların neredeyse tamamının direkt geçmesi atomun büyük oranda **boşluklu** olduğunu, çarpanların geri dönmesi ise merkezde artı yüklerin sıkıştığı yoğun bir çekirdeğin varlığını kanıtlar. A şıkkı Bohr'un, B şıkkı Dalton'un, D şıkkı Thomson'ın tezidir. Cevap C şıkkıdır.
+            <strong>Geniş Çözüm Analizi:</strong> Rutherford'un alfa ışınları gönderme deneyi, kimya tarihinde <strong>Çekirdekli Atom Modeli</strong>'nin doğuşudur. Işınların neredeyse tamamının direkt geçmesi atomun büyük oranda <strong>boşluklu</strong> olduğunu, çarpanların geri dönmesi ise merkezde artı yüklerin sıkıştığı yoğun bir çekirdeğin varlığını kanıtlar. A şıkkı Bohr'un, B şıkkı Dalton'un, D şıkkı Thomson'ın tezidir. Cevap C şıkkıdır.
         </div>
     </div>
 
@@ -141,7 +140,7 @@
             <li>B) Yalnız II</li>
             <li>C) I ve II</li>
             <li>D) II ve III</li>
-            <li>E) I, II and III</li>
+            <li>E) I, II ve III</li>
         </ul>
         <div class="solution-box">
             <div class="solution-title">✓ Doğru Cevap: E</div>
@@ -160,7 +159,7 @@
         </ul>
         <div class="solution-box">
             <div class="solution-title">✓ Doğru Cevap: D</div>
-            <strong>Geniş Çözüm Analizi:</strong> Atomlar elektron aldıklarında veya verdiklerinde **kimyasal ve fiziksel özellikleri kesinlikle değişir** (D şıkkı hatalıdır). Çekirdekteki proton sayısı sabit kalırken (16) elektron sayısı 18 olduğu için elektron başına düşen çekim azalır (C doğru) ve elektronlar birbirini iterek çapı büyütür, yani anyon çapı nötr halinden büyüktür (E doğru). Cevap D'dir.
+            <strong>Geniş Çözüm Analizi:</strong> Atomlar elektron aldıklarında veya verdiklerinde <strong>kimyasal ve fiziksel özellikleri kesinlikle değişir</strong> (D şıkkı hatalıdır). Çekirdekteki proton sayısı sabit kalırken (16) elektron sayısı 18 olduğu için elektron başına düşen çekim azalır (C doğru) ve elektronlar birbirini iterek çapı büyütür, yani anyon çapı nötr halinden büyüktür (E doğru). Cevap D'dir.
         </div>
     </div>
 
@@ -176,7 +175,7 @@
         </ul>
         <div class="solution-box">
             <div class="solution-title">✓ Doğru Cevap: C</div>
-            <strong>Geniş Çözüm Analizi:</strong> İzotop atomların proton sayıları ve elektron sayıları nötr haldeyken eşit olduğu için **kimyasal özellikleri birebir aynıdır** (C şıkkı doğrudur). Kimyasal özellikleri aynı olduğu için başka elementlerle yapacakları reaksiyonlar ve oluşan bileşiklerin kimyasal karakteri eşittir. Nötron sayıları (35-17=18 ve 37-17=20) farklı olduğu için kütleleri, yoğunlukları gibi fiziksel özellikleri farklıdır. Cevap C şıkkıdır.
+            <strong>Geniş Çözüm Analizi:</strong> İzotop atomların proton sayıları ve elektron sayıları nötr haldeyken eşit olduğu için <strong>kimyasal özellikleri birebir aynıdır</strong> (C şıkkı doğrudur). Kimyasal özellikleri aynı olduğu için başka elementlerle yapacakları reaksiyonlar ve oluşan bileşiklerin kimyasal karakteri eşittir. Nötron sayıları (35-17=18 ve 37-17=20) farklı olduğu için kütleleri, yoğunlukları gibi fiziksel özellikleri farklıdır. Cevap C şıkkıdır.
         </div>
     </div>
 

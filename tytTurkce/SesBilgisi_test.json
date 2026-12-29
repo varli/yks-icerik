@@ -9,323 +9,283 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Ünlü Düşmesi",
-      "question": "Aşağıdaki sözcüklerin hangisinde ünlü düşmesi vardır?",
-      "options": [
-        "burnu",
-        "kalemi",
-        "kapısı",
-        "arabası",
-        "defteri"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "'Burun' sözcüğü ünlüyle başlayan ek aldığında ikinci hecedeki 'u' düşer: burun + u → burnu."
-    },
-    {
-      "id": 2,
-      "difficulty": "easy",
-      "category": "Ünsüz Yumuşaması",
-      "question": "Aşağıdaki sözcüklerin hangisinde ünsüz yumuşaması vardır?",
-      "options": [
-        "kitabı",
-        "sınıfta",
-        "ağaçtan",
-        "çiçekçi",
-        "yurtta"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "'Kitap' sözcüğünün sonundaki 'p', ünlüyle başlayan ek alınca 'b'ye dönüşmüştür: kitap + ı → kitabı."
-    },
-    {
-      "id": 3,
-      "difficulty": "easy",
-      "category": "Ünsüz Benzeşmesi",
-      "question": "Aşağıdaki sözcüklerin hangisinde ünsüz benzeşmesi (sertleşmesi) vardır?",
-      "options": [
-        "kitapta",
-        "evde",
-        "odada",
-        "yolda",
-        "kalemde"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "'Kitap' sert ünsüzle bittiği için bulunma ekinin başındaki 'd', 't'ye dönüşmüştür: kitap + da → kitapta."
-    },
-    {
-      "id": 4,
-      "difficulty": "easy",
-      "category": "Ünlü Daralması",
-      "question": "Aşağıdaki sözcüklerin hangisinde ünlü daralması vardır?",
-      "options": [
-        "bekliyor",
-        "geldi",
-        "okudu",
-        "koştu",
-        "yazacak"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "'Bekle-' fiili '-yor' eki aldığında 'e' ünlüsü daralarak 'i'ye dönüşür: bekle-yor → bekliyor."
-    },
-    {
-      "id": 5,
-      "difficulty": "easy",
-      "category": "Kaynaştırma",
-      "question": "Aşağıdaki sözcüklerin hangisinde kaynaştırma ünsüzü kullanılmıştır?",
-      "options": [
-        "arabaya",
-        "evden",
-        "kitapta",
-        "kalemi",
-        "sokakta"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "'Araba' sözcüğü ile yönelme eki arasına 'y' kaynaştırma ünsüzü girmiştir: araba-y-a."
-    },
-    {
-      "id": 6,
-      "difficulty": "medium",
-      "category": "Ünsüz Türemesi",
-      "question": "Aşağıdaki sözcüklerin hangisinde ünsüz türemesi vardır?",
-      "options": [
-        "hissetmek",
-        "bakmak",
-        "gelmek",
-        "koşmak",
-        "okumak"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "'His' sözcüğü 'etmek' yardımcı fiiliyle birleşirken 's' ünsüzü türemiştir: his + etmek → hissetmek."
-    },
-    {
-      "id": 7,
-      "difficulty": "medium",
-      "category": "Ünlü Türemesi",
-      "question": "Aşağıdaki sözcüklerin hangisinde ünlü türemesi vardır?",
-      "options": [
-        "azıcık",
-        "kitabı",
-        "burnu",
-        "bekliyor",
-        "affetmek"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "'Az' sözcüğüne küçültme eki getirilirken 'ı' ünlüsü türemiştir: az + cık → azıcık."
-    },
-    {
-      "id": 8,
-      "difficulty": "medium",
-      "category": "Ünsüz Düşmesi",
-      "question": "Aşağıdaki sözcüklerin hangisinde ünsüz düşmesi vardır?",
-      "options": [
-        "küçücük",
-        "kitabı",
-        "burnu",
-        "hissetmek",
-        "bekliyor"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "'Küçük' sözcüğüne '-cük' eki geldiğinde sözcüğün sonundaki 'k' düşer: küçük + cük → küçücük."
-    },
-    {
-      "id": 9,
-      "difficulty": "medium",
-      "category": "Ses Olayları",
-      "question": "'Ağacın dalları rüzgârda sallanıyordu.' cümlesindeki 'ağacın' sözcüğünde görülen ses olayı aşağıdakilerden hangisidir?",
-      "options": [
-        "Ünlü düşmesi",
-        "Ünsüz yumuşaması",
-        "Ünsüz benzeşmesi",
-        "Ünlü daralması",
-        "Ünsüz türemesi"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "'Ağaç' sözcüğünün sonundaki 'ç', ünlüyle başlayan ek aldığında 'c'ye dönüşmüştür."
-    },
-    {
-      "id": 10,
-      "difficulty": "medium",
-      "category": "Ses Olayları",
-      "question": "'Çocuklar sokakta neşeyle oynuyordu.' cümlesindeki 'sokakta' sözcüğünde hangi ses olayı vardır?",
-      "options": [
-        "Ünlü düşmesi",
-        "Ünsüz yumuşaması",
-        "Ünsüz benzeşmesi",
-        "Ünlü daralması",
-        "Ünsüz türemesi"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "'Sokak' sert ünsüzle bittiğinden '-da' eki '-ta' biçimine dönüşmüş, ünsüz benzeşmesi gerçekleşmiştir."
-    },
-    {
-      "id": 11,
-      "difficulty": "medium",
-      "category": "Ünlü Daralması",
-      "question": "Aşağıdaki cümlelerin hangisinde ünlü daralmasına uğramış bir sözcük vardır?",
-      "options": [
-        "Annem beni kapıda bekliyor.",
-        "Babam gazeteyi okudu.",
-        "Çocuklar bahçede koştu.",
-        "Dün akşam eve geldik.",
-        "Yarın erkenden çıkacağız."
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "'Bekliyor' sözcüğü 'bekle-' fiiline '-yor' eki gelmesiyle ünlü daralmasına uğramıştır."
-    },
-    {
-      "id": 12,
-      "difficulty": "medium",
-      "category": "Ünlü Düşmesi",
-      "question": "Aşağıdaki cümlelerin hangisinde ünlü düşmesine uğramış bir sözcük vardır?",
-      "options": [
-        "Çocuğun alnı terlemişti.",
-        "Masada yeni bir kitap vardı.",
-        "Bahçedeki çiçekler açtı.",
-        "Arkadaşım dün bize geldi.",
-        "Öğretmen sınıfa girdi."
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "'Alın' sözcüğü iyelik eki alınca ikinci hecedeki 'ı' düşer: alın + ı → alnı."
-    },
-    {
-      "id": 13,
-      "difficulty": "medium",
-      "category": "Ünsüz Yumuşaması",
       "question": "Aşağıdaki cümlelerin hangisinde ünsüz yumuşaması vardır?",
       "options": [
-        "Kitabın kapağı oldukça renkliydi.",
-        "Çocuk parkta arkadaşını bekledi.",
-        "Sabah erkenden yola çıktık.",
-        "Öğrenciler sınıfta sessizce oturdu.",
-        "Bahçeden birkaç çiçek topladı."
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "'Kitap → kitabın' ve 'kapak → kapağı' sözcüklerinde sert ünsüzler ünlüyle başlayan ek aldığında yumuşamıştır."
-    },
-    {
-      "id": 14,
-      "difficulty": "medium",
-      "category": "Kaynaştırma",
-      "question": "Aşağıdaki cümlelerin hangisinde kaynaştırma ünsüzü kullanılmıştır?",
-      "options": [
-        "Masayı pencerenin yanına taşıdı.",
-        "Kitapları çantasına koydu.",
-        "Çocuk okuldan eve döndü.",
-        "Babam sabah işe gitti.",
-        "Öğrenciler bahçede bekledi."
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "'Masa' sözcüğüne belirtme eki gelirken araya 'y' kaynaştırma ünsüzü girmiştir: masa-y-ı."
-    },
-    {
-      "id": 15,
-      "difficulty": "hard",
-      "category": "Birden Fazla Ses Olayı",
-      "question": "Aşağıdaki sözcüklerin hangisinde hem ünlü düşmesi hem de ünsüz yumuşaması görülür?",
-      "options": [
-        "kaybı",
-        "kitabı",
-        "burnu",
-        "bekliyor",
-        "hissetti"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "'Kayıp + ı → kaybı' oluşumunda ikinci hecedeki 'ı' düşerken 'p' ünsüzü de 'b'ye yumuşamıştır."
-    },
-    {
-      "id": 16,
-      "difficulty": "hard",
-      "category": "Ses Olayı Bulma",
-      "question": "'Onun bu davranışına sabredemedi.' cümlesindeki 'sabredemedi' sözcüğünde aşağıdaki ses olaylarından hangisi vardır?",
-      "options": [
-        "Ünlü düşmesi",
-        "Ünsüz türemesi",
-        "Ünsüz benzeşmesi",
-        "Ünlü daralması",
-        "Ünsüz düşmesi"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "'Sabır' sözcüğü 'etmek' yardımcı fiiliyle birleşirken ikinci hecedeki 'ı' düşer: sabır + etmek → sabretmek."
-    },
-    {
-      "id": 17,
-      "difficulty": "hard",
-      "category": "Ses Olayları",
-      "question": "Aşağıdaki cümlelerin hangisinde ünsüz türemesine örnek vardır?",
-      "options": [
-        "Bu hatayı affetmek kolay değildi.",
-        "Kitabı masanın üzerine bıraktı.",
-        "Çocuk parkta koşuyordu.",
-        "Sabah erkenden evden çıktı.",
-        "Onu kapıda bekledik."
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "'Af + etmek → affetmek' birleşmesinde 'f' ünsüzü türemiştir."
-    },
-    {
-      "id": 18,
-      "difficulty": "hard",
-      "category": "Ses Olayları",
-      "question": "Aşağıdaki cümlelerin hangisinde diğerlerinden farklı bir ses olayı vardır?",
-      "options": [
-        "Kitabı dün bitirdim.",
-        "Ağacı bahçeye diktiler.",
-        "Çocuğu annesi çağırdı.",
-        "Rengi zamanla solmuş.",
-        "Parkta uzun süre yürüdük."
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "İlk dört seçenekte ünsüz yumuşaması görülür. 'Parkta' sözcüğünde ise ünsüz benzeşmesi vardır."
-    },
-    {
-      "id": 19,
-      "difficulty": "hard",
-      "category": "Ses Olayı Sayısı",
-      "question": "'Küçücük çocuğun burnu soğuktan kızarmıştı.' cümlesinde aşağıdaki ses olaylarından hangisi yoktur?",
-      "options": [
-        "Ünsüz düşmesi",
-        "Ünlü düşmesi",
-        "Ünsüz benzeşmesi",
-        "Ünsüz yumuşaması",
-        "Hiçbiri"
+        "Sepeti kapının önüne koydu.",
+        "Topu arkadaşına attı.",
+        "Sütü ocaktan aldı.",
+        "Kitabını masada unutmuş.",
+        "Saçını yeni kestirmiş."
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "'Küçücük'te ünsüz düşmesi, 'burnu'nda ünlü düşmesi, 'soğuktan'da ünsüz benzeşmesi vardır. Cümlede ünsüz yumuşaması yoktur."
+      "solution": "\"Kitap\" sözcüğü ünlüyle başlayan ek alınca p, b'ye dönüşmüştür: kitabını. \"Sepeti, topu, sütü, saçını\" sözcüklerinde son ünsüz değişmemiştir."
     },
     {
-      "id": 20,
-      "difficulty": "hard",
-      "category": "Ses Bilgisi",
-      "question": "Aşağıdaki cümlelerin hangisinde ünlü düşmesi, ünsüz yumuşaması ve ünsüz benzeşmesine birlikte örnek vardır?",
+      "id": 2,
+      "question": "Aşağıdaki cümlelerin hangisinde ünlü daralması vardır?",
       "options": [
-        "Çocuğun burnu soğuktan kızarmıştı.",
-        "Annem beni kapıda bekliyordu.",
-        "Kitabı masaya bıraktım.",
-        "Çocuklar bahçede oynuyordu.",
-        "Sabah erkenden okula gittik."
+        "Bahçede çiçekler açıyor.",
+        "Her akşam kitap okuyor.",
+        "Kuşlara yem vermeyi hiç unutmuyor.",
+        "Eve hep erken dönüyor.",
+        "Bizi kapıda bekleyecek."
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "\"Unutma-\" fiili \"-yor\" ekini alınca \"a\" ünlüsü daralmıştır: unutmuyor. \"Açıyor, dönüyor\" sözcüklerinde araya yardımcı ünlü girmiş, daralma olmamıştır."
+    },
+    {
+      "id": 3,
+      "question": "Aşağıdaki cümlelerin hangisinde ünlü düşmesi vardır?",
+      "options": [
+        "Omzuna eski bir şal almıştı.",
+        "Gözüne toz kaçtı.",
+        "Elini masaya koydu.",
+        "Dizini uzun süre ovdu.",
+        "Kulağını bana uzattı."
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "'Çocuğun' sözcüğünde ünsüz yumuşaması (çocuk→çocuğun), 'burnu'nda ünlü düşmesi (burun→burnu), 'soğuktan'da ünsüz benzeşmesi (-dan→-tan) vardır."
+      "solution": "\"Omuz\" sözcüğü ünlüyle başlayan ek alınca ikinci hecedeki dar ünlü düşmüştür: omzuna."
+    },
+    {
+      "id": 4,
+      "question": "Aşağıdaki cümlelerin hangisinde ünsüz türemesi vardır?",
+      "options": [
+        "Evini yeni boyattı.",
+        "Verdiği sözü tuttu.",
+        "Gülleri akşam suladı.",
+        "Yerini kimseye söylemedi.",
+        "Bu konudaki hissini gizlemedi."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "\"His\" sözcüğü ünlüyle başlayan ek alınca \"s\" ikizleşmiştir: hissini."
+    },
+    {
+      "id": 5,
+      "question": "Aşağıdaki cümlelerin hangisinde ünsüz benzeşmesi (sertleşmesi) vardır?",
+      "options": [
+        "Sınıfta kimse yoktu.",
+        "Evden erken ayrıldı.",
+        "Yolda eski dostunu gördü.",
+        "Akşam bize gelecekler.",
+        "Bahçede oyun oynadı."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Sert ünsüzle biten \"sınıf\" ve \"yok\" sözcüklerine gelen eklerin başındaki \"d\", \"t\"ye dönüşmüştür."
+    },
+    {
+      "id": 6,
+      "question": "Aşağıdaki cümlelerin hangisinde kaynaştırma ünsüzü kullanılmıştır?",
+      "options": [
+        "Arkadaşım dün geldi.",
+        "Çocuk topu aldı.",
+        "Güneş erkenden doğdu.",
+        "Evden okula yürüdü.",
+        "Pencereyi sonuna kadar açtı."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "\"Pencere\" sözcüğü ile \"-i\" eki arasına \"y\" girmiştir: pencere-y-i."
+    },
+    {
+      "id": 7,
+      "question": "\"Fikrini bize açıkça söylüyor.\"\nBu cümlede,\nI. ünlü düşmesi,\nII. ünlü daralması,\nIII. ünsüz türemesi\nses olaylarından hangileri vardır?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Fikir → fikrini: ünlü düşmesi. Söyle-yor → söylüyor: ünlü daralması. Cümlede ünsüz türemesi yoktur."
+    },
+    {
+      "id": 8,
+      "question": "Rüzgâr (I) gittikçe artarken çocuk (II) ayağını suya soktu, (III) burnunu çekti, (IV) hakkını arayan birinin tavrıyla (V) bağırdı.\nBu cümledeki numaralanmış sözcüklerin hangisinde ünsüz türemesi vardır?",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "\"Hak\" sözcüğü ünlüyle başlayan ek alınca \"k\" ikizleşir: hakkını. \"Ayağını\"da yumuşama, \"burnunu\"da ünlü düşmesi vardır."
+    },
+    {
+      "id": 9,
+      "question": "Aşağıdaki sözcüklerden hangisi ünlüyle başlayan bir ek aldığında ünsüz yumuşamasına uğramaz?",
+      "options": [
+        "kanat",
+        "dolap",
+        "devlet",
+        "ağaç",
+        "çocuk"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Devlet → devleti biçiminde kalır. Diğerleri kanadı, dolabı, ağacı, çocuğu olur."
+    },
+    {
+      "id": 10,
+      "question": "Türkçe bir sözcükte kalın ünlüden sonra kalın, ince ünlüden sonra ince ünlü gelmesine büyük ünlü uyumu denir.\nBuna göre aşağıdaki sözcüklerden hangisi büyük ünlü uyumuna uyar?",
+      "options": [
+        "bulutlar",
+        "kalem",
+        "kitap",
+        "anne",
+        "kardeş"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "\"Bulutlar\" sözcüğünün bütün ünlüleri kalındır (u, u, a). Diğerlerinde kalın ve ince ünlüler birliktedir."
+    },
+    {
+      "id": 11,
+      "question": "Küçük ünlü uyumuna göre düz ünlüden (a, e, ı, i) sonra düz ünlü; yuvarlak ünlüden (o, ö, u, ü) sonra dar yuvarlak (u, ü) ya da düz geniş (a, e) ünlü gelir.\nBuna göre aşağıdaki sözcüklerden hangisi küçük ünlü uyumuna aykırıdır?",
+      "options": [
+        "yaprak",
+        "çamur",
+        "kömür",
+        "bilezik",
+        "odun"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "\"Çamur\"da düz ünlü \"a\"dan sonra yuvarlak \"u\" gelmiştir. Diğerleri kurala uyar."
+    },
+    {
+      "id": 12,
+      "question": "Aşağıdaki cümlelerin hangisinde bir ek, eklendiği sözcüğün ünlülerine uymayarak büyük ünlü uyumunu bozmuştur?",
+      "options": [
+        "Yolcular otobüsten indi.",
+        "Kapıları sıkıca kapattı.",
+        "Sorunu birlikte çözdük.",
+        "Çiçekleri sabah suladık.",
+        "Çocuk uyurken ışığı söndürdü."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "\"-ken\" ekinin kalın biçimi yoktur; \"uyur\" sözcüğüne gelince uyum bozulur. Otobüs sözcüğünde ise uyumsuzluk ekte değil, yabancı kökenli sözcüğün kendisindedir."
+    },
+    {
+      "id": 13,
+      "question": "Ünsüzle biten bir sözcüğün, kendisinden sonra gelen ve ünlüyle başlayan sözcüğe bağlanarak okunmasına ulama denir.\nAşağıdaki cümlelerin hangisinde ulama yapılabilir?",
+      "options": [
+        "Bahçede küçük bir çocuk var.",
+        "Kapı yavaşça kapandı.",
+        "Deniz bugün dalgalı.",
+        "Yeni kitabı çok beğendim.",
+        "Akşam olunca sokaklar doldu."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "\"Akşam olunca\" sözleri \"akşa-mo-lunca\" biçiminde bağlanarak okunur."
+    },
+    {
+      "id": 14,
+      "question": "Aşağıdaki cümlelerin hangisinde ünsüz düşmesi vardır?",
+      "options": [
+        "Kısacık saçları vardı.",
+        "Küçücük bir odada oturuyorlardı.",
+        "İncecik bir dala tutundu.",
+        "Gözlükçü bugün kapalı.",
+        "Kitapçıya uğradı."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "\"Küçük\" sözcüğüne \"-cük\" eki gelince sondaki \"k\" düşmüştür. \"Kısa\" ve \"ince\" sözcüklerinde düşen ses yoktur."
+    },
+    {
+      "id": 15,
+      "question": "\"Ekmeğin tadı ağzında kalmış.\"\nBu cümlede aşağıdaki ses olaylarından hangileri vardır?",
+      "options": [
+        "Ünlü daralması – ünsüz benzeşmesi",
+        "Ünlü düşmesi – ünsüz yumuşaması",
+        "Ünsüz türemesi – ünlü düşmesi",
+        "Ünsüz benzeşmesi – ünsüz yumuşaması",
+        "Ünlü daralması – ünsüz türemesi"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Ağız → ağzında: ünlü düşmesi. Ekmek → ekmeğin, tat → tadı: ünsüz yumuşaması."
+    },
+    {
+      "id": 16,
+      "question": "\"Af\" sözcüğü \"etmek\" fiiliyle birleşince \"affetmek\" olur.\nAşağıdaki sözcüklerden hangisinde bununla aynı ses olayı vardır?",
+      "options": [
+        "sabretmek",
+        "emretmek",
+        "reddetmek",
+        "kaybolmak",
+        "nakletmek"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Ret → reddetmek sözcüğünde de ünsüz türemesi vardır. Diğerlerinde (sabır, emir, kayıp, nakil) ünlü düşmüştür."
+    },
+    {
+      "id": 17,
+      "question": "Ünlü daralması çoğunlukla \"-yor\" ekiyle ortaya çıkar; ancak \"de-\" ve \"ye-\" fiillerinde başka eklerle de görülür.\nBuna göre aşağıdaki cümlelerin hangisinde ünlü daralması vardır?",
+      "options": [
+        "Kapıyı açınca üşüdü.",
+        "Yemeğini yiyince odasına çekildi.",
+        "Mektubu okuyunca ağladı.",
+        "Akşam olunca eve döndü.",
+        "Telefonu çalınca dışarı çıktı."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "\"Ye-\" fiilindeki \"e\", \"i\"ye daralmıştır: yiyince."
+    },
+    {
+      "id": 18,
+      "question": "Aşağıdaki cümlelerin hangisinde ünsüz benzeşmesine uyulmadığı için yazım yanlışı yapılmıştır?",
+      "options": [
+        "Cumhuriyet 1923'de ilan edildi.",
+        "Dedem 1955'te doğmuş.",
+        "Trabzon'da yağmur var.",
+        "Sokakta kimse kalmadı.",
+        "Okul 1980'de yapılmış."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "1923, \"üç\" sözcüğüyle biter; ek \"-te\" olmalıdır: 1923'te. \"Beş\"ten sonra \"-te\", \"seksen\"den sonra \"-de\" doğrudur."
+    },
+    {
+      "id": 19,
+      "question": "Kimi sözcüklerde \"n\" ünsüzü, kendisinden sonra gelen \"b\"nin etkisiyle \"m\"ye dönüşür.\nBu ses olayının örneği aşağıdakilerden hangisidir?",
+      "options": [
+        "sonbahar",
+        "binbaşı",
+        "onbaşı",
+        "saklambaç",
+        "İstanbul"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "\"Saklan-\" fiilindeki \"n\", \"b\"nin etkisiyle \"m\" olmuştur. Diğerlerinde \"n\" değişmeden kalmıştır."
+    },
+    {
+      "id": 20,
+      "question": "Aşağıdaki sözcüklerin hangisinde herhangi bir ses olayı yoktur?",
+      "options": [
+        "ağacı",
+        "bekliyor",
+        "oğlum",
+        "denizler",
+        "kitapçı"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Ağacı: yumuşama; bekliyor: daralma; oğlum: ünlü düşmesi; kitapçı: benzeşme. \"Denizler\"de ses olayı yoktur."
     }
   ]
 }

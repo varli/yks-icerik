@@ -9,323 +9,283 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Canlıların Sınıflandırılması",
-      "question": "Canlıların benzerlik ve farklılıklarına göre gruplandırılmasına ne denir?",
+      "question": "Türden âleme doğru gidildikçe aşağıdakilerden hangisi azalır?",
       "options": [
-        "Üreme",
-        "Adaptasyon",
-        "Sınıflandırma",
-        "Metabolizma",
-        "Homeostazi"
+        "Birey sayısı",
+        "Canlı çeşitliliği",
+        "Taksonun kapsadığı tür sayısı",
+        "Bireyler arasındaki ortak özellik sayısı",
+        "Farklı özelliklerin sayısı"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Canlıların belirli özelliklerine göre gruplandırılması sınıflandırmadır."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Âleme doğru çeşitlilik ve birey sayısı artar; ortak gen ve ortak özellik azalır."
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Canlıların Sınıflandırılması",
-      "question": "Sınıflandırmanın temel birimi hangisidir?",
+      "question": "Sınıflandırma basamakları büyükten küçüğe aşağıdakilerin hangisinde doğru sıralanmıştır?",
       "options": [
-        "Tür",
-        "Cins",
-        "Familya",
-        "Takım",
-        "Alem"
+        "Âlem – Sınıf – Şube – Takım – Cins – Aile – Tür",
+        "Âlem – Şube – Takım – Sınıf – Aile – Cins – Tür",
+        "Âlem – Şube – Sınıf – Takım – Aile – Cins – Tür",
+        "Tür – Cins – Aile – Takım – Sınıf – Şube – Âlem",
+        "Âlem – Şube – Sınıf – Aile – Takım – Cins – Tür"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Sınıflandırmanın en küçük temel birimi türdür."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "En kapsamlı basamak âlem, en dar basamak türdür."
     },
     {
       "id": 3,
-      "difficulty": "easy",
-      "category": "Canlıların Sınıflandırılması",
-      "question": "Doğal sınıflandırmada canlıların hangi özelliği özellikle dikkate alınır?",
+      "question": "Canis lupus (kurt) ile Canis aureus (çakal) için aşağıdakilerden hangisi kesinlikle doğrudur?",
       "options": [
-        "Vücut büyüklüğü",
-        "İnsanlara yararı",
-        "Hareket hızları",
-        "Akrabalık dereceleri",
-        "Yaşadıkları yer"
+        "Aynı cinste yer alırlar.",
+        "Aynı türdendirler.",
+        "Farklı ailelerdedirler.",
+        "Farklı sınıflardadırlar.",
+        "Tanımlayıcı adları aynıdır."
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Doğal sınıflandırma evrimsel akrabalık ilişkilerini esas alır."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "İkili adlandırmada ilk ad cinsi gösterir. İlk adlar aynı olduğundan aynı cinstedirler; tür adları farklıdır."
     },
     {
       "id": 4,
-      "difficulty": "easy",
-      "category": "Canlıların Sınıflandırılması",
-      "question": "İkili adlandırma sistemini geliştiren bilim insanı kimdir?",
-      "options": [
-        "Louis Pasteur",
-        "Carl Linnaeus",
-        "Gregor Mendel",
-        "Charles Darwin",
-        "Robert Hooke"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "İkili adlandırma sistemi Linnaeus tarafından geliştirilmiştir."
-    },
-    {
-      "id": 5,
-      "difficulty": "easy",
-      "category": "Canlıların Sınıflandırılması",
-      "question": "İkili adlandırmada ilk sözcük neyi belirtir?",
-      "options": [
-        "Tür adını",
-        "Alem adını",
-        "Familya adını",
-        "Şube adını",
-        "Cins adını"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Bilimsel adlandırmada ilk kelime cins adıdır."
-    },
-    {
-      "id": 6,
-      "difficulty": "easy",
-      "category": "Canlıların Sınıflandırılması",
-      "question": "Aynı türdeki canlılar için aşağıdakilerden hangisi geçerlidir?",
-      "options": [
-        "Farklı cinslerde yer alırlar",
-        "Kromozom sayıları her zaman farklıdır",
-        "Çiftleşerek verimli döl oluşturabilirler",
-        "Mutlaka aynı bölgede yaşarlar",
-        "Tüm özellikleri aynıdır"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Aynı tür bireyleri doğal koşullarda çiftleşerek verimli yavrular oluşturabilir."
-    },
-    {
-      "id": 7,
-      "difficulty": "medium",
-      "category": "Canlıların Sınıflandırılması",
-      "question": "Türden aleme doğru gidildikçe canlılar arasındaki benzerlik genellikle nasıl değişir?",
-      "options": [
-        "Azalır",
-        "Artar",
-        "Değişmez",
-        "Önce artar sonra azalır",
-        "Tamamen yok olur"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Üst basamaklara çıkıldıkça kapsanan canlı çeşitliliği artar, ortak özellikler azalır."
-    },
-    {
-      "id": 8,
-      "difficulty": "medium",
-      "category": "Canlıların Sınıflandırılması",
-      "question": "Türden aleme doğru gidildikçe kapsanan birey sayısı nasıl değişir?",
-      "options": [
-        "Değişmez",
-        "Sıfırlanır",
-        "Önce azalır sonra artar",
-        "Artar",
-        "Azalır"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Sınıflandırma basamakları genişledikçe daha fazla canlı kapsanır."
-    },
-    {
-      "id": 9,
-      "difficulty": "medium",
-      "category": "Canlıların Sınıflandırılması",
-      "question": "Aynı cinste bulunan iki canlı için hangisi kesinlikle doğrudur?",
-      "options": [
-        "Proteinleri tamamen aynıdır",
-        "Aynı familyada da bulunurlar",
-        "Aynı türdürler",
-        "Aynı kromozom sayısına sahiptirler",
-        "Çiftleşip verimli döl verirler"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Aynı cinste olan canlılar daha üst basamak olan aynı familyada da yer alır."
-    },
-    {
-      "id": 10,
-      "difficulty": "medium",
-      "category": "Canlıların Sınıflandırılması",
-      "question": "Bilimsel sınıflandırmada protein ve DNA benzerliğinin fazla olması neyi gösterir?",
-      "options": [
-        "Canlıların aynı yaşta olduğunu",
-        "Aynı ortamda yaşadıklarını",
-        "Beslenmelerinin aynı olduğunu",
-        "Kütlelerinin eşit olduğunu",
-        "Akrabalığın yakın olduğunu"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Moleküler benzerlik arttıkça evrimsel akrabalığın yakın olması beklenir."
-    },
-    {
-      "id": 11,
-      "difficulty": "medium",
-      "category": "Canlıların Sınıflandırılması",
-      "question": "Aristo'nun canlıları yaşadıkları yere göre gruplandırması hangi tür sınıflandırmadır?",
-      "options": [
-        "Doğal (filogenetik) sınıflandırma",
-        "Moleküler sınıflandırma",
-        "Yapay (ampirik) sınıflandırma",
-        "Evrimsel sınıflandırma",
-        "İkili adlandırma"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Dış görünüş ve yaşam yeri gibi ölçütlerle yapılan sınıflandırma yapaydır."
-    },
-    {
-      "id": 12,
-      "difficulty": "medium",
-      "category": "Canlıların Sınıflandırılması",
-      "question": "Sınıflandırma birimleri küçükten büyüğe doğru sıralandığında hangisi doğru olur?",
-      "options": [
-        "Tür – cins – familya – takım",
-        "Cins – tür – familya – takım",
-        "Tür – familya – cins – takım",
-        "Takım – familya – cins – tür",
-        "Familya – cins – tür – takım"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Sıralama tür, cins, familya, takım, sınıf, şube ve âlem şeklindedir."
-    },
-    {
-      "id": 13,
-      "difficulty": "medium",
-      "category": "Canlıların Sınıflandırılması",
-      "question": "Yarasa kanadı ile kelebek kanadı aynı görevi yapsa da kökenleri farklıdır. Bu tür organlara ne ad verilir?",
+      "question": "Yarasa ile kelebeğin kanatları aynı görevi yapar ancak kökenleri farklıdır.\nBu tür organlara ne ad verilir?",
       "options": [
         "Homolog organ",
         "Körelmiş organ",
         "Embriyonik organ",
-        "Analog organ",
-        "Eşlenik organ"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Görevleri aynı, kökenleri farklı organlar analogdur; doğal sınıflandırmada dikkate alınmaz."
-    },
-    {
-      "id": 14,
-      "difficulty": "medium",
-      "category": "Canlıların Sınıflandırılması",
-      "question": "Felis domesticus, Pinus nigra, Felis leo ve Morus nigra türlerinden hangi ikisi aynı cinstedir?",
-      "options": [
-        "Pinus nigra – Morus nigra",
-        "Felis domesticus – Felis leo",
-        "Felis domesticus – Pinus nigra",
-        "Felis leo – Morus nigra",
-        "Pinus nigra – Felis leo"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "İlk ad cinsi gösterir. İkinci adların (nigra) aynı olması akrabalık göstermez."
-    },
-    {
-      "id": 15,
-      "difficulty": "hard",
-      "category": "Canlıların Sınıflandırılması",
-      "question": "Aşağıdaki bilimsel adlardan hangisi doğru yazılmıştır?",
-      "options": [
-        "canis lupus",
-        "Canis Lupus",
-        "canis Lupus",
-        "CANIS lupus",
-        "Canis lupus"
+        "Vejetatif organ",
+        "Analog organ"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Cins adı büyük harfle, tanımlayıcı ad küçük harfle başlar."
+      "solution": "Kökenleri farklı, görevleri aynı organlar analogdur. Filogenetik sınıflandırmada homolog organlar dikkate alınır."
     },
     {
-      "id": 16,
-      "difficulty": "hard",
-      "category": "Canlıların Sınıflandırılması",
-      "question": "At ile eşeğin çiftleşmesinden doğan katır kısırdır. Buna göre aşağıdakilerden hangisi söylenebilir?",
+      "id": 5,
+      "question": "Balinanın yüzgeci, insanın kolu ve yarasanın kanadı ile ilgili aşağıdakilerden hangisi doğrudur?",
       "options": [
-        "At ve eşek aynı türdendir",
-        "Katır yeni bir türdür",
-        "At ve eşek farklı türlerdir",
-        "At ve eşek akraba değildir",
-        "Katır eşeysiz ürer"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Aynı türden sayılmak için verimli (kısır olmayan) döl verebilmek gerekir."
-    },
-    {
-      "id": 17,
-      "difficulty": "hard",
-      "category": "Canlıların Sınıflandırılması",
-      "question": "İki canlının aynı takımda olduğu biliniyorsa aşağıdakilerden hangisi kesindir?",
-      "options": [
-        "Aynı sınıfta oldukları",
-        "Aynı cinste oldukları",
-        "Aynı türde oldukları",
-        "Aynı familyada oldukları",
-        "Verimli döl verebildikleri"
+        "Homolog organlardır.",
+        "Analog organlardır.",
+        "Kökenleri farklıdır.",
+        "Aynı görevi yaparlar.",
+        "Akrabalık belirlemede kullanılmazlar."
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Ortak bir birimde bulunan canlılar onun üstündeki tüm birimlerde de ortaktır; sınıf, takımın üstündedir."
+      "solution": "Kökenleri (embriyonik gelişimleri) aynı olan organlar homologdur; görevleri farklı olabilir. Akrabalığı gösterirler."
     },
     {
-      "id": 18,
-      "difficulty": "hard",
-      "category": "Canlıların Sınıflandırılması",
-      "question": "Aşağıdaki birimlerden hangisinde birey sayısı en fazla, ortak gen sayısı en azdır?",
+      "id": 6,
+      "question": "Aynı türe ait iki canlı aşağıdakilerden hangisini yapabilir?",
       "options": [
-        "Tür",
-        "Cins",
-        "Familya",
-        "Şube",
-        "Takım"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Türden âleme doğru birey sayısı artar, ortak gen sayısı azalır; seçeneklerin en üst birimi şubedir."
-    },
-    {
-      "id": 19,
-      "difficulty": "hard",
-      "category": "Canlıların Sınıflandırılması",
-      "question": "Mantarların bitkilerden ayrı bir âlemde yer almasının nedenlerinden biri hangisidir?",
-      "options": [
-        "Çok hücreli türlerinin olması",
-        "Heterotrof beslenmeleri",
-        "Ökaryot olmaları",
-        "Hücre çeperi taşımaları",
-        "Hareket edememeleri"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Mantarlarda klorofil yoktur ve hücre çeperi kitindendir; besinlerini dışarıdan alırlar."
-    },
-    {
-      "id": 20,
-      "difficulty": "hard",
-      "category": "Canlıların Sınıflandırılması",
-      "question": "Balina ile yarasanın aynı sınıfta yer almasını sağlayan özellik hangisidir?",
-      "options": [
-        "Aynı ortamda yaşamaları",
-        "Yüzgeçlerinin olması",
-        "Uçabilmeleri",
-        "Solungaç solunumu yapmaları",
-        "Yavrularını sütle beslemeleri"
+        "Yalnızca laboratuvarda döl verebilir.",
+        "Çiftleşir ama kısır döller verir.",
+        "Farklı kromozom sayısı taşır.",
+        "Farklı cins adı alır.",
+        "Doğal koşullarda çiftleşip verimli döller verebilir."
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Balina da yarasa da memelidir; yavrularını süt bezlerinden salgılanan sütle besler."
+      "solution": "Tür; ortak atadan gelen, doğal koşullarda çiftleşip verimli (kısır olmayan) döller verebilen bireyler topluluğudur."
+    },
+    {
+      "id": 7,
+      "question": "Bir hücreli bir canlının zarla çevrili çekirdeği ve organelleri yoktur, hücre duvarında peptidoglikan bulunur.\nBu canlı hangi gruptadır?",
+      "options": [
+        "Arkeler",
+        "Protistler",
+        "Mantarlar",
+        "Bakteriler",
+        "Bitkiler"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Peptidoglikan bakterilerin hücre duvarına özgüdür. Arkeler de prokaryottur ama hücre duvarlarında peptidoglikan yoktur."
+    },
+    {
+      "id": 8,
+      "question": "Çok sıcak, çok tuzlu ya da oksijensiz ortamlarda yaşayabilen prokaryot türleri çok sayıda içeren grup aşağıdakilerden hangisidir?",
+      "options": [
+        "Arkeler",
+        "Mantarlar",
+        "Protistler",
+        "Bitkiler",
+        "Hayvanlar"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Metanojen, termofil ve halofil arkeler uç koşullarda yaşayabilir."
+    },
+    {
+      "id": 9,
+      "question": "Mantarlarla ilgili,\nI. Ökaryot hücrelidirler.\nII. Hücre duvarlarında kitin bulunur.\nIII. Fotosentez yaparlar.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Mantarlar heterotroftur, klorofil taşımaz; besinlerini hücre dışında sindirip emerler ve glikojen depolarlar."
+    },
+    {
+      "id": 10,
+      "question": "Öglena; kamçısı olan, ışıkta fotosentez yapabilen, karanlıkta dışarıdan besin alabilen tek hücreli bir ökaryottur.\nÖglena hangi âlemde yer alır?",
+      "options": [
+        "Bitkiler",
+        "Protista",
+        "Hayvanlar",
+        "Mantarlar",
+        "Bakteriler"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Öglena, paramesyum, amip ve algler protistlere örnektir."
+    },
+    {
+      "id": 11,
+      "question": "Bitkiler âlemindeki bütün canlılarda ortak olan özellik aşağıdakilerden hangisidir?",
+      "options": [
+        "Çiçek oluşturma",
+        "Tohumla üreme",
+        "Gerçek meyve oluşturma",
+        "İletim demeti bulundurma",
+        "Selüloz yapılı hücre duvarı"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Kara yosunlarında iletim demeti, eğreltilerde tohum ve çiçek yoktur. Selüloz duvar hepsinde bulunur."
+    },
+    {
+      "id": 12,
+      "question": "Aşağıdaki hayvanlardan hangisi omurgasızdır?",
+      "options": [
+        "Yılan",
+        "Yunus",
+        "Semender",
+        "Penguen",
+        "Ahtapot"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Ahtapot yumuşakçalardandır. Yılan sürüngen, yunus memeli, semender iki yaşamlı, penguen kuştur."
+    },
+    {
+      "id": 13,
+      "question": "Vücudu kıllarla kaplı olan, yavrularını sütle besleyen ve diyaframı bulunan canlı aşağıdakilerden hangisidir?",
+      "options": [
+        "Kartal",
+        "Yarasa",
+        "Timsah",
+        "Kurbağa",
+        "Köpek balığı"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Yarasa uçan bir memelidir. Kıl, süt bezi ve kaslı diyafram memelilere özgüdür."
+    },
+    {
+      "id": 14,
+      "question": "Kuşlar ve memelilerle ilgili,\nI. Kalpleri dört odacıklıdır.\nII. Vücut sıcaklıkları çevre sıcaklığına göre değişmez.\nIII. Yavrularını sütle beslerler.\nözelliklerinden hangileri ortaktır?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "İki grup da sıcakkanlıdır ve kalpleri dört odacıklıdır. Sütle besleme memelilere özgüdür."
+    },
+    {
+      "id": 15,
+      "question": "Yaşamının ilk döneminde solungaç, ergin döneminde akciğer ve deri solunumu yapan omurgalı grubu aşağıdakilerden hangisidir?",
+      "options": [
+        "Balıklar",
+        "İki yaşamlılar",
+        "Sürüngenler",
+        "Kuşlar",
+        "Memeliler"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Kurbağa ve semender başkalaşım geçirir."
+    },
+    {
+      "id": 16,
+      "question": "Eklem bacaklılarla ilgili aşağıdakilerden hangisi yanlıştır?",
+      "options": [
+        "Kitin yapılı dış iskeletleri vardır.",
+        "Böcekler bu grupta yer alır.",
+        "Kemikten yapılmış iç iskeletleri vardır.",
+        "Tür sayısı en fazla olan hayvan grubudur.",
+        "Büyürken kabuk değiştirirler."
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Eklem bacaklılar omurgasızdır; dış iskeletleri kitindendir."
+    },
+    {
+      "id": 17,
+      "question": "Bitki – hayvan ayrımını yalnızca hareket etme ve yaşadığı yer gibi dış görünüşe dayalı ölçütlerle yapan sınıflandırmaya ne ad verilir?",
+      "options": [
+        "Doğal (filogenetik) sınıflandırma",
+        "Yapay (ampirik) sınıflandırma",
+        "Genetik sınıflandırma",
+        "Moleküler sınıflandırma",
+        "Biyokimyasal sınıflandırma"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Yapay sınıflandırmada dış görünüş ve yaşam alanı ölçüttür; doğal sınıflandırmada akrabalık esas alınır."
+    },
+    {
+      "id": 18,
+      "question": "Bilimsel adlandırma kurallarına göre evcil kedinin adı aşağıdakilerin hangisinde doğru yazılmıştır?",
+      "options": [
+        "Felis catus",
+        "felis catus",
+        "Felis Catus",
+        "felis Catus",
+        "FELİS CATUS"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Cins adının ilk harfi büyük, tanımlayıcı ad tümüyle küçük harfle yazılır (basımda eğik yazılır)."
+    },
+    {
+      "id": 19,
+      "question": "Aynı takımda yer alan iki canlı aşağıdaki basamakların hangisinde de kesinlikle birlikte bulunur?",
+      "options": [
+        "Aile",
+        "Cins",
+        "Tür",
+        "Sınıf",
+        "Aile ve cins"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Aynı takımda olan canlılar takımın üstündeki sınıf, şube ve âlemde de ortaktır; alt basamaklarda farklı olabilir."
+    },
+    {
+      "id": 20,
+      "question": "Bakterilerin insan yaşamındaki önemiyle ilgili aşağıdakilerden hangisi yanlıştır?",
+      "options": [
+        "Yoğurt ve sirke üretiminde kullanılırlar.",
+        "Ölü organizmaları ayrıştırırlar.",
+        "Bazıları havanın azotunu toprağa bağlar.",
+        "Bütün bakteri türleri insanda hastalık yapar.",
+        "İnsülin üretiminde yararlanılır."
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Bakterilerin büyük bölümü zararsız ya da yararlıdır; yalnızca bazı türler hastalık yapar."
     }
   ]
 }

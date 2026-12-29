@@ -1,22 +1,292 @@
-{"id":"ayt-kimya-sulu-cozeltiler-asit-baz-test-1","title":"Sulu Çözeltilerde Denge (Asit-Baz) Testi","lesson":"AYT Kimya","description":"Asit-baz dengeleri konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Asit","question":"Arrhenius tanımına göre asit suda hangi iyonu oluşturur?","options":["H+","OH-","Na+","Cl-","e-"],"answer":0,"answerLetter":"A","solution":"Arrhenius asitleri suda H+ derişimini artırır."},
-{"id":2,"difficulty":"easy","category":"Baz","question":"Arrhenius bazları suda hangi iyonun derişimini artırır?","options":["OH-","H+","Na+","Cl-","Elektron"],"answer":0,"answerLetter":"A","solution":"Arrhenius bazları suda OH- oluşturur."},
-{"id":3,"difficulty":"medium","category":"Bronsted","question":"Bronsted-Lowry asidi nasıl tanımlar?","options":["Proton veren madde","Proton alan madde","Elektron veren madde","OH- veren madde","Nötron veren madde"],"answer":0,"answerLetter":"A","solution":"Bronsted asitleri proton vericidir."},
-{"id":4,"difficulty":"medium","category":"Bronsted","question":"Bronsted-Lowry bazı nasıl tanımlar?","options":["Proton alan madde","Proton veren madde","Elektron alan madde","H+ oluşturan madde","Nötron alan madde"],"answer":0,"answerLetter":"A","solution":"Bronsted bazları proton alıcısıdır."},
-{"id":5,"difficulty":"medium","category":"pH","question":"25 °C’de nötr çözeltinin pH değeri kaçtır?","options":["7","0","1","14","10"],"answer":0,"answerLetter":"A","solution":"25 °C’de nötr çözeltide [H+]=[OH-] ve pH 7’dir."},
-{"id":6,"difficulty":"medium","category":"pOH","question":"25 °C’de pH + pOH toplamı kaçtır?","options":["14","7","1","0","28"],"answer":0,"answerLetter":"A","solution":"25 °C’de pH+pOH=14 bağıntısı geçerlidir."},
-{"id":7,"difficulty":"hard","category":"Kuvvetli asit","question":"Kuvvetli asit için hangisi doğrudur?","options":["Suda büyük ölçüde iyonlaşır","Hiç iyonlaşmaz","Yalnızca katıda bulunur","OH- derişimini artırır","pH’ı kesin 14’tür"],"answer":0,"answerLetter":"A","solution":"Kuvvetli asitler suda tamamen veya tama yakın iyonlaşır."},
-{"id":8,"difficulty":"medium","category":"Kuvvetli baz","question":"Kuvvetli baz çözeltisinin pH’ı için hangisi beklenir?","options":["7’den büyüktür","7’den küçüktür","Kesinlikle 7’dir","Sıfırdır","Ölçülemez"],"answer":0,"answerLetter":"A","solution":"Bazik çözeltilerde OH- derişimi fazla olduğundan pH 7’den büyüktür."},
-{"id":9,"difficulty":"hard","category":"Ka","question":"Asit iyonlaşma sabiti Ka büyük olan asit için hangisi doğrudur?","options":["Asitlik gücü daha fazladır","Asit daha zayıftır","İyonlaşmaz","Bazdır","pH kesin 7’dir"],"answer":0,"answerLetter":"A","solution":"Ka büyüdükçe asidin iyonlaşma eğilimi ve gücü artar."},
-{"id":10,"difficulty":"medium","category":"Tampon","question":"Tampon çözelti neye karşı direnç gösterir?","options":["Az miktarda asit-baz eklenince pH değişimine","Suyun buharlaşmasına","Kütle değişimine","Kaynamaya","Her türlü sıcaklık değişimine"],"answer":0,"answerLetter":"A","solution":"Tamponlar pH değişimini sınırlar; sınırsız kapasiteye sahip değildir."},
-{"id":11,"difficulty":"hard","category":"Tampon bileşimi","question":"Asidik tampon genellikle hangi çiftle hazırlanır?","options":["Zayıf asit ve eşlenik bazı","Kuvvetli asit ve kuvvetli baz","Yalnızca su","İki kuvvetli asit","İki metal"],"answer":0,"answerLetter":"A","solution":"Zayıf asit/eşlenik baz çifti asidik tampon oluşturur."},
-{"id":12,"difficulty":"medium","category":"Nötrleşme","question":"Asit-baz nötrleşmesinde kuvvetli asit ve kuvvetli bazın temel ürünleri nelerdir?","options":["Tuz ve su","Gaz ve metal","Yalnızca su","Asit ve baz","Elektron ve nötron"],"answer":0,"answerLetter":"A","solution":"H+ ve OH- birleşerek suyu, diğer iyonlar ise tuzu oluşturur."},
-{"id":13,"difficulty":"hard","category":"Titrasyon","question":"Asit-baz titrasyonunda eşdeğerlik noktasında ne eşitlenir?","options":["Asit ve bazın tepkimeye giren eşdeğer miktarları","Hacimler her zaman","pH ve pOH her zaman","Sıcaklıklar","Mol kütleleri"],"answer":0,"answerLetter":"A","solution":"Eşdeğerlikte tepkime stokiyometrisine göre asit ve baz miktarları tamamlanır."},
-{"id":14,"difficulty":"medium","category":"İndikatör","question":"Asit-baz indikatörlerinin renk değiştirmesinin nedeni nedir?","options":["pH’a bağlı farklı moleküler biçimler","Sıcaklığın her zaman artması","Çözücünün yok olması","Basıncın sıfırlanması","Kütlenin değişmesi"],"answer":0,"answerLetter":"A","solution":"İndikatörler pH aralığına göre farklı renkli türler hâlinde bulunur."},
-{"id":15,"difficulty":"medium","category":"Su dengesi","question":"Suyun iyonlaşma sabiti Kw hangi iyonlarla ilgilidir?","options":["H+ ve OH-","Na+ ve Cl-","K+ ve Br-","Ca2+ ve CO3","Elektron ve proton"],"answer":0,"answerLetter":"A","solution":"Kw=[H+][OH-] olarak tanımlanır."},
-{"id":16,"difficulty":"hard","category":"Ortak iyon","question":"Zayıf asit çözeltisine eşlenik baz eklenirse iyonlaşma genellikle nasıl etkilenir?","options":["Ortak iyon etkisiyle azalır","Artar","Değişmez","Sıfırdan sonsuza çıkar","Asit kuvvetlenir"],"answer":0,"answerLetter":"A","solution":"Eşlenik baz eklenmesi dengeyi sola kaydırarak zayıf asidin iyonlaşmasını azaltır."},
-{"id":17,"difficulty":"medium","category":"Çözünürlük dengesi","question":"Bir tuzun çözünürlüğü hangi iyonun eklenmesiyle azalabilir?","options":["Ortak iyonun","Hiçbir iyonun","Yalnızca elektronun","Nötronun","Çözücü molekülünün her zaman"],"answer":0,"answerLetter":"A","solution":"Ortak iyon eklenmesi çözünme dengesini katı yönüne kaydırır."},
-{"id":18,"difficulty":"hard","category":"Amfoterlik","question":"Amfoter madde hangi özelliğe sahiptir?","options":["Hem asit hem baz gibi davranabilir","Yalnızca kuvvetli asittir","Suda çözünmez","Elektrik iletmez","Her zaman nötrdür"],"answer":0,"answerLetter":"A","solution":"Amfoter türler ortama göre proton alabilir veya verebilir."},
-{"id":19,"difficulty":"medium","category":"pH karşılaştırması","question":"pH’ı 3 olan çözelti pH’ı 5 olana göre H+ bakımından nasıldır?","options":["100 kat daha fazladır","100 kat daha azdır","2 kat fazladır","Eşittir","10 kat daha azdır"],"answer":0,"answerLetter":"A","solution":"pH farkı 2 olduğundan H+ derişimi 10^2 kat farklıdır."},
-{"id":20,"difficulty":"hard","category":"Asit-baz dengesi","question":"Zayıf asit çözeltisinin derişimi artırılırsa iyonlaşma yüzdesi genellikle nasıl değişir?","options":["Azalır","Artar","Değişmez","100 olur","Sıfır olur"],"answer":0,"answerLetter":"A","solution":"Derişim arttığında iyonlaşan oran genellikle azalır; ancak iyonlaşan miktar artabilir."}
-]}
+{
+  "id": "ayt-kimya-sulu-cozeltiler-asit-baz-test-1",
+  "title": "Sulu Çözeltilerde Denge (Asit-Baz) Testi",
+  "lesson": "AYT Kimya",
+  "description": "Asit-baz dengeleri konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "25 °C'de 0,01 M HCl çözeltisinin pH değeri kaçtır?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "10",
+        "12"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "HCl kuvvetli asittir: [H⁺] = 10⁻² M, pH = 2."
+    },
+    {
+      "id": 2,
+      "question": "25 °C'de 0,001 M NaOH çözeltisinin pH değeri kaçtır?",
+      "options": [
+        "3",
+        "8",
+        "10",
+        "11",
+        "13"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "[OH⁻] = 10⁻³ M, pOH = 3'tür. pH = 14 − 3 = 11 olur."
+    },
+    {
+      "id": 3,
+      "question": "25 °C'de 0,005 M Ba(OH)₂ çözeltisinin pH değeri kaçtır? (Ba(OH)₂ tamamen iyonlaşmaktadır.)",
+      "options": [
+        "2",
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "[OH⁻] = 2·0,005 = 10⁻² M, pOH = 2 ve pH = 12'dir."
+    },
+    {
+      "id": 4,
+      "question": "25 °C'de 0,1 M zayıf HA asidi çözeltisinin pH değeri kaçtır? (Kₐ = 10⁻⁵)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "6"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "[H⁺] = √(Kₐ·M) = √(10⁻⁶) = 10⁻³ M'dır. pH = 3 olur."
+    },
+    {
+      "id": 5,
+      "question": "25 °C'de 0,1 M zayıf HA asidinin pH değeri 3'tür.\nAsidin iyonlaşma yüzdesi kaçtır?",
+      "options": [
+        "0,1",
+        "1",
+        "3",
+        "10",
+        "30"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "[H⁺] = 10⁻³ M'dır. İyonlaşma yüzdesi (10⁻³/10⁻¹)·100 = 1'dir."
+    },
+    {
+      "id": 6,
+      "question": "HCO₃⁻ iyonunun konjuge bazı aşağıdakilerden hangisidir?",
+      "options": [
+        "CO₃²⁻",
+        "H₂CO₃",
+        "CO₂",
+        "OH⁻",
+        "H₃O⁺"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Bir taneciğin konjuge bazı, ondan bir H⁺ çıkarılmasıyla bulunur."
+    },
+    {
+      "id": 7,
+      "question": "NH₃(suda) + H₂O(s) ⇌ NH₄⁺(suda) + OH⁻(suda) tepkimesinde Brønsted-Lowry asitleri hangileridir?",
+      "options": [
+        "H₂O ve NH₄⁺",
+        "NH₃ ve OH⁻",
+        "NH₃ ve H₂O",
+        "NH₄⁺ ve OH⁻",
+        "NH₃ ve NH₄⁺"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "İleri tepkimede H₂O, geri tepkimede NH₄⁺ proton verir."
+    },
+    {
+      "id": 8,
+      "question": "Aşağıdaki tuzlardan hangisinin 25 °C'deki sulu çözeltisi baziktir?",
+      "options": [
+        "NaCl",
+        "NH₄Cl",
+        "KNO₃",
+        "NH₄NO₃",
+        "CH₃COONa"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "CH₃COO⁻ zayıf asidin konjuge bazıdır; suyla tepkimesinde OH⁻ oluşturur."
+    },
+    {
+      "id": 9,
+      "question": "Aşağıdaki tuzlardan hangisinin 25 °C'deki sulu çözeltisinin pH değeri 7'den küçüktür?",
+      "options": [
+        "KCl",
+        "NaCN",
+        "CH₃COOK",
+        "NH₄Cl",
+        "NaNO₃"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "NH₄⁺ zayıf bazın konjuge asididir; suya H⁺ verir."
+    },
+    {
+      "id": 10,
+      "question": "Aşağıdaki madde çiftlerinden hangisinin sulu çözeltisi tampon özellik gösterir?",
+      "options": [
+        "HCl ve NaCl",
+        "CH₃COOH ve CH₃COONa",
+        "NaOH ve NaCl",
+        "HNO₃ ve KNO₃",
+        "NaCl ve KNO₃"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Zayıf asit ile konjuge bazını içeren karışımlar az miktarda asit veya baz eklendiğinde pH'ı fazla değiştirmez."
+    },
+    {
+      "id": 11,
+      "question": "25 °C'de 0,1 M 200 mL HCl çözeltisini tam nötrleştirmek için 0,2 M NaOH çözeltisinden kaç mL gerekir?",
+      "options": [
+        "50",
+        "100",
+        "200",
+        "300",
+        "400"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "n(H⁺) = 0,02 mol'dür. V = 0,02/0,2 = 0,1 L = 100 mL olur."
+    },
+    {
+      "id": 12,
+      "question": "0,1 M 100 mL H₂SO₄ çözeltisini tam nötrleştirmek için 0,2 M NaOH çözeltisinden kaç mL gerekir?",
+      "options": [
+        "25",
+        "50",
+        "100",
+        "150",
+        "200"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "1 mol H₂SO₄ 2 mol OH⁻ ile nötrleşir: 0,02 mol OH⁻ gerekir. V = 0,02/0,2 = 0,1 L'dir."
+    },
+    {
+      "id": 13,
+      "question": "25 °C'de 0,3 M 100 mL HCl ile 0,1 M 100 mL NaOH çözeltileri karıştırılıyor.\nKarışımın pH değeri kaçtır? (Hacimler toplanabilir.)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "7",
+        "13"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "0,03 mol H⁺ ile 0,01 mol OH⁻ tepkimeye girer; 0,02 mol H⁺ artar. [H⁺] = 0,02/0,2 = 0,1 M ve pH = 1'dir."
+    },
+    {
+      "id": 14,
+      "question": "pH değeri 2 olan 10 mL HCl çözeltisi 25 °C'de suyla 1000 mL'ye tamamlanıyor.\nSon çözeltinin pH değeri kaç olur?",
+      "options": [
+        "1",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Hacim 100 katına çıkınca [H⁺] 10⁻² M'dan 10⁻⁴ M'a düşer."
+    },
+    {
+      "id": 15,
+      "question": "25 °C'de zayıf bir asit kuvvetli bir bazla titre ediliyor.\nEşdeğerlik noktasındaki pH için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "7'ye eşittir.",
+        "7'den küçüktür.",
+        "0'a eşittir.",
+        "Asidin başlangıçtaki pH'ına eşittir.",
+        "7'den büyüktür."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Eşdeğerlik noktasında ortamda zayıf asidin konjuge bazı bulunur ve çözelti bazik olur."
+    },
+    {
+      "id": 16,
+      "question": "25 °C'de 50 mL HCl çözeltisi 0,1 M NaOH ile titre ediliyor. pH, 100 mL NaOH eklendiğinde 7 oluyor.\nHCl çözeltisinin başlangıç derişimi kaç molardır?",
+      "options": [
+        "0,05",
+        "0,1",
+        "0,2",
+        "0,4",
+        "0,5"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "n(OH⁻) = 0,1·0,1 = 0,01 mol'dür. [HCl] = 0,01/0,05 = 0,2 M olur.",
+      "image": "gorseller/ayt/aytKimya/asitbaz-16.png",
+      "imageQuestion": "Titrasyon eğrisi verilen 50 mL HCl çözeltisi 0,1 M NaOH ile titre edilmiştir. HCl'nin derişimi kaç molardır?"
+    },
+    {
+      "id": 17,
+      "question": "Belirli bir sıcaklıkta saf suyun pH değeri 6,5 ölçülüyor.\nBu su için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Asidiktir, sıcaklığı 25 °C'den yüksektir.",
+        "Nötrdür, sıcaklığı 25 °C'den düşüktür.",
+        "Asidiktir, sıcaklığı 25 °C'dir.",
+        "Baziktir, sıcaklığı 25 °C'den düşüktür.",
+        "Nötrdür, sıcaklığı 25 °C'den yüksektir."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Saf suda her sıcaklıkta [H⁺] = [OH⁻]'dir. Suyun iyonlaşması endotermik olduğundan ısınınca pH azalır."
+    },
+    {
+      "id": 18,
+      "question": "25 °C'de eşit derişimli HCl ve CH₃COOH çözeltileriyle ilgili,\nI. HCl çözeltisinin pH değeri daha küçüktür.\nII. HCl çözeltisi elektriği daha iyi iletir.\nIII. Eşit hacimlerini nötrleştirmek için gereken NaOH mol sayıları eşittir.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "HCl tamamen iyonlaşır. Nötrleşmede ise zayıf asidin tamamı harcandığından gereken baz miktarı eşittir."
+    },
+    {
+      "id": 19,
+      "question": "Eşit derişimli zayıf HX, HY ve HZ asitlerinin 25 °C'deki iyonlaşma sabitleri sırasıyla 10⁻⁴, 10⁻⁶ ve 10⁻⁹'dur.\nAsitlerin konjuge bazlarının kuvvetleri arasındaki ilişki hangisidir?",
+      "options": [
+        "X⁻ > Y⁻ > Z⁻",
+        "Y⁻ > X⁻ > Z⁻",
+        "Z⁻ > X⁻ > Y⁻",
+        "Z⁻ > Y⁻ > X⁻",
+        "X⁻ > Z⁻ > Y⁻"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Asit ne kadar zayıfsa konjuge bazı o kadar kuvvetlidir."
+    },
+    {
+      "id": 20,
+      "question": "25 °C'de [OH⁻] = 10⁻⁵ M olan bir çözelti için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "pH = 9, baziktir.",
+        "pH = 5, asidiktir.",
+        "pH = 5, baziktir.",
+        "pH = 9, asidiktir.",
+        "pH = 7, nötrdür."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "pOH = 5 olduğundan pH = 14 − 5 = 9'dur."
+    }
+  ]
+}

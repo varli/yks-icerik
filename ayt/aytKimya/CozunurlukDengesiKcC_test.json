@@ -1,22 +1,290 @@
-{"id":"ayt-kimya-cozunurluk-dengesi-test-1","title":"Çözünürlük Dengesi (KÇÇ) Testi","lesson":"AYT Kimya","description":"Çözünürlük dengesi konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"KÇÇ","question":"Az çözünen bir tuzun doymuş çözeltisi için hangi durum geçerlidir?","options":["Çözünme ve çökelme hızları eşittir","Tuz hiç çözünmez","Yalnızca çözünme olur","Çökelme imkânsızdır","Çözelti saf sudur"],"answer":0,"answerLetter":"A","solution":"Doymuş çözeltide çözünme ve çökelme dinamik dengededir."},
-{"id":2,"difficulty":"medium","category":"Çözünürlük çarpımı","question":"KÇÇ ifadesi hangi iyon derişimleriyle yazılır?","options":["Doymuş çözeltideki iyon derişimleriyle","Başlangıç derişimleriyle","Katı kütlesiyle","Çözücü hacmiyle","Sıcaklık dışındaki tüm değerlerle"],"answer":0,"answerLetter":"A","solution":"KÇÇ, doymuş çözeltide iyonların denge derişimleri kullanılarak yazılır."},
-{"id":3,"difficulty":"medium","category":"İyon çarpımı","question":"İyon çarpımı KÇÇ’den küçükse çözelti için ne söylenir?","options":["Çökelme olmaz, çözünme eğilimi vardır","Kesin çökelme olur","Dengededir","Katı mutlaka artar","İyonlar yok olur"],"answer":0,"answerLetter":"A","solution":"Q<KÇÇ ise çözelti doymamıştır ve çökelme beklenmez."},
-{"id":4,"difficulty":"hard","category":"Çökelme","question":"İyon çarpımı KÇÇ’den büyükse hangi olay gerçekleşir?","options":["Çökelme","Daha fazla çözünme","Gaz çıkışı zorunlu olarak","pH’ın 7 olması","Sıcaklığın değişmesi"],"answer":0,"answerLetter":"A","solution":"Q>KÇÇ olduğunda fazla iyonlar katı oluşturarak çöker."},
-{"id":5,"difficulty":"medium","category":"Ortak iyon","question":"Az çözünen tuza ortak iyon eklenmesi çözünürlüğü nasıl etkiler?","options":["Genellikle azaltır","Artırır","Değiştirmez","Sıfırlamaz ama sonsuz artırır","Yalnızca rengi değiştirir"],"answer":0,"answerLetter":"A","solution":"Ortak iyon etkisi dengeyi katı yönüne kaydırır."},
-{"id":6,"difficulty":"medium","category":"pH etkisi","question":"Bazik anyon içeren bir tuzun çözünürlüğü asidik ortamda nasıl etkilenebilir?","options":["Artabilir","Kesin azalır","Değişmez","Sıfır olur","Yalnızca basınçla değişir"],"answer":0,"answerLetter":"A","solution":"Bazik anyon H+ ile tepkimeye girerse serbest anyon azalır ve çözünme artabilir."},
-{"id":7,"difficulty":"hard","category":"KÇÇ hesabı","question":"AgCl(s) ⇌ Ag+ + Cl− dengesi için KÇÇ ifadesi hangisidir?","options":["[Ag+][Cl−]","[AgCl]/[Ag+][Cl−]","[AgCl]","[Ag+]+[Cl−]","1/[AgCl]"],"answer":0,"answerLetter":"A","solution":"Saf katı ifadeye alınmaz; iyon derişimleri çarpılır."},
-{"id":8,"difficulty":"medium","category":"KÇÇ hesabı","question":"CaF2(s) ⇌ Ca2+ + 2F− için KÇÇ hangisidir?","options":["[Ca2+][F−]²","[Ca2+]²[F−]","[CaF2]","[Ca2+]+2[F−]","[F−]/[Ca2+]"],"answer":0,"answerLetter":"A","solution":"Katsayılar üs olarak yazılır."},
-{"id":9,"difficulty":"hard","category":"Seçici çöktürme","question":"Seçici çöktürmenin temel amacı nedir?","options":["İyonları çözünürlük farklarından yararlanarak ayırmak","Tüm iyonları aynı anda çözmek","Suyu buharlaştırmak","Gazları sıkıştırmak","Asitliği yok etmek"],"answer":0,"answerLetter":"A","solution":"Farklı KÇÇ değerleri iyonların farklı koşullarda çöktürülmesini sağlar."},
-{"id":10,"difficulty":"medium","category":"Çözünürlük","question":"Bir tuzun KÇÇ değeri küçükse genel olarak ne söylenebilir?","options":["Tuzun çözünürlüğü düşüktür","Tuz çok kolay çözünür","Tuz gazdır","Doymuş çözelti oluşmaz","İyon içermez"],"answer":0,"answerLetter":"A","solution":"KÇÇ’nin küçük olması düşük iyon derişimleri ve düşük çözünürlükle ilişkilidir."},
-{"id":11,"difficulty":"medium","category":"Sıcaklık","question":"Çözünme endotermik ise sıcaklık artışı çözünürlüğü nasıl etkiler?","options":["Artırır","Azaltır","Değiştirmez","Çökelmeyi zorunlu kılar","KÇÇ’yi sıfırlar"],"answer":0,"answerLetter":"A","solution":"Endotermik çözünmede ısı giren gibi davranır; sıcaklık artışı çözünmeyi destekler."},
-{"id":12,"difficulty":"hard","category":"Kompleks iyon","question":"Kompleks iyon oluşması metal iyonunun serbest derişimini azaltırsa tuzun çözünürlüğü ne olabilir?","options":["Artabilir","Kesin azalır","Değişmez","Sıfır olur","Katı mutlaka çoğalır"],"answer":0,"answerLetter":"A","solution":"Serbest metal iyonu azalınca denge çözünme yönünde ilerleyebilir."},
-{"id":13,"difficulty":"medium","category":"Çökelme koşulu","question":"Çökelme gözlenmesi için hangi koşul gereklidir?","options":["İyon çarpımının KÇÇ’yi aşması","İyon çarpımının sıfır olması","Tuzun gaz olması","Çözücünün olmaması","pH’ın mutlaka 7 olması"],"answer":0,"answerLetter":"A","solution":"Q>KÇÇ olduğunda çözeltide çökelme başlar."},
-{"id":14,"difficulty":"medium","category":"Doymuş çözelti","question":"Doymuş çözeltiye aynı sıcaklıkta bir miktar katı eklenirse ne olur?","options":["Katının bir kısmı çözünmeden kalabilir","Tüm katı kesin çözünür","KÇÇ değişir","Su gaz olur","İyonlar yok olur"],"answer":0,"answerLetter":"A","solution":"Doymuş çözelti çözünürlük sınırındadır; fazla katı çözünmeden kalır."},
-{"id":15,"difficulty":"hard","category":"KÇÇ ve katsayı","question":"Bir çözünme denklemi ikiyle çarpılırsa yeni KÇÇ için ne yapılır?","options":["Eski KÇÇ’nin karesi alınır","KÇÇ yarıya iner","Değişmez","Tersi alınır","Sıfırlanır"],"answer":0,"answerLetter":"A","solution":"Denge denklemi katsayıları n ile çarpılırsa sabit K üzeri n olur."},
-{"id":16,"difficulty":"medium","category":"Ortak iyon karşılaştırması","question":"Ortak iyon etkisi en çok hangi çözeltide belirgin olur?","options":["Az çözünen tuzun doymuş çözeltisinde","Saf suda","Gaz karışımında","Doymamış şekerde","Katı metalde"],"answer":0,"answerLetter":"A","solution":"Ortak iyon, çözünürlük dengesi bulunan doymuş çözeltiyi etkiler."},
-{"id":17,"difficulty":"hard","category":"KÇÇ ve pH","question":"Asidik ortamda çözünürlüğü artan tuzlara hangi anyonlar örnek olabilir?","options":["CO3²− gibi asitle tepkime veren anyonlar","Cl− gibi güçlü asit anyonları","NO3− gibi seyirci anyonlar","Elektronlar","Soy gazlar"],"answer":0,"answerLetter":"A","solution":"Karbonat gibi anyonlar H+ tüketerek çözünme dengesini sağa kaydırır."},
-{"id":18,"difficulty":"medium","category":"İyonik denge","question":"Bir tuz çözeltisine çözünürlüğü azaltan ortak iyon eklenirse iyon derişimleri için ne olur?","options":["Çözünmüş tuz miktarı azalabilir","Tüm iyonlar kesin artar","KÇÇ değeri mutlaka değişir","Katı tamamen yok olur","Çözücü iyonlaşmaz"],"answer":0,"answerLetter":"A","solution":"Ortak iyon eklenmesi daha fazla katı oluşmasına ve çözünmüş miktarın azalmasına yol açabilir."},
-{"id":19,"difficulty":"hard","category":"Analitik kimya","question":"KÇÇ dengeleri analitik kimyada hangi amaçla kullanılır?","options":["İyonların tanınması ve ayrılmasında","Gazların yanmasında","Sıcaklık ölçümünde","Mol kütlesi tanımında","Elektron diziliminde"],"answer":0,"answerLetter":"A","solution":"Çöktürme tepkimeleri iyon analizinde ve ayırmada kullanılır."},
-{"id":20,"difficulty":"hard","category":"Genel değerlendirme","question":"KÇÇ problemlerinde doğru sonuca ulaşmak için öncelikle ne yapılmalıdır?","options":["Denge denklemi ve stokiyometrik iyon oranları yazılmalıdır","Katının derişimi yazılmalıdır","Tüm maddeler KÇÇ’ye eklenmelidir","Sıcaklık yok sayılmalıdır","Çözücü katı kabul edilmelidir"],"answer":0,"answerLetter":"A","solution":"Denge denklemi doğru yazılır; saf katıların etkinliği ifadeye alınmaz."}
-]}
+{
+  "id": "ayt-kimya-cozunurluk-dengesi-test-1",
+  "title": "Çözünürlük Dengesi (KÇÇ) Testi",
+  "lesson": "AYT Kimya",
+  "description": "Çözünürlük dengesi konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Ag₂CrO₄ tuzunun çözünürlük çarpımı (Kçç) bağıntısı aşağıdakilerden hangisidir?",
+      "options": [
+        "[Ag⁺][CrO₄²⁻]",
+        "[Ag⁺][CrO₄²⁻]²",
+        "2[Ag⁺][CrO₄²⁻]",
+        "[Ag⁺]²[CrO₄²⁻]",
+        "[Ag⁺]²[CrO₄²⁻]/[Ag₂CrO₄]"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Ag₂CrO₄(k) ⇌ 2Ag⁺(suda) + CrO₄²⁻(suda) olduğundan [Ag⁺]'nın üssü 2'dir. Katı yazılmaz."
+    },
+    {
+      "id": 2,
+      "question": "AgCl tuzunun belirli bir sıcaklıktaki çözünürlük çarpımı 1·10⁻¹⁰'dur.\nSaf sudaki çözünürlüğü kaç mol/L'dir?",
+      "options": [
+        "1·10⁻¹⁰",
+        "5·10⁻¹¹",
+        "1·10⁻⁵",
+        "1·10⁻²⁰",
+        "2·10⁻⁵"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Kçç = s² = 10⁻¹⁰ ise s = 10⁻⁵ mol/L'dir."
+    },
+    {
+      "id": 3,
+      "question": "MX₂ tuzunun belirli bir sıcaklıkta saf sudaki çözünürlüğü 1·10⁻³ mol/L'dir.\nTuzun çözünürlük çarpımı kaçtır?",
+      "options": [
+        "4·10⁻⁹",
+        "1·10⁻⁶",
+        "2·10⁻⁶",
+        "1·10⁻⁹",
+        "2·10⁻⁹"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Kçç = s·(2s)² = 4s³ = 4·10⁻⁹'dur."
+    },
+    {
+      "id": 4,
+      "question": "MX₂ tuzunun belirli bir sıcaklıktaki çözünürlük çarpımı 3,2·10⁻⁸'dir.\nSaf sudaki çözünürlüğü kaç mol/L'dir?",
+      "options": [
+        "1·10⁻³",
+        "4·10⁻³",
+        "2·10⁻⁴",
+        "8·10⁻⁹",
+        "2·10⁻³"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "4s³ = 32·10⁻⁹ ise s³ = 8·10⁻⁹ ve s = 2·10⁻³ mol/L olur."
+    },
+    {
+      "id": 5,
+      "question": "AgCl için Kçç = 1·10⁻¹⁰'dur.\nAynı sıcaklıkta 0,1 M NaCl çözeltisindeki çözünürlüğü kaç mol/L'dir?",
+      "options": [
+        "1·10⁻⁹",
+        "1·10⁻⁵",
+        "1·10⁻¹⁰",
+        "1·10⁻¹¹",
+        "1·10⁻⁶"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Ortamda [Cl⁻] yaklaşık 0,1 M'dır: s·0,1 = 10⁻¹⁰, s = 10⁻⁹ mol/L."
+    },
+    {
+      "id": 6,
+      "question": "Doygun CaF₂ çözeltisine sabit sıcaklıkta NaF katısı ekleniyor.\nCaF₂'nin çözünürlüğü ve Kçç değeri nasıl değişir? (F⁻ iyonunun suyla tepkimesi önemsizdir.)",
+      "options": [
+        "Çözünürlük artar, Kçç değişmez.",
+        "Çözünürlük azalır, Kçç azalır.",
+        "Çözünürlük değişmez, Kçç artar.",
+        "Çözünürlük artar, Kçç artar.",
+        "Çözünürlük azalır, Kçç değişmez."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Ortak F⁻ iyonu dengeyi çökme yönüne kaydırır. Kçç yalnızca sıcaklıkla değişir."
+    },
+    {
+      "id": 7,
+      "question": "Eşit hacimde 2·10⁻⁴ M AgNO₃ ve 2·10⁻⁴ M NaCl çözeltileri karıştırılıyor. (AgCl için Kçç = 1·10⁻¹⁰)\nBuna göre aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Q < Kçç olduğundan çökelme olmaz.",
+        "Q = Kçç olduğundan çözelti tam doygundur.",
+        "Q < Kçç olduğundan AgCl çöker.",
+        "Q > Kçç olduğundan AgCl çöker.",
+        "Q > Kçç olduğundan çökelme olmaz."
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Karışımda derişimler yarıya iner: Q = 10⁻⁴·10⁻⁴ = 10⁻⁸, Kçç'den büyüktür."
+    },
+    {
+      "id": 8,
+      "question": "Bir tuzun iyon derişimleri çarpımı (Q), çözünürlük çarpımından (Kçç) küçüktür.\nBuna göre çözelti için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Doymamıştır.",
+        "Doymuştur.",
+        "Aşırı doymuştur.",
+        "Çökelme başlamıştır.",
+        "Katısıyla dengededir."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "İyon derişimleri çarpımı Kçç'ye ulaşmadığından çözelti daha fazla katı çözebilir."
+    },
+    {
+      "id": 9,
+      "question": "Mg(OH)₂ katısı aşağıdaki çözeltilerden hangisinde en çok çözünür?",
+      "options": [
+        "0,1 M NaOH",
+        "0,1 M HCl",
+        "0,1 M MgCl₂",
+        "Saf su",
+        "0,01 M KOH"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "HCl'nin H⁺ iyonları OH⁻ iyonlarını harcar ve denge çözünme yönüne kayar. NaOH, KOH ve MgCl₂ ortak iyon içerir."
+    },
+    {
+      "id": 10,
+      "question": "Aynı sıcaklıkta Kçç değerleri AgCl için 1·10⁻¹⁰, AgBr için 5·10⁻¹³, AgI için 8·10⁻¹⁷'dir.\nSaf sudaki çözünürlükleri arasındaki ilişki hangisidir?",
+      "options": [
+        "AgI > AgBr > AgCl",
+        "AgBr > AgCl > AgI",
+        "AgCl > AgI > AgBr",
+        "AgI > AgCl > AgBr",
+        "AgCl > AgBr > AgI"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Formül türleri aynı olduğundan (1:1) Kçç değeri büyük olanın çözünürlüğü de büyüktür."
+    },
+    {
+      "id": 11,
+      "question": "Katısıyla dengede olan doygun bir tuz çözeltisiyle ilgili,\nI. Çözünme ve çökelme hızları eşittir.\nII. Sabit sıcaklıkta su eklenip denge yeniden kurulursa Kçç değişmez.\nIII. Sabit sıcaklıkta katısından eklenirse iyon derişimleri artar.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Katı miktarı denge derişimlerini etkilemez. Kçç yalnızca sıcaklığa bağlıdır."
+    },
+    {
+      "id": 12,
+      "question": "Suda çözünmesi endotermik olan az çözünen bir tuzun sıcaklığı artırılıyor.\nTuzun çözünürlüğü ve Kçç değeri nasıl değişir?",
+      "options": [
+        "İkisi de azalır.",
+        "Çözünürlük artar, Kçç değişmez.",
+        "Çözünürlük azalır, Kçç artar.",
+        "İkisi de değişmez.",
+        "İkisi de artar."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Isı girenler tarafındadır; sıcaklık artınca denge çözünme yönüne kayar."
+    },
+    {
+      "id": 13,
+      "question": "Fe(OH)₃ tuzunun saf sudaki çözünürlüğü s mol/L ise ve suyun iyonlaşması önemsenmezse çözünürlük çarpımı aşağıdakilerden hangisine eşittir?",
+      "options": [
+        "s⁴",
+        "27s⁴",
+        "3s⁴",
+        "9s³",
+        "4s³"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Kçç = [Fe³⁺][OH⁻]³ = s·(3s)³ = 27s⁴'tür."
+    },
+    {
+      "id": 14,
+      "question": "Bir çözeltide 0,01 M Cl⁻ iyonu bulunuyor. AgCl için Kçç = 1·10⁻¹⁰'dur.\nSabit sıcaklıkta katı AgNO₃ eklenirken çökelme, [Ag⁺] en az hangi değeri aştığında başlar? (Hacim değişimi önemsizdir.)",
+      "options": [
+        "1·10⁻¹⁰ M",
+        "1·10⁻⁸ M",
+        "1·10⁻⁵ M",
+        "1·10⁻¹² M",
+        "1·10⁻² M"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "[Ag⁺]·10⁻² = 10⁻¹⁰ ise [Ag⁺] = 10⁻⁸ M'dır."
+    },
+    {
+      "id": 15,
+      "question": "25 °C'de X(OH)₂ bazının doygun sulu çözeltisinin pH değeri 10'dur.\nBazın çözünürlük çarpımı kaçtır?",
+      "options": [
+        "1·10⁻¹²",
+        "1·10⁻⁸",
+        "5·10⁻¹³",
+        "4·10⁻¹²",
+        "5·10⁻⁹"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "[OH⁻] = 10⁻⁴ M, [X²⁺] = 5·10⁻⁵ M'dır. Kçç = 5·10⁻⁵·(10⁻⁴)² = 5·10⁻¹³ olur."
+    },
+    {
+      "id": 16,
+      "question": "PbI₂'nin saf sudaki doygun çözeltisinde [Pb²⁺] = 1·10⁻³ M'dır.\nBu çözeltide [I⁻] kaç M'dır?",
+      "options": [
+        "1·10⁻³",
+        "2·10⁻³",
+        "5·10⁻⁴",
+        "4·10⁻³",
+        "1·10⁻⁶"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "1 mol PbI₂ çözündüğünde 1 mol Pb²⁺ ve 2 mol I⁻ oluşur."
+    },
+    {
+      "id": 17,
+      "question": "Derişimleri eşit Cl⁻, Br⁻ ve I⁻ iyonları içeren çözeltiye yavaş yavaş AgNO₃ ekleniyor. (Kçç: AgCl 1·10⁻¹⁰, AgBr 5·10⁻¹³, AgI 8·10⁻¹⁷)\nÇökelmenin başlama sırası hangisidir?",
+      "options": [
+        "AgI, AgBr, AgCl",
+        "AgCl, AgBr, AgI",
+        "AgBr, AgI, AgCl",
+        "AgI, AgCl, AgBr",
+        "AgCl, AgI, AgBr"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "İyon derişimleri eşit ve tuzlar aynı türde olduğundan Kçç değeri en küçük olan önce çöker."
+    },
+    {
+      "id": 18,
+      "question": "Molar kütlesi 100 g/mol olan XY tuzunun doygun çözeltisinin 500 mL'sinde 0,005 g çözünmüş tuz bulunuyor.\nTuzun çözünürlük çarpımı kaçtır? (XY(k) ⇌ X²⁺(suda) + Y²⁻(suda))",
+      "options": [
+        "1·10⁻⁴",
+        "2·10⁻⁸",
+        "2,5·10⁻⁹",
+        "1·10⁻⁸",
+        "1·10⁻¹⁰"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "0,005/100 = 5·10⁻⁵ mol, s = 5·10⁻⁵/0,5 = 10⁻⁴ M'dır. Kçç = s² = 10⁻⁸ olur."
+    },
+    {
+      "id": 19,
+      "question": "Az çözünen XY ve XY₂ tuzlarının saf sudaki çözünürlükleri aynı sıcaklıkta 1·10⁻² mol/L'dir.\nKçç(XY)/Kçç(XY₂) oranı kaçtır?",
+      "options": [
+        "4",
+        "10",
+        "25",
+        "50",
+        "100"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Kçç(XY) = 10⁻⁴, Kçç(XY₂) = 4·10⁻⁶'dır. Oran 25'tir."
+    },
+    {
+      "id": 20,
+      "question": "Baryum sülfatın (BaSO₄) mide-bağırsak filmlerinde kullanılabilmesinin, çözünebilen baryum tuzlarının ise zehirli olmasının nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "BaSO₄'ün baryum içermemesi",
+        "BaSO₄'ün suda tamamen çözünmesi",
+        "BaSO₄'ün gaz hâlinde bulunması",
+        "BaSO₄'ün Kçç değerinin çok küçük olması",
+        "BaSO₄'ün kuvvetli bir asit olması"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Zehirli olan serbest Ba²⁺ iyonudur. BaSO₄ çok az çözündüğünden çözeltideki Ba²⁺ derişimi çok düşük kalır."
+    }
+  ]
+}

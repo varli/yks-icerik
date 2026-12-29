@@ -9,323 +9,283 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Atomun Yapısı",
-      "question": "Atom çekirdeğinde bulunan pozitif yüklü tanecik hangisidir?",
+      "question": "Atom numarası 17, kütle numarası 35 olan nötr bir atomun nötron sayısı kaçtır?",
       "options": [
-        "İyon",
-        "Proton",
-        "Elektron",
-        "Nötron",
-        "Foton"
+        "17",
+        "18",
+        "35",
+        "52",
+        "70"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Proton pozitif yüklü çekirdek taneciğidir."
+      "solution": "n = A − Z = 35 − 17 = 18."
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Atomun Yapısı",
-      "question": "Atom çekirdeğinde yüksüz tanecik hangisidir?",
+      "question": "²⁷₁₃Al³⁺ iyonunun elektron sayısı kaçtır?",
       "options": [
-        "Elektron",
-        "Katyon",
-        "Anyon",
-        "Nötron",
-        "Proton"
+        "10",
+        "13",
+        "14",
+        "16",
+        "27"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Nötron elektriksel olarak yüksüzdür."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Nötr atomda 13 elektron vardır; 3 elektron verince 10 kalır."
     },
     {
       "id": 3,
-      "difficulty": "easy",
-      "category": "Atomun Yapısı",
-      "question": "Atomun çekirdeği çevresinde bulunan negatif yüklü tanecik hangisidir?",
+      "question": "X²⁻ iyonunun 18 elektronu ve 16 nötronu vardır.\nX atomunun kütle numarası kaçtır?",
       "options": [
-        "Elektron",
-        "Proton",
-        "Nötron",
-        "Katyon",
-        "Nükleon"
+        "30",
+        "32",
+        "34",
+        "36",
+        "40"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Elektron negatif elektrik yüküne sahiptir."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Proton sayısı 18 − 2 = 16'dır. A = 16 + 16 = 32."
     },
     {
       "id": 4,
-      "difficulty": "easy",
-      "category": "Atomun Yapısı",
-      "question": "Atom numarası neye eşittir?",
+      "question": "¹²₆C ve ¹⁴₆C atomlarıyla ilgili aşağıdakilerden hangisi doğrudur?",
       "options": [
-        "Elektron+nötron sayısına",
-        "Katman sayısına",
-        "Proton sayısına",
-        "Nötron sayısına",
-        "Proton+nötron sayısına"
+        "Kimyasal özellikleri aynıdır.",
+        "Nötron sayıları eşittir.",
+        "Kütle numaraları eşittir.",
+        "Proton sayıları farklıdır.",
+        "Birbirinin izobarıdır."
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Bir elementin atom numarası çekirdekteki proton sayısıdır."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Proton sayıları aynı, nötron sayıları farklı olan bu atomlar izotoptur; nötr izotopların kimyasal özellikleri aynıdır."
     },
     {
       "id": 5,
-      "difficulty": "easy",
-      "category": "Atomun Yapısı",
-      "question": "Kütle numarası hangi taneciklerin toplamına eşittir?",
+      "question": "¹⁴₆C ve ¹⁴₇N atomları birbirinin nesidir?",
       "options": [
-        "Proton ve elektron",
-        "Elektron ve nötron",
-        "Yalnız proton",
-        "Yalnız elektron",
-        "Proton ve nötron"
+        "İzotopu",
+        "İzotonu",
+        "İzoelektroniği",
+        "Allotropu",
+        "İzobarı"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Kütle numarası nükleon sayısıdır: proton+nötron."
+      "solution": "Kütle numaraları aynı (14), proton sayıları farklı olan atomlar izobardır."
     },
     {
       "id": 6,
-      "difficulty": "easy",
-      "category": "Atomun Yapısı",
-      "question": "Nötr atomda proton sayısı hangi tanecik sayısına eşittir?",
+      "question": "³¹₁₅P ve ³²₁₆S atomları için aşağıdakilerden hangisi doğrudur?",
       "options": [
-        "Orbital",
-        "Elektron",
-        "Nötron",
-        "İyon",
-        "Katman"
+        "Proton sayıları eşittir.",
+        "Kütle numaraları eşittir.",
+        "Elektron sayıları eşittir.",
+        "Kimyasal özellikleri aynıdır.",
+        "Nötron sayıları eşittir."
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Nötr atomun toplam yükü sıfır olduğundan proton ve elektron sayıları eşittir."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "P'de 31 − 15 = 16, S'de 32 − 16 = 16 nötron vardır; bu atomlar izotondur."
     },
     {
       "id": 7,
-      "difficulty": "medium",
-      "category": "Atomun Yapısı",
-      "question": "Proton sayıları aynı, nötron sayıları farklı atomlara ne denir?",
+      "question": "₁₁Na⁺, ₁₀Ne ve ₉F⁻ taneciklerinin ortak özelliği aşağıdakilerden hangisidir?",
       "options": [
-        "İzoton",
-        "İyon",
-        "Molekül",
-        "İzotop",
-        "İzobar"
+        "Proton sayıları",
+        "Çekirdek yükleri",
+        "Elektron sayıları",
+        "Kimyasal özellikleri",
+        "Periyodik tablodaki grupları"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "İzotoplar aynı elementin farklı nötron sayılı atomlarıdır."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Üçünün de 10 elektronu vardır; izoelektroniktirler."
     },
     {
       "id": 8,
-      "difficulty": "medium",
-      "category": "Atomun Yapısı",
-      "question": "Elektron alan atom hangi iyon türüne dönüşür?",
+      "question": "Rutherford, ince altın levhaya gönderdiği alfa taneciklerinin büyük bölümünün sapmadan geçtiğini gözlemlemiştir.\nBu gözlemden aşağıdakilerden hangisi çıkarılır?",
       "options": [
-        "Anyon",
-        "Katyon",
-        "Nötron",
-        "İzotop",
-        "Nükleon"
+        "Atom bölünemez.",
+        "Elektronlar negatif yüklüdür.",
+        "Çekirdekte nötronlar bulunur.",
+        "Elektronlar belirli enerji düzeylerindedir.",
+        "Atomun büyük bölümü boşluktur."
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Elektron alan atom negatif yüklü anyon olur."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Taneciklerin çoğunun sapmadan geçmesi atomun büyük bölümünün boş olduğunu gösterir."
     },
     {
       "id": 9,
-      "difficulty": "medium",
-      "category": "Atomun Yapısı",
-      "question": "Elektron veren atom hangi iyon türüne dönüşür?",
+      "question": "Elektronların belirli enerjiye sahip yörüngelerde bulunduğunu ve yörüngeler arasında geçiş yaparken ışık soğurup yaydığını ileri süren atom modeli aşağıdakilerden hangisidir?",
       "options": [
-        "Nötron",
-        "Molekül",
-        "Katyon",
-        "Anyon",
-        "İzotop"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Elektron kaybeden atom pozitif yüklü katyon olur."
-    },
-    {
-      "id": 10,
-      "difficulty": "medium",
-      "category": "Atomun Yapısı",
-      "question": "Rutherford atom modelinin önemli sonucu hangisidir?",
-      "options": [
-        "Elektronların çekirdekte bulunması",
-        "Atomun bölünemez olması",
-        "Nötronların elektronlardan oluşması",
-        "Tüm atomların aynı olması",
-        "Pozitif yük ve kütlenin büyük bölümünün küçük bir çekirdekte toplanması"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Rutherford saçılma deneyi atomda küçük ve yoğun bir çekirdek bulunduğunu göstermiştir."
-    },
-    {
-      "id": 11,
-      "difficulty": "medium",
-      "category": "Atomun Yapısı",
-      "question": "Atomu üzümlü keke benzeterek pozitif yük içinde dağılmış elektronlarla açıklayan bilim insanı kimdir?",
-      "options": [
-        "Dalton",
-        "Thomson",
-        "Rutherford",
-        "Bohr",
-        "Chadwick"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Thomson modelinde elektronlar, pozitif yüklü küre içine gömülüdür."
-    },
-    {
-      "id": 12,
-      "difficulty": "medium",
-      "category": "Atomun Yapısı",
-      "question": "Kütle numarası 23, atom numarası 11 olan sodyum atomunun nötron sayısı kaçtır?",
-      "options": [
-        "11",
-        "23",
-        "34",
-        "12",
-        "10"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Nötron sayısı = 23 − 11 = 12."
-    },
-    {
-      "id": 13,
-      "difficulty": "medium",
-      "category": "Atomun Yapısı",
-      "question": "Atom numarası 17 olan klorun Cl⁻ iyonunda kaç elektron bulunur?",
-      "options": [
-        "18",
-        "17",
-        "16",
-        "35",
-        "19"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Bir elektron alan klorun elektron sayısı 17+1 = 18 olur."
-    },
-    {
-      "id": 14,
-      "difficulty": "medium",
-      "category": "Atomun Yapısı",
-      "question": "Bir elementin kimliğini belirleyen, atomları farklı elementlerden ayıran sayı hangisidir?",
-      "options": [
-        "Nötron sayısı",
-        "Kütle numarası",
-        "Proton sayısı",
-        "Katman sayısı",
-        "İyon yükü"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Nötron ve elektron sayısı aynı elementte değişebilir; proton sayısı değişirse element de değişir."
-    },
-    {
-      "id": 15,
-      "difficulty": "hard",
-      "category": "Atomun Yapısı",
-      "question": "13 protonu, 14 nötronu ve 10 elektronu bulunan tanecik hangisidir?",
-      "options": [
-        "₁₃Al³⁻",
-        "₁₄Si⁴⁺",
-        "₁₀Ne",
-        "₁₃Al (nötr)",
-        "₁₃Al³⁺"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Proton 13 olduğundan elementi Al'dir; elektron 3 eksik olduğundan yükü 3+'dır."
-    },
-    {
-      "id": 16,
-      "difficulty": "hard",
-      "category": "Atomun Yapısı",
-      "question": "Elektron sayıları ve katman dizilimleri aynı olan taneciklere ne ad verilir?",
-      "options": [
-        "İzotop",
-        "İzoelektronik",
-        "İzobar",
-        "İzoton",
-        "Allotrop"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Örneğin ₁₁Na⁺ ile ₁₀Ne'nin ikisinde de 10 elektron 2-8 biçiminde dizilir."
-    },
-    {
-      "id": 17,
-      "difficulty": "hard",
-      "category": "Atomun Yapısı",
-      "question": "¹²C ve ¹⁴C atomları için hangisi doğrudur?",
-      "options": [
-        "Proton sayıları farklıdır",
-        "Kütle numaraları aynıdır",
-        "Farklı elementlerdir",
-        "Kimyasal özellikleri aynı, nötron sayıları farklıdır",
-        "Nötr hâllerinde elektron sayıları farklıdır"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "İkisi de karbondur (6 proton); nötron sayıları 6 ve 8'dir."
-    },
-    {
-      "id": 18,
-      "difficulty": "hard",
-      "category": "Atomun Yapısı",
-      "question": "Nötr bir atomun 2− yüklü iyona dönüşmesi için ne olması gerekir?",
-      "options": [
-        "2 elektron alması",
-        "2 elektron vermesi",
-        "2 proton alması",
-        "2 proton vermesi",
-        "2 nötron alması"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Kimyasal olaylarda proton sayısı değişmez; negatif yük elektron kazanımıyla oluşur."
-    },
-    {
-      "id": 19,
-      "difficulty": "hard",
-      "category": "Atomun Yapısı",
-      "question": "Atom numarası 12 olan magnezyum 2 elektron verdiğinde katman elektron dizilimi nasıl olur?",
-      "options": [
-        "2-8-2",
-        "2-8-4",
-        "2-8",
-        "2-6",
-        "2-8-8"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Nötr Mg 2-8-2'dir; son katmandaki 2 elektron verilince 2-8 kalır."
-    },
-    {
-      "id": 20,
-      "difficulty": "hard",
-      "category": "Atomun Yapısı",
-      "question": "Elektronların çekirdek çevresinde belirli enerjili katmanlarda dolandığını öne süren model hangisidir?",
-      "options": [
+        "Bohr atom modeli",
         "Dalton atom modeli",
         "Thomson atom modeli",
         "Rutherford atom modeli",
-        "Demokritos'un atom görüşü",
-        "Bohr atom modeli"
+        "Modern atom modeli"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Bohr, hidrojen atomunun ışık yaymasını enerji düzeyleriyle açıklamıştır."
+    },
+    {
+      "id": 10,
+      "question": "Dalton atom modelinde yer alan aşağıdaki görüşlerden hangisi günümüzde de geçerlidir?",
+      "options": [
+        "Atom bölünemez.",
+        "Bir elementin bütün atomları özdeştir.",
+        "Farklı elementlerin atomları birbirinden farklıdır.",
+        "Atomlar içi dolu berk kürelerdir.",
+        "Atomun içinde daha küçük parçacık yoktur."
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Atomun parçacıklardan oluştuğu ve izotopların varlığı bilindiğinden diğer görüşler geçerliliğini yitirmiştir."
+    },
+    {
+      "id": 11,
+      "question": "Thomson atom modeline göre atomla ilgili aşağıdakilerden hangisi söylenir?",
+      "options": [
+        "Pozitif yük çekirdekte toplanmıştır.",
+        "Elektronlar enerji katmanlarında döner.",
+        "Elektronun yeri olasılıkla belirtilir.",
+        "Elektronlar pozitif yüklü kürenin içine dağılmıştır.",
+        "Atom yüksüz ve parçalanamaz bir küredir."
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Üzümlü kek modeli olarak da bilinir. Çekirdek Rutherford'un, enerji katmanları Bohr'un, olasılık modern modelin görüşüdür."
+    },
+    {
+      "id": 12,
+      "question": "Modern atom modeline göre elektronların bulunma olasılığının yüksek olduğu bölgelere ne ad verilir?",
+      "options": [
+        "Yörünge",
+        "Çekirdek",
+        "Nükleon",
+        "Orbital",
+        "Periyot"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Modern model elektronun kesin yerinin değil, bulunma olasılığının belirtilebileceğini söyler; bu bölgeler orbitaldir."
+    },
+    {
+      "id": 13,
+      "question": "Nötr bir atom elektron verdiğinde,\nI. proton sayısı,\nII. elektron sayısı,\nIII. kütle numarası\nniceliklerinden hangileri değişir?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "Yalnız III",
+        "I ve II",
+        "II ve III"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Kimyasal olaylarda çekirdek değişmez; yalnızca elektron sayısı azalır ve tanecik katyona dönüşür."
+    },
+    {
+      "id": 14,
+      "question": "Atomu oluşturan temel taneciklerle ilgili aşağıdakilerden hangisi yanlıştır?",
+      "options": [
+        "Proton ve nötron çekirdekte bulunur.",
+        "Nötron yüksüzdür.",
+        "Elektronun kütlesi protonunkinden büyüktür.",
+        "Protonun yükü pozitiftir.",
+        "Atomun kütlesi büyük ölçüde çekirdektedir."
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Elektronun kütlesi protonunkinin yaklaşık 1/1836'sı kadardır."
+    },
+    {
+      "id": 15,
+      "question": "Katman elektron dağılımı 2-8-7 olan nötr atomun atom numarası kaçtır?",
+      "options": [
+        "7",
+        "15",
+        "17",
+        "18",
+        "35"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Toplam elektron sayısı 2 + 8 + 7 = 17'dir; nötr atomda proton sayısına eşittir."
+    },
+    {
+      "id": 16,
+      "question": "X³⁺ iyonunun elektron sayısı Y²⁻ iyonununkine eşittir. Y'nin atom numarası 8'dir.\nX'in atom numarası kaçtır?",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "15"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Y²⁻'nin 8 + 2 = 10 elektronu vardır. X³⁺'nın da 10 elektronu olduğundan X'in protonu 13'tür."
+    },
+    {
+      "id": 17,
+      "question": "Nötron sayısı proton sayısından 1 fazla olan nötr bir atomun kütle numarası 23'tür.\nBu atomun elektron sayısı kaçtır?",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "23"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "p + (p + 1) = 23 ise p = 11'dir; nötr atomda elektron sayısı da 11'dir."
+    },
+    {
+      "id": 18,
+      "question": "Aşağıda verilen gelişmelerden hangisi tarihsel olarak en son ortaya konmuştur?",
+      "options": [
+        "Nötronun keşfedilmesi",
+        "Dalton atom modelinin önerilmesi",
+        "Elektronun keşfedilmesi",
+        "Çekirdekli atom modelinin önerilmesi",
+        "Bohr atom modelinin önerilmesi"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Sıralama: Dalton (1803-1808), elektron (1897), Rutherford (1911), Bohr (1913), nötronun keşfi – Chadwick (1932)."
+    },
+    {
+      "id": 19,
+      "question": "¹H, ²H ve ³H atomlarının nötron sayıları sırasıyla aşağıdakilerin hangisinde doğru verilmiştir?",
+      "options": [
+        "1 – 1 – 1",
+        "1 – 2 – 3",
+        "0 – 1 – 1",
+        "2 – 1 – 0",
+        "0 – 1 – 2"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Bohr, hidrojenin çizgi spektrumunu enerji katmanlarıyla açıklamıştır."
+      "solution": "Hidrojenin proton sayısı 1'dir; nötron sayıları 1 − 1 = 0, 2 − 1 = 1 ve 3 − 1 = 2 olur."
+    },
+    {
+      "id": 20,
+      "question": "Proton sayıları aynı, elektron sayıları farklı olan X ve X²⁺ tanecikleri için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Farklı elementlere aittirler.",
+        "Çekirdek yükleri farklıdır.",
+        "Birbirinin izobarı değil izotonudur.",
+        "Kimyasal özellikleri farklıdır.",
+        "Elektron sayıları eşittir."
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Proton sayısı aynı olduğundan aynı elemente aittirler; elektron sayıları farklı olduğundan kimyasal özellikleri farklıdır."
     }
   ]
 }

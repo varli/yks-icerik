@@ -43,7 +43,7 @@
     <p>Kütlesi, hacmi, eylemsizliği ve tanecikli yapısı olan her şeye madde denir. Kütle ve hacim maddelerin ortak özellikleriyken; özkütle, erime noktası, iletkenlik gibi özellikler ayırt edici özelliklerdir.</p>
     <ul>
         <li><strong>Kütle:</strong> Maddenin değişmeyen madde miktarıdır. Skaler ve temel bir büyüklüktür. SI sistemindeki birimi kilogramdır (kg), eşit kollu teraziyle ölçülür.</li>
-        <li><strong>Hacim:</strong> Maddenin uzayda kapladığı alandır. Skaler ve türetilmiş bir büyüklüktür. Birimi metreküptür (m<sup>3</sup>). Geometrik şekli düzgün olan katıların hacmi formüllerle (Küp: a<sup>3</sup>, Dikdörtgenler Prizması: a.b.c, Silindir: &pi;.r<sup>2</sup>.h, Küre: 4/3.&pi;.r<sup>3</sup>), düzgün olmayanlarınki ise dereceli silindir ve taşırma kapları yardımıyla ölçülür.</li>
+        <li><strong>Hacim:</strong> Maddenin uzayda kapladığı yerdir. Skaler ve türetilmiş bir büyüklüktür. Birimi metreküptür (m<sup>3</sup>). Geometrik şekli düzgün olan katıların hacmi formüllerle (Küp: a<sup>3</sup>, Dikdörtgenler Prizması: a.b.c, Silindir: &pi;.r<sup>2</sup>.h, Küre: 4/3.&pi;.r<sup>3</sup>), düzgün olmayanlarınki ise dereceli silindir ve taşırma kapları yardımıyla ölçülür.</li>
     </ul>
 
     <h2>2. ÖZKÜTLE (YOĞUNLUK) VE KARIŞIMLAR</h2>
@@ -55,14 +55,14 @@
     <p><strong>Karışımların Özkütlesi:</strong> Birbiri içinde homojen çözünen sıvıların oluşturduğu karışımın özkütlesi (d<sub>k</sub>), toplam kütlenin toplam hacme bölünmesiyle bulunur. Karışımın özkütlesi, karışıma giren sıvıların özkütlelerinin <u>arasında bir değer almak zorundadır.</u> Asla özkütlesi en büyük olandan daha büyük veya en küçük olandan daha küçük olamaz.</p>
 
     <h2>3. KATILARDA DAYANIKLILIK İLKELERİ</h2>
-    <p>Katı maddelerin çekme, germe veya sıkıştırma gibi dışarından uygulanan kuvvetlere karşı geometrik şekillerini koruma direncine <strong>dayanıklılık</strong> denir. Galilei'nin küp-kök kanununa göre geometrik cisimlerin boyutları (örneğin kenar uzunluğu) "k" katına çıkarılırsa; kesit alanları "k<sup>2</sup>" katına, hacimleri ve kütleleri ise "k<sup>3</sup>" katına çıkar.</p>
+    <p>Katı maddelerin çekme, germe veya sıkıştırma gibi dışarıdan uygulanan kuvvetlere karşı geometrik şekillerini koruma direncine <strong>dayanıklılık</strong> denir. Galilei'nin kare-küp kanununa göre geometrik cisimlerin boyutları (örneğin kenar uzunluğu) "k" katına çıkarılırsa; kesit alanları "k<sup>2</sup>" katına, hacimleri ve kütleleri ise "k<sup>3</sup>" katına çıkar.</p>
     <p>Kendi ağırlığına karşı dayanıklılık, cismin kesit alanının hacmine bölünmesiyle (Kesit Alanı / Hacim) hesaplanır. Düzgün yükselen cisimlerde (küp, silindir, prizma) bu oran doğrudan <strong>1 / h (1 / Yükseklik)</strong> formülüne indirgenir. Buradan çıkan iki sarsılmaz sınav sonucu şudur:</p>
     <ul>
         <li>Boyutları orantılı olarak artırılan katı bir cismin kendi ağırlığına karşı dayanıklılığı <strong>azalır.</strong> (Bu yüzden devasa canlıların bacakları gövdelerine göre çok kalındır).</li>
         <li>Küçük canlıların (karınca, pire) dayanıklılığı büyük canlılara (fil, balina) göre çok daha yüksektir.</li>
     </ul>
 
-    <h2>4. SIVILARDA ADHEZYON, KOHEZYON VE YÜZEY GERİLİMİ</h2>
+    <h2>4. SIVILARDA ADEZYON, KOHEZYON VE YÜZEY GERİLİMİ</h2>
     <p>Sıvı mekaniğinin endüstriyel ve biyolojik süreçlerini yöneten moleküler kuvvetler şunlardır:</p>
     <ul>
         <li><strong>Adezyon (Yapışma):</strong> <u>Farklı tür</u> moleküller arasındaki çekim kuvvetidir. Sıvının cama yapışması, yağmur damlasının cama tutunması adezyon etkisidir. Adezyon baskınsa sıvı yüzeyi ıslatır ve cam kapta çukur (içbükey) görünüm alır.</li>
@@ -90,12 +90,12 @@
             <li>A) 2,1 g/cm<sup>3</sup></li>
             <li>B) 2,5 g/cm<sup>3</sup></li>
             <li>C) 2,8 g/cm<sup>3</sup></li>
-            <li>D) 2,0 g/cm<sup>3</sup></li>
+            <li>D) 2,3 g/cm<sup>3</sup></li>
             <li>E) 3,2 g/cm<sup>3</sup></li>
         </ul>
         <div class="solution-box">
             <div class="solution-title">✓ Doğru Cevap: E</div>
-            <strong>Geniş Çözüm Analizi:</strong> Önce X sıvısının özkütlesini bulalım: d<sub>X</sub> = m / V = 40 / 20 = 2 g/cm<sup>3</sup>. Y sıvısının özkütlesi ise d<sub>Y</sub> = 3 g/cm<sup>3</sup> olarak verilmiştir. Kimya ve fizik kurallarına göre, iki sıvının oluşturduğu homojen karışımın özkütlesi bu iki değerin (2 ile 3) **arasında** olmak zorundadır. Karışımın yoğunluğu sınır değerler olan 2 ve 3'e de eşit olamaz. Bu nedenle 3,2 g/cm<sup>3</sup> değeri bu karışım için kesinlikle imkansızdır. Cevap E şıkkıdır.
+            <strong>Geniş Çözüm Analizi:</strong> Önce X sıvısının özkütlesini bulalım: d<sub>X</sub> = m / V = 40 / 20 = 2 g/cm<sup>3</sup>. Y sıvısının özkütlesi ise d<sub>Y</sub> = 3 g/cm<sup>3</sup> olarak verilmiştir. Kimya ve fizik kurallarına göre, iki sıvının oluşturduğu homojen karışımın özkütlesi bu iki değerin (2 ile 3) <strong>arasında</strong> olmak zorundadır. Karışımın yoğunluğu sınır değerler olan 2 ve 3'e de eşit olamaz. Bu nedenle 3,2 g/cm<sup>3</sup> değeri bu karışım için kesinlikle imkansızdır. Cevap E şıkkıdır.
         </div>
     </div>
 
@@ -111,7 +111,7 @@
         </ul>
         <div class="solution-box">
             <div class="solution-title">✓ Doğru Cevap: B</div>
-            <strong>Geniş Çözüm Analizi:</strong> Boyutlar 2 katına çıktığında Galileo'nun küp-kök yasasına göre kesit alanı yarıçapın karesiyle orantılı olduğundan 2<sup>2</sup> = 4 katına çıkar. Hacim ise boyutların küpüyle orantılı olduğundan 2<sup>3</sup> = 8 katına çıkar. Kendi ağırlığına karşı dayanıklılık Kesit Alanı / Hacim olduğundan 4 / 8 = 1/2 olur, yani **yarıya iner** (Yükseklik 2 katına çıktığı için 1/h formülünden de doğrudan 1/2 olduğu görülebilir). Cevap B şıkkıdır.
+            <strong>Geniş Çözüm Analizi:</strong> Boyutlar 2 katına çıktığında Galileo'nun kare-küp yasasına göre kesit alanı yarıçapın karesiyle orantılı olduğundan 2<sup>2</sup> = 4 katına çıkar. Hacim ise boyutların küpüyle orantılı olduğundan 2<sup>3</sup> = 8 katına çıkar. Kendi ağırlığına karşı dayanıklılık Kesit Alanı / Hacim olduğundan 4 / 8 = 1/2 olur, yani <strong>yarıya iner</strong> (Yükseklik 2 katına çıktığı için 1/h formülünden de doğrudan 1/2 olduğu görülebilir). Cevap B şıkkıdır.
         </div>
     </div>
 
@@ -127,7 +127,7 @@
         </ul>
         <div class="solution-box">
             <div class="solution-title">✓ Doğru Cevap: B</div>
-            <strong>Geniş Çözüm Analizi:</strong> Ataşın su yüzeyinde batmadan durabilmesi, yoğunluğunun küçük olmasından değil (ataş metaldir, yoğundur) tamamen suyun **yüzey gerilimi** sayesindedir. Suya deterjan veya sabun eklendiğinde bu maddeler yüzey aktif madde olarak suyun kohezyon gücünü, dolayısıyla yüzey gerilimini **azaltır**. Yüzey gerilimi yıkıldığı için gergin zar yırtılır ve ataş batar. Cevap B şıkkıdır.
+            <strong>Geniş Çözüm Analizi:</strong> Ataşın su yüzeyinde batmadan durabilmesi, yoğunluğunun küçük olmasından değil (ataş metaldir, yoğundur) tamamen suyun <strong>yüzey gerilimi</strong> sayesindedir. Suya deterjan veya sabun eklendiğinde bu maddeler yüzey aktif madde olarak suyun kohezyon gücünü, dolayısıyla yüzey gerilimini <strong>azaltır</strong>. Yüzey gerilimi yıkıldığı için gergin zar yırtılır ve ataş batar. Cevap B şıkkıdır.
         </div>
     </div>
 
@@ -143,13 +143,13 @@
         </ul>
         <div class="solution-box">
             <div class="solution-title">✓ Doğru Cevap: B</div>
-            <strong>Geniş Çözüm Analizi:</strong> Farklı tür moleküllerin (burada su molekülleri ile cam moleküllerinin) birbirine çekim uygulayarak yapışması olayına fıkıh ve fizik dilinde <strong>Adezyon (Yapışma)</strong> denir. Su damlalarının kendi içinde küresel kalması kohezyonken, cama tutunup asılı kalması adezyon kuvvetinin yer çekimine kafa tutmasıdır. Cevap B şıkkıdır.
+            <strong>Geniş Çözüm Analizi:</strong> Farklı tür moleküllerin (burada su molekülleri ile cam moleküllerinin) birbirine çekim uygulayarak yapışması olayına fizikte <strong>Adezyon (Yapışma)</strong> denir. Su damlalarının kendi içinde küresel kalması kohezyonken, cama tutunup asılı kalması adezyon kuvvetinin yer çekimine kafa tutmasıdır. Cevap B şıkkıdır.
         </div>
     </div>
 
     <div class="question-block">
         <div class="question-title"><strong>Soru 5:</strong> Günlük hayatta ve doğada karşılaştığımız bazı olaylar kılcallık (kapiler etki) prensibiyle açıklanır. <br><br>
-        Buna göre aşağıdaki olaylardan hangisi doğrudan <strong>kılcallık etkisinin</strong> bir sonucu olarak <u>gösterilemez</u>? Gaz lambası fitilinin yağı çekmesi?</div>
+        Buna göre aşağıdaki olaylardan hangisi doğrudan <strong>kılcallık etkisinin</strong> bir sonucu olarak <u>gösterilemez</u>?</div>
         <ul class="options-list">
             <li>A) Kesme şeker köşesinden çaya değdirildiğinde tüm şekerin hızla ıslanması</li>
             <li>B) Bitkilerin kökleriyle topraktan aldığı suyu metrelerce yükseklikteki yapraklarına kadar iletmesi</li>

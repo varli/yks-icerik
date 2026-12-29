@@ -1,25 +1,292 @@
 {
-  "id":"ayt-biyoloji-duyu-organlari-test-1","title":"Duyu Organları Testi","lesson":"AYT Biyoloji","description":"Duyu organları konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,
-  "questions":[
-    {"id":1,"difficulty":"easy","category":"Göz","question":"Gözde ışığın en fazla kırıldığı yapı aşağıdakilerden hangisidir?","options":["Retina","Kornea","Sarı benek","Görme siniri","Camsı cisim"],"answer":1,"answerLetter":"B","solution":"Işığın büyük bölümü korneada kırılır."},
-    {"id":2,"difficulty":"medium","category":"Göz","question":"Göz merceğinin kalınlığını değiştirerek farklı uzaklıktaki cisimlere odaklanmayı sağlayan yapı hangisidir?","options":["İris","Kirpiksi kaslar","Retina","Sert tabaka","Gözyaşı bezi"],"answer":1,"answerLetter":"B","solution":"Kirpiksi kaslar merceğin bombeliğini değiştirerek uyumu sağlar."},
-    {"id":3,"difficulty":"medium","category":"Göz","question":"Karanlıkta göz bebeğinin büyümesinin temel amacı nedir?","options":["Retinaya ulaşan ışık miktarını artırmak","Merceği düzleştirmek","Gözyaşını azaltmak","Görme sinirini kısaltmak","Renk algısını yok etmek"],"answer":0,"answerLetter":"A","solution":"İris kasları göz bebeğini genişleterek daha fazla ışığın göze girmesini sağlar."},
-    {"id":4,"difficulty":"hard","category":"Görme","question":"Görüntünün retinada oluşması sırasında aşağıdakilerden hangisi gerçekleşir?","options":["Görüntü ters ve küçülmüş oluşur.","Görüntü yalnızca sarı benekte oluşur.","Işık doğrudan görme sinirinde kırılır.","Görüntü düz ve büyümüş oluşur.","İris görüntüyü elektriksel uyarıya çevirir."],"answer":0,"answerLetter":"A","solution":"Mercek sistemi retinada ters ve küçülmüş görüntü oluşturur; beyin bunu yorumlar."},
-    {"id":5,"difficulty":"medium","category":"Göz","question":"Koni hücreleriyle ilgili aşağıdakilerden hangisi doğrudur?","options":["Az ışıkta ve renksiz görmede etkilidir.","Renkli ve ayrıntılı görmeyi sağlar.","Yalnızca kör noktada bulunur.","Ses titreşimlerini algılar.","Sadece gece çalışır."],"answer":1,"answerLetter":"B","solution":"Koni hücreleri aydınlıkta renkli ve ayrıntılı görmeden sorumludur."},
-    {"id":6,"difficulty":"medium","category":"Kulak","question":"Orta kulaktaki kemikçiklerin temel görevi aşağıdakilerden hangisidir?","options":["Ses titreşimlerini güçlendirerek iç kulağa iletmek","Dengeyi sağlamak","İşitme sinirini üretmek","Salyangoz sıvısını salgılamak","Kulak zarını oluşturmak"],"answer":0,"answerLetter":"A","solution":"Çekiç, örs ve üzengi kemikleri titreşimleri güçlendirerek oval pencereye aktarır."},
-    {"id":7,"difficulty":"medium","category":"İşitme","question":"Ses titreşimlerinin sinirsel uyarıya dönüştürüldüğü yapı aşağıdakilerden hangisidir?","options":["Kulak kepçesi","Östaki borusu","Salyangozdaki korti organı","Yarım daire kanalları","Kulak zarı"],"answer":2,"answerLetter":"C","solution":"Korti organındaki mekanoreseptörler titreşimleri sinirsel impulsa çevirir."},
-    {"id":8,"difficulty":"hard","category":"Denge","question":"İç kulaktaki tulumcuk ve kesecik öncelikle hangi uyaranı algılar?","options":["Doğrusal hareket ve yer çekimi","Sesin şiddeti","Işık dalga boyu","Koku molekülleri","Kan basıncı"],"answer":0,"answerLetter":"A","solution":"Tulumcuk ve kesecik doğrusal ivmeyi ve başın yer çekimine göre konumunu algılar."},
-    {"id":9,"difficulty":"easy","category":"Burun","question":"Koku reseptörlerinin bulunduğu bölge aşağıdakilerden hangisidir?","options":["Burun boşluğunun üst kısmı","Yutak","Gırtlak","Östaki borusu","Salyangoz"],"answer":0,"answerLetter":"A","solution":"Koku reseptörleri burun boşluğunun üst kısmındaki koku epiteline yerleşmiştir."},
-    {"id":10,"difficulty":"medium","category":"Koku","question":"Koku moleküllerinin algılanabilmesi için öncelikle hangi ortamda çözünmesi gerekir?","options":["Koku epiteli mukusunda","Kan plazmasında","Gözyaşında","Eklem sıvısında","Kemik iliğinde"],"answer":0,"answerLetter":"A","solution":"Koku molekülleri mukusta çözünerek reseptör hücrelerini uyarır."},
-    {"id":11,"difficulty":"easy","category":"Dil","question":"Tat tomurcuklarında bulunan reseptörler hangi uyaranı algılar?","options":["Çözünmüş kimyasal maddeler","Işık","Basınç dalgaları","Kas gerilimi","Sıcaklık değişimi dışında hiçbir uyaranı"],"answer":0,"answerLetter":"A","solution":"Tat reseptörleri tükürükte çözünmüş kimyasal maddeleri algılar."},
-    {"id":12,"difficulty":"medium","category":"Tat ve koku","question":"Burun tıkalıyken yiyeceklerin tadının daha az alınmasının temel nedeni nedir?","options":["Tat tomurcuklarının yok olması","Koku duyusunun tat algısına katkı sağlaması","Dil kaslarının çalışmaması","Tükürük salgısının tamamen durması","İşitme sinirinin baskılanması"],"answer":1,"answerLetter":"B","solution":"Lezzet algısı tat ve kokunun birlikte değerlendirilmesine dayanır."},
-    {"id":13,"difficulty":"medium","category":"Deri","question":"Derideki termoreseptörler aşağıdakilerden hangisini algılar?","options":["Sıcaklık değişimlerini","Işık dalgalarını","Ses frekanslarını","Kan grubunu","Hormon düzeyini"],"answer":0,"answerLetter":"A","solution":"Termoreseptörler sıcak ve soğuk uyaranlarını algılar."},
-    {"id":14,"difficulty":"hard","category":"Deri","question":"Ağrı reseptörlerinin canlı açısından en önemli işlevi aşağıdakilerden hangisidir?","options":["Dokulara zarar verebilecek durumlara karşı uyarı sağlamak","Renkleri ayırt etmek","Dengeyi sağlamak","Kanı pıhtılaştırmak","Kasları sürekli gevşetmek"],"answer":0,"answerLetter":"A","solution":"Ağrı duyusu, doku hasarı veya hasar riski konusunda koruyucu uyarı oluşturur."},
-    {"id":15,"difficulty":"medium","category":"Duyu reseptörleri","question":"Mekanoreseptörler aşağıdaki uyaranlardan hangisine duyarlıdır?","options":["Basınç ve titreşim","Işık","Kimyasal moleküller","Hormonlar","Kan glikozu"],"answer":0,"answerLetter":"A","solution":"Mekanoreseptörler basınç, dokunma, titreşim ve gerilme gibi mekanik uyaranları algılar."},
-    {"id":16,"difficulty":"hard","category":"Görme kusurları","question":"Miyop bir bireyde görüntü retinanın neresinde oluşur ve hangi mercek kullanılır?","options":["Retinanın arkasında, ince kenarlı mercek","Retinanın önünde, kalın kenarlı mercek","Retinanın önünde, ince kenarlı mercek","Retinanın arkasında, kalın kenarlı mercek","Sarı benekte, silindirik mercek"],"answer":1,"answerLetter":"B","solution":"Miyopta görüntü retinanın önünde oluşur; kalın kenarlı (ıraksak) mercekle düzeltilir."},
-    {"id":17,"difficulty":"hard","category":"Görme kusurları","question":"Hipermetrop bir bireyde görüntünün retinanın arkasında oluşmasını düzeltmek için hangi mercek kullanılır?","options":["Kalın kenarlı mercek","İnce kenarlı mercek","Düzlem ayna","Silindirik mercek dışında hiçbir mercek","Renkli mercek"],"answer":1,"answerLetter":"B","solution":"Hipermetropta görüntüyü öne taşımak için ince kenarlı (yakınsak) mercek kullanılır."},
-    {"id":18,"difficulty":"medium","category":"Duyu adaptasyonu","question":"Bir kokunun bir süre sonra daha az hissedilmesi aşağıdakilerden hangisiyle açıklanır?","options":["Reseptörlerin aynı uyarana duyarlılığının azalması","Koku moleküllerinin ışığa dönüşmesi","Beynin tamamen çalışmayı bırakması","Tat tomurcuklarının çoğalması","Kulak zarının titreşmesi"],"answer":0,"answerLetter":"A","solution":"Sürekli uyarıda reseptör duyarlılığı azalabilir; bu durum duyusal adaptasyondur."},
-    {"id":19,"difficulty":"hard","category":"Duyu yolları","question":"Duyu reseptöründe oluşan uyarının merkezi sinir sistemine taşınmasında aşağıdakilerden hangisi görev alır?","options":["Duyu nöronu","Motor nöron","Hormon bezi","Alyuvar","Trombosit"],"answer":0,"answerLetter":"A","solution":"Duyu nöronları reseptörlerden aldıkları uyarıyı merkezi sinir sistemine taşır."},
-    {"id":20,"difficulty":"hard","category":"Duyu organları","question":"Kör nokta ile ilgili aşağıdakilerden hangisi doğrudur?","options":["Görme sinirinin gözden çıktığı yerde fotoreseptör bulunmaz.","Koni hücrelerinin en yoğun olduğu bölgedir.","İrisin bulunduğu bölgedir.","İşitme reseptörlerinin bulunduğu alandır.","Her zaman renkli görüntünün oluştuğu yerdir."],"answer":0,"answerLetter":"A","solution":"Görme sinirinin çıktığı optik diskte fotoreseptör olmadığı için kör nokta oluşur."}
+  "id": "ayt-biyoloji-duyu-organlari-test-1",
+  "title": "Duyu Organları Testi",
+  "lesson": "AYT Biyoloji",
+  "description": "Duyu organları konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "İnsan gözünde ışığa duyarlı reseptörler hangi tabakada bulunur?",
+      "options": [
+        "Sert tabaka",
+        "Ağ tabaka",
+        "Damar tabaka",
+        "Saydam tabaka",
+        "İris"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Çubuk ve koni hücreleri ağ tabakada (retina) bulunur."
+    },
+    {
+      "id": 2,
+      "question": "Loş ışıkta görmeyi sağlayan ve yapısında rodopsin bulunan reseptörler aşağıdakilerden hangisidir?",
+      "options": [
+        "Koni hücreleri",
+        "Corti hücreleri",
+        "Tat hücreleri",
+        "Kirpiksi cisim hücreleri",
+        "Çubuk hücreleri"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Çubuk hücreleri az ışıkta çalışır. Rodopsinin yapımı için A vitamini gerekir."
+    },
+    {
+      "id": 3,
+      "question": "Koni hücrelerinin en yoğun bulunduğu ve görüntünün en net oluştuğu bölge aşağıdakilerden hangisidir?",
+      "options": [
+        "Kör nokta",
+        "Kornea",
+        "İris",
+        "Sarı benek",
+        "Göz bebeği"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Sarı benekte koni hücreleri yoğundur. Kör noktada reseptör bulunmaz."
+    },
+    {
+      "id": 4,
+      "question": "Optik sinirlerin gözden çıktığı ve reseptör bulunmadığı için görüntü algılanmayan yer aşağıdakilerden hangisidir?",
+      "options": [
+        "Sarı benek",
+        "Kirpiksi cisim",
+        "Mercek",
+        "Kör nokta",
+        "Göz akı"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Kör noktada çubuk ve koni hücresi bulunmaz."
+    },
+    {
+      "id": 5,
+      "question": "Uzağa bakan bir insan yakındaki bir kitaba baktığında gözünde aşağıdakilerden hangisi gerçekleşir?",
+      "options": [
+        "Kirpiksi kaslar gevşer, mercek incelir.",
+        "Kirpiksi kaslar kasılır, mercek kalınlaşır.",
+        "Kirpiksi kaslar kasılır, mercek incelir.",
+        "Kirpiksi kaslar gevşer, mercek kalınlaşır.",
+        "Mercek değişmez, kornea kalınlaşır."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Kaslar kasılınca mercek bağları gevşer; mercek kalınlaşır ve kırıcılığı artar."
+    },
+    {
+      "id": 6,
+      "question": "Uzaktaki cisimlerden gelen ışınlar bir gözde retinanın önünde odaklanıyor.\nBu göz kusuru ve düzeltilmesinde kullanılan mercek aşağıdakilerden hangisidir?",
+      "options": [
+        "Miyop, ince kenarlı mercek",
+        "Hipermetrop, ince kenarlı mercek",
+        "Miyop, kalın kenarlı mercek",
+        "Hipermetrop, kalın kenarlı mercek",
+        "Astigmat, ince kenarlı mercek"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Görüntünün retinanın önüne düştüğü kusur miyopidir. Kalın kenarlı mercek ışınları dağıtarak görüntüyü geriye taşır.",
+      "image": "gorseller/ayt/aytBiyoloji/duyu-06.png",
+      "imageQuestion": "Şekildeki göz kusuru ve düzeltilmesinde kullanılan mercek aşağıdakilerden hangisidir?"
+    },
+    {
+      "id": 7,
+      "question": "Yaşlanmaya bağlı olarak göz merceğinin esnekliğini kaybetmesiyle ortaya çıkan göz kusuru aşağıdakilerden hangisidir?",
+      "options": [
+        "Presbitlik",
+        "Miyopluk",
+        "Astigmatlık",
+        "Renk körlüğü",
+        "Katarakt"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Presbitlikte göz uyumu zorlaşır ve yakın net görülemez. Kataraktta ise mercek saydamlığını kaybeder."
+    },
+    {
+      "id": 8,
+      "question": "Korneanın veya göz merceğinin yüzey eğriliğinin düzgün olmamasından kaynaklanan göz kusuru hangisidir?",
+      "options": [
+        "Presbitlik",
+        "Hipermetropluk",
+        "Şaşılık",
+        "Astigmatlık",
+        "Miyopluk"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Işınlar tek noktada odaklanamaz ve görüntü bulanıklaşır. Silindirik mercekle düzeltilir."
+    },
+    {
+      "id": 9,
+      "question": "Işığın gözde izlediği yol aşağıdakilerin hangisinde doğru verilmiştir?",
+      "options": [
+        "Kornea → mercek → göz bebeği → camsı cisim → retina",
+        "Göz bebeği → kornea → mercek → retina → camsı cisim",
+        "Kornea → göz bebeği → mercek → camsı cisim → retina",
+        "Kornea → camsı cisim → mercek → göz bebeği → retina",
+        "Mercek → kornea → göz bebeği → camsı cisim → retina"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Işık önce saydam tabakada kırılır, göz bebeğinden geçip mercekte tekrar kırılır."
+    },
+    {
+      "id": 10,
+      "question": "Orta kulaktaki kemiklerin kulak zarından oval pencereye doğru sıralanışı aşağıdakilerden hangisidir?",
+      "options": [
+        "Örs, çekiç, üzengi",
+        "Üzengi, örs, çekiç",
+        "Çekiç, örs, üzengi",
+        "Çekiç, üzengi, örs",
+        "Örs, üzengi, çekiç"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Çekiç kulak zarına, üzengi oval pencereye bağlıdır."
+    },
+    {
+      "id": 11,
+      "question": "Orta kulaktaki basıncı dış ortamın basıncıyla dengeleyen yapı aşağıdakilerden hangisidir?",
+      "options": [
+        "Oval pencere",
+        "Yarım daire kanalları",
+        "Kulak yolu",
+        "Salyangoz",
+        "Östaki borusu"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Östaki borusu orta kulağı yutağa bağlar. Yutkunmayla açılarak basıncı dengeler."
+    },
+    {
+      "id": 12,
+      "question": "Ses titreşimlerinin impulsa dönüştürüldüğü yapı aşağıdakilerden hangisidir?",
+      "options": [
+        "Kulak zarı",
+        "Corti organı",
+        "Tulumcuk",
+        "Östaki borusu",
+        "Üzengi kemiği"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Corti organı salyangozda bulunur ve mekanoreseptör içerir."
+    },
+    {
+      "id": 13,
+      "question": "Başın dönme hareketlerinin algılanmasında görevli iç kulak yapısı aşağıdakilerden hangisidir?",
+      "options": [
+        "Salyangoz",
+        "Corti organı",
+        "Oval pencere",
+        "Östaki borusu",
+        "Yarım daire kanalları"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Dönme sırasında kanallardaki sıvının hareketi reseptörleri uyarır."
+    },
+    {
+      "id": 14,
+      "question": "Tulumcuk ve kesecikte bulunan, yer çekimine göre başın konumunun algılanmasına yardım eden kalsiyum karbonat tanecikleri hangi adla bilinir?",
+      "options": [
+        "Osteosit",
+        "Otolit",
+        "Rodopsin",
+        "Endolenf",
+        "Hemoglobin"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Otolitler (kulak taşları) baş eğildiğinde yer değiştirerek reseptörlerdeki silleri uyarır."
+    },
+    {
+      "id": 15,
+      "question": "İşitme olayında sırasıyla aşağıdaki yapılardan hangisi diğerlerinden sonra uyarılır veya titreşir?",
+      "options": [
+        "Corti organı",
+        "Oval pencere",
+        "Kulak zarı",
+        "Çekiç kemiği",
+        "Üzengi kemiği"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Titreşim kulak zarı, çekiç-örs-üzengi ve oval pencereden sonra salyangozdaki Corti organına ulaşır."
+    },
+    {
+      "id": 16,
+      "question": "Nezle olan bir kişinin yemeklerin tadını yeterince alamamasının başlıca nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Tat tomurcuklarının tamamen yok olması",
+        "Talamusun çalışmasının durması",
+        "Tükürükteki amilazın bozulması",
+        "Dildeki kasların kasılamaması",
+        "Koku reseptörlerine yeterli tanecik ulaşamaması"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Lezzet algısında tat ve koku birlikte rol oynar. Mukus artışı koku taneciklerinin reseptöre ulaşmasını zorlaştırır."
+    },
+    {
+      "id": 17,
+      "question": "Tat ve koku duyularıyla ilgili,\nI. Reseptörleri kemoreseptördür.\nII. Uyaran maddelerin sıvıda çözünmesi gerekir.\nIII. İkisinin impulsları da beyin kabuğundan önce talamusa uğrar.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Koku impulsları talamusa uğramadan ilgili merkeze gider."
+    },
+    {
+      "id": 18,
+      "question": "Aynı kokunun bulunduğu ortamda bir süre kalan kişinin kokuyu artık algılamamasının nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Koku reseptörlerinin çabuk uyum sağlaması",
+        "Koku taneciklerinin hemen yok olması",
+        "Koku reseptörlerinin ölmesi",
+        "Koku sinirlerinin kopması",
+        "Mukus salgısının tamamen durması"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Koku reseptörleri aynı uyarana kısa sürede alışır; farklı bir koku ise algılanabilir."
+    },
+    {
+      "id": 19,
+      "question": "Deride basınç, dokunma ve titreşim gibi uyarıları alan reseptörler hangi gruptadır?",
+      "options": [
+        "Fotoreseptör",
+        "Kemoreseptör",
+        "Termoreseptör",
+        "Mekanoreseptör",
+        "Osmoreseptör"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Mekanoreseptörler fiziksel etkiyle şekil değişikliğine duyarlıdır; Pacini ve Meissner cisimcikleri örnektir."
+    },
+    {
+      "id": 20,
+      "question": "Deride bulunan aşağıdaki yapılardan hangisi epidermiste (üst deri) bulunmaz?",
+      "options": [
+        "Kan damarı",
+        "Keratin",
+        "Melanosit",
+        "Epitel hücresi",
+        "Serbest sinir ucu"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Kan damarları alt deridedir; epidermis difüzyonla beslenir."
+    }
   ]
 }

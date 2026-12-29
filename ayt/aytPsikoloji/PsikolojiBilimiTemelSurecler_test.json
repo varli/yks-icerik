@@ -6,25 +6,287 @@
   "questionCount": 20,
   "version": 1,
   "questions": [
-    {"id":1,"difficulty":"orta","category":"Psikolojinin konusu","question":"Psikoloji temel olarak neyi inceler?","options":["Davranışları ve zihinsel süreçleri","Sadece biyolojik organları","Yalnızca toplumsal kurumları","Ekonomik üretimi","Dil kurallarını"],"answer":0,"answerLetter":"A","solution":"Psikoloji, bireylerin davranışlarını ve zihinsel süreçlerini bilimsel yollarla inceler."},
-    {"id":2,"difficulty":"orta","category":"Bilimsel yöntem","question":"Bir araştırmada test edilmek üzere ileri sürülen geçici açıklamaya ne ad verilir?","options":["Hipotez","Kuram","Değişken","Örneklem","Gözlem"],"answer":0,"answerLetter":"A","solution":"Sınanabilir geçici açıklama hipotezdir."},
-    {"id":3,"difficulty":"orta","category":"Araştırma yöntemleri","question":"Araştırmacının davranışı doğal ortamında sistemli biçimde izlemesi hangi yöntemdir?","options":["Gözlem","Anket","Deney","Vaka incelemesi","Korelasyon"],"answer":0,"answerLetter":"A","solution":"Davranışı doğal ortamında izleme yöntemi gözlemdir."},
-    {"id":4,"difficulty":"orta","category":"Araştırma yöntemleri","question":"İki değişken arasındaki ilişkinin derecesini inceleyen yöntem hangisidir?","options":["Korelasyon","Deney","Gözlem","Görüşme","İçgörü"],"answer":0,"answerLetter":"A","solution":"Korelasyon, değişkenler arasındaki ilişkinin yönünü ve gücünü gösterir."},
-    {"id":5,"difficulty":"orta","category":"Deney","question":"Deneyde araştırmacının değiştirdiği değişkene ne ad verilir?","options":["Bağımsız değişken","Bağımlı değişken","Kontrol grubu","Örneklem","Sabit"],"answer":0,"answerLetter":"A","solution":"Araştırmacının etkisini incelemek üzere değiştirdiği değişken bağımsız değişkendir."},
-    {"id":6,"difficulty":"orta","category":"Deney","question":"Deney sonucunda ölçülen ve bağımsız değişkenden etkilenen değişken hangisidir?","options":["Bağımlı değişken","Bağımsız değişken","Kontrol değişkeni","Hipotez","Evren"],"answer":0,"answerLetter":"A","solution":"Sonuç olarak ölçülen değişken bağımlı değişkendir."},
-    {"id":7,"difficulty":"orta","category":"Duyum","question":"Duyu organlarının çevreden gelen uyarıcıları almasına ne ad verilir?","options":["Duyum","Algı","Öğrenme","Bellek","Güdülenme"],"answer":0,"answerLetter":"A","solution":"Uyarıcıların duyu organlarınca alınması duyum sürecidir."},
-    {"id":8,"difficulty":"orta","category":"Algı","question":"Duyusal bilgilerin anlamlandırılması hangi süreçtir?","options":["Algı","Duyum","Refleks","Kodlama","Güdü"],"answer":0,"answerLetter":"A","solution":"Duyumların seçilip örgütlenerek anlamlandırılması algıdır."},
-    {"id":9,"difficulty":"orta","category":"Dikkat","question":"Çevredeki çok sayıdaki uyarıcıdan birine odaklanmaya ne ad verilir?","options":["Dikkat","Duyum","Unutma","Koşullanma","Güdü"],"answer":0,"answerLetter":"A","solution":"Uyarıcılar arasından birine yönelme ve odaklanma dikkat sürecidir."},
-    {"id":10,"difficulty":"orta","category":"Bellek","question":"Bilginin öğrenilmesi, saklanması ve hatırlanması süreçlerinin tümü hangi kavramla ilgilidir?","options":["Bellek","Algı","Duygu","Refleks","Tutum"],"answer":0,"answerLetter":"A","solution":"Bellek, bilgilerin kodlanması, depolanması ve geri getirilmesini kapsar."},
-    {"id":11,"difficulty":"orta","category":"Düşünme","question":"Bir problemi çözmek için zihinsel işlemler yapmaya ne ad verilir?","options":["Düşünme","Duyum","Refleks","Olgunlaşma","Koşullanma"],"answer":0,"answerLetter":"A","solution":"Bilgileri zihinsel olarak işleyip sonuca ulaşma düşünme sürecidir."},
-    {"id":12,"difficulty":"orta","category":"Problem çözme","question":"Probleme daha önce öğrenilmiş bir çözüm yolunun uygulanması hangi stratejidir?","options":["Algoritma","İçgüdü","Duyum","Yansıtma","Bastırma"],"answer":0,"answerLetter":"A","solution":"Belirli ve sistemli çözüm adımlarının uygulanmasına algoritma denir."},
-    {"id":13,"difficulty":"orta","category":"Zekâ","question":"Zekâ aşağıdakilerden hangisini kapsar?","options":["Öğrenme, problem çözme ve uyum sağlama yeteneğini","Sadece ezber gücünü","Yalnızca fiziksel gücü","Duyguların yokluğunu","Sabit bir refleksi"],"answer":0,"answerLetter":"A","solution":"Zekâ, öğrenme, problem çözme ve yeni durumlara uyum sağlama kapasitesidir."},
-    {"id":14,"difficulty":"orta","category":"Duygu","question":"Duyguların temel işlevlerinden biri aşağıdakilerden hangisidir?","options":["Bireyi önemli durumlara hazırlamak","Tüm davranışları engellemek","Bilgiyi tamamen silmek","Algıyı yok etmek","Öğrenmeyi imkânsızlaştırmak"],"answer":0,"answerLetter":"A","solution":"Duygular, bireyin tehdit veya fırsatlara uygun tepki vermesine yardımcı olur."},
-    {"id":15,"difficulty":"orta","category":"Tutum","question":"Bir kişi veya konuya yönelik duygu, düşünce ve davranış eğilimine ne ad verilir?","options":["Tutum","Duyum","Refleks","Bellek","Zekâ"],"answer":0,"answerLetter":"A","solution":"Tutum, bir nesne veya kişiye yönelik öğrenilmiş değerlendirme ve davranış eğilimidir."},
-    {"id":16,"difficulty":"orta","category":"Gelişim","question":"Bireyin kalıtım ve çevrenin etkisiyle zaman içinde değişmesine ne ad verilir?","options":["Gelişim","Duyum","Koşullanma","Refleks","Algı"],"answer":0,"answerLetter":"A","solution":"Bireyin yaşam boyunca geçirdiği düzenli değişim süreci gelişimdir."},
-    {"id":17,"difficulty":"orta","category":"Kalıtım-çevre","question":"Psikolojik özelliklerin oluşumunda aşağıdakilerden hangisi etkilidir?","options":["Kalıtım ve çevrenin etkileşimi","Yalnızca yaş","Sadece beslenme","Tek bir olay","Hiçbir faktör"],"answer":0,"answerLetter":"A","solution":"Davranış ve kişilik özellikleri çoğunlukla kalıtım ile çevrenin etkileşimiyle biçimlenir."},
-    {"id":18,"difficulty":"orta","category":"Etik","question":"Psikoloji araştırmalarında katılımcıların zarar görmemesi hangi ilkeyle ilgilidir?","options":["Etik ilke","Korelasyon","Hipotez","Örnekleme","Genelleme"],"answer":0,"answerLetter":"A","solution":"Katılımcı güvenliği, bilgilendirilmiş onam ve gizlilik psikolojik araştırma etiğinin parçalarıdır."},
-    {"id":19,"difficulty":"orta","category":"Psikolojinin alt dalları","question":"Bireylerin ruhsal sorunlarını değerlendirme ve tedavi etmeyle ilgilenen alan hangisidir?","options":["Klinik psikoloji","Sosyal psikoloji","Endüstri psikolojisi","Gelişim psikolojisi","Deneysel psikoloji"],"answer":0,"answerLetter":"A","solution":"Klinik psikoloji, psikolojik sorunların değerlendirilmesi ve tedavisiyle ilgilenir."},
-    {"id":20,"difficulty":"zor","category":"Temel süreçler","question":"Aşağıdakilerden hangisi yanlıştır?","options":["Algı, duyusal bilgilerin anlamlandırılmasıdır","Korelasyon nedenselliği kesin olarak kanıtlar","Bellek kodlama ve geri getirmeyi içerir","Dikkat seçici odaklanmadır","Psikoloji davranış ve zihinsel süreçleri inceler"],"answer":1,"answerLetter":"B","solution":"Korelasyon değişkenler arasında ilişki gösterir; tek başına nedenselliği kesin olarak kanıtlamaz."}
+    {
+      "id": 1,
+      "question": "Bir psikolog, \"Zihnin hangi parçalardan oluştuğu değil, insanın çevresine uyum sağlamasında ne işe yaradığı araştırılmalıdır.\" demektedir.\n\nBu görüş aşağıdaki yaklaşımlardan hangisine aittir?",
+      "options": [
+        "Yapısalcılık",
+        "Davranışçılık",
+        "İşlevselcilik",
+        "Psikanaliz",
+        "Gestalt"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Zihnin ne işe yaradığını, uyumdaki görevini soran yaklaşım işlevselciliktir (William James). Yapısalcılık ise bilincin ögelerini araştırır."
+    },
+    {
+      "id": 2,
+      "question": "Bir araştırmacı, insanın iç yaşantılarının bilimsel olarak gözlenemeyeceğini, bu yüzden psikolojinin yalnızca uyarıcı ile tepki arasındaki bağı incelemesi gerektiğini savunmaktadır.\n\nBu araştırmacının aşağıdaki yöntemlerden hangisini reddetmesi beklenir?",
+      "options": [
+        "İçebakış",
+        "Deney",
+        "Sistematik gözlem",
+        "Tepki süresi ölçümü",
+        "Hayvan davranışlarını inceleme"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Anlatılan yaklaşım davranışçılıktır. Davranışçılar, kişinin kendi zihnini anlatmasına dayanan içebakışı öznel bularak reddeder."
+    },
+    {
+      "id": 3,
+      "question": "Aynı çocuğun kardeşine sürekli vurmasını üç psikolog şöyle yorumlamıştır:\n\nI. Vurduğunda istediği oyuncağı aldığı için bu davranış pekişmiştir.\nII. Bilinçdışındaki kıskançlık ve saldırganlık dürtüsünün dışa vurumudur.\nIII. Kardeşinin niyetini yanlış yorumladığı için böyle davranmaktadır.\n\nBu yorumlar sırasıyla hangi yaklaşımlara aittir?",
+      "options": [
+        "Davranışçı - psikanalitik - bilişsel",
+        "Davranışçı - insancıl - bilişsel",
+        "Bilişsel - psikanalitik - davranışçı",
+        "Psikanalitik - bilişsel - insancıl",
+        "Biyolojik - psikanalitik - davranışçı"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Pekişme davranışçılığın, bilinçdışı dürtüler psikanalizin, yorumlama gibi zihinsel süreçler bilişsel yaklaşımın açıklamasıdır."
+    },
+    {
+      "id": 4,
+      "question": "Bir danışman, görüşmelerinde kişiyi yargılamadan dinlemekte; onun özgür seçimler yapabilen, gizil güçlerini geliştirebilecek bir varlık olduğunu vurgulamaktadır.\n\nDanışman aşağıdaki yaklaşımlardan hangisini benimsemiştir?",
+      "options": [
+        "Yapısalcılık",
+        "Davranışçılık",
+        "İnsancıl yaklaşım",
+        "Biyolojik yaklaşım",
+        "Psikanaliz"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Özgür seçim, kişinin değerli görülmesi ve gizil güçlerini gerçekleştirmesi insancıl (hümanistik) yaklaşımın temel düşünceleridir."
+    },
+    {
+      "id": 5,
+      "question": "\"Kahvenin tepki süresine etkisi\" araştırmasında birinci gruba kahve, ikinci gruba kafeinsiz kahve verilmiş; ardından iki grubun ekrandaki ışığa tepki süresi ölçülmüştür.\n\nBu araştırmanın bağımlı değişkeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Işığa tepki süresi",
+        "Kafein alınması",
+        "Ekrandaki ışığın rengi",
+        "Gruplardaki kişi sayısı",
+        "Kafeinsiz kahve verilen grup"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Bağımlı değişken, etkilenmesi beklenen ve ölçülen değişkendir. Kafein bağımsız değişken, kafeinsiz kahve içen grup kontrol grubudur."
+    },
+    {
+      "id": 6,
+      "question": "Bir araştırmacı, yeni bir çalışma tekniğinin başarıyı artırıp artırmadığını sınamak için tekniği gönüllü ve çok başarılı öğrencilere uygulamış, sonuçları sınıfın geri kalanıyla karşılaştırmıştır.\n\nBu araştırmanın temel hatası aşağıdakilerden hangisidir?",
+      "options": [
+        "Bağımlı değişkenin ölçülmemesi",
+        "Kontrol grubunun hiç bulunmaması",
+        "Grupların başlangıçta benzer olmaması",
+        "Bağımsız değişkenin bulunmaması",
+        "Sonuçların sayısal olması"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Deney ve kontrol grupları, araştırılan değişken dışında benzer olmalıdır. Fark, teknikten değil öğrencilerin zaten başarılı olmasından kaynaklanabilir."
+    },
+    {
+      "id": 7,
+      "question": "Bir araştırmada dondurma satışları ile suda boğulma olayları arasında +0,80 korelasyon bulunmuştur.\n\nBu bulguyla ilgili aşağıdaki yorumlardan hangisi doğrudur?",
+      "options": [
+        "Dondurma yemek boğulmaya neden olur.",
+        "Dondurma satışı artarken boğulmalar azalır.",
+        "İkisi birlikte artar; ama biri ötekinin nedeni olmayabilir.",
+        "İki değişken arasında ilişki yoktur.",
+        "Boğulma olayları dondurma satışını artırır."
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Korelasyon neden-sonuç göstermez. Burada ikisini de artıran üçüncü bir etken, sıcak hava olabilir."
+    },
+    {
+      "id": 8,
+      "question": "Dört araştırmada bulunan korelasyon katsayıları şöyledir: K: +0,45, L: -0,82, M: +0,70, N: -0,10.\n\nBuna göre en güçlü ve en zayıf ilişki hangi araştırmalarda bulunmuştur?",
+      "options": [
+        "En güçlü M, en zayıf L",
+        "En güçlü L, en zayıf N",
+        "En güçlü M, en zayıf N",
+        "En güçlü L, en zayıf K",
+        "En güçlü K, en zayıf L"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "İlişkinin gücü katsayının işaretine değil, sıfıra uzaklığına bakılarak bulunur. 0,82 en büyük, 0,10 en küçük değerdir.",
+      "image": "gorseller/ayt/aytPsikoloji/psi1-08.png",
+      "imageQuestion": "Tablodaki korelasyonlara göre en güçlü ve en zayıf ilişki hangi araştırmalarda bulunmuştur?"
+    },
+    {
+      "id": 9,
+      "question": "Bir psikolog, aynı 50 çocuğun dil gelişimini 2 yaşından 12 yaşına kadar her yıl ölçmüştür.\n\nBu araştırma türü aşağıdakilerden hangisidir?",
+      "options": [
+        "Kesitsel araştırma",
+        "Olay incelemesi",
+        "Laboratuvar deneyi",
+        "Boylamsal araştırma",
+        "Tarama"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Aynı kişiler uzun süre izlendiği için boylamsal araştırmadır. Farklı yaş grupları aynı anda karşılaştırılsaydı kesitsel olurdu."
+    },
+    {
+      "id": 10,
+      "question": "Çok ender görülen bir bellek kaybı yaşayan tek bir hastanın yaşam öyküsü, test sonuçları ve günlük davranışları yıllarca ayrıntılı biçimde incelenmiştir.\n\nBu yöntemin en önemli sınırlılığı aşağıdakilerden hangisidir?",
+      "options": [
+        "Derinlemesine bilgi verememesi",
+        "Yalnızca hayvanlara uygulanabilmesi",
+        "Test sonuçlarından yararlanılamaması",
+        "Çok sayıda kişi gerektirmesi",
+        "Sonuçların herkese genellenememesi"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Olay (vaka) incelemesi derin bilgi verir; ancak tek kişiye dayandığı için sonuçları genellemek güçtür."
+    },
+    {
+      "id": 11,
+      "question": "Bir uzman, bir fabrikada çalışanların işe uygun seçilmesi, iş yerindeki stresin azaltılması ve verimin artırılması üzerinde çalışmaktadır.\n\nBu uzman psikolojinin hangi alanında çalışmaktadır?",
+      "options": [
+        "Klinik psikoloji",
+        "Endüstri psikolojisi",
+        "Gelişim psikolojisi",
+        "Psikometri",
+        "Deneysel psikoloji"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "İşe uygun personel seçimi, iş doyumu ve verim endüstri (iş ve örgüt) psikolojisinin konularıdır."
+    },
+    {
+      "id": 12,
+      "question": "Televizyonun sesi 10. düzeydeyken 1 basamak artırılınca fark edilmekte, 40. düzeydeyken ise aynı artış fark edilmemektedir.\n\nBu durum aşağıdaki kavramlardan hangisiyle ilgilidir?",
+      "options": [
+        "Mutlak eşik",
+        "Duyusal uyum",
+        "Algıda değişmezlik",
+        "Yanılsama",
+        "Fark eşiği"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Uyarıcının şiddeti arttıkça değişikliğin fark edilmesi için gereken miktar da artar. Mutlak eşik ise uyarıcının ilk kez fark edildiği en düşük şiddettir."
+    },
+    {
+      "id": 13,
+      "question": "Sessiz bir odada, giderek yükseltilen bir sesin ilk kez duyulabildiği şiddet düzeyi ölçülmüştür.\n\nBu ölçümle belirlenen aşağıdakilerden hangisidir?",
+      "options": [
+        "Fark eşiği",
+        "Duyusal uyum",
+        "Algıda seçicilik",
+        "Derinlik algısı",
+        "Mutlak eşik"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Uyarıcının fark edilebildiği en düşük şiddet mutlak eşiktir. Fark eşiği, iki uyarıcı arasındaki fark edilebilen en küçük farktır."
+    },
+    {
+      "id": 14,
+      "question": "Uzaklaşan bir otobüsün gözümüzdeki görüntüsü giderek küçülür; ama biz otobüsün küçüldüğünü değil, uzaklaştığını düşünürüz.\n\nBu durum aşağıdakilerden hangisine örnektir?",
+      "options": [
+        "Büyüklük değişmezliği",
+        "Renk değişmezliği",
+        "Şekil - zemin ilişkisi",
+        "Fiziksel yanılsama",
+        "Duyusal uyum"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Retinadaki görüntü değiştiği hâlde nesne aynı büyüklükte algılanır. Bu, algıda değişmezliğin bir türüdür."
+    },
+    {
+      "id": 15,
+      "question": "Aynı caddeden geçen üç arkadaştan aç olan lokantaları, ev arayan kiralık ilanlarını, mimar olan binaların cephelerini fark etmiştir.\n\nBu durum aşağıdakilerden hangisiyle açıklanır?",
+      "options": [
+        "Algıda değişmezlikle",
+        "Algıda seçicilikte iç etkenlerle",
+        "Duyum eşiklerinin farklılığıyla",
+        "Algıda seçicilikte dış etkenlerle",
+        "Duyusal uyumla"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Uyarıcılar aynıdır; dikkat edilenler ihtiyaç, amaç ve meslek gibi kişiden gelen iç etkenlere göre değişmiştir."
+    },
+    {
+      "id": 16,
+      "question": "Bir reklam panosunda siyah beyaz bir fotoğrafın içinde yalnızca kırmızı bir şemsiye renkli bırakılmış, yoldan geçenlerin çoğu önce şemsiyeyi fark etmiştir.\n\nDikkati çeken etken aşağıdakilerden hangisidir?",
+      "options": [
+        "Tekrar",
+        "Zıtlık",
+        "Hareket",
+        "Beklenti",
+        "Meslek"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Renkli şemsiye, siyah beyaz çevresiyle karşıtlık oluşturduğu için öne çıkmıştır. Zıtlık dikkati etkileyen dış etkenlerdendir."
+    },
+    {
+      "id": 17,
+      "question": "Bir kâğıda çizilen kesik kesik çizgilere bakan kişiler \"Bir daire görüyorum.\" demiştir.\n\nBu durum aşağıdaki algı örgütlenmesi ilkelerinden hangisiyle açıklanır?",
+      "options": [
+        "Benzerlik",
+        "Yakınlık",
+        "Şekil - zemin",
+        "Tamamlama",
+        "Derinlik"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Eksik çizgilerin zihinde birleştirilip bütün bir biçim olarak görülmesi tamamlama ilkesidir."
+    },
+    {
+      "id": 18,
+      "question": "I. Yüksek ateşi olan bir hastanın boş duvarda böcekler görmesi\nII. Suya sokulan kalemin kırık görünmesi\nIII. Kanıtlara rağmen bütün komşularının kendisini gizlice izlediğine inanma\n\nBu durumlar sırasıyla aşağıdakilerden hangisidir?",
+      "options": [
+        "Sanrı - yanılsama - varsanı",
+        "Yanılsama - varsanı - sanrı",
+        "Varsanı - sanrı - yanılsama",
+        "Varsanı - yanılsama - sanrı",
+        "Sanrı - varsanı - yanılsama"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Uyarıcı yokken algılama varsanı (halüsinasyon), var olan uyarıcıyı yanlış algılama yanılsama (illüzyon), gerçek dışı ve değişmeyen inanç sanrıdır (hezeyan)."
+    },
+    {
+      "id": 19,
+      "question": "Gözleri kapalı bir kişi eline verilen nesnenin sert, soğuk ve pürüzsüz olduğunu hissetmiş; birkaç saniye sonra \"Bu bir cam bardak.\" demiştir.\n\nKişinin \"Bu bir cam bardak.\" demesi aşağıdakilerden hangisine örnektir?",
+      "options": [
+        "Duyum",
+        "Mutlak eşik",
+        "Varsanı",
+        "Duyusal uyum",
+        "Algı"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Sertlik ve soğukluğun duyu organlarıyla alınması duyumdur. Bu verilerin birleştirilip nesneye anlam verilmesi algıdır."
+    },
+    {
+      "id": 20,
+      "question": "I. Canlı rüyaların çoğu REM evresinde görülür.\nII. Uyku sırasında beyin etkinliği tümüyle durur.\nIII. Gece boyunca REM ve REM dışı evreler birbirini izler.\n\nUykuyla ilgili bu bilgilerden hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız III",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Uyurken beyin çalışmayı sürdürür; REM evresinde beyin etkinliği uyanıklığa yakındır. Bu nedenle II yanlıştır."
+    }
   ]
 }

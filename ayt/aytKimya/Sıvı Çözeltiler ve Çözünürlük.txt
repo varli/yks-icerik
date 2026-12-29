@@ -46,7 +46,7 @@
     <ul>
         <li><b>Molarite (M):</b> 1 litre çözeltide çözünmüş olan maddenin mol sayısıdır. Birimi mol/L'dir: <b>M = n / V<sub>(Litre)</sub></b></li>
         <li><b>Molalite (m):</b> 1 kilogram (1000 g) çözücüde çözünmüş olan maddenin mol sayısıdır: <b>m = n<sub>çözünen</sub> / m<sub>çözücü(kg)</sub></b></li>
-        <li><b>Kısım Başına Milyon (PPM):</b> Çok seyreltik çözeltilerde kullanılır. 1 kg veya 1 Litre çözeltideki çözünen maddenin miligram (mg) cinsinden kütlesidir: <b>PPM = (m<sub>çözünen</sub> / m<sub>çözelti</sub>) . 10⁶</b> veya doğrudan <b>mg/kg</b>.</li>
+        <li><b>Kısım Başına Milyon (PPM):</b> Çok seyreltik çözeltilerde kullanılır. 1 kg çözeltideki (seyreltik sulu çözeltilerde yaklaşık 1 litredeki) çözünen maddenin miligram (mg) cinsinden kütlesidir: <b>PPM = (m<sub>çözünen</sub> / m<sub>çözelti</sub>) . 10⁶</b> veya doğrudan <b>mg/kg</b>.</li>
     </ul>
     <div class="highlight-box">
         <strong>💡 ÖSYM'NİN SEVDİĞİ PRATİK FORMÜL ("Denizde Yüzen On Maymun"):</strong>
@@ -55,9 +55,9 @@
     </div>
 
     <h2>2. KOLİGATİF ÖZELLİKLER</h2>
-    <p>Çözeltinin bileşimindeki maddenin kimyasal türüne değil, yalnızca **çözeltideki toplam tanecik (iyon veya molekül) derişimine** bağlı olan özelliklere <b>koligatif özellikler</b> denir. Saf suya uçucu olmayan bir katı (örn: tuz, şeker) eklendiğinde şu değişimler gözlenir:</p>
+    <p>Çözeltinin bileşimindeki maddenin kimyasal türüne değil, yalnızca <strong>çözeltideki toplam tanecik (iyon veya molekül) derişimine</strong> bağlı olan özelliklere <b>koligatif özellikler</b> denir. Saf suya uçucu olmayan bir katı (örn: tuz, şeker) eklendiğinde şu değişimler gözlenir:</p>
     <ul>
-        <li><b>Buhar Basıncı Düşmesi (Raoult Yasası):</b> Çözeltinin buhar basıncı, saf çözücünün buhar basıncı ile çözücünün mol kesrinin çarpımına eşittir: <b>P<sub>çözelti</sub> = P°<sub>çözücü</sub> . X<sub>çözücü</b>. Toplam tanecik derişimi arttıkça buhar basıncı düşer.</li>
+        <li><b>Buhar Basıncı Düşmesi (Raoult Yasası):</b> Çözeltinin buhar basıncı, saf çözücünün buhar basıncı ile çözücünün mol kesrinin çarpımına eşittir: <b>P<sub>çözelti</sub> = P°<sub>çözücü</sub> . X<sub>çözücü</sub></b>. Toplam tanecik derişimi arttıkça buhar basıncı düşer.</li>
         <li><b>Kaynama Noktası Yükselmesi (Ebyuliyoskopi):</b> Saf suya katı eklenirse kaynama noktası saf suyun kaynama noktasının üzerine çıkar. Yükselme miktarı (&Delta;T<sub>k</sub>):
         <br><b>&Delta;T<sub>k</sub> = K<sub>k</sub> . m . i</b> &nbsp; (K<sub>k</sub>: Sabit, m: molalite, i: tanecik/iyon sayısı. Şeker için i=1, NaCl için i=2).</li>
         <li><b>Donma Noktası Alçalması (Kriyoskopi):</b> Çözeltilerin donmaya başlama sıcaklığı saf çözücüden daima daha düşüktür (Kışın yollara tuz dökülmesi, araçlara antifriz konulması). Düşme miktarı (&Delta;T<sub>d</sub>):
@@ -67,8 +67,8 @@
     <h2>3. ÇÖZÜNÜRLÜK VE ÇÖZÜNÜRLÜĞE ETKİ EDEN FAKTÖRLER</h2>
     <p>Belirli bir sıcaklık ve basınçta, 100 gram çözücüde çözünebilen maksimum madde miktarına <b>çözünürlük</b> denir. Çözünürlük maddeler için ayırt edici bir özelliktir. Çözünürlüğe etki eden faktörler şunlardır:</p>
     <ul>
-        <li><b>Sıcaklık:</b> Katı ve sıvıların çözünürlüğü genellikle endotermik (ısı alan) ise sıcaklıkla **artar**, ekzotermik (ısı veren) ise sıcaklıkla **azalır**. Ancak **gazların sudaki çözünürlüğü istisnasız daima ekzotermiktir**; bu yüzden soğuk sularda daha çok gaz (oksijen) çözünür.</li>
-        <li><b>Basınç:</b> Katı ve sıvıların çözünürlüğü basınç değişiminden etkilenmez. **Gazların çözünürlüğü ise basınç arttıkça doğrusal olarak artar** (Gazlı içeceklerin/vurgun olaylarının felsefesi).</li>
+        <li><b>Sıcaklık:</b> Katı ve sıvıların çözünürlüğü genellikle endotermik (ısı alan) ise sıcaklıkla <strong>artar</strong>, ekzotermik (ısı veren) ise sıcaklıkla <strong>azalır</strong>. Ancak <strong>gazların suda çözünmesi genellikle ekzotermiktir ve çözünürlükleri sıcaklık arttıkça azalır</strong>; bu yüzden soğuk sularda daha çok gaz (oksijen) çözünür.</li>
+        <li><b>Basınç:</b> Katı ve sıvıların çözünürlüğü basınç değişiminden etkilenmez. <strong>Gazların çözünürlüğü ise basınç arttıkça doğrusal olarak artar</strong> (Gazlı içeceklerin/vurgun olaylarının felsefesi).</li>
         <li><b>Ortak İyon Etkisi:</b> Bir katının yapısındaki iyonlardan birini içeren başka bir çözeltiye atılması durumunda, çözünürlüğü saf suya kıyasla <b>daima azalır</b>.</li>
     </ul>
 
@@ -129,7 +129,7 @@
         <div class="solution-box">
             <div class="solution-title">✓ Doğru Cevap: B</div>
             <b>Geniş Çözüm Analizi:</b> 
-            <br>• Kaynama noktası yükselmesi (&Delta;T<sub>k</sub>) çözeltideki toplam **tanecik (iyon/molekül) molalitesi** ile doğru orantılıdır.
+            <br>• Kaynama noktası yükselmesi (&Delta;T<sub>k</sub>) çözeltideki toplam <strong>tanecik (iyon/molekül) molalitesi</strong> ile doğru orantılıdır.
             <br>&nbsp;&nbsp;&nbsp;&nbsp; 1) İlk çözelti: 1 kg suda 1 mol şeker (moleküler çözünür, i=1). Toplam tanecik mol sayısı = 1 . 1 = 1 moldür. 1 mol tanecik kaynama noktasını <b>a °C</b> yükseltmiştir.
             <br>&nbsp;&nbsp;&nbsp;&nbsp; 2) İkinci çözelti: MgCl₂ tuzu suda iyonlarına ayrışır: MgCl₂ &rarr; Mg²⁺ + 2Cl⁻ (Toplam 3 iyon verir, i=3).
             <br>• 0.5 mol MgCl₂ çözündüğünde ortama salınan toplam iyon mol sayısı: 0.5 mol . 3 = <b>1.5 mol iyon</b> olur.
@@ -143,7 +143,7 @@
         <ul class="options-list">
             <li>A) Yalnız I</li>
             <li>B) I ve II</li>
-            <li>·C) II ve III</li>
+            <li>C) II ve III</li>
             <li>D) Yalnız III</li>
             <li>E) I, II ve III</li>
         </ul>
@@ -151,14 +151,14 @@
             <div class="solution-title">✓ Doğru Cevap: B</div>
             <b>Geniş Çözüm Analizi:</b> 
             <br>• Gazların çözünürlük karakteristiğini inceleyelim:
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; - I. Öncül: Gazların sudaki çözünme reaksiyonları istisnasız **ekzotermiktir (ısı veren)**. Le Chatelier ilkesi uyarınca sıcaklık artırılırsa denge sola kayar ve gazların çözünürlüğü <b>azalır</b> (Sıcak gazozun asidinin çabuk kaçması). Doğrudur.
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; - II. Öncül: Henry Yasasına göre, bir gazın sıvıdaki çözünürlüğü, sıvının üzerindeki gazın kısmi basıncı ile doğrudan **doğru orantılıdır**. Basınç arttıkça daha çok gaz çözünür. Doğrudur.
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; - I. Öncül: Gazların sudaki çözünme reaksiyonları genellikle <strong>ekzotermiktir (ısı veren)</strong>. Le Chatelier ilkesi uyarınca sıcaklık artırılırsa denge sola kayar ve gazların çözünürlüğü <b>azalır</b> (Sıcak gazozun gazının çabuk kaçması). Doğrudur.
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; - II. Öncül: Henry Yasasına göre, bir gazın sıvıdaki çözünürlüğü, sıvının üzerindeki gazın kısmi basıncı ile doğrudan <strong>doğru orantılıdır</strong>. Basınç arttıkça daha çok gaz çözünür. Doğrudur.
             <br>&nbsp;&nbsp;&nbsp;&nbsp; - III. Öncül: İlk maddede belirttiğimiz gibi gazların çözünmesi endotermik değil, <b>ekzotermiktir</b>. Bu yüzden üçüncü öncül yanlıştır.
         </div>
     </div>
 
     <div class="question-block">
-        <div class="question-title"><b>Soru 5:</b> X tuzunun sudaki çözünürlüğünün sıcaklıkla değişim grafiği endotermik (sıcaklık arttıkça çözünürlük artan) bir eğri göstermektedir. 25°C sıcaklıkta hazırlanan doygun X tuzu çözeltisini **aşırı doymamış** hale getirebilmek için; I. Çözeltiyi ısıtmak, II. Aynı sıcaklıkta saf su eklemek, III. Aynı sıcaklıkta bir miktar daha X katısı çözmek işlemlerinden hangileri tek başına uygulanabilir?</div>
+        <div class="question-title"><b>Soru 5:</b> X tuzunun sudaki çözünürlüğünün sıcaklıkla değişim grafiği endotermik (sıcaklık arttıkça çözünürlük artan) bir eğri göstermektedir. 25°C sıcaklıkta hazırlanan doygun X tuzu çözeltisini <strong>doymamış</strong> hale getirebilmek için; I. Çözeltiyi ısıtmak, II. Aynı sıcaklıkta saf su eklemek, III. Aynı sıcaklıkta bir miktar daha X katısı çözmek işlemlerinden hangileri tek başına uygulanabilir?</div>
         <ul class="options-list">
             <li>A) Yalnız I</li>
             <li>B) I ve II</li>
@@ -170,8 +170,8 @@
             <div class="solution-title">✓ Doğru Cevap: B</div>
             <b>Geniş Çözüm Analizi:</b> 
             <br>• Doygun bir çözeltiyi doymamış hale getirmek, o çözeltinin kapasitesini artırmak ya da içindeki çözünen/çözücü oranını seyreltmek demektir.
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; - I. İşlem: Çözünme endotermik olduğundan çözelti ısıtıldığında (sıcaklık arttığında) suyun madde çözme kapasitesi (çözünürlüğü) artar. Çözelti elindeki mevcut maddeyle doygun kalamaz ve **doymamış** hale gelir. Doğrudur.
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; - II. İşlem: Sabit sıcaklıkta sisteme dışarıdan saf su eklemek çözücü miktarını artırır ve mevcut çözüneni seyreltir. Sistem yeni eklenen su miktarından ötürü daha fazla madde çözebilecek konuma gelir, yani **doymamış** olur. Doğrudur.
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; - I. İşlem: Çözünme endotermik olduğundan çözelti ısıtıldığında (sıcaklık arttığında) suyun madde çözme kapasitesi (çözünürlüğü) artar. Çözelti elindeki mevcut maddeyle doygun kalamaz ve <strong>doymamış</strong> hale gelir. Doğrudur.
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; - II. İşlem: Sabit sıcaklıkta sisteme dışarıdan saf su eklemek çözücü miktarını artırır ve mevcut çözüneni seyreltir. Sistem yeni eklenen su miktarından ötürü daha fazla madde çözebilecek konuma gelir, yani <strong>doymamış</strong> olur. Doğrudur.
             <br>&nbsp;&nbsp;&nbsp;&nbsp; - III. İşlem: Doygun çözeltiye katı eklemek dipte katı birikmesine yol açar, çözeltiyi doymamış yapmaz. Yanlıştır. Cevap I ve II olur.
         </div>
     </div>

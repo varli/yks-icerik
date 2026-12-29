@@ -1,25 +1,294 @@
 {
-  "id":"ayt-cografya-turkiye-nufus-yerlesme-test-1","title":"Türkiye’de Nüfus ve Yerleşme Testi","lesson":"AYT Coğrafya","description":"Türkiye’de nüfus ve yerleşme konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,
-  "questions":[
-    {"id":1,"difficulty":"medium","category":"Nüfus dağılışı","question":"Türkiye’de nüfusun kıyı kesimlerde iç kesimlere göre daha yoğun olmasında aşağıdakilerden hangisi daha etkilidir?","options":["Yükseltinin ve karasallığın kıyılarda fazla olması","İklim koşullarının ve ekonomik faaliyetlerin daha elverişli olması","Tarım alanlarının iç kesimlerde hiç bulunmaması","Kıyılarda su kaynaklarının bulunmaması","Dağların kıyıya paralel uzanmasının nüfusu azaltması"],"answer":1,"answerLetter":"B","solution":"Ilıman iklim, ulaşım, sanayi, ticaret ve turizm kıyılarda nüfus yoğunluğunu artırır."},
-    {"id":2,"difficulty":"easy","category":"Nüfus yoğunluğu","question":"Türkiye’de nüfus yoğunluğunun en fazla olduğu bölge aşağıdakilerden hangisidir?","options":["Doğu Anadolu","Marmara","Karadeniz","Güneydoğu Anadolu","İç Anadolu"],"answer":1,"answerLetter":"B","solution":"Sanayi, ticaret, ulaşım ve hizmetlerin gelişmişliği nedeniyle Marmara nüfus yoğunluğunda öne çıkar."},
-    {"id":3,"difficulty":"medium","category":"Nüfus dağılışı","question":"Aşağıdakilerden hangisi Türkiye’de nüfusun seyrek olduğu alanların ortak özelliklerinden biridir?","options":["Sanayi ve hizmetlerin gelişmiş olması","Ulaşım olanaklarının çok gelişmiş olması","Yükselti ve engebenin fazla olması","Ticaret hacminin yüksek olması","Kıyı turizminin gelişmiş olması"],"answer":2,"answerLetter":"C","solution":"Yükselti ve engebenin fazla olması yerleşmeyi ve ekonomik faaliyetleri sınırlar."},
-    {"id":4,"difficulty":"medium","category":"Nüfus politikaları","question":"Türkiye’de nüfus artış hızını azaltmaya yönelik politikaların uygulandığı dönem için aşağıdakilerden hangisi söylenebilir?","options":["Doğumları teşvik eden kampanyalar yapılmıştır.","Aile planlaması ve nüfus artışını sınırlama öne çıkmıştır.","Ülkeye göç tamamen yasaklanmıştır.","Kırsal nüfusun artırılması temel amaç olmuştur.","Sanayi yatırımları durdurulmuştur."],"answer":1,"answerLetter":"B","solution":"1960’lı yıllardan sonra hızlı nüfus artışının sorunlarını azaltmak için aile planlaması desteklenmiştir."},
-    {"id":5,"difficulty":"hard","category":"Nüfus piramidi","question":"Türkiye’de doğum oranlarının azalması ve yaşlı nüfus oranının artması nüfus piramidinde hangi değişime yol açar?","options":["Tabanın genişlemesine","Tabanın daralmasına ve üst kesimlerin genişlemesine","Orta yaş grubunun yok olmasına","Piramidin tamamen üçgenleşmesine","Nüfusun kesinlikle azalmasına"],"answer":1,"answerLetter":"B","solution":"Doğumların azalması genç nüfus tabanını daraltır; yaşlı nüfusun payı artar."},
-    {"id":6,"difficulty":"medium","category":"Göç","question":"Türkiye’de köyden kente göçün temel nedenlerinden biri aşağıdakilerden hangisidir?","options":["Kentlerde iş ve eğitim olanaklarının fazla olması","Kırsalda sanayinin çok gelişmiş olması","Kentlerde tarım alanlarının geniş olması","Köylerde nüfusun hiç bulunmaması","Kırsalda ulaşımın her yerde daha iyi olması"],"answer":0,"answerLetter":"A","solution":"İş, eğitim, sağlık ve sosyal hizmet olanakları kentlere göçü teşvik eder."},
-    {"id":7,"difficulty":"medium","category":"Göç sonuçları","question":"Kırsal kesimden büyük şehirlere yönelen göçün sonuçlarından biri aşağıdakilerden hangisidir?","options":["Konut ve altyapı sorunlarının artması","Kent nüfusunun azalması","Kırsal alanlarda iş gücünün artması","Tarımda makineleşmenin tamamen durması","Şehirlerde ulaşım ihtiyacının ortadan kalkması"],"answer":0,"answerLetter":"A","solution":"Hızlı ve plansız göç gecekondu, altyapı, ulaşım ve işsizlik sorunlarını artırabilir."},
-    {"id":8,"difficulty":"hard","category":"Yerleşme tipleri","question":"Dağınık yerleşmenin Karadeniz kıyılarında yaygın olmasında aşağıdakilerden hangisi etkilidir?","options":["Düz ve geniş ovaların fazla olması","Engebenin ve su kaynaklarının çokluğu","Kuraklığın belirleyici olması","Tarım alanlarının tamamen yok olması","Nüfusun yalnızca şehirlerde toplanması"],"answer":1,"answerLetter":"B","solution":"Engebeli arazi ve su kaynaklarının yamaçlara dağılması yerleşmelerin dağınık olmasına yol açar."},
-    {"id":9,"difficulty":"medium","category":"Kırsal yerleşme","question":"Türkiye’de toplu yerleşmenin kurak ve su kaynaklarının sınırlı olduğu alanlarda yaygın olmasının nedeni nedir?","options":["Su kaynakları çevresinde toplanma zorunluluğu","Tarımın tamamen sulamasız yapılması","Yükseltinin her yerde fazla olması","Ulaşımın deniz yoluyla sağlanması","Ormanların çok sık olması"],"answer":0,"answerLetter":"A","solution":"Su kaynaklarının sınırlı olması yerleşmelerin su çevresinde toplanmasına neden olur."},
-    {"id":10,"difficulty":"medium","category":"Şehirleşme","question":"Türkiye’de şehirleşme oranının artmasında aşağıdakilerden hangisi doğrudan etkilidir?","options":["Sanayi ve hizmet sektörlerinin gelişmesi","Kırsal nüfusun tamamen yok olması","Tarım alanlarının genişlemesi","Yağışların her yerde artması","Dağların yükselmesi"],"answer":0,"answerLetter":"A","solution":"Sanayi ve hizmetlerin iş gücü talebi şehirleşmeyi hızlandırır."},
-    {"id":11,"difficulty":"hard","category":"Nüfus projeksiyonu","question":"Bir ülkede doğum ve ölüm oranlarının düşük, yaşam süresinin uzun olması aşağıdakilerden hangisini gösterir?","options":["Nüfusun gençleştiğini","Demografik geçişin ileri aşamasında olunduğunu","Kırsal nüfusun arttığını","Bebek ölümlerinin yükseldiğini","Nüfus yoğunluğunun her yerde aynı olduğunu"],"answer":1,"answerLetter":"B","solution":"Düşük doğum ve ölüm oranları demografik geçişin ileri aşamalarına özgüdür."},
-    {"id":12,"difficulty":"medium","category":"Nüfusun niteliği","question":"Türkiye’de eğitim düzeyinin yükselmesi nüfusun hangi özelliğini doğrudan geliştirir?","options":["Nüfusun niteliğini","Yükselti ortalamasını","Yağış miktarını","Toprak verimliliğini","Kıyı uzunluğunu"],"answer":0,"answerLetter":"A","solution":"Eğitim, nüfusun bilgi ve beceri düzeyini yani niteliğini artırır."},
-    {"id":13,"difficulty":"hard","category":"Nüfus hareketleri","question":"Türkiye’de mevsimlik tarım işçilerinin hareketi aşağıdaki göç türlerinden hangisine örnektir?","options":["Sürekli iç göç","Mevsimlik geçici göç","Dış göç","Zorunlu siyasi göç","Beyin göçü"],"answer":1,"answerLetter":"B","solution":"Belirli dönemlerde çalışmak amacıyla yapılan hareketler mevsimlik geçici göçtür."},
-    {"id":14,"difficulty":"medium","category":"Yerleşme fonksiyonu","question":"Bir şehrin gelişmesinde liman faaliyetleri belirleyiciyse bu şehir için hangi fonksiyon öne çıkar?","options":["Ticaret ve ulaşım","Hayvancılık","Madencilik","Orman işletmeciliği","Yaylacılık"],"answer":0,"answerLetter":"A","solution":"Limanlar ticaret ve deniz ulaşımı işlevlerini güçlendirir."},
-    {"id":15,"difficulty":"hard","category":"Şehir fonksiyonları","question":"Üniversitelerin, araştırma merkezlerinin ve teknoparkların yoğun olduğu şehirlerde hangi fonksiyon gelişmiştir?","options":["Eğitim ve teknoloji","Yalnızca tarım","Balıkçılık","Yaylacılık","Ormancılık"],"answer":0,"answerLetter":"A","solution":"Üniversite ve teknoparklar eğitim, araştırma ve teknoloji fonksiyonunu geliştirir."},
-    {"id":16,"difficulty":"medium","category":"Nüfus ve ekonomi","question":"Bir bölgede çalışma çağındaki nüfus oranının yüksek olması aşağıdakilerden hangisi için avantajdır?","options":["Üretim ve ekonomik faaliyetler","Yağış rejimi","Akarsu debisi","Toprak oluşumu","Güneşlenme süresi"],"answer":0,"answerLetter":"A","solution":"Çalışma çağındaki nüfus üretim ve hizmetler için iş gücü oluşturur."},
-    {"id":17,"difficulty":"hard","category":"Göç politikaları","question":"Beyin göçü veren bir ülkede aşağıdakilerden hangisinin görülmesi beklenir?","options":["Nitelikli iş gücü kaybı","Ar-Ge kapasitesinin kesinlikle artması","Eğitimli nüfusun ülkeye dönmesi","Teknolojik üretimin hızla artması","İşgücü niteliğinin yükselmesi"],"answer":0,"answerLetter":"A","solution":"Nitelikli insanların göç etmesi kaynak ülkede insan sermayesi kaybına yol açar."},
-    {"id":18,"difficulty":"medium","category":"Yerleşme koşulları","question":"Türkiye’de yüksek ve engebeli alanlarda yerleşmelerin seyrek olmasında aşağıdakilerden hangisi etkili değildir?","options":["Ulaşımın zor olması","Tarım alanlarının sınırlı olması","İklim koşullarının elverişsizleşmesi","Sanayi ve hizmetlerin gelişmişliği","Yer şekillerinin engebeli olması"],"answer":3,"answerLetter":"D","solution":"Sanayi ve hizmetlerin gelişmişliği nüfusu çeken bir faktördür; seyrekliği açıklamaz."},
-    {"id":19,"difficulty":"hard","category":"Nüfus yoğunluğu","question":"Aritmetik nüfus yoğunluğu aynı olan iki ilin gerçek nüfus yoğunluklarının farklı olabilmesinin nedeni nedir?","options":["Yüz ölçümlerinin ve yerleşilebilir alanlarının farklı olması","İkisinde de nüfusun eşit dağılması","İklimin her yerde aynı olması","Nüfusun yalnızca kıyıda yaşaması","Ekonomik faaliyetlerin bulunmaması"],"answer":0,"answerLetter":"A","solution":"Aritmetik yoğunluk toplam alanla hesaplanır; gerçek yoğunlukta yerleşilebilir alan dikkate alınır."},
-    {"id":20,"difficulty":"hard","category":"Türkiye nüfusu","question":"Türkiye’de nüfusun ekonomik faaliyetlere göre dağılışıyla ilgili aşağıdakilerden hangisi doğrudur?","options":["Sanayi ve hizmetlerin geliştiği merkezler göç alarak nüfuslanabilir.","Ekonomik faaliyetler nüfus dağılışını etkilemez.","Tarımın hiç yapılmadığı yerlerde nüfus kesinlikle yoktur.","Ticaret merkezleri her zaman kırsal yerleşmedir.","Ulaşım ağları nüfus yoğunluğunu azaltır."],"answer":0,"answerLetter":"A","solution":"Ekonomik çekim merkezleri iş olanaklarıyla göç alır ve nüfus yoğunluğunu artırır."}
+  "id": "ayt-cografya-turkiye-nufus-yerlesme-test-1",
+  "title": "Türkiye’de Nüfus ve Yerleşme Testi",
+  "lesson": "AYT Coğrafya",
+  "description": "Türkiye’de nüfus ve yerleşme konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Türkiye'de Cumhuriyet'in ilk yıllarında çok çocuklu ailelerin yol vergisinden muaf tutulmasının nedenleri arasında aşağıdakilerden hangisi yer almaz?",
+      "options": [
+        "Savaşlarda nüfusun azalmış olması",
+        "Tarımda iş gücüne gerek duyulması",
+        "Ülke savunmasının güçlendirilmek istenmesi",
+        "Kentlerde konut fazlası oluşması",
+        "Boş arazilerin üretime açılmak istenmesi"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Uzun savaşlar nüfusu azaltmış, tarım ve savunma için genç nüfusa gereksinim duyulmuştur. Kentlerde konut fazlası böyle bir politikanın gerekçesi değildir."
+    },
+    {
+      "id": 2,
+      "question": "Türkiye'de 1965'te kabul edilen Nüfus Planlaması Hakkında Kanun'un çıkarılmasında aşağıdakilerden hangisi etkili olmuştur?",
+      "options": [
+        "Yaşlı nüfus oranının hızla artması",
+        "Ülke nüfusunun azalmaya başlaması",
+        "Hızlı nüfus artışının kalkınmayı zorlaştırması",
+        "Kentlerden köylere yoğun göç yaşanması",
+        "Tarımda iş gücü açığının büyümesi"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "1950'lerde artış hızı çok yükselmiş; eğitim, sağlık ve istihdam gereksinimi artmıştır. Bu nedenle artış hızını düşürmeye yönelik politikaya geçilmiştir."
+    },
+    {
+      "id": 3,
+      "question": "Grafikte Türkiye'de yıllık nüfus artış hızı (binde) gösterilmiştir.\n\n1935-1940: 17\n1940-1945: 11\n1955-1960: 29\n1985-1990: 22\n2015-2020: 12\n\nBu verilere göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+      "options": [
+        "Bütün dönemlerde nüfus artmıştır.",
+        "Nüfus 1940-1945 arasında azalmıştır.",
+        "Nüfus en fazla 1960'ta olmuştur.",
+        "1985-1990'da nüfus 1955-1960'tan azdır.",
+        "2015-2020'de göç verilmiştir."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Artış hızı bütün dönemlerde sıfırdan büyüktür; hız düşse de nüfus artmaya devam etmiştir. Artış hızının düşmesi nüfusun azaldığı anlamına gelmez.",
+      "image": "gorseller/ayt/aytCografya/trnufus-03.png",
+      "imageQuestion": "Grafikte Türkiye'de bazı dönemlerdeki yıllık nüfus artış hızı (binde) verilmiştir. Buna göre aşağıdakilerden hangisi kesinlikle doğrudur?"
+    },
+    {
+      "id": 4,
+      "question": "Türkiye'de 1950-1960 döneminde nüfus artış hızının çok yükselmesinde aşağıdakilerden hangisinin etkisi en fazladır?",
+      "options": [
+        "Yurt dışına işçi göçünün başlaması",
+        "Doğum kontrolünün serbest bırakılması",
+        "Kadınların çalışma yaşamına yoğun katılımı",
+        "Ortalama evlenme yaşının yükselmesi",
+        "Sağlık koşullarının iyileşmesiyle ölümlerin azalması"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Antibiyotiklerin yaygınlaşması ve salgınlarla mücadele ölüm oranını düşürmüş, doğum oranı ise yüksek kalmıştır. Bu fark artış hızını yükseltmiştir."
+    },
+    {
+      "id": 5,
+      "question": "Aşağıdaki yörelerin hangisinde nüfusun seyrek olmasında kuraklık öne çıkar?",
+      "options": [
+        "Tuz Gölü çevresi",
+        "Menteşe Yöresi",
+        "Hakkâri Yöresi",
+        "Taşeli Platosu",
+        "Tunceli çevresi"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Tuz Gölü çevresi Türkiye'nin en az yağış alan yerlerindendir. Diğer yörelerde engebe ve ulaşım güçlüğü daha belirleyicidir."
+    },
+    {
+      "id": 6,
+      "question": "Tabloda bir yıl içinde bazı illerde gerçekleşen değişimler (kişi) verilmiştir.\n\nK: doğum 9000, ölüm 5000, aldığı göç 6000, verdiği göç 16 000\nL: doğum 7000, ölüm 6000, aldığı göç 20 000, verdiği göç 11 000\n\nBuna göre aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "İki ilin de nüfusu artmıştır.",
+        "K'nin nüfusu artmış, L'ninki azalmıştır.",
+        "İki ilin de nüfusu azalmıştır.",
+        "K'nin nüfusu değişmemiştir.",
+        "K'nin nüfusu azalmış, L'ninki artmıştır."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "K: 4000 doğal artış, -10 000 net göç; toplam -6000. L: 1000 doğal artış, +9000 net göç; toplam +10 000.",
+      "image": "gorseller/ayt/aytCografya/trnufus-06.png",
+      "imageQuestion": "Tabloda K ve L illerinde bir yılda gerçekleşen değişimler (kişi) verilmiştir. Buna göre aşağıdakilerden hangisi doğrudur?"
+    },
+    {
+      "id": 7,
+      "question": "Doğu Karadeniz'in kırsal kesiminde evlerin birbirinden uzak ve dağınık olmasında aşağıdakilerden hangileri etkilidir?",
+      "options": [
+        "Yağışın az ve arazinin düz olması",
+        "Sanayinin ve ticaretin gelişmiş olması",
+        "Engebenin ve su kaynaklarının fazla olması",
+        "Bozkırların geniş yer kaplaması",
+        "Tahıl tarımının makineyle yapılması"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Tarıma uygun alanların parçalı olması ve suyun her yerde bulunabilmesi evlerin dağınık kurulmasına yol açar."
+    },
+    {
+      "id": 8,
+      "question": "Batı Karadeniz'de birbirine yakın mahallelerin yönetim bakımından birleşmesiyle oluşan kır yerleşmesi aşağıdakilerden hangisidir?",
+      "options": [
+        "Divan",
+        "Kom",
+        "Mezra",
+        "Oba",
+        "Dalyan"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Divan Bolu, Kastamonu, Sinop çevresinde görülür. Kom ve mezra Doğu ve Güneydoğu Anadolu'da, oba göçebe hayvancılıkta görülür; dalyan balık avlama yeridir."
+    },
+    {
+      "id": 9,
+      "question": "Doğu Anadolu'da büyükbaş ve küçükbaş hayvancılık amacıyla kurulan, çoğunlukla bir ailenin ya da birkaç ailenin yaşadığı köy altı yerleşmesi aşağıdakilerden hangisidir?",
+      "options": [
+        "Divan",
+        "Kom",
+        "Dalyan",
+        "Bağ evi",
+        "Çiftlik köyü"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Kom, Doğu Anadolu'da hayvancılık amacıyla kurulan ağıl ve evlerden oluşan yerleşmedir."
+    },
+    {
+      "id": 10,
+      "question": "Türkiye'de kıyı ovalarında nüfusun yoğun olmasında,\n\nI. tarım olanakları,\nII. ulaşım kolaylığı,\nIII. ılıman iklim koşulları\n\netkenlerinden hangileri rol oynar?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Verimli topraklar, elverişli ulaşım ve ılıman iklim kıyı ovalarını yerleşme için çekici kılar."
+    },
+    {
+      "id": 11,
+      "question": "Yüz ölçümü bakımından en büyük ilimiz Konya olduğu hâlde aritmetik nüfus yoğunluğu Kocaeli'nden çok düşüktür.\n\nKocaeli'nde yoğunluğun yüksek olmasının nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Tarım alanlarının geniş olması",
+        "Kış turizminin gelişmiş olması",
+        "Doğal artış hızının en yüksek il olması",
+        "Yer altı sularının zengin olması",
+        "Sanayinin gelişmiş olması"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Kocaeli küçük yüz ölçümüne karşın sanayisi nedeniyle yoğun göç alır. Bu da nüfus yoğunluğunu artırır."
+    },
+    {
+      "id": 12,
+      "question": "Aşağıdaki şehirlerden hangisinin gelişmesinde maden ya da enerji kaynağının etkisi en azdır?",
+      "options": [
+        "Zonguldak",
+        "Batman",
+        "Soma",
+        "Eskişehir",
+        "Elbistan"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Zonguldak taş kömürü, Batman petrol, Soma ve Elbistan linyitle gelişmiştir. Eskişehir'in gelişmesinde sanayi, ulaşım ve üniversite öne çıkar."
+    },
+    {
+      "id": 13,
+      "question": "Karabük, 1930'larda birkaç evden oluşan küçük bir yerleşmeyken kısa sürede şehir hâline gelmiştir.\n\nBu hızlı büyümenin nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Deniz limanının açılması",
+        "Demir-çelik fabrikasının kurulması",
+        "Kaplıca turizminin gelişmesi",
+        "İl merkezi yapılması",
+        "Çay tarımının başlaması"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "1939'da üretime geçen demir-çelik fabrikası iş olanakları yaratmış, göçle Karabük hızla büyümüştür. Karabük 1995'te il olmuştur; büyümesi bundan çok öncedir."
+    },
+    {
+      "id": 14,
+      "question": "Bir ilçenin nüfusu kışın 40 bin, temmuz ve ağustosta 300 bin dolayındadır.\n\nBu ilçe aşağıdakilerden hangisi olabilir?",
+      "options": [
+        "Yozgat",
+        "Bodrum",
+        "Divriği",
+        "Göle",
+        "Çemişgezek"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Yaz aylarında nüfusun katlanması deniz turizmiyle ilgilidir. Seçeneklerde bu özelliği taşıyan yer Bodrum'dur."
+    },
+    {
+      "id": 15,
+      "question": "Türkiye'nin 2050'ye uzanan nüfus projeksiyonlarında 65 yaş ve üstü nüfusun payının sürekli artması beklenmektedir.\n\nBu gelişmeye hazırlık olarak aşağıdakilerden hangisine öncelik verilmesi en uygundur?",
+      "options": [
+        "İlkokul sayısının iki katına çıkarılmasına",
+        "Doğum kliniklerinin kapatılmasına",
+        "Evde bakım ve yaşlı sağlığı hizmetlerine",
+        "Emeklilik yaşının düşürülmesine",
+        "Çocuk parklarının artırılmasına"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Yaşlı nüfus arttıkça sağlık, bakım ve sosyal güvenlik hizmetlerine gereksinim artar."
+    },
+    {
+      "id": 16,
+      "question": "Türkiye'de iç göçlerin nedenleri arasında,\n\nI. tarımda makineleşme,\nII. miras yoluyla arazilerin bölünmesi,\nIII. kentlerde eğitim olanaklarının fazla olması\n\netkenlerinden hangileri kırsal kesimin itici etkenidir?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Makineleşme işsizliği, arazi bölünmesi gelir yetersizliğini artırarak insanları kırdan uzaklaştırır. Kentteki eğitim olanakları ise çekici etkendir."
+    },
+    {
+      "id": 17,
+      "question": "Türkiye'de günümüzde iç göçlerin büyük bölümü aşağıdaki yönlerden hangisindedir?",
+      "options": [
+        "Köyden köye",
+        "Kentten kente",
+        "Kentten yaylaya",
+        "Köyden yaylaya",
+        "Kıyıdan iç kesimlere"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Nüfusun büyük çoğunluğu kentlerde yaşadığı için göçler de çoğunlukla kentler arasında gerçekleşmektedir."
+    },
+    {
+      "id": 18,
+      "question": "Çukurova'da pamuk, Giresun ve Ordu'da fındık, Rize'de çay toplama dönemlerinde nüfus geçici olarak artar.\n\nBu göçlerin ortak özelliği aşağıdakilerden hangisidir?",
+      "options": [
+        "Mevsimlik ve tarıma bağlı olması",
+        "Sürekli ve sanayiye bağlı olması",
+        "Zorunlu ve siyasi olması",
+        "Dış göç niteliği taşıması",
+        "Emekli nüfusun hareketi olması"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Hasat döneminde iş gücü gereksinimi artar; işçiler hasat bitince geri döner. Bu, mevsimlik tarım göçüdür."
+    },
+    {
+      "id": 19,
+      "question": "Göç veren bir kırsal yörede aşağıdakilerden hangisinin görülmesi beklenir?",
+      "options": [
+        "Tarla fiyatlarının hızla yükselmesi",
+        "Okullarda sınıf mevcudunun artması",
+        "Yeni konut alanlarının açılması",
+        "Yaşlı nüfus oranının artması",
+        "Trafik sorununun büyümesi"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Göç edenlerin çoğu gençtir. Geride kalan nüfusta yaşlıların payı artar."
+    },
+    {
+      "id": 20,
+      "question": "Bir ilde doğan sayısı ölen sayısından fazla olduğu hâlde yıl sonunda toplam nüfus azalmıştır.\n\nBu durumun açıklaması aşağıdakilerden hangisidir?",
+      "options": [
+        "Ölümlerin doğumlardan fazla olması",
+        "İlin yüz ölçümünün küçülmesi",
+        "Aritmetik yoğunluğun artması",
+        "Net göçün negatif olması",
+        "Şehirleşme oranının düşmesi"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Doğal artış pozitifken nüfusun azalması, verilen göçün alınan göçten ve doğal artıştan fazla olmasıyla açıklanır."
+    }
   ]
 }

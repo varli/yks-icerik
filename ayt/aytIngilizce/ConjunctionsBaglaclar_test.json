@@ -6,25 +6,285 @@
   "questionCount": 20,
   "version": 1,
   "questions": [
-    {"id":1,"difficulty":"orta","category":"Zıtlık bağlaçları","question":"___ he was tired, he continued working.","options":["Although","Because","So","And","Unless"],"answer":0,"answerLetter":"A","solution":"‘Yorgun olmasına rağmen’ anlamı için ‘although’ kullanılır."},
-    {"id":2,"difficulty":"orta","category":"Neden bağlaçları","question":"We stayed at home ___ it was raining heavily.","options":["because","although","unless","whereas","so that"],"answer":0,"answerLetter":"A","solution":"Neden bildiren cümlede ‘because’ kullanılır."},
-    {"id":3,"difficulty":"orta","category":"Sonuç bağlaçları","question":"The road was icy, ___ we drove slowly.","options":["so","although","unless","while","despite"],"answer":0,"answerLetter":"A","solution":"İkinci cümle ilk cümlenin sonucu olduğundan ‘so’ uygundur."},
-    {"id":4,"difficulty":"orta","category":"Koşul bağlaçları","question":"You cannot enter ___ you have a ticket.","options":["unless","although","because","whereas","since"],"answer":0,"answerLetter":"A","solution":"‘Biletin yoksa’ anlamında olumsuz koşul için ‘unless’ kullanılır."},
-    {"id":5,"difficulty":"orta","category":"Zaman bağlaçları","question":"Call me ___ you arrive home.","options":["when","although","because","unless","whereas"],"answer":0,"answerLetter":"A","solution":"Zaman bildiren ‘vardığında’ anlamı için ‘when’ kullanılır."},
-    {"id":6,"difficulty":"orta","category":"Zaman bağlaçları","question":"I listened to music ___ I was doing my homework.","options":["while","because","unless","so","although"],"answer":0,"answerLetter":"A","solution":"İki eylemin aynı anda sürdüğünü anlatmak için ‘while’ kullanılır."},
-    {"id":7,"difficulty":"orta","category":"Amaç bağlaçları","question":"She left early ___ she could catch the train.","options":["so that","although","because of","unless","whereas"],"answer":0,"answerLetter":"A","solution":"Amaç bildiren ‘-ebilmek için’ yapısında ‘so that’ kullanılır."},
-    {"id":8,"difficulty":"orta","category":"Bağlaç ayrımı","question":"___ the bad weather, the flight was not cancelled.","options":["Despite","Although","Because","Since","So"],"answer":0,"answerLetter":"A","solution":"‘Despite’ isim veya isim öbeğiyle kullanılır; ‘the bad weather’ isim öbeğidir."},
-    {"id":9,"difficulty":"orta","category":"Bağlaç ayrımı","question":"___ it was cold, the children played outside.","options":["Although","Despite","Because of","In spite of","Due to"],"answer":0,"answerLetter":"A","solution":"‘It was cold’ tam cümle olduğu için ‘although’ kullanılır."},
-    {"id":10,"difficulty":"orta","category":"Seçim bağlaçları","question":"Would you like tea ___ coffee?","options":["or","and","but","so","because"],"answer":0,"answerLetter":"A","solution":"İki seçenek arasında tercih sunulduğu için ‘or’ kullanılır."},
-    {"id":11,"difficulty":"orta","category":"Ek bilgi bağlaçları","question":"She is intelligent ___ hardworking.","options":["and","but","or","unless","although"],"answer":0,"answerLetter":"A","solution":"Birbirini tamamlayan iki özellik ‘and’ ile bağlanır."},
-    {"id":12,"difficulty":"orta","category":"Zıtlık bağlaçları","question":"He is young, ___ he is very experienced.","options":["but","and","or","so","because"],"answer":0,"answerLetter":"A","solution":"Beklenmeyen karşıtlık bulunduğu için ‘but’ kullanılır."},
-    {"id":13,"difficulty":"orta","category":"Çift bağlaçlar","question":"___ Ali ___ Mehmet attended the meeting.","options":["Neither / nor","Either / and","Both / or","Whether / nor","Not only / but"],"answer":0,"answerLetter":"A","solution":"İki kişinin de katılmadığını belirtmek için ‘neither…nor’ kullanılır."},
-    {"id":14,"difficulty":"orta","category":"Çift bağlaçlar","question":"___ the manager ___ the assistants were informed.","options":["Both / and","Neither / and","Either / nor","Whether / and","Although / but"],"answer":0,"answerLetter":"A","solution":"İki grubun da bilgilendirildiğini belirtmek için ‘both…and’ kullanılır."},
-    {"id":15,"difficulty":"orta","category":"Çift bağlaçlar","question":"You can ___ stay here ___ come with us.","options":["either / or","neither / nor","both / or","not only / and","whether / but"],"answer":0,"answerLetter":"A","solution":"İki seçenek sunulduğunda ‘either…or’ kullanılır."},
-    {"id":16,"difficulty":"orta","category":"Çift bağlaçlar","question":"She is ___ talented ___ disciplined.","options":["not only / but also","neither / nor","either / or","both / but","whether / or"],"answer":0,"answerLetter":"A","solution":"İki olumlu özelliği vurgulayan yapı ‘not only…but also’dur."},
-    {"id":17,"difficulty":"orta","category":"Sebep-sonuç","question":"He missed the bus ___ he woke up late.","options":["because","so","although","unless","whereas"],"answer":0,"answerLetter":"A","solution":"Otobüsü kaçırmasının nedeni geç uyanmasıdır; ‘because’ kullanılır."},
-    {"id":18,"difficulty":"orta","category":"Bağlaç ayrımı","question":"The match was postponed ___ heavy snow.","options":["because of","because","although","so that","while"],"answer":0,"answerLetter":"A","solution":"‘Heavy snow’ isim öbeği olduğu için ‘because of’ kullanılır."},
-    {"id":19,"difficulty":"orta","category":"Bağlaç ayrımı","question":"She saved money ___ she could buy a new laptop.","options":["so that","because of","despite","whereas","unless"],"answer":0,"answerLetter":"A","solution":"Amaç bildiren cümlede ‘so that’ kullanılır."},
-    {"id":20,"difficulty":"zor","category":"Bağlaçlar","question":"Choose the correct sentence.","options":["Although he was ill, he went to work.","Despite he was ill, he went to work.","Because of he was late, he missed the bus.","Unless it rains, so we will go.","Both Ali or Veli came."],"answer":0,"answerLetter":"A","solution":"‘Although’ tam cümleyle doğru kullanılmıştır. Despite ve because of isim öbeğiyle; both ise and ile kullanılır."}
+    {
+      "id": 1,
+      "question": "---- the medicine is effective against the virus, it may cause serious side effects in elderly patients.",
+      "options": [
+        "Because",
+        "Unless",
+        "In spite of",
+        "So that",
+        "Although"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Etkili olması ile yan etki yapabilmesi karşıtlık kurar; boşluktan sonra tam cümle geldiği için although gerekir. In spite of isim alır."
+    },
+    {
+      "id": 2,
+      "question": "The match was postponed ---- heavy snowfall that had covered the entire pitch.",
+      "options": [
+        "because",
+        "even though",
+        "because of",
+        "unless",
+        "so that"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Boşluktan sonra isim öbeği (heavy snowfall) vardır ve neden bildirilir. Because tam cümle, because of isim alır."
+    },
+    {
+      "id": 3,
+      "question": "Take a spare battery with you ---- your phone runs out of power during the trip.",
+      "options": [
+        "unless",
+        "so that",
+        "even though",
+        "as long as",
+        "in case"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Olası bir duruma karşı önlem \"in case\" (-ebilir diye) ile anlatılır."
+    },
+    {
+      "id": 4,
+      "question": "The museum has introduced audio guides in ten languages ---- foreign visitors can learn about the exhibits more easily.",
+      "options": [
+        "because of",
+        "unless",
+        "in case",
+        "so that",
+        "whereas"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Boşluktan sonra \"can\" içeren amaç cümlesi vardır: daha kolay öğrenebilsinler diye. Amaç bağlacı so that gerekir."
+    },
+    {
+      "id": 5,
+      "question": "Desert foxes have large ears that release heat, ---- Arctic foxes have small ones that preserve it.",
+      "options": [
+        "whereas",
+        "because",
+        "unless",
+        "so that",
+        "in case"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "İki tür karşılaştırılmaktadır. Whereas (oysa) iki farklı durumu karşılaştırır."
+    },
+    {
+      "id": 6,
+      "question": "You can borrow my camera ---- you promise to bring it back by Friday.",
+      "options": [
+        "unless",
+        "although",
+        "in case",
+        "provided that",
+        "whereas"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "\"Geri getireceğine söz verirsen\" anlamı bir koşul bildirir: provided that (-mesi şartıyla)."
+    },
+    {
+      "id": 7,
+      "question": "The restaurant was ---- crowded ---- we had to wait an hour for a table.",
+      "options": [
+        "such / that",
+        "so / that",
+        "too / to",
+        "as / as",
+        "both / and"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "\"So + sıfat + that\" sonuç bildirir. Such ise isim öbeğiyle kullanılır: such a crowded restaurant that."
+    },
+    {
+      "id": 8,
+      "question": "It was ---- a difficult exam ---- only a few students managed to finish it on time.",
+      "options": [
+        "so / that",
+        "such / that",
+        "too / for",
+        "as / as",
+        "either / or"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "\"Such + a/an + sıfat + isim + that\" yapısı kullanılmıştır. So yalnızca sıfat ya da zarfla gelir."
+    },
+    {
+      "id": 9,
+      "question": "Regular exercise strengthens the heart; ----, it reduces stress and improves sleep.",
+      "options": [
+        "however",
+        "otherwise",
+        "nevertheless",
+        "moreover",
+        "instead"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "İkinci cümle aynı yönde yeni bir yarar ekler. Ekleme bildiren geçiş sözcüğü moreover'dır."
+    },
+    {
+      "id": 10,
+      "question": "You should renew your passport soon; ----, you may not be able to travel this summer.",
+      "options": [
+        "therefore",
+        "moreover",
+        "otherwise",
+        "similarly",
+        "for instance"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "\"Yenilemezsen seyahat edemeyebilirsin.\" anlamı için otherwise (aksi takdirde) gerekir."
+    },
+    {
+      "id": 11,
+      "question": "The factory closed down last year; ----, hundreds of workers lost their jobs.",
+      "options": [
+        "as a result",
+        "on the other hand",
+        "for example",
+        "nevertheless",
+        "instead"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "İşçilerin işini kaybetmesi fabrikanın kapanmasının sonucudur: as a result."
+    },
+    {
+      "id": 12,
+      "question": "---- having little money, the young inventor managed to build a working model of his machine.",
+      "options": [
+        "Instead of",
+        "Because",
+        "Despite",
+        "Due to",
+        "So that"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Boşluktan sonra V-ing vardır ve az parası olması ile icadı başarması karşıtlık kurar: despite + V-ing. Because ve so that tam cümle alır; due to ise neden bildirir."
+    },
+    {
+      "id": 13,
+      "question": "---- the manager ---- the employees were satisfied with the new working hours, so the old schedule was brought back.",
+      "options": [
+        "Either / or",
+        "Neither / nor",
+        "Both / and",
+        "Not only / but also",
+        "Whether / or"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Eski düzene dönülmesi kimsenin memnun olmadığını gösterir: neither ... nor (ne ... ne de)."
+    },
+    {
+      "id": 14,
+      "question": "The device is ---- lightweight ---- extremely durable, which makes it ideal for mountaineers.",
+      "options": [
+        "neither / nor",
+        "not only / but also",
+        "either / or",
+        "whether / or",
+        "so / that"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "İki olumlu özellik birlikte vurgulanır: yalnızca hafif değil, aynı zamanda çok dayanıklı."
+    },
+    {
+      "id": 15,
+      "question": "---- you apologise sincerely, she is not going to forgive you.",
+      "options": [
+        "Unless",
+        "If",
+        "As",
+        "Since",
+        "In case"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "\"İçtenlikle özür dilemedikçe seni affetmeyecek.\" anlamı için olumsuz koşul bağlacı unless gerekir."
+    },
+    {
+      "id": 16,
+      "question": "---- some species adapt quickly to city life, others disappear as soon as their habitat is destroyed.",
+      "options": [
+        "Unless",
+        "So that",
+        "While",
+        "Because",
+        "In case"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "\"Some ... others\" karşılaştırması while (-iken, oysa) ile kurulur."
+    },
+    {
+      "id": 17,
+      "question": "---- its small size, the hummingbird can fly thousands of kilometres during migration.",
+      "options": [
+        "Even though",
+        "Because of",
+        "Thanks to",
+        "As",
+        "In spite of"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Küçük boy ile çok uzun uçuş karşıtlık oluşturur; boşluktan sonra isim öbeği vardır: in spite of."
+    },
+    {
+      "id": 18,
+      "question": "---- the invention of the telescope, people could observe the sky only with the naked eye.",
+      "options": [
+        "While",
+        "Since",
+        "Unless",
+        "Before",
+        "During"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Teleskobun icadından önceki dönem anlatılır. Before burada edat görevindedir ve isim öbeği alır."
+    },
+    {
+      "id": 19,
+      "question": "The old theatre will not be demolished; ----, it will be restored and used as a cultural centre.",
+      "options": [
+        "instead",
+        "similarly",
+        "therefore",
+        "for instance",
+        "otherwise"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Bir seçeneğin yerine başka bir şey yapılacağı anlatılır: instead (bunun yerine)."
+    },
+    {
+      "id": 20,
+      "question": "---- it rains tomorrow, the open-air concert will go ahead, since the stage is covered.",
+      "options": [
+        "Unless",
+        "So that",
+        "As though",
+        "Because",
+        "Even if"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "\"Yağmur yağsa bile konser yapılacak.\" anlamı için even if gerekir. Sahnenin kapalı olması bunu destekler."
+    }
   ]
 }

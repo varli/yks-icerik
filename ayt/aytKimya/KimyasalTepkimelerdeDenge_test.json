@@ -1,22 +1,292 @@
-{"id":"ayt-kimya-tepkimelerde-denge-test-1","title":"Kimyasal Tepkimelerde Denge Testi","lesson":"AYT Kimya","description":"Kimyasal tepkimelerde denge konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Denge","question":"Kimyasal denge için hangisi doğrudur?","options":["İleri ve geri tepkime hızları eşittir","Tepkimeler tamamen durur","Yalnızca ürünler vardır","Girenler tükenir","Sıcaklık sıfırdır"],"answer":0,"answerLetter":"A","solution":"Dengede ileri ve geri tepkimeler devam eder ve hızları eşittir."},
-{"id":2,"difficulty":"medium","category":"Denge sabiti","question":"Denge sabiti hangi büyüklüklerle ifade edilir?","options":["Denge derişimleriyle","Başlangıç renkleriyle","Kabın şekliyle","Atom kütlesiyle","Karıştırma süresiyle"],"answer":0,"answerLetter":"A","solution":"Denge sabiti, denge anındaki derişim veya basınçlarla yazılır."},
-{"id":3,"difficulty":"medium","category":"Le Chatelier","question":"Denge sistemine girenlerden biri eklenirse denge genellikle hangi yönde kayar?","options":["Eklenen maddeyi tüketen yöne","Eklenen maddeyi oluşturan yöne","Her zaman sola","Denge değişmez","Sıfıra"],"answer":0,"answerLetter":"A","solution":"Sistem yapılan değişikliği azaltacak yönde tepki verir."},
-{"id":4,"difficulty":"hard","category":"Basınç dengesi","question":"Gaz mol sayısı ürünlerde daha az olan dengede basınç artırılırsa denge hangi yöne kayar?","options":["Gaz mol sayısı az olan tarafa","Gaz mol sayısı çok olan tarafa","Her zaman girenlere","Denge sabitine","Hiçbir yöne"],"answer":0,"answerLetter":"A","solution":"Basınç artışı gaz mol sayısının az olduğu tarafı destekler."},
-{"id":5,"difficulty":"medium","category":"Sıcaklık dengesi","question":"Ekzotermik bir dengede sıcaklık artırılırsa denge hangi yöne kayar?","options":["Endotermik yöne","Ekzotermik yöne","Ürünlere her zaman","Girenlere hiç","Değişmez"],"answer":0,"answerLetter":"A","solution":"Sıcaklık artışı ısıyı tüketen, yani endotermik yönü destekler."},
-{"id":6,"difficulty":"hard","category":"Katalizör ve denge","question":"Katalizör denge sabitini nasıl etkiler?","options":["Değiştirmez","Artırır","Azaltır","Sıfırlar","İşaretini değiştirir"],"answer":0,"answerLetter":"A","solution":"Katalizör ileri ve geri tepkimeleri birlikte hızlandırır; denge sabiti değişmez."},
-{"id":7,"difficulty":"medium","category":"Denge ifadesi","question":"Saf katıların denge sabiti ifadesine alınmamasının nedeni nedir?","options":["Aktivitelerinin sabit kabul edilmesi","Hiç enerji taşımamaları","Tepkimeye girmemeleri","Gaz olmaları","Çözünmeleri"],"answer":0,"answerLetter":"A","solution":"Saf katı ve sıvıların etkinlikleri sabit kabul edilir."},
-{"id":8,"difficulty":"medium","category":"Q ve K","question":"Tepkime bölümünün denge sabitinden küçük olması neyi gösterir?","options":["Tepkimenin ürünler yönünde ilerleyeceğini","Girenler yönünde ilerleyeceğini","Dengede olduğunu","Tepkimenin durduğunu","K’nın sıfır olduğunu"],"answer":0,"answerLetter":"A","solution":"Q<K ise ürün oluşumu artar ve sistem dengeye gider."},
-{"id":9,"difficulty":"hard","category":"Denge sabiti","question":"Bir tepkime ters çevrilirse yeni denge sabiti nasıl bulunur?","options":["Eski sabitin tersi alınır","Eski sabitle toplanır","Kare alınır","Değişmez","Sıfırlanır"],"answer":0,"answerLetter":"A","solution":"Ters tepkimenin K değeri ileri tepkimenin 1/K değeridir."},
-{"id":10,"difficulty":"medium","category":"Denge katsayıları","question":"Tepkime katsayıları ikiyle çarpılırsa K nasıl değişir?","options":["K’nın karesi olur","K’nın karekökü olur","Değişmez","Sıfır olur","Tersi alınır"],"answer":0,"answerLetter":"A","solution":"Denklem katsayıları n ile çarpılırsa yeni K, K üzeri n olur."},
-{"id":11,"difficulty":"medium","category":"Denge ve hacim","question":"Gaz dengesi bulunan kapta hacim azaltılırsa basınç artar. Denge hangi tarafı destekler?","options":["Gaz molü az olan tarafı","Gaz molü çok olan tarafı","Katı tarafı her zaman","Sıvı tarafı her zaman","Hiçbir tarafı"],"answer":0,"answerLetter":"A","solution":"Basınç artışı toplam gaz molünün az olduğu yönü destekler."},
-{"id":12,"difficulty":"hard","category":"Denge yorumu","question":"Denge sabitinin çok büyük olması hangi yorumu destekler?","options":["Dengede ürünlerin baskın olduğunu","Girenlerin baskın olduğunu","Tepkimenin imkânsız olduğunu","Katalizör gerektiğini","Sıcaklığın sıfır olduğunu"],"answer":0,"answerLetter":"A","solution":"K’nın büyük olması denge bileşiminin ürünler lehine olduğunu gösterir."},
-{"id":13,"difficulty":"medium","category":"Denge ve derişim","question":"Bir ürünün derişimi azaltılırsa denge hangi yöne kayar?","options":["Azaltılan ürünü oluşturacak yöne","Ürünü tüketecek yöne","Her zaman sola","Değişmez","Sadece katalizöre"],"answer":0,"answerLetter":"A","solution":"Sistem azalan ürünü yeniden oluşturma eğilimindedir."},
-{"id":14,"difficulty":"hard","category":"İnert gaz","question":"Sabit hacimde inert gaz eklenmesi gaz dengesi üzerinde genellikle nasıl etki yapar?","options":["Kısmi basınçlar değişmediği için dengeyi etkilemez","Gaz molü az tarafa kaydırır","Ürünleri artırır","K’yı değiştirir","Tepkimiyi durdurur"],"answer":0,"answerLetter":"A","solution":"Sabit hacimde inert gaz eklenmesi reaktiflerin kısmi basınçlarını değiştirmez."},
-{"id":15,"difficulty":"medium","category":"Denge ve sıcaklık","question":"Denge sabitini değiştiren temel etken hangisidir?","options":["Sıcaklık","Katalizör","Karıştırma","Kap şekli","Başlangıç hacmi"],"answer":0,"answerLetter":"A","solution":"Denge sabitinin değeri sıcaklık değişiminden etkilenir."},
-{"id":16,"difficulty":"medium","category":"Homojen denge","question":"Tüm maddeleri aynı fiziksel hâlde bulunan dengeye ne denir?","options":["Homojen denge","Heterojen denge","Çözünürlük","Asitlik","Redoks"],"answer":0,"answerLetter":"A","solution":"Tüm bileşenlerin aynı fazda olduğu dengeler homojendir."},
-{"id":17,"difficulty":"hard","category":"Heterojen denge","question":"Katı ve gazların birlikte bulunduğu denge hangi türdür?","options":["Heterojen denge","Homojen denge","İyonik çözelti","Tampon çözelti","Saf sıvı"],"answer":0,"answerLetter":"A","solution":"Birden fazla faz içeren dengeler heterojen dengedir."},
-{"id":18,"difficulty":"medium","category":"Dengeye ulaşma","question":"Dengeye ulaşmak için yapılan değişikliklerden hangisi denge konumunu değiştirir?","options":["Sıcaklık değişimi","Katalizör eklenmesi","Karıştırma","Ölçüm yapılması","Kabın renginin değişmesi"],"answer":0,"answerLetter":"A","solution":"Sıcaklık değişimi hem denge konumunu hem K değerini etkileyebilir."},
-{"id":19,"difficulty":"hard","category":"Denge karşılaştırması","question":"Aynı sıcaklıkta farklı başlangıç derişimleriyle kurulan aynı denge için K değeri nasıldır?","options":["Aynıdır","Başlangıç derişimine bağlı olarak değişir","Her zaman sıfırdır","Basınçla rastgele değişir","Yalnızca katalizöre bağlıdır"],"answer":0,"answerLetter":"A","solution":"Aynı tepkime ve sıcaklıkta denge sabiti başlangıç miktarından bağımsızdır."},
-{"id":20,"difficulty":"hard","category":"Denge uygulaması","question":"Endüstriyel bir denge tepkimesinde yüksek verim için hangi yaklaşım uygundur?","options":["Basınç, sıcaklık ve derişim koşullarını dengeye göre optimize etmek","Katalizörün dengeyi değiştirdiğini varsaymak","Sıcaklığı rastgele seçmek","Ürünleri sistemde biriktirmek","Gaz hacmini kontrol etmemek"],"answer":0,"answerLetter":"A","solution":"Üretim koşulları Le Chatelier ilkesi ve kinetik veriler birlikte değerlendirilerek seçilir."}
-]}
+{
+  "id": "ayt-kimya-tepkimelerde-denge-test-1",
+  "title": "Kimyasal Tepkimelerde Denge Testi",
+  "lesson": "AYT Kimya",
+  "description": "Kimyasal tepkimelerde denge konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "CaCO₃(k) ⇌ CaO(k) + CO₂(g) tepkimesinin derişimler cinsinden denge sabiti (Kc) aşağıdakilerden hangisidir?",
+      "options": [
+        "[CO₂]",
+        "[CaO][CO₂]",
+        "[CaO][CO₂]/[CaCO₃]",
+        "1/[CO₂]",
+        "[CaCO₃]/[CO₂]"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Saf katılar denge bağıntısına yazılmaz."
+    },
+    {
+      "id": 2,
+      "question": "N₂O₄(g) ⇌ 2NO₂(g) tepkimesi dengedeyken [NO₂] = 0,2 M ve [N₂O₄] = 0,01 M'dır.\nDenge sabiti Kc kaçtır?",
+      "options": [
+        "0,04",
+        "2",
+        "4",
+        "20",
+        "40"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Kc = [NO₂]²/[N₂O₄] = 0,04/0,01 = 4'tür."
+    },
+    {
+      "id": 3,
+      "question": "1 L'lik kaba 1 mol H₂ ve 1 mol I₂ gazları konuyor. H₂(g) + I₂(g) ⇌ 2HI(g) dengesi kurulduğunda kapta 1,6 mol HI bulunuyor.\nDenge sabiti Kc kaçtır?",
+      "options": [
+        "8",
+        "16",
+        "32",
+        "40",
+        "64"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "0,8 mol H₂ ve 0,8 mol I₂ harcanır, 0,2'şer mol kalır. Kc = 1,6²/(0,2·0,2) = 64 olur."
+    },
+    {
+      "id": 4,
+      "question": "H₂(g) + I₂(g) ⇌ 2HI(g) tepkimesinin belirli bir sıcaklıkta denge sabiti Kc = 4'tür. 1 L'lik kaba 1 mol H₂ ve 1 mol I₂ konuyor.\nDengede kaç mol HI bulunur?",
+      "options": [
+        "0,5",
+        "1",
+        "1,2",
+        "1,5",
+        "2"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "(2x)²/(1 − x)² = 4 ise 2x = 2(1 − x), x = 0,5'tir. HI 2x = 1 mol olur."
+    },
+    {
+      "id": 5,
+      "question": "2SO₂(g) + O₂(g) ⇌ 2SO₃(g) tepkimesinin denge sabiti Kc = 4'tür.\nAynı sıcaklıkta SO₃(g) ⇌ SO₂(g) + 1/2 O₂(g) tepkimesinin denge sabiti kaçtır?",
+      "options": [
+        "1/4",
+        "1/16",
+        "2",
+        "4",
+        "1/2"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Tepkime ters çevrilip 2'ye bölünmüştür: (1/4)^(1/2) = 1/2."
+    },
+    {
+      "id": 6,
+      "question": "A(g) ⇌ B(g)   K₁ = 2\nB(g) ⇌ C(g)   K₂ = 5\nAynı sıcaklıkta A(g) ⇌ C(g) tepkimesinin denge sabiti kaçtır?",
+      "options": [
+        "2,5",
+        "3",
+        "7",
+        "10",
+        "25"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Toplanan tepkimelerin denge sabitleri çarpılır: 2·5 = 10."
+    },
+    {
+      "id": 7,
+      "question": "N₂(g) + 3H₂(g) ⇌ 2NH₃(g) tepkimesi için Kp = Kc·(RT)ⁿ bağıntısındaki n değeri kaçtır?",
+      "options": [
+        "−1",
+        "+1",
+        "+2",
+        "−2",
+        "0"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "n, ürün ve giren gaz katsayılarının farkıdır: 2 − 4 = −2."
+    },
+    {
+      "id": 8,
+      "question": "Aşağıdaki tepkimelerden hangisinde Kp ile Kc birbirine eşittir?",
+      "options": [
+        "N₂O₄(g) ⇌ 2NO₂(g)",
+        "H₂(g) + Cl₂(g) ⇌ 2HCl(g)",
+        "N₂(g) + 3H₂(g) ⇌ 2NH₃(g)",
+        "PCl₅(g) ⇌ PCl₃(g) + Cl₂(g)",
+        "CaCO₃(k) ⇌ CaO(k) + CO₂(g)"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Gaz mol sayısı değişmiyorsa (Δn = 0) Kp = Kc olur."
+    },
+    {
+      "id": 9,
+      "question": "Bir tepkimede belirli bir anda denge kesri Q, denge sabiti K'den büyüktür.\nSistemin dengeye ulaşması için aşağıdakilerden hangisi gerçekleşir?",
+      "options": [
+        "Tepkime ürünler yönünde ilerler.",
+        "Denge sabiti Q'ya eşit olana kadar büyür.",
+        "İleri tepkimenin hızı sıfıra iner.",
+        "Sistem zaten dengededir, değişim olmaz.",
+        "Tepkime girenler yönünde ilerler."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Q > K ise ürünlerin derişimi denge için fazladır. Ürünler girenlere dönüşerek Q azalır."
+    },
+    {
+      "id": 10,
+      "question": "Dengedeki N₂(g) + 3H₂(g) ⇌ 2NH₃(g) sisteminin hacmi sabit sıcaklıkta küçültülüyor.\nNH₃'ün mol sayısı ve denge sabiti nasıl değişir?",
+      "options": [
+        "NH₃ artar, denge sabiti değişmez.",
+        "NH₃ azalır, denge sabiti değişmez.",
+        "NH₃ artar, denge sabiti artar.",
+        "NH₃ değişmez, denge sabiti artar.",
+        "NH₃ azalır, denge sabiti azalır."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Sistem gaz mol sayısının az olduğu ürünler yönüne kayar. Denge sabiti yalnızca sıcaklıkla değişir."
+    },
+    {
+      "id": 11,
+      "question": "Endotermik bir denge tepkimesinde sıcaklık artırılıyor.\nDengenin yönü ve denge sabiti için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Girenlere kayar, denge sabiti küçülür.",
+        "Ürünlere kayar, denge sabiti büyür.",
+        "Ürünlere kayar, denge sabiti değişmez.",
+        "Girenlere kayar, denge sabiti büyür.",
+        "Yönü değişmez, denge sabiti büyür."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Isı girenler tarafında yer alır. Sıcaklık artınca sistem ısıyı harcayacak yöne kayar."
+    },
+    {
+      "id": 12,
+      "question": "Dengedeki bir sisteme sabit sıcaklıkta katalizör ekleniyor.\nAşağıdakilerden hangisi gerçekleşir?",
+      "options": [
+        "Denge ürünler yönüne kayar.",
+        "Denge sabiti büyür.",
+        "İleri ve geri hızlar aynı oranda artar.",
+        "Yalnızca ileri tepkime hızlanır.",
+        "Tepkimenin entalpi değişimi azalır."
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Katalizör dengenin konumunu ve denge sabitini değiştirmez."
+    },
+    {
+      "id": 13,
+      "question": "Dengedeki 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) sistemine sabit hacim ve sıcaklıkta O₂ gazı ekleniyor.\nYeni dengede ilk dengeye göre aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "SO₃ derişimi azalır, SO₂ derişimi artar.",
+        "SO₃ ve SO₂ derişimleri artar.",
+        "SO₃ ve SO₂ derişimleri azalır.",
+        "SO₃ derişimi artar, SO₂ derişimi azalır.",
+        "SO₃ ve SO₂ derişimleri değişmez."
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Sistem eklenen O₂'nin bir kısmını harcamak için ürünlere kayar. Bu sırada SO₂ harcanır, SO₃ oluşur."
+    },
+    {
+      "id": 14,
+      "question": "Ekzotermik olan N₂(g) + 3H₂(g) ⇌ 2NH₃(g) tepkimesinde denge verimini artırmak için hangi koşullar uygundur?",
+      "options": [
+        "Yüksek sıcaklık, yüksek basınç",
+        "Düşük sıcaklık, yüksek basınç",
+        "Düşük sıcaklık, düşük basınç",
+        "Yüksek sıcaklık, düşük basınç",
+        "Yüksek sıcaklık, katalizör"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Ekzotermik tepkime düşük sıcaklıkta, gaz mol sayısı azalan tepkime yüksek basınçta ürünlere kayar."
+    },
+    {
+      "id": 15,
+      "question": "CaCO₃(k) ⇌ CaO(k) + CO₂(g) sistemi dengededir.\nSabit sıcaklık ve hacimde kaba bir miktar CaCO₃ katısı eklenirse aşağıdakilerden hangisi gerçekleşir? (Katıların hacmi önemsizdir.)",
+      "options": [
+        "CO₂ derişimi değişmez.",
+        "CO₂ derişimi artar.",
+        "CO₂ derişimi azalır.",
+        "Denge sabiti büyür.",
+        "Denge girenlere kayar."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Saf katılar denge bağıntısında yer almaz; miktarlarının artması dengeyi etkilemez."
+    },
+    {
+      "id": 16,
+      "question": "Gazlardan oluşan dengedeki bir sisteme sabit hacim ve sıcaklıkta, tepkimeye girmeyen He gazı ekleniyor.\nBuna göre aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Toplam basınç artar, denge ürünlere kayar.",
+        "Toplam basınç artar, denge girenlere kayar.",
+        "Toplam basınç değişmez, denge ürünlere kayar.",
+        "Toplam basınç azalır, denge konumu değişmez.",
+        "Toplam basınç artar, denge konumu değişmez."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Hacim sabit olduğundan tepkimedeki gazların derişimleri değişmez ve denge bozulmaz."
+    },
+    {
+      "id": 17,
+      "question": "Kapalı bir kaptaki kimyasal denge durumuyla ilgili,\nI. İleri ve geri tepkime hızları eşittir.\nII. Tepkime mikroskobik düzeyde sürmektedir.\nIII. Girenlerin ve ürünlerin derişimleri birbirine eşittir.\nyargılarından hangileri kesinlikle doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Dengede derişimler sabit kalır, fakat birbirine eşit olmak zorunda değildir."
+    },
+    {
+      "id": 18,
+      "question": "Sabit sıcaklıkta kapalı kapta gerçekleşen 2A(g) ⇌ B(g) tepkimesinde A'nın derişimi 4 M'dan 2 M'a düşüyor, B'nin derişimi 0'dan 1 M'a çıkıyor ve denge kuruluyor.\nDenge sabiti Kc kaçtır?",
+      "options": [
+        "0,25",
+        "0,5",
+        "1",
+        "2",
+        "4"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Kc = [B]/[A]² = 1/2² = 0,25'tir.",
+      "image": "gorseller/ayt/aytKimya/denge-18.png",
+      "imageQuestion": "2A(g) ⇌ B(g) tepkimesinin derişim-zaman grafiği verilmiştir. Denge sabiti Kc kaçtır?"
+    },
+    {
+      "id": 19,
+      "question": "PCl₅(g) ⇌ PCl₃(g) + Cl₂(g) tepkimesi dengedeyken kısmi basınçlar PCl₅ için 1 atm, PCl₃ için 2 atm ve Cl₂ için 2 atm'dir.\nKısmi basınçlar cinsinden denge sabiti Kp kaçtır?",
+      "options": [
+        "0,25",
+        "1",
+        "2",
+        "4",
+        "5"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Kp = (2·2)/1 = 4'tür."
+    },
+    {
+      "id": 20,
+      "question": "Bir denge tepkimesinin denge sabiti 300 K'de 0,5, 500 K'de 4'tür.\nBu tepkime için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "İleri yönde ekzotermiktir.",
+        "Entalpi değişimi sıfırdır.",
+        "İleri yönde endotermiktir.",
+        "Sıcaklık artınca girenlere kayar.",
+        "Isı ürünler tarafında yer alır."
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Sıcaklık artışıyla denge sabiti büyüyorsa denge ürünlere kaymıştır; tepkime ısı alır."
+    }
+  ]
+}

@@ -6,25 +6,285 @@
   "questionCount": 20,
   "version": 1,
   "questions": [
-    {"id":1,"difficulty":"orta","category":"Kavram","question":"Bir nesnenin veya olayın zihindeki genel tasarımına ne ad verilir?","options":["Kavram","Önerme","Çıkarım","Kıyas","Tanım"],"answer":0,"answerLetter":"A","solution":"Nesne veya olayların zihindeki genel tasarımına kavram denir."},
-    {"id":2,"difficulty":"orta","category":"Terim","question":"Bir bilim veya sanat alanında özel anlam taşıyan sözcüğe ne ad verilir?","options":["Terim","Kavram","Önerme","Yargı","Safsata"],"answer":0,"answerLetter":"A","solution":"Belirli bir alanda özel ve teknik anlam taşıyan sözcükler terimdir."},
-    {"id":3,"difficulty":"orta","category":"Kavram içeriği","question":"Bir kavramın işaret ettiği varlıkların ortak özelliklerine ne ad verilir?","options":["İçlem","Kaplam","Tanım","Yargı","Özne"],"answer":0,"answerLetter":"A","solution":"Kavramın içerdiği ortak özellikler bütünü içlemdir."},
-    {"id":4,"difficulty":"orta","category":"Kavram kaplamı","question":"Bir kavramın içine aldığı birey ve türlerin tümüne ne ad verilir?","options":["Kaplam","İçlem","Tümel","Tikel","Tanım"],"answer":0,"answerLetter":"A","solution":"Kavramın kapsadığı birey ve alt türlerin bütünü kaplamdır."},
-    {"id":5,"difficulty":"orta","category":"İçlem-kaplam","question":"Bir kavramın içlemi arttıkça kaplamı genellikle nasıl değişir?","options":["Azalır","Artar","Değişmez","Önermeye dönüşür","Yok olur"],"answer":0,"answerLetter":"A","solution":"Daha fazla özellik içeren kavram daha az varlığı kapsar; içlem artarken kaplam azalır."},
-    {"id":6,"difficulty":"orta","category":"Kavram türleri","question":"Tek bir varlığı gösteren kavrama ne ad verilir?","options":["Tekil kavram","Tümel kavram","Tikel kavram","Soyut kavram","Kolektif kavram"],"answer":0,"answerLetter":"A","solution":"Yalnızca bir varlığı gösteren kavram tekil kavramdır; örneğin ‘Ankara’."},
-    {"id":7,"difficulty":"orta","category":"Kavram türleri","question":"Bir sınıfın bütün üyelerini kapsayan kavram aşağıdakilerden hangisidir?","options":["Tümel kavram","Tekil kavram","Tikel kavram","Somut kavram","Olumsuz kavram"],"answer":0,"answerLetter":"A","solution":"Bir sınıfın bütün üyelerini ifade eden kavram tümeldir; ‘insan’ buna örnektir."},
-    {"id":8,"difficulty":"orta","category":"Kavram türleri","question":"Bir sınıfın bir bölümünü gösteren kavrama ne ad verilir?","options":["Tikel kavram","Tümel kavram","Tekil kavram","Somut kavram","Kolektif kavram"],"answer":0,"answerLetter":"A","solution":"Bir sınıfın bir bölümünü ifade eden kavram tikeldir; ‘bazı öğrenciler’ örnektir."},
-    {"id":9,"difficulty":"orta","category":"Somut-soyut","question":"Duyularla algılanabilen varlıkları gösteren kavramlara ne denir?","options":["Somut kavram","Soyut kavram","Tümel kavram","Olumsuz kavram","İlintisel kavram"],"answer":0,"answerLetter":"A","solution":"Duyularla algılanabilen varlıkları ifade eden kavramlar somuttur."},
-    {"id":10,"difficulty":"orta","category":"Somut-soyut","question":"‘Adalet’ kavramı aşağıdakilerden hangisidir?","options":["Soyut kavram","Somut kavram","Tekil kavram","Kolektif kavram","Tikel kavram"],"answer":0,"answerLetter":"A","solution":"Adalet duyularla doğrudan algılanamadığı için soyut kavramdır."},
-    {"id":11,"difficulty":"orta","category":"Tanım","question":"Bir kavramın ne olduğunu açıklamaya ne ad verilir?","options":["Tanım","Önerme","Çıkarım","Kıyas","Safsata"],"answer":0,"answerLetter":"A","solution":"Bir kavramın anlamını ve sınırlarını açıklama işlemine tanım denir."},
-    {"id":12,"difficulty":"orta","category":"Tanım koşulları","question":"İyi bir tanımda aşağıdakilerden hangisi bulunmalıdır?","options":["Tanımlananla tanımlayanın denkliği","Belirsizlik","Kısır döngü","Mecazlı anlatım","Gereksiz tekrar"],"answer":0,"answerLetter":"A","solution":"Tanım, tanımlanan kavramın kapsamına denk olmalı; ne eksik ne fazla anlam içermelidir."},
-    {"id":13,"difficulty":"orta","category":"Önerme","question":"Doğru ya da yanlış olabilen yargı bildiren cümleye ne ad verilir?","options":["Önerme","Soru","Emir","Dilek","Ünlem"],"answer":0,"answerLetter":"A","solution":"Doğruluk değeri taşıyan yargı bildiren cümle önermedir."},
-    {"id":14,"difficulty":"orta","category":"Önerme","question":"‘Kapıyı kapat!’ ifadesi neden önerme değildir?","options":["Doğruluk değeri taşımadığı için","Bir özne içerdiği için","Kısa olduğu için","Olumsuz olduğu için","Genel olduğu için"],"answer":0,"answerLetter":"A","solution":"Emir cümleleri doğru veya yanlış olamadığından önerme sayılmaz."},
-    {"id":15,"difficulty":"orta","category":"Önerme türleri","question":"‘Bütün insanlar ölümlüdür.’ önermesi niceliği bakımından nasıldır?","options":["Tümel olumlu","Tümel olumsuz","Tikel olumlu","Tikel olumsuz","Tekil olumlu"],"answer":0,"answerLetter":"A","solution":"‘Bütün’ ifadesi tümelliği, yüklemin onaylanması olumluluğu gösterir."},
-    {"id":16,"difficulty":"orta","category":"Önerme türleri","question":"‘Bazı kuşlar uçamaz.’ önermesi nicelik ve nitelik bakımından nasıldır?","options":["Tikel olumsuz","Tümel olumsuz","Tikel olumlu","Tümel olumlu","Tekil olumsuz"],"answer":0,"answerLetter":"A","solution":"‘Bazı’ tikel, ‘uçamaz’ olumsuz olduğu için önerme tikel olumsuzdur."},
-    {"id":17,"difficulty":"orta","category":"Akıl yürütme","question":"Bilinen önermelerden yeni bir önerme elde etme işlemine ne ad verilir?","options":["Çıkarım","Tanım","Kavram","Terim","Sınıflama"],"answer":0,"answerLetter":"A","solution":"Öncüllerden hareketle yeni bir sonuca ulaşma işlemine çıkarım denir."},
-    {"id":18,"difficulty":"orta","category":"Akıl yürütme","question":"Tek tek olaylardan genel bir sonuca ulaşma biçimi aşağıdakilerden hangisidir?","options":["Tümevarım","Tümdengelim","Analoji","Tanım","Önerme"],"answer":0,"answerLetter":"A","solution":"Özel örneklerden genel sonuca ulaşma tümevarımdır."},
-    {"id":19,"difficulty":"orta","category":"Akıl yürütme","question":"Genel bir ilkeden özel bir sonuca ulaşma biçimi aşağıdakilerden hangisidir?","options":["Tümdengelim","Tümevarım","Analoji","Safsata","Tanım"],"answer":0,"answerLetter":"A","solution":"Genel önermeden özel sonuca ulaşma tümdengelimdir."},
-    {"id":20,"difficulty":"zor","category":"Kavram ve mantık","question":"Aşağıdakilerden hangisi yanlıştır?","options":["Her doğru cümle bir önermedir","Önerme doğru veya yanlış olabilir","Kavramlar zihinsel tasarımlardır","Tanım kavramı açıklama işlemidir","Çıkarım öncüllerden sonuca ulaşmaktır"],"answer":0,"answerLetter":"A","solution":"Her doğru cümle önerme değildir; emir, soru ve dilek cümleleri doğruluk değeri taşımadığından önerme sayılmaz."}
+    {
+      "id": 1,
+      "question": "Bir kişi \"Yarın deniz savaşı ya olacaktır ya olmayacaktır; bunun dışında bir olasılık yoktur.\" demiştir.\n\nBu söz aşağıdaki akıl ilkelerinden hangisine dayanır?",
+      "options": [
+        "Üçüncü hâlin olmazlığı",
+        "Özdeşlik",
+        "Çelişmezlik",
+        "Yeter-sebep",
+        "Nedensellik"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Bir önerme ya doğrudur ya yanlıştır; üçüncü bir olasılık yoktur. Çelişmezlik ise ikisinin aynı anda doğru olamayacağını söyler."
+    },
+    {
+      "id": 2,
+      "question": "Bir öğrenci, arkadaşının \"Bu sayı hem çifttir hem çift değildir.\" sözüne itiraz ederek bir şeyin aynı anda ve aynı bakımdan hem öyle olup hem öyle olmayamayacağını belirtmiştir.\n\nÖğrencinin itirazı hangi akıl ilkesine dayanır?",
+      "options": [
+        "Özdeşlik",
+        "Üçüncü hâlin olmazlığı",
+        "Yeter-sebep",
+        "Çelişmezlik",
+        "Analoji"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Bir şey aynı anda ve aynı bakımdan hem A hem A olmayan olamaz. Bu, çelişmezlik ilkesidir."
+    },
+    {
+      "id": 3,
+      "question": "Bir tartışmada taraflardan biri \"özgürlük\" sözcüğünü önce \"yasalara uyarak yaşama\", biraz sonra \"her istediğini yapma\" anlamında kullanmış ve bu yüzden yanlış bir sonuca varmıştır.\n\nBu kişi aşağıdaki akıl ilkelerinden hangisine aykırı davranmıştır?",
+      "options": [
+        "Yeter-sebep",
+        "Özdeşlik",
+        "Üçüncü hâlin olmazlığı",
+        "Karşıtlık",
+        "Nedensellik"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Özdeşlik ilkesi, bir akıl yürütme boyunca kavramın aynı anlamda kullanılmasını gerektirir. Burada sözcüğün anlamı değiştirilmiştir."
+    },
+    {
+      "id": 4,
+      "question": "Aşağıdakilerden hangisinde kavramlar kaplamı en geniş olandan en dar olana doğru sıralanmıştır?",
+      "options": [
+        "Kedi - memeli - hayvan - canlı",
+        "Hayvan - canlı - kedi - memeli",
+        "Memeli - hayvan - kedi - canlı",
+        "Canlı - memeli - hayvan - kedi",
+        "Canlı - hayvan - memeli - kedi"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Bütün kediler memeli, bütün memeliler hayvan, bütün hayvanlar canlıdır. En çok bireyi içine alan kavram canlıdır."
+    },
+    {
+      "id": 5,
+      "question": "\"Üçgen\" kavramına \"dik\" özelliği eklenerek \"dik üçgen\", ona da \"ikizkenar\" özelliği eklenerek \"ikizkenar dik üçgen\" kavramı elde edilmiştir.\n\nBu süreçte kavramın içlem ve kaplamında nasıl bir değişme olur?",
+      "options": [
+        "İçlem azalır, kaplam genişler.",
+        "İçlem artar, kaplam daralır.",
+        "İkisi birlikte artar.",
+        "İkisi birlikte azalır.",
+        "İçlem artar, kaplam değişmez."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Kavrama yeni özellikler eklendikçe içlemi zenginleşir; bu özellikleri taşıyan birey sayısı azaldığı için kaplamı daralır."
+    },
+    {
+      "id": 6,
+      "question": "- Kafdağı\n- Van Gölü\n- Göl\n\nBu kavramlarla ilgili aşağıdakilerden hangisi yanlıştır?",
+      "options": [
+        "Kafdağı'nın neliği yoktur.",
+        "Göl kavramının gerçekliği vardır.",
+        "Van Gölü'nün kimliği vardır.",
+        "Göl kavramının neliği vardır.",
+        "Kafdağı'nın gerçekliği yoktur."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Her kavramın bir neliği vardır; Kafdağı zihinde tasarlanabilir. Kafdağı'nda eksik olan, dış dünyadaki karşılığı yani gerçekliktir."
+    },
+    {
+      "id": 7,
+      "question": "Aşağıdaki kavram çiftlerinden hangisinde birinci kavram kolektif, ikinci kavram distribütiftir?",
+      "options": [
+        "Asker - ordu",
+        "Kitap - defter",
+        "Öğrenci - öğretmen",
+        "Orman - ağaç",
+        "Koyun - sürü"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Orman tek tek ağaçlara değil, topluluğa verilen addır (kolektif). Ağaç ise her bir bireye ayrı ayrı yüklenir (distribütif)."
+    },
+    {
+      "id": 8,
+      "question": "\"Dürüstlük, insanı güvenilir kılar.\" önermesinde geçen \"dürüstlük\" kavramı, varlıktan ayrı düşünülen bir niteliği anlatır. \"Dürüst\" kavramı ise bu niteliği taşıyan varlığı anlatır.\n\nBuna göre \"dürüstlük\" ve \"dürüst\" sırasıyla nasıl kavramlardır?",
+      "options": [
+        "Somut - soyut",
+        "Soyut - somut",
+        "Tekil - genel",
+        "Kolektif - distribütif",
+        "Genel - tekil"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Mantıkta niteliği varlıktan ayrı gösteren kavram soyut (dürüstlük), niteliği taşıyan varlıkla birlikte gösteren kavram somuttur (dürüst)."
+    },
+    {
+      "id": 9,
+      "question": "Beş tümele göre \"insan\" türü için I. hayvan, II. akıllı, III. şiir yazan, IV. uyuyan kavramları sırasıyla aşağıdakilerden hangisidir?",
+      "options": [
+        "Tür - özgülük - ayrım - ilinti",
+        "Cins - özgülük - ilinti - ayrım",
+        "Cins - ayrım - özgülük - ilinti",
+        "Cins - ilinti - özgülük - ayrım",
+        "Tür - ayrım - ilinti - özgülük"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Hayvan, insanı içine alan cinstir. Akıllı olmak insanı öteki hayvanlardan ayırır. Şiir yazmak yalnızca insana özgüdür. Uyumak birçok türde görülür, ilintidir."
+    },
+    {
+      "id": 10,
+      "question": "\"Kuş\" kavramı, \"hayvan\"a göre I, \"serçe\"ye göre II'dir.\n\nBu cümlede I ve II ile gösterilen yerlere sırasıyla aşağıdakilerden hangisi getirilmelidir?",
+      "options": [
+        "tür - cins",
+        "cins - tür",
+        "ayrım - cins",
+        "tür - ilinti",
+        "cins - özgülük"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Cins ve tür görelidir. Kuş, kendisinden daha genel olan hayvana göre tür; kendisinden daha özel olan serçeye göre cinstir."
+    },
+    {
+      "id": 11,
+      "question": "Aşağıdaki kavram çiftlerinden hangisi arasında eksik girişimlik ilişkisi vardır?",
+      "options": [
+        "Kuş - canlı",
+        "Kedi - taş",
+        "Eşkenar üçgen - eşaçılı üçgen",
+        "Doktor - ressam",
+        "Gül - çiçek"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Bazı doktorlar ressam, bazı ressamlar doktordur; ikisi de ötekini tümüyle içine almaz. Kuş - canlı ve gül - çiçek tam girişim, kedi - taş ayrık, eşkenar - eşaçılı üçgen eşittir."
+    },
+    {
+      "id": 12,
+      "question": "\"Eşkenar üçgen\" ile \"eşaçılı üçgen\" kavramlarının anlamları farklıdır; ancak birinin gösterdiği her şekli öteki de gösterir.\n\nBu iki kavramla ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "İçlemleri aynı, kaplamları farklıdır.",
+        "İçlemleri de kaplamları da farklıdır.",
+        "Biri ötekinin cinsidir.",
+        "Aralarında ayrıklık vardır.",
+        "İçlemleri farklı, kaplamları aynıdır."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Eşit kavramlar aynı bireyleri gösterir (kaplam aynı), ama bu bireyleri farklı özellikleriyle anlatabilir (içlem farklı)."
+    },
+    {
+      "id": 13,
+      "question": "Aşağıdaki şemalardan hangisi \"meyve\", \"elma\" ve \"taş\" kavramlarının ilişkisini doğru anlatır?",
+      "options": [
+        "Üç kavram birbirinden ayrıdır.",
+        "Meyve elmanın içinde, taş ikisinin dışındadır.",
+        "Elma meyvenin içinde, taş ikisinin dışındadır.",
+        "Elma ile meyve kısmen kesişir, taş dışarıdadır.",
+        "Taş ile meyve kısmen kesişir, elma dışarıdadır."
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Her elma meyvedir: tam girişim. Hiçbir taş meyve ya da elma değildir: ayrıklık."
+    },
+    {
+      "id": 14,
+      "question": "\"Kare, kenarları eşit olan dörtgendir.\" tanımına itiraz eden bir öğrenci, eşkenar dörtgenin de bu tanıma uyduğunu söylemiştir.\n\nBuna göre tanımın kusuru aşağıdakilerden hangisidir?",
+      "options": [
+        "Kısır döngü içermesi",
+        "Olumsuz ifadeyle kurulması",
+        "Kaplamının tanımlanandan geniş olması",
+        "Kaplamının tanımlanandan dar olması",
+        "Yakın cinsi belirtmemesi"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Tanım kare olmayan eşkenar dörtgenleri de içine alıyor. İyi bir tanım yalnızca tanımlananı kapsamalıdır; \"açıları dik\" olmak da eklenmelidir."
+    },
+    {
+      "id": 15,
+      "question": "\"Mantık, mantıklı düşünmenin kurallarını inceleyen bilimdir.\" tanımında aşağıdaki kurallardan hangisine uyulmamıştır?",
+      "options": [
+        "Tanım gereksiz yere olumsuz olmamalıdır.",
+        "Tanım kısır döngü içermemelidir.",
+        "Tanım yakın cinsi belirtmelidir.",
+        "Tanım mecazlı ifade içermemelidir.",
+        "Tanımın kaplamı fazla dar olmamalıdır."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "\"Mantık\" yine \"mantıklı\" sözcüğüyle açıklanmıştır. Tanımlanan kavram tanımın içinde geçtiği için döngü oluşmuştur."
+    },
+    {
+      "id": 16,
+      "question": "\"İnsan akıllı hayvandır.\" tanımında, tanımlananın yakın cinsi ile ayrımı birlikte verilmiştir.\n\nBu tanım türü aşağıdakilerden hangisidir?",
+      "options": [
+        "İlintisel tanım",
+        "Özsel eksik tanım",
+        "Betimleme",
+        "Gösterme yoluyla tanım",
+        "Özsel tam tanım"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Yakın cins (hayvan) ve ayrım (akıllı) ile yapılan tanım özsel tam tanımdır."
+    },
+    {
+      "id": 17,
+      "question": "\"İnceleme yaptığım dört okulda da sabah dersleri daha verimliydi. Demek ki bütün okullarda sabah dersleri daha verimlidir.\"\n\nBu akıl yürütmeyle ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Tam tümevarımdır, sonucu kesindir.",
+        "Tümdengelimdir, sonucu zorunludur.",
+        "Eksik tümevarımdır, sonucu olasıdır.",
+        "Analojidir, sonucu zorunludur.",
+        "Tümdengelimdir, sonucu olasıdır."
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Bütün okullar değil, yalnızca dördü incelenmiştir. Örneklerin bir bölümünden genele varıldığı için eksik tümevarımdır ve sonuç kesin değildir."
+    },
+    {
+      "id": 18,
+      "question": "Bir öğretmen, sınıfındaki 24 öğrencinin her birinin ödevini tek tek kontrol etmiş ve \"Sınıfımdaki bütün öğrenciler ödevini yapmıştır.\" sonucuna varmıştır.\n\nÖğretmenin kullandığı akıl yürütme aşağıdakilerden hangisidir?",
+      "options": [
+        "Tam tümevarım",
+        "Eksik tümevarım",
+        "Analoji",
+        "Tümdengelim",
+        "Entimem"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Sınıftaki bütün bireyler tek tek incelenip genel yargıya varıldığı için tam tümevarımdır; sonucu kesindir."
+    },
+    {
+      "id": 19,
+      "question": "I. Bu odada altı pencere vardır.\nII. Lütfen pencereyi açar mısın?\nIII. Bütün üçgenler dört kenarlıdır.\n\nBu cümlelerden hangileri mantıkta önerme sayılır?",
+      "options": [
+        "Yalnız I",
+        "Yalnız III",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "I ve III doğru ya da yanlış olabilen bir yargı bildirir. III yanlıştır ama yine de önermedir. II ise istek bildirir, doğruluk değeri taşımaz."
+    },
+    {
+      "id": 20,
+      "question": "\"Kaç yaşından sonra insana yaşlı denir?\" sorusuna herkesin kabul edeceği kesin bir yanıt verilemez; çünkü \"yaşlı\" sözcüğünün sınırı belli değildir.\n\nDildeki bu durum aşağıdakilerden hangisidir?",
+      "options": [
+        "Çok anlamlılık",
+        "Eş anlamlılık",
+        "Kısır döngü",
+        "Çelişiklik",
+        "Belirsizlik"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Sözcüğün hangi bireylere uygulanacağının kesin olmaması belirsizliktir. Çok anlamlılıkta ise sözcüğün \"yüz\" gibi birden çok ayrı anlamı vardır."
+    }
   ]
 }

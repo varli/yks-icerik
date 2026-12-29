@@ -1,25 +1,292 @@
 {
-  "id":"ayt-biyoloji-denetleyici-duzenleyici-test-1","title":"Denetleyici ve Düzenleyici Sistemler Testi","lesson":"AYT Biyoloji","description":"Denetleyici ve düzenleyici sistemler konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,
-  "questions":[
-    {"id":1,"difficulty":"medium","category":"Sinir sistemi","question":"Bir nöronda uyarının alınmasını ve diğer nöronlara iletilmesini sağlayan yapılar sırasıyla hangisidir?","options":["Akson-dendrit","Dendrit-akson","Miyelin kılıf-hücre gövdesi","Sinaps-dendrit","Ranvier düğümü-akson"],"answer":1,"answerLetter":"B","solution":"Dendritler uyarıyı alır, akson uyarıyı hücre gövdesinden uzağa taşır."},
-    {"id":2,"difficulty":"medium","category":"Sinir iletimi","question":"Bir nöronun eşik değeri aşan bir uyarıya verdiği tepki için aşağıdakilerden hangisi doğrudur?","options":["Uyarı şiddeti arttıkça impulsun büyüklüğü sürekli artar.","Ya hep ya hiç ilkesi gereği oluşan impulsun büyüklüğü değişmez.","İmpuls yalnızca dendritte ilerler.","Nöron kesinlikle hormon salgılar.","Uyarı akson ucuna ulaşamaz."],"answer":1,"answerLetter":"B","solution":"Eşik değer aşılırsa impuls oluşur ve impulsun büyüklüğü uyarı şiddetinden bağımsızdır."},
-    {"id":3,"difficulty":"hard","category":"Sinaps","question":"Sinapslarda iletimin tek yönlü olmasının temel nedeni nedir?","options":["Akson uçlarında nörotransmitter salgılanması ve karşı hücrede reseptör bulunması","Dendritlerin miyelinli olması","Nöronların çekirdeksiz olması","İmpulsun elektriksel olmaması","Sinaps aralığının bulunmaması"],"answer":0,"answerLetter":"A","solution":"Nörotransmitter presinaptik akson ucundan salınır, reseptörler postsinaptik zardadır."},
-    {"id":4,"difficulty":"medium","category":"Merkezi sinir sistemi","question":"Omuriliğin refleks merkezlerinde aşağıdakilerden hangisi gerçekleşebilir?","options":["Uyarının değerlendirilmeden efektör organa yönlendirilmesi","Hormonların kana salgılanması","Görme duyusunun oluşması","Kan glikozunun sentezlenmesi","Antikorların üretilmesi"],"answer":0,"answerLetter":"A","solution":"Reflekslerde uyarı, beyin tarafından bilinçli olarak değerlendirilmeden omurilikte yanıt oluşturabilir."},
-    {"id":5,"difficulty":"medium","category":"Beyin bölgeleri","question":"Beyincik ile ilgili aşağıdakilerden hangisi doğrudur?","options":["Denge ve kas hareketlerinin koordinasyonunda görev alır.","Temel metabolizma hızını tek başına belirler.","İnsülin hormonunu üretir.","İşitme reseptörlerini taşır.","Kan hücresi üretir."],"answer":0,"answerLetter":"A","solution":"Beyincik kasların koordinasyonu ve dengenin sağlanmasında görevlidir."},
-    {"id":6,"difficulty":"hard","category":"Endokrin sistem","question":"Hedef hücre kavramı aşağıdakilerden hangisini ifade eder?","options":["Her hormonun etkilediği tüm hücreleri","Belirli hormon için uygun reseptör taşıyan hücreleri","Yalnızca sinir hücrelerini","Hormon üreten bezin bütün hücrelerini","Kan damarlarını oluşturan hücreleri"],"answer":1,"answerLetter":"B","solution":"Bir hormon yalnızca kendisine özgü reseptörü bulunan hedef hücrelerde etki gösterir."},
-    {"id":7,"difficulty":"medium","category":"Hipofiz","question":"Hipofiz bezinin tropik hormonları için aşağıdakilerden hangisi söylenebilir?","options":["Başka endokrin bezlerin çalışmasını düzenleyebilir.","Yalnızca sindirim kanalında etkilidir.","Sinapslarda elektriksel iletimi sağlar.","DNA’nın eşlenmesini başlatır.","Antikorları doğrudan parçalar."],"answer":0,"answerLetter":"A","solution":"TSH, ACTH ve FSH gibi tropik hormonlar diğer endokrin bezleri uyarır."},
-    {"id":8,"difficulty":"medium","category":"Tiroid","question":"Tiroksin hormonunun sentezi için aşağıdaki minerallerden hangisi gereklidir?","options":["Demir","İyot","Kalsiyum","Sodyum","Potasyum"],"answer":1,"answerLetter":"B","solution":"Tiroksin hormonunun yapısında iyot bulunur."},
-    {"id":9,"difficulty":"hard","category":"Geri bildirim","question":"Kandaki tiroksin miktarının artması sonucunda TSH salgısının azalması hangi mekanizmaya örnektir?","options":["Pozitif geri bildirim","Negatif geri bildirim","Kolaylaştırılmış difüzyon","İleri besleme","Aktif taşıma"],"answer":1,"answerLetter":"B","solution":"Ürün miktarının artması üst merkezlerin uyarısını azaltıyorsa negatif geri bildirim vardır."},
-    {"id":10,"difficulty":"medium","category":"Pankreas hormonları","question":"Kan glikoz düzeyi yükseldiğinde pankreastan salgılanan ve glikozun hücrelere alınmasını kolaylaştıran hormon hangisidir?","options":["Glukagon","İnsülin","Adrenalin","Tiroksin","Aldosteron"],"answer":1,"answerLetter":"B","solution":"İnsülin kan glikozunu düşürür; glikozun hücrelere alınmasını ve glikojen sentezini artırır."},
-    {"id":11,"difficulty":"medium","category":"Böbrek üstü bezi","question":"Adrenalin hormonunun etkilerinden biri aşağıdakilerden hangisidir?","options":["Kalp atış hızını azaltmak","Kan glikozunu ve kalp atış hızını artırmak","Sindirim faaliyetini hızlandırmak","Kan basıncını kesinlikle düşürmek","Kemik yapımını durdurmak"],"answer":1,"answerLetter":"B","solution":"Adrenalin savaş ya da kaç durumunda kalp hızını ve enerji kullanımını artırır."},
-    {"id":12,"difficulty":"hard","category":"Hormonlar","question":"Steroit yapılı hormonların hücredeki etki mekanizması için aşağıdakilerden hangisi doğrudur?","options":["Hücre zarındaki reseptöre bağlanıp ikinci haberci oluşturur.","Hücre içine girerek gen ifadesini etkileyebilir.","Yalnızca kan plazmasında parçalanır.","Ribozomun yapısına katılır.","Sinaps aralığında elektrik akımı oluşturur."],"answer":1,"answerLetter":"B","solution":"Steroit hormonlar yağda çözündükleri için hücre zarını geçerek hücre içi reseptörlere bağlanabilir."},
-    {"id":13,"difficulty":"medium","category":"Duyu reseptörleri","question":"Aşağıdaki reseptörlerden hangisi ışık uyaranını algılar?","options":["Mekanoreseptör","Kemoreseptör","Fotoreseptör","Termoreseptör","Nosiseptör"],"answer":2,"answerLetter":"C","solution":"Fotoreseptörler ışığı algılar ve görme duyusunun oluşmasına katkı sağlar."},
-    {"id":14,"difficulty":"medium","category":"Duyu organları","question":"İç kulaktaki salyangozda bulunan reseptörler hangi duyunun algılanmasını sağlar?","options":["Denge","İşitme","Görme","Koku","Tat"],"answer":1,"answerLetter":"B","solution":"Salyangozdaki işitme reseptörleri ses titreşimlerini sinirsel uyarıya dönüştürür."},
-    {"id":15,"difficulty":"hard","category":"Denge","question":"İç kulaktaki yarım daire kanalları temel olarak hangi değişikliği algılar?","options":["Doğrusal hızlanma","Dönme hareketleri","Kan basıncı","Sesin frekansı","Işık şiddeti"],"answer":1,"answerLetter":"B","solution":"Yarım daire kanalları başın dönme hareketleriyle oluşan açısal ivmeyi algılar."},
-    {"id":16,"difficulty":"medium","category":"Bağışıklık ve sinir sistemi","question":"Stres durumunda sempatik sinir sisteminin etkinleşmesi aşağıdakilerden hangisine yol açar?","options":["Kalp atışının yavaşlaması","Göz bebeğinin büyümesi ve sindirimin baskılanması","Tükürük salgısının kesinlikle artması","Enerji kullanımının durması","Bronşların daralması"],"answer":1,"answerLetter":"B","solution":"Sempatik sistem savaş-kaç yanıtında göz bebeklerini büyütür, kalbi hızlandırır ve sindirimi baskılar."},
-    {"id":17,"difficulty":"hard","category":"Homeostazi","question":"Vücut sıcaklığının düzenlenmesinde hipotalamusun görevi aşağıdakilerden hangisidir?","options":["Sıcaklık değişimini algılayıp uygun yanıtları koordine etmek","İnsülin üretmek","Kanı süzmek","Antikor salgılamak","Kırmızı kemik iliği oluşturmak"],"answer":0,"answerLetter":"A","solution":"Hipotalamus termoregülasyonda algılama ve yanıtların düzenlenmesinde merkezi rol oynar."},
-    {"id":18,"difficulty":"hard","category":"Homeostazi","question":"Vücut sıcaklığı yükseldiğinde aşağıdakilerden hangisinin gerçekleşmesi beklenir?","options":["Deri damarlarının büzülmesi","Terleme ve deri damarlarının genişlemesi","Titremenin artması","Metabolizma hızının kesinlikle yükselmesi","Suyun geri emiliminin durması"],"answer":1,"answerLetter":"B","solution":"Terleme ve damar genişlemesi ısı kaybını artırarak sıcaklığı düşürür."},
-    {"id":19,"difficulty":"medium","category":"Sinaps","question":"Bir nörotransmitterin etkisinin sonlandırılmasında aşağıdakilerden hangisi rol oynayabilir?","options":["Enzimlerle parçalanması veya geri alınması","DNA’ya bağlanması","Kloroplasta taşınması","Kromozom sayısını artırması","Kemik dokusuna dönüşmesi"],"answer":0,"answerLetter":"A","solution":"Nörotransmitterler enzimatik yıkım, geri alım veya difüzyonla sinaps etkisini sonlandırabilir."},
-    {"id":20,"difficulty":"hard","category":"Endokrin ve sinir sistemi","question":"Sinir sistemi ile endokrin sistemin ortak özelliği aşağıdakilerden hangisidir?","options":["İletimin yalnızca kan yoluyla yapılması","Hücreler arası iletişim ve vücut dengesinin düzenlenmesinde görev almaları","Her ikisinin de yalnızca hormon salgılaması","Tepkilerinin daima aynı hızda olması","Yalnızca istemli hareketleri yönetmeleri"],"answer":1,"answerLetter":"B","solution":"Her iki sistem de hücreler arası iletişimde ve homeostazinin korunmasında görev yapar."}
+  "id": "ayt-biyoloji-denetleyici-duzenleyici-test-1",
+  "title": "Denetleyici ve Düzenleyici Sistemler Testi",
+  "lesson": "AYT Biyoloji",
+  "description": "Denetleyici ve düzenleyici sistemler konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Miyelinli bir aksonda impulsun miyelinsiz aksona göre daha hızlı iletilmesinin nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "İmpulsun akson boyunca nörotransmitterle taşınması",
+        "İmpulsun Ranvier boğumları arasında atlayarak ilerlemesi",
+        "Miyelin kılıfın sodyum iyonu üretmesi",
+        "Aksonda hiç ATP harcanmaması",
+        "Uyarı eşiğinin ortadan kalkması"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Miyelin kılıf yalıtım sağlar; iyon değişimi yalnızca Ranvier boğumlarında olduğundan iletim atlamalıdır."
+    },
+    {
+      "id": 2,
+      "question": "Dinlenme hâlindeki bir nöronun zar potansiyeli için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Hücre içi dışına göre pozitiftir.",
+        "Hücre içinde Na⁺ derişimi dışarıdan yüksektir.",
+        "Hücre dışında K⁺ derişimi içeriden yüksektir.",
+        "Na⁺-K⁺ pompası ATP harcamaz.",
+        "Hücre içi dışına göre negatiftir."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Dinlenme hâlinde Na⁺ dışarıda, K⁺ içeride fazladır ve hücre içi negatiftir. Bu durumun korunmasında ATP harcayan Na⁺-K⁺ pompası görev alır."
+    },
+    {
+      "id": 3,
+      "question": "Eşik değerdeki uyarıyla bir nöronda depolarizasyon başladığında ilk olarak aşağıdakilerden hangisi gerçekleşir?",
+      "options": [
+        "K⁺ iyonları hücre içine aktif taşımayla girer.",
+        "Na⁺ iyonları hücre dışına difüzyonla çıkar.",
+        "Ca²⁺ iyonları hücre dışına pompalanır.",
+        "Na⁺ iyonları hücre içine difüzyonla girer.",
+        "K⁺ iyonları hücre dışına aktif taşımayla çıkar."
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Na⁺ kapıları açılır ve Na⁺ derişim farkı yönünde hücreye girer; hücre içi pozitifleşir."
+    },
+    {
+      "id": 4,
+      "question": "Bir nöronun aksiyon potansiyelinde sırasıyla dinlenme (I), hızlı yükselme (II) ve düşüş (III) bölümleri gözleniyor.\nIII. bölümde aşağıdakilerden hangisi gerçekleşir?",
+      "options": [
+        "Na⁺ iyonlarının hücre içine difüzyonu",
+        "K⁺ iyonlarının hücre içine difüzyonu",
+        "Na⁺ iyonlarının hücre içinde üretilmesi",
+        "K⁺ iyonlarının hücre dışına difüzyonu",
+        "Nörotransmitterin aksona girmesi"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "III. bölüm repolarizasyondur. Na⁺ kapıları kapanır, K⁺ kapıları açılır ve K⁺ dışarı çıkar.",
+      "image": "gorseller/ayt/aytBiyoloji/sinir-04.png",
+      "imageQuestion": "Zar potansiyeli-zaman grafiğinde III ile gösterilen bölümde aşağıdakilerden hangisi gerçekleşir?"
+    },
+    {
+      "id": 5,
+      "question": "Bir nörona uygulanan ve eşik değerin üzerinde olan uyarının şiddeti artırılıyor.\nAşağıdakilerden hangisinin artması beklenir?",
+      "options": [
+        "İmpulsun iletim hızı",
+        "Birim zamanda oluşan impuls sayısı",
+        "Tek bir impulsun büyüklüğü",
+        "Nöronun eşik değeri",
+        "Aksonun çapı"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Nöron ya hep ya hiç prensibiyle çalışır; şiddet artışı impulsun hızını değil sıklığını artırır."
+    },
+    {
+      "id": 6,
+      "question": "Kimyasal sinapslarla ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "İletim, akson boyunca iletimden daha hızlıdır.",
+        "İletim iki yönlü gerçekleşir.",
+        "Nörotransmitterler akson ucundan ekzositozla salınır.",
+        "Nörotransmitterler dendritten aksona salınır.",
+        "İmpuls sinaptik boşluğu elektriksel olarak atlar."
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Sinaptik kesecikler zarla kaynaşıp içeriğini boşluğa verir. İletim akson ucundan sonraki hücreye doğru tek yönlüdür."
+    },
+    {
+      "id": 7,
+      "question": "Diz kapağı refleksinde impulsun izlediği yol aşağıdakilerden hangisidir?",
+      "options": [
+        "Reseptör → duyu nöronu → omurilik → motor nöron → kas",
+        "Reseptör → motor nöron → omurilik → duyu nöronu → kas",
+        "Reseptör → duyu nöronu → beyincik → motor nöron → kas",
+        "Kas → motor nöron → omurilik → duyu nöronu → reseptör",
+        "Reseptör → duyu nöronu → omurilik soğanı → motor nöron → kas"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Diz kapağı refleksi omurilik kontrolündedir; duyu nöronu omurilikte motor nöronla bağlantı kurar."
+    },
+    {
+      "id": 8,
+      "question": "Kan basıncı, vücut sıcaklığı, susama ve açlığın düzenlenmesinde görev alan, hipofizin çalışmasını denetleyen beyin bölümü hangisidir?",
+      "options": [
+        "Talamus",
+        "Beyincik",
+        "Orta beyin",
+        "Hipotalamus",
+        "Beyin kabuğu"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Hipotalamus iç dengenin düzenlenmesinde görev alır ve hormonlarıyla hipofizi denetler."
+    },
+    {
+      "id": 9,
+      "question": "Koku duyusu dışındaki duyulardan gelen impulsların beyin kabuğuna gitmeden önce uğradığı bölüm aşağıdakilerden hangisidir?",
+      "options": [
+        "Hipotalamus",
+        "Beyincik",
+        "Talamus",
+        "Omurilik soğanı",
+        "Hipofiz"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Talamus duyu impulslarını beyin kabuğundaki ilgili merkezlere yönlendirir."
+    },
+    {
+      "id": 10,
+      "question": "Bir kişinin dengesi bozulmuş, hareketlerinin uyumu kaybolmuştur; ancak konuşması, hafızası ve solunumu normaldir.\nBu kişide merkezî sinir sisteminin hangi bölümü hasar görmüş olabilir?",
+      "options": [
+        "Omurilik soğanı",
+        "Hipotalamus",
+        "Beyincik",
+        "Talamus",
+        "Uç beyin"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Beyincik, kasların uyumlu çalışmasını ve dengeyi sağlar."
+    },
+    {
+      "id": 11,
+      "question": "Sempatik sinirlerin uyarılması aşağıdakilerden hangisine neden olur?",
+      "options": [
+        "Kalp atışının yavaşlamasına",
+        "Sindirim hareketlerinin hızlanmasına",
+        "Bronşların daralmasına",
+        "Tükürük salgısının bollaşmasına",
+        "Göz bebeklerinin genişlemesine"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Sempatik sinirler vücudu acil duruma hazırlar: kalp atışı hızlanır, bronşlar ve göz bebekleri genişler, sindirim yavaşlar."
+    },
+    {
+      "id": 12,
+      "question": "Aşağıdaki hormonlardan hangisi hipotalamusta üretilip hipofizin arka lobundan salgılanır?",
+      "options": [
+        "TSH",
+        "ADH",
+        "STH",
+        "FSH",
+        "ACTH"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "ADH ve oksitosin hipotalamusta üretilir, hipofizin arka lobundan kana verilir."
+    },
+    {
+      "id": 13,
+      "question": "Kandaki tiroksin miktarının normalin üzerine çıkması sağlıklı bir insanda aşağıdakilerden hangisine neden olur?",
+      "options": [
+        "TSH salgısının artmasına",
+        "TRH salgısının artmasına",
+        "Tiroit bezinin daha çok uyarılmasına",
+        "Bazal metabolizmanın yavaşlamasına",
+        "TSH salgısının azalmasına"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Yüksek tiroksin, hipotalamus ve hipofizi negatif geri bildirimle baskılar."
+    },
+    {
+      "id": 14,
+      "question": "Kan kalsiyum düzeyi normalin altına düşen sağlıklı bir insanda aşağıdakilerden hangisi gerçekleşir?",
+      "options": [
+        "Kalsitonin salgısı artar.",
+        "Parathormon salgısı artar.",
+        "Kandan kemiğe kalsiyum geçişi hızlanır.",
+        "Böbreklerden kalsiyum atılımı artar.",
+        "Bağırsaktan kalsiyum emilimi azalır."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Parathormon kemikten kana kalsiyum geçişini ve böbreklerden kalsiyum geri emilimini artırır."
+    },
+    {
+      "id": 15,
+      "question": "Yemekten sonra kan şekeri yükselen sağlıklı bir insanda aşağıdakilerden hangisinin artması beklenir?",
+      "options": [
+        "Karaciğerde glikojen sentezi",
+        "Glukagon salgısı",
+        "Karaciğerde glikojen yıkımı",
+        "Karaciğerden kana glikoz geçişi",
+        "Adrenalin salgısı"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "İnsülin artar; glikozun hücrelere geçişi ve karaciğer ile kaslarda glikojen sentezi hızlanır."
+    },
+    {
+      "id": 16,
+      "question": "Korku anında böbrek üstü bezinin öz bölgesinden salgılanan ve kalp atışını hızlandıran hormon aşağıdakilerden hangisidir?",
+      "options": [
+        "Aldosteron",
+        "Kortizol",
+        "İnsülin",
+        "Kalsitonin",
+        "Adrenalin"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Adrenalin ve noradrenalin öz bölgesinden, aldosteron ve kortizol kabuk bölgesinden salgılanır."
+    },
+    {
+      "id": 17,
+      "question": "Yetişkin bir insanda büyüme hormonunun (STH) aşırı salgılanması aşağıdakilerden hangisine neden olur?",
+      "options": [
+        "Akromegali",
+        "Cücelik",
+        "Raşitizm",
+        "Şekersiz diyabet",
+        "Guatr"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Büyüme kıkırdakları kapandığından boy uzamaz; el, ayak ve çene gibi uç bölümler büyür."
+    },
+    {
+      "id": 18,
+      "question": "Sinir sistemi ve endokrin sistemle ilgili,\nI. Hormonların etkisi genellikle impulslardan daha uzun sürer.\nII. Hormonlar hedef hücrelere kanla taşınır.\nIII. Endokrin sistemin tepkisi sinir sisteminden daha hızlıdır.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Sinir sistemi daha hızlı fakat kısa süreli, endokrin sistem daha yavaş fakat uzun süreli etki gösterir."
+    },
+    {
+      "id": 19,
+      "question": "İyot eksikliğine bağlı guatrda aşağıdakilerden hangisi gözlenir?",
+      "options": [
+        "Tiroksin artar, TSH azalır.",
+        "Tiroksin azalır, TSH azalır.",
+        "Tiroksin artar, TSH artar.",
+        "Tiroksin azalır, TSH artar.",
+        "Tiroksin değişmez, TSH azalır."
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "İyot olmadan yeterli tiroksin üretilemez. Geri bildirim zayıflar, artan TSH tiroit bezini büyütür."
+    },
+    {
+      "id": 20,
+      "question": "Aldosteron hormonunun böbreklerdeki etkisi aşağıdakilerden hangisidir?",
+      "options": [
+        "Na⁺ geri emilimini, K⁺ atılımını artırır.",
+        "Na⁺ atılımını, K⁺ geri emilimini artırır.",
+        "Yalnızca glikoz geri emilimini artırır.",
+        "Üre oluşumunu hızlandırır.",
+        "Kalsiyum atılımını artırır."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Aldosteron sodyumun geri emilimini artırır; suyun da geri emilmesiyle kan hacmi ve basıncı yükselir."
+    }
   ]
 }

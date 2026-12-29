@@ -9,323 +9,283 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Yüklemin türüne göre",
-      "question": "Aşağıdaki cümlelerden hangisi fiil cümlesidir?",
+      "question": "Aşağıdaki cümlelerden hangisi yükleminin türüne göre isim cümlesidir?",
       "options": [
-        "Bugün hava oldukça serin.",
-        "Bu kitabın yazarı ünlü bir romancı.",
-        "Çocuklar bahçede neşeyle oynuyor.",
-        "En sevdiğim mevsim ilkbahardır.",
-        "Sınıfın en çalışkanı Ayşe'ydi."
+        "Evin manzarasını çok sevdi.",
+        "Evi denize bakıyordu.",
+        "Ev bir yılda tamamlandı.",
+        "Evi uzaktan gördük.",
+        "Evin manzarası çok güzeldi."
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "“Oynuyor” çekimli bir fiildir. Bu nedenle cümle fiil cümlesidir."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Yüklem, ek fiil almış \"güzel\" sözcüğüdür. Diğerlerinin yüklemi çekimli fiildir."
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Yüklemin türüne göre",
-      "question": "Aşağıdaki cümlelerden hangisi isim cümlesidir?",
+      "question": "Aşağıdaki cümlelerden hangisi devriktir?",
       "options": [
-        "Sabah erkenden evden çıktı.",
-        "Bu sokak geceleri oldukça sessizdir.",
-        "Bahçedeki çiçekleri suladı.",
-        "Soruları dikkatlice çözdü.",
-        "Arkadaşına uzun bir mektup yazdı."
+        "Beklediğimiz bahar sonunda geldi.",
+        "Baharı bütün kış bekledik.",
+        "Bahar bu yıl erken geldi.",
+        "Bu bahar çok yağışlı geçti.",
+        "Geldi işte beklediğimiz bahar."
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "“Sessizdir” isim soylu bir sözcüğün ek fiil almasıyla yüklem olmuştur."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Yüklem (geldi) cümlenin sonunda değildir. Diğerleri kurallı cümledir."
     },
     {
       "id": 3,
-      "difficulty": "easy",
-      "category": "Yüklemin yerine göre",
-      "question": "Aşağıdaki cümlelerden hangisi devrik cümledir?",
+      "question": "Aşağıdakilerden hangisi eksiltili cümledir?",
       "options": [
-        "Bugün seni okulda göremedim.",
-        "Kardeşim odasında ders çalışıyor.",
-        "Geldi akşamüstü beklediğimiz misafirler.",
-        "Bu sabah erkenden yola çıktık.",
-        "Çocuklar parkta oyun oynadı."
+        "Masadaki mektup yarım kalmıştı.",
+        "Masada solmuş bir gül vardı.",
+        "Mektubu masada unutmuştu.",
+        "Masada yarım kalmış bir mektup, bir de solmuş gül…",
+        "Gülü masaya bırakıp çıktı."
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Yüklem olan “geldi” cümlenin sonunda değildir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Yüklem (duruyor, vardı) söylenmemiş, tamamlanması okura bırakılmıştır."
     },
     {
       "id": 4,
-      "difficulty": "easy",
-      "category": "Yüklemin yerine göre",
-      "question": "Aşağıdaki cümlelerden hangisi kurallı cümledir?",
+      "question": "Aşağıdaki cümlelerden hangisi biçimce olumsuz, anlamca olumludur?",
       "options": [
-        "Sessizce yürüdü koridorda.",
-        "Bahçede açmış rengârenk çiçekler.",
-        "Dün akşam bizi aradı öğretmenimiz.",
-        "Öğrenciler sınav sonuçlarını merakla bekliyordu.",
-        "Ne güzel kokuyor bu çiçekler."
+        "Seni hiç anlamıyor.",
+        "Bizi kimse duymadı.",
+        "Bu bilgi yeterli değil.",
+        "Seni anlamıyor değilim.",
+        "Evde ekmek yok."
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "“Bekliyordu” yüklemi cümlenin sonunda yer aldığı için cümle kurallıdır."
+      "solution": "İki olumsuzluk (anlamıyor + değilim) bir araya gelince anlam olumlu olur: Seni anlıyorum."
     },
     {
       "id": 5,
-      "difficulty": "easy",
-      "category": "Anlamına göre",
-      "question": "Aşağıdaki cümlelerden hangisi olumsuz cümledir?",
+      "question": "Aşağıdaki cümlelerden hangisi biçimce olumlu, anlamca olumsuzdur?",
       "options": [
-        "Bu soruyu kolayca çözdüm.",
-        "Yarın bizimle gelecek.",
-        "Kardeşim bugün okula gitmedi.",
-        "Akşam seni arayacağım.",
-        "Kitabı masanın üzerine bıraktı."
+        "Aylardır hiç aramadı.",
+        "Hem aradı hem sordu.",
+        "Aramayı unutmuş değil.",
+        "Arayıp sormadı.",
+        "Aylardır ne aradı ne sordu."
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "“Gitmedi” yüklemi eylemin gerçekleşmediğini bildirir."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Yüklemler olumsuzluk eki almamıştır ama \"ne … ne\" bağlacı cümleyi anlamca olumsuz yapar."
     },
     {
       "id": 6,
-      "difficulty": "medium",
-      "category": "Anlamına göre",
-      "question": "Aşağıdaki cümlelerden hangisi biçimce olumlu, anlamca olumsuzdur?",
+      "question": "Cevap beklenmeyen, düşünceyi güçlendirmek için sorulan sorulara sözde soru denir.\nAşağıdakilerden hangisi sözde soru cümlesidir?",
       "options": [
-        "Seni hiç unutur muyum?",
-        "Bu soruyu çözemedim.",
-        "Bugün dışarı çıkmayacağım.",
-        "Onunla bir daha konuşmadı.",
-        "Böyle bir davranışı kabul etmiyorum."
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Cümle biçimce olumlu soru, anlamca “Seni asla unutmam.” yargısını taşır."
-    },
-    {
-      "id": 7,
-      "difficulty": "medium",
-      "category": "Anlamına göre",
-      "question": "Aşağıdaki cümlelerden hangisi biçimce olumsuz, anlamca olumludur?",
-      "options": [
-        "Bu kadar güzel bir manzara görülmez mi?",
-        "Seni bugün aramadım.",
-        "Bu işi zamanında bitiremeyiz.",
-        "Kimse toplantıya katılmadı.",
-        "Bu davranışını doğru bulmuyorum."
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Biçimce olumsuz olsa da “Elbette görülür.” anlamını taşır."
-    },
-    {
-      "id": 8,
-      "difficulty": "easy",
-      "category": "Anlamına göre",
-      "question": "Aşağıdaki cümlelerden hangisi soru cümlesidir?",
-      "options": [
-        "Yarın erken gel.",
-        "Keşke seni daha önce arasaydım.",
-        "Bu kitabı sen mi aldın?",
-        "Ne güzel bir gün.",
-        "Lütfen pencereyi kapat."
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "“mi” soru edatı kullanılmıştır."
-    },
-    {
-      "id": 9,
-      "difficulty": "medium",
-      "category": "Yapısına göre",
-      "question": "Aşağıdaki cümlelerden hangisi basit cümledir?",
-      "options": [
-        "Eve gelince hemen odasına çıktı.",
-        "Kitabı okudu ve arkadaşına verdi.",
-        "Çocuklar bahçede neşeyle oynuyordu.",
-        "Seni gördüğümde çok sevindim.",
-        "Yağmur yağdı, sokaklar ıslandı."
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Tek yüklem vardır ve fiilimsi yoktur."
-    },
-    {
-      "id": 10,
-      "difficulty": "medium",
-      "category": "Yapısına göre",
-      "question": "Aşağıdaki cümlelerden hangisi birleşik cümledir?",
-      "options": [
-        "Sabah erkenden kalktı.",
-        "Seni görünce çok sevindim.",
-        "Çocuklar parkta oynadı.",
-        "Akşam yemeğini birlikte yedik.",
-        "Bu kitap oldukça sürükleyici."
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "“Görünce” zarf-fiili yan cümlecik oluşturur."
-    },
-    {
-      "id": 11,
-      "difficulty": "medium",
-      "category": "Yapısına göre",
-      "question": "Aşağıdaki cümlelerden hangisi sıralı cümledir?",
-      "options": [
-        "Ders çalışırsan başarılı olursun.",
-        "Kapıyı açtı ve içeri girdi.",
-        "Güneş battı, hava serinledi.",
-        "Seni gördüğüm için sevindim.",
-        "Bugün hava oldukça sıcak."
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "İki bağımsız cümle virgülle sıralanmıştır."
-    },
-    {
-      "id": 12,
-      "difficulty": "medium",
-      "category": "Yapısına göre",
-      "question": "Aşağıdaki cümlelerden hangisi bağlı cümledir?",
-      "options": [
-        "Eve geldi, odasına çıktı.",
-        "Yağmur yağınca maç ertelendi.",
-        "Çok çalıştı ama istediği sonucu alamadı.",
-        "Bu sabah erkenden uyandım.",
-        "Kitabı masaya bıraktı."
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "İki bağımsız cümle “ama” bağlacıyla bağlanmıştır."
-    },
-    {
-      "id": 13,
-      "difficulty": "hard",
-      "category": "Yapısına göre",
-      "question": "Aşağıdaki cümlelerden hangisi girişik birleşik cümledir?",
-      "options": [
-        "Sana söz veriyorum, yarın geleceğim.",
-        "Beni görünce gülümseyerek yanıma geldi.",
-        "Kapıyı açtı ve dışarı çıktı.",
-        "Hava karardı, sokaklar sessizleşti.",
-        "Bu ev oldukça eskiydi."
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "“Görünce” ve “gülümseyerek” fiilimsileri yan cümlecik oluşturur."
-    },
-    {
-      "id": 14,
-      "difficulty": "hard",
-      "category": "Yapısına göre",
-      "question": "Aşağıdaki cümlelerden hangisi şartlı birleşik cümledir?",
-      "options": [
-        "Beni ararsan sana her şeyi anlatırım.",
-        "Seni görünce çok sevindim.",
-        "Kapıyı açtı ve içeri girdi.",
-        "Yağmur yağdı, yollar ıslandı.",
-        "Bu soruyu kolayca çözdü."
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "“Ararsan” sözcüğündeki -sa şart eki yan cümle oluşturur."
-    },
-    {
-      "id": 15,
-      "difficulty": "hard",
-      "category": "Yapısına göre",
-      "question": "Aşağıdaki cümlelerden hangisi ki’li birleşik cümledir?",
-      "options": [
-        "Biliyorum ki bu işi başaracaksın.",
-        "Ders çalışırsan başarılı olursun.",
-        "Seni görünce çok sevindim.",
-        "Kapıyı açtı ve içeri girdi.",
-        "Akşam oldu, herkes evine döndü."
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Temel cümle ile yan cümle “ki” bağlacıyla bağlanmıştır."
-    },
-    {
-      "id": 16,
-      "difficulty": "medium",
-      "category": "Eksiltili cümle",
-      "question": "Aşağıdaki cümlelerden hangisi eksiltili cümledir?",
-      "options": [
-        "Akşam olunca eve döndük.",
-        "Bu kadar emekten sonra...",
-        "Yarın seni mutlaka arayacağım.",
-        "Çocuklar bahçede oynuyordu.",
-        "Kitabı dün bitirdim."
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Yüklem söylenmemiş, anlam tamamlanmadan bırakılmıştır."
-    },
-    {
-      "id": 17,
-      "difficulty": "hard",
-      "category": "Karma sınıflandırma",
-      "question": "“Yağmur dinince çocuklar yeniden dışarı çıktı.” cümlesinin özellikleri aşağıdakilerin hangisinde doğru verilmiştir?",
-      "options": [
-        "İsim, devrik, olumsuz, basit",
-        "Fiil, kurallı, olumlu, birleşik",
-        "Fiil, devrik, olumlu, sıralı",
-        "İsim, kurallı, olumlu, bağlı",
-        "Fiil, kurallı, olumsuz, basit"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "“Çıktı” fiil yüklemdir ve sondadır; cümle olumlu, “dinince” nedeniyle birleşiktir."
-    },
-    {
-      "id": 18,
-      "difficulty": "hard",
-      "category": "Karma sınıflandırma",
-      "question": "“Bu şehir geceleri ne kadar da sessizmiş!” cümlesinin özellikleri aşağıdakilerin hangisinde doğru verilmiştir?",
-      "options": [
-        "Fiil, kurallı, olumlu, basit",
-        "İsim, kurallı, olumlu, basit",
-        "İsim, devrik, olumsuz, birleşik",
-        "Fiil, devrik, olumlu, bağlı",
-        "İsim, kurallı, soru, sıralı"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "“Sessizmiş” isim soylu yüklemdir; sonda, olumlu ve tek yargılıdır."
-    },
-    {
-      "id": 19,
-      "difficulty": "hard",
-      "category": "Karma sınıflandırma",
-      "question": "“Seni aradım fakat telefonun kapalıydı.” cümlesinin yapısı aşağıdakilerden hangisidir?",
-      "options": [
-        "Basit cümle",
-        "Girişik birleşik cümle",
-        "Şartlı birleşik cümle",
-        "Bağlı cümle",
-        "Eksiltili cümle"
+        "Yarın bize gelecek misin?",
+        "Bu kitabı kim getirdi?",
+        "Tren saat kaçta kalkıyor?",
+        "Böyle bir dost hiç unutulur mu?",
+        "Ödevini bitirdin mi?"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "İki cümle “fakat” bağlacıyla bağlanmıştır."
+      "solution": "Anlamı \"Böyle bir dost unutulmaz.\" biçimindedir; cevap beklenmez."
     },
     {
-      "id": 20,
-      "difficulty": "hard",
-      "category": "Karma sınıflandırma",
-      "question": "Aşağıdaki cümlelerden hangisi hem devrik hem de birleşik cümledir?",
+      "id": 7,
+      "question": "Aşağıdaki cümlelerden hangisi fiilimsiyle kurulmuş (girişik) birleşik cümledir?",
       "options": [
-        "Çocuklar bahçede oyun oynuyor.",
-        "Eve gelince hemen uyudu kardeşim.",
-        "Bu sabah hava çok soğuktu.",
-        "Kapıyı açtı ve dışarı çıktı.",
-        "Güneş battı, hava karardı."
+        "Yağmur dinince yola çıktık.",
+        "Yağmur bütün gün yağdı.",
+        "Yağmur dindi, yola çıktık.",
+        "Sabah yağmur vardı.",
+        "Yağmur yolu bozdu."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "\"Dinince\" zarf-fiili yan cümle, \"yola çıktık\" temel cümledir. \"Yağmur dindi, yola çıktık\" ise sıralı cümledir."
+    },
+    {
+      "id": 8,
+      "question": "Ögelerinden hiçbiri ortak olmayan sıralı cümlelere bağımsız sıralı cümle denir.\nAşağıdakilerden hangisi bağımsız sıralı cümledir?",
+      "options": [
+        "Çocuk oturdu, biraz düşündü.",
+        "Hava karardı, kuşlar sustu.",
+        "Kitabı aldı, dikkatle inceledi.",
+        "Annem geldi, sofrayı kurdu.",
+        "Masayı sildi, kuruladı."
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "“Uyudu” yüklemi sonda değildir; “gelince” zarf-fiili yan cümlecik oluşturur."
+      "solution": "Cümlelerin özneleri farklıdır (hava, kuşlar) ve ortak öge yoktur. Diğerlerinde özne ya da nesne ortaktır."
+    },
+    {
+      "id": 9,
+      "question": "Aşağıdaki cümlelerden hangisi bağlı cümledir?",
+      "options": [
+        "Kalem ile defter aldı.",
+        "Erken gelince kimseyi bulamadı.",
+        "Hava soğudu, kar başladı.",
+        "Bugün sen de erken geldin.",
+        "Erken geldi ama kimseyi bulamadı."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "İki yargı \"ama\" bağlacıyla bağlanmıştır. \"İle\" cümleleri değil, sözcükleri bağlamıştır."
+    },
+    {
+      "id": 10,
+      "question": "Aşağıdaki cümlelerden hangisi ki'li birleşik cümledir?",
+      "options": [
+        "Şehirdeki evini satmış.",
+        "Seninki bizden önce gelmiş.",
+        "Duydum ki şehirden ayrılıyormuşsun.",
+        "Dünkü haberi duydun mu?",
+        "Sokaktaki ışıklar yanıyor."
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "\"Ki\" bağlacı temel cümleyle yan cümleyi birleştirmiştir. Diğerlerinde \"-ki\" ektir."
+    },
+    {
+      "id": 11,
+      "question": "Aşağıdaki cümlelerden hangisi şartlı birleşik cümledir?",
+      "options": [
+        "Düzenli çalıştı ve başardı.",
+        "Düzenli çalışırsan başarırsın.",
+        "Düzenli çalışınca başardı.",
+        "Keşke düzenli çalışsa.",
+        "Düzenli çalıştığı için başardı."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "\"Çalışırsan\" yan cümlesi temel cümleye şart anlamıyla bağlanmıştır. \"Çalışsa\" tek yargı bildirir."
+    },
+    {
+      "id": 12,
+      "question": "Bir cümlenin başka bir cümle içinde öge olarak yer almasıyla iç içe birleşik cümle oluşur.\nAşağıdakilerden hangisi iç içe birleşik cümledir?",
+      "options": [
+        "Öğretmen yarınki sınavı anlattı.",
+        "Öğretmen sınavı erteledi.",
+        "Öğretmen, \"Yarın sınav var.\" dedi.",
+        "Öğretmen gelince sınav başladı.",
+        "Öğretmen geldi, sınav başladı."
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "\"Yarın sınav var.\" cümlesi, \"dedi\" yükleminin nesnesi olarak temel cümlenin içindedir."
+    },
+    {
+      "id": 13,
+      "question": "Aşağıdaki cümlelerden hangisi yapıca basittir?",
+      "options": [
+        "Akşam olunca kasaba serinledi.",
+        "Akşamın serinliği bütün kasabayı sarmıştı.",
+        "Serinlemek için sahile indik.",
+        "Akşamı bekleyen kasaba sessizdi.",
+        "Hava serinlerse çıkarız."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Tek yüklemi vardır, fiilimsi ya da yan cümle içermez."
+    },
+    {
+      "id": 14,
+      "question": "(I) Sabah erkenden uyandım. (II) Pencereyi yavaşça açtım. (III) Kar yağmıştı bütün gece. (IV) Sokak bembeyazdı. (V) Hemen dışarı çıktım.\nBu parçadaki numaralanmış cümlelerden hangisi devriktir?",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Yüklem \"yağmıştı\" sonda değildir; ardından \"bütün gece\" zarfı gelmiştir."
+    },
+    {
+      "id": 15,
+      "question": "Aşağıdakilerden hangisi anlamına göre ünlem cümlesidir?",
+      "options": [
+        "Ne güzel bir gün bu!",
+        "Bugün hava güzel mi?",
+        "Bugün hava çok güzeldi.",
+        "Yarın hava güzel olacakmış.",
+        "Havanın güzelliğini anlattı."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Cümle, beğeni ve coşkuyu yoğun biçimde dile getirmektedir."
+    },
+    {
+      "id": 16,
+      "question": "\"Dağların ardından doğan güneş, ovayı yavaş yavaş ısıtıyordu.\"\nBu cümleyle ilgili aşağıdakilerden hangisi yanlıştır?",
+      "options": [
+        "Fiil cümlesidir.",
+        "Olumlu cümledir.",
+        "Devrik cümledir.",
+        "Birleşik cümledir.",
+        "Bildirme (haber) cümlesidir."
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Yüklem \"ısıtıyordu\" sondadır, cümle kurallıdır. \"Doğan\" sıfat-fiili nedeniyle birleşik cümledir."
+    },
+    {
+      "id": 17,
+      "question": "Aşağıdaki soru cümlelerinin hangisinde soru anlamı bir zamirle sağlanmıştır?",
+      "options": [
+        "Kitabı verdin mi?",
+        "Kitabı kime verdin?",
+        "Hangi kitabı verdin?",
+        "Kitabı ne zaman verdin?",
+        "Kitabı neden verdin?"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "\"Kim\" soru zamiridir. Diğerlerinde soru eki, soru sıfatı ve soru zarfları kullanılmıştır."
+    },
+    {
+      "id": 18,
+      "question": "Aşağıdaki cümlelerden hangisi hem isim cümlesi hem devrik cümledir?",
+      "options": [
+        "Ne kadar güzeldi o günler.",
+        "O günler çok güzeldi.",
+        "Geçip gitti o günler.",
+        "O günleri çok özledik.",
+        "Unutmuş herkes o günleri."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Yüklem \"güzeldi\" isim soyludur ve sonda değildir."
+    },
+    {
+      "id": 19,
+      "question": "\"Bu işte onun da payı yok değil.\"\nBu cümlenin anlamca en yakını aşağıdakilerden hangisidir?",
+      "options": [
+        "Bu işte onun da payı var.",
+        "Bu işte onun hiç payı yok.",
+        "Bu işte onun payı olmamalı.",
+        "Bu işte kimsenin payı yok.",
+        "Bu işte onun payı olup olmadığı bilinmiyor."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "\"Yok değil\" sözünde iki olumsuzluk vardır; anlam olumludur."
+    },
+    {
+      "id": 20,
+      "question": "I. Kitabını okudu, uyudu.\nII. Eve dönünce hemen uyudu.\nIII. Erken yattı çünkü yorgundu.\nBu cümlelerin hangilerinde birden fazla yüklem vardır?",
+      "options": [
+        "Yalnız I",
+        "Yalnız III",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "I'de \"okudu, uyudu\"; III'te \"yattı, yorgundu\" yüklemdir. II'de \"dönünce\" fiilimsidir, tek yüklem \"uyudu\"dur."
     }
   ]
 }

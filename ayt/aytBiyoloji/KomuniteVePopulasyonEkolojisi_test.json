@@ -1,25 +1,292 @@
 {
-  "id":"ayt-biyoloji-komunite-populasyon-test-1","title":"Komünite ve Popülasyon Ekolojisi Testi","lesson":"AYT Biyoloji","description":"Komünite ve popülasyon ekolojisi konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,
-  "questions":[
-    {"id":1,"difficulty":"easy","category":"Popülasyon","question":"Belirli bir bölgede yaşayan aynı tür bireylerin oluşturduğu topluluk aşağıdakilerden hangisidir?","options":["Komünite","Popülasyon","Ekosistem","Biyosfer","Habitat"],"answer":1,"answerLetter":"B","solution":"Aynı türün belirli bir alandaki bireyleri popülasyonu oluşturur."},
-    {"id":2,"difficulty":"medium","category":"Popülasyon yoğunluğu","question":"Bir popülasyonun birey sayısının yaşadığı alana oranı aşağıdakilerden hangisini verir?","options":["Doğum oranı","Popülasyon yoğunluğu","Taşıma kapasitesi","Ölüm oranı","Göç hızı"],"answer":1,"answerLetter":"B","solution":"Birey sayısının yüz ölçümüne oranı popülasyon yoğunluğudur."},
-    {"id":3,"difficulty":"medium","category":"Popülasyon büyümesi","question":"Üstel büyüme gösteren bir popülasyon için aşağıdakilerden hangisi doğrudur?","options":["Kaynaklar sınırsızmış gibi büyüme sürer.","Taşıma kapasitesine ulaşınca dalgalanma olmaz.","Doğum oranı her zaman sıfırdır.","Birey sayısı kesinlikle azalır.","Lojistik eğri oluşur."],"answer":0,"answerLetter":"A","solution":"Üstel büyümede çevresel direnç ihmal edilir ve J tipi büyüme görülür."},
-    {"id":4,"difficulty":"medium","category":"Popülasyon büyümesi","question":"Lojistik büyüme eğrisinde popülasyon büyüme hızının en yüksek olduğu dönem hangisidir?","options":["Popülasyon taşıma kapasitesine ulaştığında","Popülasyon kapasitenin yaklaşık yarısındayken","Birey sayısı sıfırken","Kaynaklar tamamen tükendiğinde","Ölüm oranı doğum oranından büyükken"],"answer":1,"answerLetter":"B","solution":"Lojistik büyümede büyüme hızı K/2 civarında en yüksektir."},
-    {"id":5,"difficulty":"hard","category":"Taşıma kapasitesi","question":"Bir gölün taşıma kapasitesinin azalmasına aşağıdakilerden hangisi neden olabilir?","options":["Besin kaynaklarının artması","Yaşam alanının kirlenmesi","Doğum oranının azalması","Tür içi iş birliğinin artması","Enerji girişinin artması"],"answer":1,"answerLetter":"B","solution":"Kirlilik çevresel direnci artırarak gölün destekleyebileceği birey sayısını azaltır."},
-    {"id":6,"difficulty":"medium","category":"Yaş dağılımı","question":"Yaş piramidinin tabanı geniş olan bir popülasyon için aşağıdakilerden hangisi beklenir?","options":["Genç birey oranı yüksektir.","Popülasyon kesinlikle yok olur.","Doğum oranı sıfırdır.","Yaşlı bireyler çoğunluktadır.","Göç gerçekleşemez."],"answer":0,"answerLetter":"A","solution":"Tabanın genişliği genç bireylerin ve doğum oranının yüksek olduğunu gösterir."},
-    {"id":7,"difficulty":"medium","category":"Popülasyon değişimleri","question":"Bir popülasyonun birey sayısını artıran iki temel faktör aşağıdakilerden hangisidir?","options":["Ölüm ve dışa göç","Doğum ve içe göç","Rekabet ve avlanma","Hastalık ve ölüm","Dışa göç ve yaşlanma"],"answer":1,"answerLetter":"B","solution":"Doğumlar ve dışarıdan gelen bireyler popülasyon büyüklüğünü artırır."},
-    {"id":8,"difficulty":"hard","category":"Komünite","question":"Komüniteyi oluşturan popülasyonlar arasındaki ilişkiler aşağıdakilerden hangisini etkileyebilir?","options":["Yalnızca tek bir türün genetik şifresini","Türlerin dağılım ve yoğunluklarını","Dünya’nın dönüş hızını","Güneş ışığının dalga boyunu","Tüm canlıların kromozom sayısını"],"answer":1,"answerLetter":"B","solution":"Rekabet, av-avcı ve simbiyotik ilişkiler türlerin dağılımını ve yoğunluğunu etkiler."},
-    {"id":9,"difficulty":"medium","category":"Ekolojik ilişkiler","question":"İki türün aynı kaynağı kullanması ve bundan olumsuz etkilenmesi hangi ilişkiye örnektir?","options":["Mutualizm","Komensalizm","Rekabet","Parazitizm","Protokooperasyon"],"answer":2,"answerLetter":"C","solution":"Sınırlı bir kaynağın paylaşılması iki tür arasında rekabete yol açabilir."},
-    {"id":10,"difficulty":"medium","category":"Simbiyoz","question":"Birlikte yaşayan iki türün de yarar sağladığı zorunlu ortaklık aşağıdakilerden hangisidir?","options":["Mutualizm","Amensalizm","Rekabet","Avcılık","Parazitizm"],"answer":0,"answerLetter":"A","solution":"Mutualizmde iki tür de yarar görür; ilişki bazı durumlarda zorunlu olabilir."},
-    {"id":11,"difficulty":"easy","category":"Ekolojik ilişkiler","question":"Parazitizm ilişkisinde türlerin etkilenme durumu nasıldır?","options":["İki tür de yarar görür.","Biri yarar görür, diğeri zarar görür.","Biri yarar görür, diğeri etkilenmez.","İki tür de zarar görür.","Hiçbir tür etkilenmez."],"answer":1,"answerLetter":"B","solution":"Parazit konaktan yararlanır, konak zarar görür."},
-    {"id":12,"difficulty":"hard","category":"Süksesyon","question":"Bir bölgede canlı topluluğunun zaman içinde aşamalı olarak değişmesine ne ad verilir?","options":["Süksesyon","Mutasyon","Transpirasyon","Homeostazi","Döllenme"],"answer":0,"answerLetter":"A","solution":"Süksesyon, komünitelerin zaman içinde birbirinin yerini almasıdır."},
-    {"id":13,"difficulty":"medium","category":"Süksesyon","question":"Birincil süksesyonun ikincil süksesyondan farkı aşağıdakilerden hangisidir?","options":["Birincil süksesyon daha önce toprağın bulunmadığı yerde başlar.","İkincil süksesyonda hiçbir canlı yaşayamaz.","Birincil süksesyon her zaman suda gerçekleşir.","İkincil süksesyonda toprak bulunmaz.","Birincil süksesyon daha hızlıdır."],"answer":0,"answerLetter":"A","solution":"Birincil süksesyon çıplak kaya gibi toprağın oluşmadığı alanlarda başlar."},
-    {"id":14,"difficulty":"medium","category":"Komünite çeşitliliği","question":"Bir komünitede tür çeşitliliğinin artması aşağıdakilerden hangisini genellikle artırır?","options":["Komünitenin kararlılığını","Tek bir türün baskınlığını zorunlu olarak","Enerji kaybını sıfıra indirmeyi","Tüm rekabeti ortadan kaldırmayı","Türler arası benzerliği"],"answer":0,"answerLetter":"A","solution":"Tür çeşitliliği ve besin ağının karmaşıklığı ekosistem kararlılığını artırabilir."},
-    {"id":15,"difficulty":"hard","category":"Popülasyon genetiği","question":"Küçük bir popülasyonda rastlantısal olaylarla allel frekanslarının değişmesine ne ad verilir?","options":["Genetik sürüklenme","Doğal seçilim","Yapay seçilim","Transkripsiyon","Döllenme"],"answer":0,"answerLetter":"A","solution":"Küçük popülasyonlarda şans faktörü allel frekanslarını genetik sürüklenmeyle değiştirebilir."},
-    {"id":16,"difficulty":"hard","category":"Doğal seçilim","question":"Doğal seçilimin gerçekleşebilmesi için aşağıdakilerden hangisinin bulunması gerekir?","options":["Bireyler arasında kalıtsal farklılıklar","Tüm bireylerin aynı özellikte olması","Mutasyonların hiç oluşmaması","Çevrenin değişmemesi","Üremenin gerçekleşmemesi"],"answer":0,"answerLetter":"A","solution":"Kalıtsal varyasyon ve farklı üreme başarısı doğal seçilimin temelidir."},
-    {"id":17,"difficulty":"medium","category":"Komünite sınırları","question":"Ekoton bölgeleriyle ilgili aşağıdakilerden hangisi doğrudur?","options":["İki komünite arasındaki geçiş bölgeleridir.","Yalnızca çöllerde bulunur.","Hiçbir tür içermez.","Tüm çevresel değişkenler sabittir.","Popülasyonların üremesini engeller."],"answer":0,"answerLetter":"A","solution":"Ekoton, iki komünite arasındaki geçiş alanıdır ve tür çeşitliliği yüksek olabilir."},
-    {"id":18,"difficulty":"hard","category":"Ekolojik denge","question":"Bir ekosistemde avcı türün tamamen ortadan kalkması kısa vadede hangi sonuca yol açabilir?","options":["Av türünün sayısının artmasına","Üreticilerin kesinlikle çoğalmasına","Enerji akışının durmasına","Tüm türlerin yok olmasına","Ayrıştırıcıların çalışmamasına"],"answer":0,"answerLetter":"A","solution":"Avcı baskısının kalkması av popülasyonunun artmasına ve dengenin bozulmasına yol açabilir."},
-    {"id":19,"difficulty":"medium","category":"Popülasyon yoğunluğu","question":"Aşağıdakilerden hangisi yoğunluğa bağlı çevresel direnç faktörlerinden biridir?","options":["Deprem","Kuraklık","Rekabet","Volkanik patlama","Sel"],"answer":2,"answerLetter":"C","solution":"Rekabet, birey sayısı arttıkça etkisi artan yoğunluğa bağlı bir faktördür."},
-    {"id":20,"difficulty":"hard","category":"Ekoloji araştırmaları","question":"Bir popülasyonun büyüme eğrisinin S biçiminde olması aşağıdakilerden hangisini gösterir?","options":["Çevresel direncin ve taşıma kapasitesinin etkili olduğunu","Kaynakların sınırsız olduğunu","Ölüm oranının sürekli sıfır olduğunu","Popülasyonda hiç rekabet bulunmadığını","Bireylerin üremediğini"],"answer":0,"answerLetter":"A","solution":"S tipi lojistik büyümede kaynak sınırlılığı, çevresel direnç ve taşıma kapasitesi etkilidir."}
+  "id": "ayt-biyoloji-komunite-populasyon-test-1",
+  "title": "Komünite ve Popülasyon Ekolojisi Testi",
+  "lesson": "AYT Biyoloji",
+  "description": "Komünite ve popülasyon ekolojisi konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Aşağıdakilerden hangisi popülasyona örnektir?",
+      "options": [
+        "Bir ormanda yaşayan bütün kuşlar",
+        "Bir göldeki bütün balık türleri",
+        "Bir çayırdaki otlar",
+        "Van Gölü'ndeki inci kefalleri",
+        "Bir bahçedeki böcekler"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Popülasyon, belirli bir alanda yaşayan aynı türden bireylerdir. Diğer örnekler birden çok tür içerir."
+    },
+    {
+      "id": 2,
+      "question": "Bir popülasyondaki bireylerin birim alandaki veya hacimdeki sayısı hangi kavramla belirtilir?",
+      "options": [
+        "Taşıma kapasitesi",
+        "Çevre direnci",
+        "Popülasyon yoğunluğu",
+        "Yaş dağılımı",
+        "Ekolojik niş"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Yoğunluk = birey sayısı / alan (veya hacim)."
+    },
+    {
+      "id": 3,
+      "question": "Bir yılda popülasyonda 120 doğum, 70 ölüm, 30 içe göç ve 40 dışa göç gerçekleşiyor.\nBaşlangıçta 500 olan birey sayısı yıl sonunda kaç olur?",
+      "options": [
+        "460",
+        "540",
+        "550",
+        "560",
+        "660"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "500 + (120 + 30) − (70 + 40) = 540 olur."
+    },
+    {
+      "id": 4,
+      "question": "Bir çevrenin uzun süre destekleyebileceği en fazla birey sayısı aşağıdakilerden hangisidir?",
+      "options": [
+        "Taşıma kapasitesi",
+        "Çevre direnci",
+        "Biyotik potansiyel",
+        "Popülasyon yoğunluğu",
+        "Yaş piramidi"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Bu değer besin, su, alan ve barınak gibi kaynaklara bağlıdır."
+    },
+    {
+      "id": 5,
+      "question": "S tipi büyüme gösteren bir popülasyonun birey sayısı sabitlendiğinde aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Popülasyonda hiç doğum ve ölüm olmaz.",
+        "Çevre direnci sıfırdır.",
+        "Popülasyon büyüme hızının en yüksek olduğu evrededir ve hızla artar.",
+        "Kaynaklar sınırsızdır.",
+        "Doğum ve içe göç toplamı, ölüm ve dışa göç toplamına yaklaşık eşittir."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Popülasyon taşıma kapasitesi çevresinde dengededir; doğum ve ölümler sürer.",
+      "image": "gorseller/ayt/aytBiyoloji/ekoloji-05.png",
+      "imageQuestion": "Grafikteki popülasyonun birey sayısı sabitlendiğinde (III) aşağıdakilerden hangisi doğrudur?"
+    },
+    {
+      "id": 6,
+      "question": "Aşağıdakilerden hangisi çevre direncini oluşturan etkenlerden biri değildir?",
+      "options": [
+        "Kaynakların sınırsız olması",
+        "Ortamdaki avcı sayısının artması",
+        "Besin yetersizliği",
+        "Salgın hastalıklar",
+        "Yaşam alanının daralması"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Çevre direnci, popülasyonun büyümesini sınırlayan etkenlerin tümüdür."
+    },
+    {
+      "id": 7,
+      "question": "J tipi büyüme eğrisi hangi durumda gözlenir?",
+      "options": [
+        "Popülasyonun taşıma kapasitesinde dengede olduğu durumda",
+        "Doğum oranının ölüm oranından küçük olduğu durumda",
+        "Besinin sürekli azaldığı durumda",
+        "Birey sayısının hiç değişmediği durumda",
+        "Kaynakların bol, çevre direncinin çok az olduğu durumda"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Bu koşullarda birey sayısı geometrik (üstel) olarak artar."
+    },
+    {
+      "id": 8,
+      "question": "Az sayıda yavru veren, yavru bakımı güçlü olan ve ölümleri yaşlılıkta yoğunlaşan canlıların hayatta kalma eğrisi hangi tiptir?",
+      "options": [
+        "Tip II",
+        "Tip III",
+        "J tipi",
+        "Tip I",
+        "S tipi"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "İnsan ve fil Tip I eğrisine örnektir."
+    },
+    {
+      "id": 9,
+      "question": "Çok sayıda yumurta bırakan ve ölümlerin büyük bölümü yavru döneminde görülen balıkların hayatta kalma eğrisi hangi tiptir?",
+      "options": [
+        "Tip III",
+        "Tip I",
+        "Tip II",
+        "J tipi",
+        "S tipi"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Tip III'te erken dönem ölümleri çok yüksektir; yaşayan az sayıda birey uzun süre hayatta kalır."
+    },
+    {
+      "id": 10,
+      "question": "Yaş piramidinin tabanı geniş, üst kısmı dar olan bir popülasyon için aşağıdakilerden hangisi beklenir?",
+      "options": [
+        "Küçülen bir popülasyon olması",
+        "Büyüyen bir popülasyon olması",
+        "Genç birey bulunmaması",
+        "Yaşlı birey oranının en yüksek olması",
+        "Birey sayısının hızla azalması"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Üreme çağına girecek genç birey sayısı fazla olduğundan popülasyonun büyümesi beklenir."
+    },
+    {
+      "id": 11,
+      "question": "Likeni oluşturan mantar ile alg arasındaki ilişki aşağıdakilerden hangisidir?",
+      "options": [
+        "Kommensalizm",
+        "Parazitlik",
+        "Amensalizm",
+        "Rekabet",
+        "Mutualizm"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Mantar su ve mineral sağlar, alg fotosentezle organik besin üretir; iki canlı da yarar görür."
+    },
+    {
+      "id": 12,
+      "question": "Bir ağacın dallarında tutunan, ağaca zarar vermeden ışıktan daha iyi yararlanan epifit orkide ile ağaç arasındaki ilişki hangisidir?",
+      "options": [
+        "Mutualizm",
+        "Parazitlik",
+        "Amensalizm",
+        "Av-avcı ilişkisi",
+        "Kommensalizm"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Orkide yarar görür, ağaç etkilenmez (+/0)."
+    },
+    {
+      "id": 13,
+      "question": "Ceviz ağacının salgıladığı maddeyle çevresindeki bazı bitkilerin gelişimini engellemesi, kendisinin bundan etkilenmemesi hangi ilişkidir?",
+      "options": [
+        "Kommensalizm",
+        "Amensalizm",
+        "Mutualizm",
+        "Parazitlik",
+        "Ortak av"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Bir tür zarar görür, diğeri etkilenmez (−/0)."
+    },
+    {
+      "id": 14,
+      "question": "Ökse otunun yarı parazit sayılmasının nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Fotosentez yapmaması, bütün besinini konaktan alması",
+        "Konağıyla karşılıklı yarar sağlaması",
+        "Fotosentez yapması, su ve mineralini konaktan alması",
+        "Konağına hiçbir zarar vermemesi",
+        "Ölü organik maddelerle beslenmesi"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Ökse otunda klorofil vardır; emeçleriyle konağın ksileminden su ve mineral alır."
+    },
+    {
+      "id": 15,
+      "question": "Aynı besini kullanan iki tür aynı ortamda yetiştirildiğinde bir türün zamanla yok olması hangi kavramla açıklanır?",
+      "options": [
+        "Süksesyon",
+        "Mutualizm",
+        "Rekabetle dışlanma",
+        "Kommensalizm",
+        "Biyolojik birikim"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Nişleri çok benzer türlerden kaynakları daha etkin kullanan tür diğerini ortamdan dışlayabilir."
+    },
+    {
+      "id": 16,
+      "question": "Birincil süksesyon aşağıdaki alanlardan hangisinde görülür?",
+      "options": [
+        "Yangın geçirmiş ormanda",
+        "Yeni soğumuş lavların kapladığı alanda",
+        "Terk edilmiş tarlada",
+        "Aşırı otlatılmış çayırda",
+        "Ağaçları kesilmiş ormanda"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Birincil süksesyon toprağın bulunmadığı alanda başlar. Diğerlerinde toprak vardır; ikincil süksesyon görülür."
+    },
+    {
+      "id": 17,
+      "question": "Birincil süksesyonda çıplak kayalarda yaşamı başlatan öncü canlılar genellikle hangileridir?",
+      "options": [
+        "Likenler",
+        "Çalılar",
+        "Otsu bitkiler",
+        "Geniş yapraklı ağaçlar",
+        "İğne yapraklı ağaçlar"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Likenler kayaları ayrıştırarak toprak oluşumuna katkı sağlar."
+    },
+    {
+      "id": 18,
+      "question": "Bir komünitede varlığı, biyokütlesine oranla çok büyük etki yapan ve ortadan kalkınca komünite yapısını belirgin biçimde değiştiren tür hangisidir?",
+      "options": [
+        "Baskın tür",
+        "Öncü tür",
+        "Endemik tür",
+        "Kilit taşı tür",
+        "İstilacı tür"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Deniz kestanelerini sınırlayan deniz samurları kilit taşı türe örnektir. Baskın türün etkisi ise bolluğundan kaynaklanır."
+    },
+    {
+      "id": 19,
+      "question": "Av-avcı ilişkisiyle ilgili,\nI. Av sayısının artması bir süre sonra avcı sayısını artırabilir.\nII. Avcı sayısının artması av sayısını azaltabilir.\nIII. Avcının ortamdan kaldırılması av popülasyonuna her zaman uzun vadede yarar sağlar.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Avcı kalkınca av aşırı çoğalıp besinini tüketebilir ve popülasyon çökebilir."
+    },
+    {
+      "id": 20,
+      "question": "Farklı iki komünitenin kesiştiği, tür çeşitliliğinin genellikle fazla olduğu geçiş bölgesi hangi adla bilinir?",
+      "options": [
+        "Biyotop",
+        "Habitat",
+        "Biyom",
+        "Ekoton",
+        "Klimaks"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Ekotonda hem iki komünitenin türleri hem de bu bölgeye özgü türler bulunabilir."
+    }
   ]
 }

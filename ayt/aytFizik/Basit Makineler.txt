@@ -86,9 +86,14 @@
                 <td>Tur sayıları <b>kesinlikle eşittir (n<sub>1</sub> = n<sub>2</sub>)</b>.</td>
             </tr>
             <tr>
-                <td><b>Düz (Dıştan) Bağlı / Temaslı</b></td>
+                <td><b>Birbirine Temas Eden Dişliler / Silindirler</b></td>
                 <td>Dönme yönleri <b>birbirine zıttır</b>.</td>
                 <td>Tur sayısı yarıçapla ters orantılıdır: <b>n<sub>1</sub> . r<sub>1</sub> = n<sub>2</sub> . r<sub>2</sub></b></td>
+            </tr>
+            <tr>
+                <td><b>Düz Bağlı Kasnaklar</b></td>
+                <td>Dönme yönleri <b>aynıdır</b>.</td>
+                <td>Kayışın her noktasının sürati eşittir: <b>n<sub>1</sub> . r<sub>1</sub> = n<sub>2</sub> . r<sub>2</sub></b></td>
             </tr>
             <tr>
                 <td><b>Çapraz Bağlı Kasnaklar</b></td>
@@ -101,7 +106,7 @@
     <h2>4. ÜNİTE PEKİŞTİRME SORULARI (DETAYLI AKADEMİK ÇÖZÜMLÜ)</h2>
 
     <div class="question-block">
-        <div class="question-title"><b>Soru 1:</b> Sürtünmesiz ve makara ağırlıklarının ihmal edildiği bir sistemde, bir hareketli makaraya asılı P = 60 N ağırlığındaki yük, ipin ucuna uygulanan yatay F kuvveti ile dengelenmiştir. Buna göre, F kuvvetinin büyüklüğü kaç N'dir ve ipin ucu yukarı doğru h = 6 metre çekilirse yük kaç metre yükselir?</div>
+        <div class="question-title"><b>Soru 1:</b> Sürtünmesiz ve makara ağırlıklarının ihmal edildiği bir sistemde, bir hareketli makaraya asılı P = 60 N ağırlığındaki yük, ipin ucuna uygulanan düşey yukarı yönlü F kuvveti ile dengelenmiştir. Buna göre, F kuvvetinin büyüklüğü kaç N'dir ve ipin ucu yukarı doğru h = 6 metre çekilirse yük kaç metre yükselir?</div>
         <ul class="options-list">
             <li>A) 30 N , 6 m</li>
             <li>B) 60 N , 3 m</li>
@@ -130,7 +135,7 @@
             <li>E) 7500</li>
         </ul>
         <div class="solution-box">
-            <div class="solution-title">✓ Doğru Cevap: B</div>
+            <div class="solution-title">✓ Doğru Cevap: A</div>
             <b>Geniş Çözüm Analizi:</b> 
             <br>• İlk olarak birim dönüşümlerine dikkat etmeliyiz. Vida adımı mm cinsinden, kol uzunluğu ise cm cinsindendir. İkisini de metreye veya mm'ye çevirelim:
             <br>&nbsp;&nbsp;&nbsp;&nbsp; a = 2 mm
@@ -140,7 +145,6 @@
             <br>&nbsp;&nbsp;&nbsp;&nbsp; 5 . (2 . 3 . 100) = N . 2
             <br>&nbsp;&nbsp;&nbsp;&nbsp; 5 . 600 = 2N  &rarr;  3000 = 2N
             <br>&nbsp;&nbsp;&nbsp;&nbsp; N = 3000 / 2 = <b>1500 N</b> olarak bulunur.
-            <br>• <i>Düzeltme ve Seçenek Notu:</i> İşlem adımları hatasız olarak 1500 N değerini vermektedir. Doğru şık A seçeneğidir.
         </div>
     </div>
 
@@ -156,7 +160,7 @@
         <div class="solution-box">
             <div class="solution-title">✓ Doğru Cevap: B</div>
             <b>Geniş Çözüm Analizi:</b> 
-            <br>• Birbirine dıştan temas eden dişli çarklar veya düz bağlı kasnaklar temas noktalarında birbirini ittiği için daima <b>zıt yönlerde</b> dönerler. K çarkı pozitif yönde dönüyorsa, L çarkı kesinlikle <b>zıt (negatif) yönde</b> dönecektir.
+            <br>• Birbirine dıştan temas eden dişli çarklar temas noktalarında birbirini ittiği için daima <b>zıt yönlerde</b> dönerler. K çarkı pozitif yönde dönüyorsa, L çarkı kesinlikle <b>zıt (negatif) yönde</b> dönecektir.
             <br>• Tur sayıları ile yarıçaplar arasındaki ters orantı denklemini kuralım:
             <br>&nbsp;&nbsp;&nbsp;&nbsp; n<sub>K</sub> . r<sub>K</sub> = n<sub>L</sub> . r<sub>L</sub>
             <br>• Verilen n<sub>K</sub> = 2 tur ve yarıçap değerlerini yerlerine yazalım:
@@ -201,7 +205,7 @@
             <br>&nbsp;&nbsp;&nbsp;&nbsp; 1) Çekilen miktarın yarısı (H / 2) makaranın merkezinin <b>yükselmesine</b> gider.
             <br>&nbsp;&nbsp;&nbsp;&nbsp; 2) Çekilen miktarın kalan diğer yarısı (H / 2) ise makaranın kendi ekseni etrafında <b>dönmesini (tur sayısını)</b> sağlar.
             <br>• İp h kadar çekildiğinde; yükselme h/2, dönmeye giren ip de h/2'dir. Tur sayısı: n = (h/2) / Çevre.
-            <br>• İp 2h kadar çekildiğinde; yeni yükselme miktarı 2h / 2 = h olur (yani ilk yükselme olan h/2'nin tam <b>2 katıdır</b>). New dönme ipi miktarı da 2h / 2 = h olacağından tur sayısı da tam <b>2 katına (2n)</b> çıkacaktır.
+            <br>• İp 2h kadar çekildiğinde; yeni yükselme miktarı 2h / 2 = h olur (yani ilk yükselme olan h/2'nin tam <b>2 katıdır</b>). Yeni dönme ipi miktarı da 2h / 2 = h olacağından tur sayısı da tam <b>2 katına (2n)</b> çıkacaktır.
             <br>• Her iki parametre de (yükselme ve tur sayısı) doğrusal olarak tam 2 katına çıkar.
         </div>
     </div>

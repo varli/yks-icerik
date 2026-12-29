@@ -63,11 +63,12 @@
         <li><b>Esneklik Potansiyel Enerjisi (Yay Enerjisi):</b> Esnek bir yayın x kadar sıkışması veya gerilmesiyle yayda depolanan enerjidir. Hooke Yasası'na (F = k.x) bağlı olarak şu şekilde hesaplanır: <b>E<sub>yay</sub> = (1 / 2) . k . x<sup>2</sup></b> (k: Yay sabiti).</li>
     </ul>
 
-    <h2>3. İŞ - ENERJİ TEOREMİ VE ENERJİNİ KORUNUMU</h2>
-    <p>Fizikte iş ile enerji arasındaki bağ net bir teoremle açıklanır: **"Bir sistem üzerine yapılan net iş, o sistemin mekanik enerjisindeki değişime eşittir."**</p>
+    <h2>3. İŞ - ENERJİ TEOREMİ VE ENERJİNİN KORUNUMU</h2>
+    <p>Fizikte iş ile enerji arasındaki bağ net bir teoremle açıklanır: <strong>"Bir cisme etki eden net kuvvetin (bütün kuvvetlerin) yaptığı iş, cismin kinetik enerjisindeki değişime eşittir."</strong></p>
     <p style="text-align: center; font-size: 12pt; font-weight: bold; margin: 15px 0;">
-        W<sub>net</sub> = &Delta;E<sub>Mekanik</sub>
+        W<sub>net</sub> = &Delta;E<sub>k</sub>
     </p>
+    <p>Bu toplamda yer çekiminin ve yayın yaptığı işler de vardır. Yer çekimi ve yay dışındaki kuvvetlerin (el, motor, sürtünme gibi) yaptığı toplam iş ise mekanik enerjideki değişime eşittir.</p>
     <div class="highlight-box">
         <strong>Kuvvet Türlerine Göre Enerji Analizi:</strong>
         <br>• Sürtünmelerin ihmal edildiği ve sisteme dışarıdan müdahale edilmediği durumlarda mekanik enerji daima korunur: <b>E<sub>ilk</sub> = E<sub>son</sub></b> (Kinetik potansiyele, potansiyel kinetiğe dönüşebilir ama toplam sabit kalır).
@@ -90,8 +91,8 @@
             <b>Geniş Çözüm Analizi:</b> 
             <br>• İlk olarak uygulanan kuvvetin yaptığı mekanik işi (W) hesaplayalım. Kuvvet ve yer değiştirme aynı doğrultuda olduğu için açı etkisi yoktur (cos0&deg; = 1):
             <br>&nbsp;&nbsp;&nbsp;&nbsp; W = F . &Delta;x = 10 . 5 = <b>50 Joule</b>.
-            <br>• İş-Enerji Teoremi uyarınca, net kuvvetin yaptığı iş cismin mekanik enerjisindeki değişime eşittir (W<sub>net</sub> = &Delta;E).
-            <br>• Cisim yatay düzlemde hareket ettiğinden potansiyel enerjisi değişmez, tüm enerji değişimi kinetik enerjide meydana gelir.
+            <br>• İş-Enerji Teoremi uyarınca, net kuvvetin yaptığı iş cismin kinetik enerjisindeki değişime eşittir (W<sub>net</sub> = &Delta;E<sub>k</sub>).
+            <br>• Düzlem sürtünmesiz olduğundan net kuvvet F'ye eşittir; F'nin yaptığı işin tamamı kinetik enerjiye dönüşür.
             <br>• Cisim başlangıçta durmakta olduğundan (E<sub>k(ilk)</sub> = 0):
             <br>&nbsp;&nbsp;&nbsp;&nbsp; W = E<sub>k(son)</sub> - E<sub>k(ilk)</sub>  &rarr;  50 = E<sub>k(son)</sub> - 0  &rarr;  <b>E<sub>k(son)</sub> = 50 Joule</b> olarak elde edilir.
         </div>

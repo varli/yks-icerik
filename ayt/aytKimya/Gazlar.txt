@@ -55,8 +55,8 @@
     </ul>
 
     <h2>2. GAZLARDA KİNETİK TEORİ VE DİFÜZYON (GRAHAM YASASI)</h2>
-    <p>Kinetik Teoriye göre, gaz tanecikleri sürekli, hızlı ve rastgele hareket ederler (Brown hareketi). Aynı sıcaklıktaki tüm gaz taneciklerinin **ortalama kinetik enerjileri birbirine tam eşittir**. Ortalama kinetik enerji sadece ve sadece <u>mutlak sıcaklığa</u> bağlıdır ($E_k = \frac{3}{2}k_BT$).</p>
-    <p>Gazların aynı ya da farklı gazlar içinde yayılmasına <b>difüzyon</b>, boşluğa yayılmasına ise <b>efüzyon</b> denir. Graham Difüzyon Yasasına göre, gazların yayılma hızları mutlak sıcaklığın karekökü ile doğru, mol kütlelerinin (M<sub>A</sub>) karekökü ile ters orantılıdır:</p>
+    <p>Kinetik Teoriye göre, gaz tanecikleri sürekli, hızlı ve rastgele hareket ederler. Aynı sıcaklıktaki tüm gaz taneciklerinin <strong>ortalama kinetik enerjileri birbirine tam eşittir</strong>. Ortalama kinetik enerji sadece ve sadece <u>mutlak sıcaklığa</u> bağlıdır ($E_k = \frac{3}{2}k_BT$).</p>
+    <p>Gazların aynı ya da farklı gazlar içinde yayılmasına <b>difüzyon</b>, küçük bir delikten boşluğa yayılmasına ise <b>efüzyon</b> denir. Graham Difüzyon Yasasına göre, gazların yayılma hızları mutlak sıcaklığın karekökü ile doğru, mol kütlelerinin (M<sub>A</sub>) karekökü ile ters orantılıdır:</p>
     <p style="text-align: center; font-size: 12pt; font-weight: bold; margin: 15px 0;">
         &vartheta;<sub>1</sub> / &vartheta;<sub>2</sub> = &radic;(M<sub>A2</sub> / M<sub>A1</sub>) . &radic;(T<sub>1</sub> / T<sub>2</sub>)
     </p>
@@ -68,14 +68,14 @@
     </p>
     <div class="highlight-box">
         <strong>💡 GAZ KARIŞIMLARININ GENEL DENKLEMİ:</strong>
-        <br>Aralarında tepkime olmayan gazlar karıştırıldığında ya da musluklu kaplar açıldığında son durum tork mantığıyla kurulur:
+        <br>Aralarında tepkime olmayan gazlar karıştırıldığında ya da musluklu kaplar açıldığında, sıcaklık sabitse son durum şu eşitlikle bulunur:
         <p style="text-align: center; font-weight: bold; margin: 8px 0;">P<sub>1</sub> . V<sub>1</sub> + P<sub>2</sub> . V<sub>2</sub> + ... = P<sub>son</sub> . V<sub>son</sub></p>
         • İdeal pistonlu veya balonlu kaplarda dış basınç sabit olduğundan <b>P<sub>son</sub> = P<sub>dış</sub></b> kabul edilir.
     </div>
 
     <h2>4. GERÇEK GAZLAR VE JOULE-THOMSON OLAYI</h2>
-    <p>Doğadaki hiçbir gaz tamamen ideal değildir. Yüksek sıcaklık ve düşük basınçta gazlar ideale yaklaşırken; **düşük sıcaklık ve yüksek basınçta** gazlar idealden uzaklaşır (gerçek gaz olur). Gerçek gazlarda tanecikler arası çekim kuvveti olduğundan ölçülen gerçek basınç, ideal hesaplamadan daima <u>daha küçüktür</u>.</p>
-    <p><b>Joule-Thomson Olayı:</b> Sıkıştırılmış yüksek basınçlı gazların, aniden geniş hacme yayılarak genleşmesi sırasında, tanecikler arası çekim kuvvetlerini yenmek için kendi öz kinetik enerjilerini kullanıp **soğuması** olayıdır. Buzdolabı, klima ve klimalardaki soğutma sistemleri bu ilkeye dayanır. Kritik sıcaklığı yüksek, kaynama noktası düşük olan gazlar en ideal <i>soğutucu akışkan</i> olarak seçilir.</p>
+    <p>Doğadaki hiçbir gaz tamamen ideal değildir. Yüksek sıcaklık ve düşük basınçta gazlar ideale yaklaşırken; <strong>düşük sıcaklık ve yüksek basınçta</strong> gazlar idealden uzaklaşır (gerçek gaz olur). Tanecikler arası çekim kuvveti, ölçülen basıncın ideal hesaplamadan <u>daha küçük</u> çıkmasına neden olur. Çok yüksek basınçlarda ise taneciklerin öz hacmi önem kazanır ve ölçülen basınç ideal değerin üzerine çıkabilir.</p>
+    <p><b>Joule-Thomson Olayı:</b> Sıkıştırılmış yüksek basınçlı gazların, aniden geniş hacme yayılarak genleşmesi sırasında, tanecikler arası çekim kuvvetlerini yenmek için kendi öz kinetik enerjilerini kullanıp <strong>soğuması</strong> olayıdır. Buzdolabı ve klimalardaki soğutma sistemlerinde genleşmeyle soğumadan yararlanılır. Hidrojen ve helyum ise oda sıcaklığında genleşirken soğumaz, hafifçe ısınır. Kritik sıcaklığı yüksek, kaynama noktası düşük olan gazlar en ideal <i>soğutucu akışkan</i> olarak seçilir.</p>
 
     <h2>5. ÜNİTE PEKİŞTİRME SORULARI (DETAYLI AKADEMİK ÇÖZÜMLÜ)</h2>
 
@@ -177,9 +177,9 @@
             <div class="solution-title">✓ Doğru Cevap: B</div>
             <b>Geniş Çözüm Analizi:</b> 
             <br>• İdeal ve gerçek gaz ayrımlarını analiz edelim:
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; - I. Öncül: Gazlar sıcaklıkları arttıkça hızlanır ve basınç düştükçe birbirinden uzaklaşır; böylece tanecikler arası etkileşim yok denecek kadar azalır ve gaz **ideale yaklaşır**. Doğrudur.
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; - II. Öncül: Gazlar soğutulup üzerlerindeki basınç artırıldığında birbirlerine çok yaklaşırlar, taneciklerin kendi öz hacimleri ve çekim kuvvetleri belirginleşir; gaz **idealden uzaklaşır**. Doğrudur.
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; - III. Öncül: Tanecikler arası çekim kuvvetlerinin sıfır kabul edilmesi **ideal gazların** tanımıdır. Gerçek gazlarda çekim kuvvetleri kesinlikle sıfır <u>değildir</u> ve ihmal edilemez. Bu yüzden üçüncü öncül yanlıştır.
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; - I. Öncül: Gazlar sıcaklıkları arttıkça hızlanır ve basınç düştükçe birbirinden uzaklaşır; böylece tanecikler arası etkileşim yok denecek kadar azalır ve gaz <strong>ideale yaklaşır</strong>. Doğrudur.
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; - II. Öncül: Gazlar soğutulup üzerlerindeki basınç artırıldığında birbirlerine çok yaklaşırlar, taneciklerin kendi öz hacimleri ve çekim kuvvetleri belirginleşir; gaz <strong>idealden uzaklaşır</strong>. Doğrudur.
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; - III. Öncül: Tanecikler arası çekim kuvvetlerinin sıfır kabul edilmesi <strong>ideal gazların</strong> tanımıdır. Gerçek gazlarda çekim kuvvetleri kesinlikle sıfır <u>değildir</u> ve ihmal edilemez. Bu yüzden üçüncü öncül yanlıştır.
         </div>
     </div>
 

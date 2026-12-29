@@ -1,22 +1,292 @@
-{"id":"ayt-fizik-ozel-gorelilik-test-1","title":"Özel Görelilik Testi","lesson":"AYT Fizik","description":"Özel görelilik, zaman-genişleme, uzunluk-büzülmesi ve kütle-enerji eşdeğerliği konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Postülalar","question":"Özel görelilik kuramına göre fizik yasaları hangi gözlem çerçevelerinde aynıdır?","options":["Tüm eylemsiz referans sistemlerinde","Yalnızca Dünya’da","Sadece ışık kaynağında","Yalnızca duran sistemlerde","Hiçbirinde"],"answer":0,"answerLetter":"A","solution":"Einstein’ın birinci postülasına göre fizik yasaları tüm eylemsiz sistemlerde aynıdır."},
-{"id":2,"difficulty":"easy","category":"Işık hızı","question":"Özel görelilikte ışığın boşluktaki hızı gözlemcinin hareketinden nasıl etkilenir?","options":["Değişmez; tüm eylemsiz gözlemciler aynı c değerini ölçer","Gözlemci hızına eklenir","Gözlemci hızından çıkarılır","Sıfır olabilir","Kütleye bağlıdır"],"answer":0,"answerLetter":"A","solution":"Işık hızı tüm eylemsiz gözlemciler için c sabitidir."},
-{"id":3,"difficulty":"medium","category":"Zaman genişlemesi","question":"Hareketli bir saatin, durgun gözlemciye göre daha yavaş çalışıyor görünmesine ne ad verilir?","options":["Zaman genişlemesi","Uzunluk büzülmesi","Kütle korunumu","Doppler olayı","Kırınım"],"answer":0,"answerLetter":"A","solution":"Yüksek hızlı hareketli saatlerin geçen zamanı daha uzun ölçülür; buna zaman genişlemesi denir."},
-{"id":4,"difficulty":"medium","category":"Zaman genişlemesi","question":"Hareket eden bir cismin hızı ışık hızına yaklaştıkça dış gözlemciye göre zaman aralığı nasıl değişir?","options":["Daha uzun ölçülür","Daha kısa ölçülür","Değişmez","Sıfır olur","Negatif olur"],"answer":0,"answerLetter":"A","solution":"Göreli hız arttıkça zaman genişlemesi etkisi artar."},
-{"id":5,"difficulty":"easy","category":"Öz zaman","question":"Bir olayın öz zamanı hangi gözlemci tarafından ölçülür?","options":["Olayların aynı yerde gerçekleştiği gözlemci tarafından","Her zaman Dünya’daki gözlemci tarafından","En hızlı gözlemci tarafından","Işık kaynağı tarafından","Hiçbir gözlemci tarafından"],"answer":0,"answerLetter":"A","solution":"Öz zaman, iki olayın aynı noktada gerçekleştiği referans sisteminde ölçülen zamandır."},
-{"id":6,"difficulty":"medium","category":"Uzunluk büzülmesi","question":"Hareket doğrultusundaki çubuğun boyu, dış gözlemciye göre nasıl görünür?","options":["Daha kısa ölçülür","Daha uzun ölçülür","Değişmez","Sonsuz olur","Kütlesine eşit olur"],"answer":0,"answerLetter":"A","solution":"Göreli hızla hareket eden cisimlerin hareket doğrultusundaki boyu kısalır."},
-{"id":7,"difficulty":"hard","category":"Uzunluk büzülmesi","question":"Uzunluk büzülmesi hangi doğrultuda gerçekleşir?","options":["Yalnızca hareket doğrultusunda","Hareket doğrultusuna dik","Her doğrultuda eşit","Yalnızca düşey","Rastgele"],"answer":0,"answerLetter":"A","solution":"Görelilikte büzülme yalnızca hareket doğrultusundaki uzunluklarda görülür."},
-{"id":8,"difficulty":"medium","category":"Göreli hız","question":"Özel görelilikte hızların toplanması neden klasik biçimde u+v olarak yapılamaz?","options":["Işık hızının tüm eylemsiz gözlemciler için sabit kalması gerektiği için","Kütleler sıfır olduğu için","Zaman değişmediği için","Uzunluk sonsuz olduğu için","Kuvvet yokluğu nedeniyle"],"answer":0,"answerLetter":"A","solution":"Klasik hız toplama ışık hızını aşabileceği için görelilikte relativistik hız dönüşümü kullanılır."},
-{"id":9,"difficulty":"hard","category":"Enerji-kütle","question":"Kütle-enerji eşdeğerliği hangi bağıntıyla ifade edilir?","options":["E=mc²","E=mv²/2 her zaman","E=mc","E=m/c²","E=c/m"],"answer":0,"answerLetter":"A","solution":"Einstein’ın kütle-enerji bağıntısı E=mc²’dir."},
-{"id":10,"difficulty":"medium","category":"Durgunluk enerjisi","question":"Bir cismin hareket etmese bile sahip olduğu enerjiye ne ad verilir?","options":["Durgunluk enerjisi","Kinetik enerji","Manyetik enerji","Ses enerjisi","Kırınım enerjisi"],"answer":0,"answerLetter":"A","solution":"Cisim durgun olsa bile E0=m0c² kadar durgunluk enerjisi taşır."},
-{"id":11,"difficulty":"hard","category":"Göreli momentum","question":"Göreli hızlarda momentum için hangisi doğrudur?","options":["Momentum hız arttıkça klasik mv’den farklı biçimde artar","Momentum her zaman sıfırdır","Momentum kütleden bağımsızdır","Işık hızında momentum sıfır olur","Momentum yalnızca yön taşır"],"answer":0,"answerLetter":"A","solution":"Yüksek hızlarda relativistik momentum p=γmv biçiminde ifade edilir."},
-{"id":12,"difficulty":"medium","category":"Işık hızı sınırı","question":"Kütleli bir cismin ışık hızına ulaşması neden mümkün değildir?","options":["Gerekli enerji ışık hızına yaklaşırken sonsuza gider","Kütlesi yok olur","Zaman durduğu için her cisim durur","Kuvvet sıfır olduğu için","Uzunluğu sonsuz olduğu için"],"answer":0,"answerLetter":"A","solution":"Kütleli cismi c’ye ulaştırmak için gereken relativistik enerji sınırsız büyür."},
-{"id":13,"difficulty":"easy","category":"Eşzamanlılık","question":"Görelilikte eşzamanlılık için hangisi doğrudur?","options":["Eşzamanlılık gözlemcinin hareket durumuna bağlı olabilir","Tüm gözlemciler için kesinlikle aynıdır","Yalnızca ışıkta tanımlanır","Zamanla ilgisi yoktur","Sadece ses dalgalarında geçerlidir"],"answer":0,"answerLetter":"A","solution":"Aynı anda gerçekleşen olaylar farklı hareketli gözlemciler için eşzamanlı olmayabilir."},
-{"id":14,"difficulty":"hard","category":"İkizler paradoksu","question":"İkizler paradoksunda yüksek hızla yolculuk yapan ikizin dönüşte daha genç olmasının temel nedeni nedir?","options":["Daha az öz zaman yaşaması","Kütlesinin azalması","Işık hızını aşması","Durgunluk enerjisinin yok olması","Yer çekiminin artması"],"answer":0,"answerLetter":"A","solution":"Yolculuk yapan ikizin dünya çizgisi boyunca geçen öz zamanı daha azdır."},
-{"id":15,"difficulty":"medium","category":"Göreli enerji","question":"Bir cismin hızı arttıkça toplam relativistik enerjisi için hangisi doğrudur?","options":["Artar","Azalır","Değişmez","Sıfır olur","Yalnızca yönü değişir"],"answer":0,"answerLetter":"A","solution":"Hareket enerjisi arttığı için toplam enerji de artar."},
-{"id":16,"difficulty":"hard","category":"Lorentz faktörü","question":"Lorentz çarpanı γ, cismin hızı ışık hızına yaklaşırken nasıl değişir?","options":["Sonsuza yaklaşır","Sıfıra yaklaşır","1’de kalır","Negatif olur","Kütleye eşit olur"],"answer":0,"answerLetter":"A","solution":"γ=1/√(1−v²/c²) olduğundan v→c iken γ→∞ olur."},
-{"id":17,"difficulty":"medium","category":"Klasik limit","question":"Görelilik denklemleri düşük hızlarda hangi teoriyle uyumlu sonuç verir?","options":["Newton mekaniğiyle","Yalnızca kuantum mekaniğiyle","Termodinamikle çelişir","Kimyayla","Optikle hiçbir zaman"],"answer":0,"answerLetter":"A","solution":"v çok küçükken relativistik etkiler ihmal edilir ve Newton mekaniği elde edilir."},
-{"id":18,"difficulty":"hard","category":"Foton","question":"Fotonun durgun kütlesi için hangisi doğrudur?","options":["Sıfırdır, ancak enerjisi ve momentumu vardır","Pozitif ve sabittir","Sonsuzdur","Hıza bağlı olarak sıfırdan farklıdır","Elektronunkine eşittir"],"answer":0,"answerLetter":"A","solution":"Fotonun durgun kütlesi sıfırdır; buna rağmen E=pc nedeniyle enerji ve momentum taşır."},
-{"id":19,"difficulty":"medium","category":"Göreli gözlem","question":"Bir uzay aracındaki gözlemci ile Dünya’daki gözlemcinin ölçtüğü zamanların farklı olmasının nedeni nedir?","options":["Göreli hareket","Kütlelerin aynı olması","Elektrik alan","Ses hızı","Sıcaklık"],"answer":0,"answerLetter":"A","solution":"Hareketli referans sistemleri zaman aralıklarını farklı ölçebilir."},
-{"id":20,"difficulty":"hard","category":"Genel görelilik sınırı","question":"Özel görelilik esas olarak hangi durumlar için geliştirilmiştir?","options":["Eylemsiz referans sistemleri ve sabit hızlı göreli hareket için","Yalnızca güçlü kütle çekim alanları için","Durgun cisimler için yalnızca","Akışkanlar için","Kimyasal tepkimeler için"],"answer":0,"answerLetter":"A","solution":"Özel görelilik eylemsiz sistemleri ve kütle çekiminin ihmal edildiği durumları ele alır."
-}]}
+{
+  "id": "ayt-fizik-ozel-gorelilik-test-1",
+  "title": "Özel Görelilik Testi",
+  "lesson": "AYT Fizik",
+  "description": "Özel görelilik, zaman-genişleme, uzunluk-büzülmesi ve kütle-enerji eşdeğerliği konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Yere göre 0,5c hızla giden bir uzay gemisi, hareket yönünde ışık sinyali gönderiyor.\nYerdeki gözlemci sinyalin boşluktaki hızını kaç c ölçer?",
+      "options": [
+        "0,5",
+        "0,75",
+        "1",
+        "1,5",
+        "2"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Işığın boşluktaki hızı kaynağın ve gözlemcinin hareketinden bağımsızdır ve c'dir."
+    },
+    {
+      "id": 2,
+      "question": "Michelson-Morley deneyinin amacı ve sonucu aşağıdakilerden hangisidir?",
+      "options": [
+        "Esir rüzgârını saptamak; saptanamamıştır.",
+        "Işığın kütlesini ölçmek; ölçülmüştür.",
+        "Elektronun yükünü bulmak; bulunmuştur.",
+        "Esir rüzgârını saptamak; saptanmıştır.",
+        "Atom çekirdeğini bulmak; bulunmuştur."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Deneyde ışığın hızının doğrultuya göre değişmediği görülmüş, esir varsayımı desteklenmemiştir."
+    },
+    {
+      "id": 3,
+      "question": "Yere göre 0,6c hızla giden uzay gemisindeki saate göre 8 yıl geçiyor.\nYerdeki gözlemciye göre kaç yıl geçmiştir?",
+      "options": [
+        "4,8",
+        "6,4",
+        "10",
+        "12",
+        "13,3"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "√(1 − 0,36) = 0,8'dir. Δt = 8/0,8 = 10 yıl olur."
+    },
+    {
+      "id": 4,
+      "question": "Öz boyu 100 m olan bir uzay gemisi, boyu doğrultusunda yere göre 0,8c hızla gidiyor.\nYerdeki gözlemci geminin boyunu kaç m ölçer?",
+      "options": [
+        "36",
+        "60",
+        "64",
+        "80",
+        "125"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "L = 100·√(1 − 0,64) = 60 m'dir."
+    },
+    {
+      "id": 5,
+      "question": "Boyu doğrultusunda 0,6c hızla giden uzay gemisinin boyu yerdeki gözlemciye göre 40 m'dir.\nGeminin öz boyu kaç m'dir?",
+      "options": [
+        "24",
+        "32",
+        "48",
+        "50",
+        "64"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "40 = L₀·0,8 olduğundan L₀ = 50 m'dir."
+    },
+    {
+      "id": 6,
+      "question": "Öz boyutları 10 m uzunluk ve 4 m yükseklik olan bir uzay gemisi, uzunluğu doğrultusunda 0,8c hızla gidiyor.\nYerdeki gözlemci geminin uzunluğunu ve yüksekliğini kaç m ölçer?",
+      "options": [
+        "10 ve 4",
+        "6 ve 2,4",
+        "10 ve 2,4",
+        "8 ve 4",
+        "6 ve 4"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Büzülme yalnızca hareket doğrultusunda olur: 10·0,6 = 6 m. Yükseklik değişmez.",
+      "image": "gorseller/ayt/aytFizik/gorelilik-06.png",
+      "imageQuestion": "Geminin öz boyutları şekildeki gibidir. 0,8c hızla giden geminin uzunluğunu ve yüksekliğini yerdeki gözlemci kaç m ölçer?"
+    },
+    {
+      "id": 7,
+      "question": "Yere göre ışık hızına yakın sabit hızla giden bir uzay gemisiyle ilgili,\nI. Yerdeki gözlemciye göre gemideki saat yavaş çalışır.\nII. Yerdeki gözlemciye göre geminin harekete dik boyutları kısalır.\nIII. Gemideki yolcu, geminin boyunu öz boyuna eşit ölçer.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız III",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Uzunluk büzülmesi yalnızca hareket doğrultusundadır. Yolcu gemiye göre durgun olduğundan öz boyu ölçer."
+    },
+    {
+      "id": 8,
+      "question": "Aşağıdakilerden hangisi özel göreliliğin temel kabullerinden (postulatlarından) biridir?",
+      "options": [
+        "Zaman bütün gözlemciler için aynı akar.",
+        "Işığın hızı kaynağın hızıyla toplanır.",
+        "Uzayda ışığı taşıyan bir esir vardır.",
+        "Cisimlerin hızının üst sınırı yoktur.",
+        "Fizik yasaları bütün eylemsiz sistemlerde aynıdır."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Diğer kabul, ışığın boşluktaki hızının bütün eylemsiz gözlemciler için aynı olmasıdır."
+    },
+    {
+      "id": 9,
+      "question": "Hareketli bir saatin, yerdeki gözlemciye göre 2 kat yavaş çalışması için saatin hızı kaç c olmalıdır?",
+      "options": [
+        "1/2",
+        "√3/2",
+        "√2/2",
+        "3/4",
+        "1/4"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "1/√(1 − v²/c²) = 2 ise v²/c² = 3/4, v = (√3/2)c olur."
+    },
+    {
+      "id": 10,
+      "question": "Durgun 1 kg'lık kütlenin tamamı enerjiye dönüşseydi kaç J enerji açığa çıkardı? (c = 3·10⁸ m/s)",
+      "options": [
+        "3·10⁸",
+        "9·10⁸",
+        "3·10¹⁶",
+        "6·10¹⁶",
+        "9·10¹⁶"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "E = mc² = 1·(3·10⁸)² = 9·10¹⁶ J'dür."
+    },
+    {
+      "id": 11,
+      "question": "Durgun kütlesi m olan bir parçacık 0,8c hızla hareket ediyor.\nParçacığın toplam enerjisi kaç mc²'dir?",
+      "options": [
+        "5/3",
+        "3/5",
+        "4/5",
+        "5/4",
+        "1"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "E = mc²/√(1 − 0,64) = mc²/0,6 = (5/3)mc²'dir."
+    },
+    {
+      "id": 12,
+      "question": "Durgun kütlesi m olan bir parçacık 0,6c hızla hareket ediyor.\nParçacığın kinetik enerjisi kaç mc²'dir?",
+      "options": [
+        "1/4",
+        "1/2",
+        "3/4",
+        "5/4",
+        "1/5"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Toplam enerji mc²/0,8 = (5/4)mc²'dir. Durgun enerji çıkarılınca (1/4)mc² kalır."
+    },
+    {
+      "id": 13,
+      "question": "İkiz kardeşlerden biri 0,6c hızla uzaya gidip aynı hızla geri dönüyor. Dünya'daki ikize göre yolculuk 20 yıl sürüyor.\nUzaya giden ikiz bu sürede kaç yıl yaşlanır? (Dönüş anındaki hızlanma süresi önemsizdir.)",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "20",
+        "25"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Astronotun saatine göre geçen süre 20·√(1 − 0,36) = 16 yıldır."
+    },
+    {
+      "id": 14,
+      "question": "Durgun kütlesi sıfırdan farklı bir cismin ışık hızına ulaşamamasının nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Cismin boyunun giderek uzaması",
+        "Cismin öz kütlesinin sıfıra inmesi",
+        "Uzayda hava direncinin bulunması",
+        "Bunun için sonsuz enerji gerekmesi",
+        "Işığın cismi geriye doğru itmesi"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "E = mc²/√(1 − v²/c²) bağıntısında v, c'ye yaklaştıkça enerji sonsuza gider."
+    },
+    {
+      "id": 15,
+      "question": "Özel göreliliğin sonuçları, günlük hayattaki hızlarda neden fark edilmez?",
+      "options": [
+        "Günlük hayatta ışık hızı daha küçük olduğundan",
+        "Hızlar ışık hızının yanında çok küçük olduğundan",
+        "Yalnızca uzayda geçerli olduklarından",
+        "Yer çekimi bu etkileri yok ettiğinden",
+        "Yalnızca yüklü cisimlerde ortaya çıktıklarından"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "v ≪ c iken √(1 − v²/c²) yaklaşık 1'dir ve sonuçlar klasik mekanikle örtüşür."
+    },
+    {
+      "id": 16,
+      "question": "Bir gözlemciye göre farklı yerlerde aynı anda gerçekleşen iki olay, ona göre bu olayların doğrultusunda hızla giden başka bir gözlemci tarafından nasıl algılanır?",
+      "options": [
+        "Farklı zamanlarda gerçekleşmiş olarak",
+        "Kesinlikle aynı anda gerçekleşmiş olarak",
+        "Aynı yerde gerçekleşmiş olarak",
+        "Hiç gerçekleşmemiş olarak",
+        "Işıktan hızlı yayılmış olarak"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Işık hızı her iki gözlemci için de aynı olduğundan eş zamanlılık mutlak değildir, görelidir."
+    },
+    {
+      "id": 17,
+      "question": "Kendi durgun sisteminde ortalama ömrü 2 μs olan parçacıklar, yere göre 0,8c hızla hareket ediyor.\nYerdeki gözlemciye göre bu parçacıkların ortalama ömrü kaç μs'dir?",
+      "options": [
+        "6/5",
+        "2",
+        "5/2",
+        "8/5",
+        "10/3"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Δt = 2/√(1 − 0,64) = 2/0,6 = 10/3 μs'dir."
+    },
+    {
+      "id": 18,
+      "question": "Penceresiz bir uzay gemisi sabit hızla doğrusal olarak ilerlemektedir.\nGemideki bir bilim insanı, gemi içinde yaptığı deneylerle aşağıdakilerden hangisini belirleyemez?",
+      "options": [
+        "Işığın boşluktaki hızını",
+        "Geminin duruyor mu, sabit hızla mı gittiğini",
+        "Bir cismin kütlesini",
+        "Bir yayın yay sabitini",
+        "Bir sarkacın ip uzunluğunu"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Fizik yasaları bütün eylemsiz sistemlerde aynıdır. İç deneyler sabit hızlı hareketi durgunluktan ayıramaz."
+    },
+    {
+      "id": 19,
+      "question": "Öz kenar uzunluğu 10 m olan kare levha, bir kenarına paralel olarak 0,6c hızla hareket ediyor.\nYerdeki gözlemci levhanın alanını kaç m² ölçer?",
+      "options": [
+        "36",
+        "60",
+        "64",
+        "80",
+        "100"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Hareket doğrultusundaki kenar 10·0,8 = 8 m, dik kenar 10 m ölçülür. Alan 80 m²'dir."
+    },
+    {
+      "id": 20,
+      "question": "Dünya'da nabzı dakikada 70 olan bir astronot, 0,8c sabit hızla giden gemide aynı koşullarda nabzını kendi saatiyle ölçüyor.\nAstronot dakikada kaç atım sayar?",
+      "options": [
+        "42",
+        "56",
+        "70",
+        "88",
+        "117"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Astronot ve saati aynı eylemsiz sistemdedir. Kendi ölçümünde bir değişiklik olmaz."
+    }
+  ]
+}

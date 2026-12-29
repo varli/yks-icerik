@@ -1,22 +1,292 @@
-{"id":"ayt-fizik-basit-harmonik-hareket-test-1","title":"Basit Harmonik Hareket Testi","lesson":"AYT Fizik","description":"Yay ve sarkaç sistemlerinde basit harmonik hareket konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Tanım","question":"Basit harmonik harekette geri çağırıcı kuvvet hangi yöne doğrudur?","options":["Denge konumuna doğru","Denge konumundan dışarı","Hız yönünde her zaman","Yukarı doğru her zaman","Sıfır yönde"],"answer":0,"answerLetter":"A","solution":"Geri çağırıcı kuvvet denge konumuna yönelerek cismi dengeye döndürür."},
-{"id":2,"difficulty":"easy","category":"Yay kuvveti","question":"Yayda oluşan geri çağırıcı kuvvet hangi bağıntıyla ifade edilir?","options":["F=-kx","F=k/x","F=mx","F=k+x","F=mgx"],"answer":0,"answerLetter":"A","solution":"Hooke yasasına göre yay kuvveti F=-kx’tir; eksi işareti yönün zıt olduğunu gösterir."},
-{"id":3,"difficulty":"medium","category":"Periyot","question":"Yay ucunda titreşen kütlenin periyodu hangi bağıntıdır?","options":["2π√(m/k)","2π√(k/m)","m/k","k/m","2πmk"],"answer":0,"answerLetter":"A","solution":"Yay-kütle sisteminde T=2π√(m/k) bağıntısı kullanılır."},
-{"id":4,"difficulty":"medium","category":"Yay sistemi","question":"Yay ucundaki kütle dört katına çıkarılırsa periyot nasıl değişir?","options":["2 katına çıkar","4 katına çıkar","Yarıya iner","Değişmez","8 katına çıkar"],"answer":0,"answerLetter":"A","solution":"T kütlenin kareköküyle orantılıdır; √4=2."},
-{"id":5,"difficulty":"easy","category":"Genlik","question":"Basit harmonik harekette genlik neyi ifade eder?","options":["Denge konumundan en büyük uzaklığı","Bir tam tur süresini","Maksimum hızı","Maksimum ivmeyi","Frekansın tersini"],"answer":0,"answerLetter":"A","solution":"Genlik, cismin denge konumundan ulaşabildiği en büyük uzaklıktır."},
-{"id":6,"difficulty":"medium","category":"Hız","question":"Basit harmonik hareket yapan cisim hangi konumda maksimum hıza sahiptir?","options":["Denge konumunda","Uç konumlarda","Her konumda aynı","Başlangıçtan hemen önce","Hızın sıfır olduğu konumda"],"answer":0,"answerLetter":"A","solution":"Denge konumunda potansiyel enerji minimum ve kinetik enerji maksimumdur."},
-{"id":7,"difficulty":"medium","category":"İvme","question":"Basit harmonik harekette ivmenin büyüklüğü hangi konumda maksimumdur?","options":["Uç konumlarda","Denge konumunda","Her yerde sıfırdır","Yolun ortasında yalnızca","Maksimum hızda"],"answer":0,"answerLetter":"A","solution":"a=-ω²x olduğundan |x| maksimumken ivme büyüklüğü maksimumdur."},
-{"id":8,"difficulty":"hard","category":"Enerji","question":"Yay-kütle sisteminde toplam mekanik enerji hangi bağıntıyla verilir?","options":["kx_max²/2","kx_max","mv_max/2","mgx","k/m"],"answer":0,"answerLetter":"A","solution":"Uç konumda enerji tamamen yay potansiyelidir: E=½kx_max²."},
-{"id":9,"difficulty":"medium","category":"Enerji dönüşümü","question":"Denge konumundan uç konuma giden kütlenin kinetik enerjisi nasıl değişir?","options":["Azalır ve uçta sıfır olur","Artar ve maksimum olur","Değişmez","Önce sıfır sonra artar","Sonsuz olur"],"answer":0,"answerLetter":"A","solution":"Denge konumunda hız maksimum, uç konumda hız sıfırdır."},
-{"id":10,"difficulty":"hard","category":"Maksimum hız","question":"Yay-kütle sisteminde maksimum hız hangi bağıntıyla ifade edilir?","options":["ωA","ω/A","A/ω","kA","mA"],"answer":0,"answerLetter":"A","solution":"Basit harmonik harekette v_max=ωA’dır."},
-{"id":11,"difficulty":"easy","category":"Basit sarkaç","question":"Küçük salınımlar yapan basit sarkacın periyodu hangi niceliğe bağlı değildir?","options":["Sarkacın kütlesine","İp uzunluğuna","Yer çekimi ivmesine","Salınım açısının küçük olmasına","Uzunluğa"],"answer":0,"answerLetter":"A","solution":"T=2π√(L/g) olduğundan kütle periyodu etkilemez."},
-{"id":12,"difficulty":"medium","category":"Basit sarkaç","question":"Basit sarkacın ip uzunluğu dört katına çıkarılırsa periyodu nasıl değişir?","options":["2 katına çıkar","4 katına çıkar","Yarıya iner","Değişmez","8 katına çıkar"],"answer":0,"answerLetter":"A","solution":"Periyot uzunluğun kareköküyle orantılıdır: √4=2."},
-{"id":13,"difficulty":"hard","category":"Basit sarkaç","question":"Bir sarkaç Ay’a götürülürse, yer çekimi ivmesi azaldığı için periyodu nasıl değişir?","options":["Artar","Azalır","Değişmez","Sıfır olur","Kütleye bağlı olarak kesin azalır"],"answer":0,"answerLetter":"A","solution":"T=2π√(L/g) olduğundan g azalırsa periyot artar."},
-{"id":14,"difficulty":"medium","category":"Faz","question":"Denge konumundan geçen basit harmonik hareketli cismin ivmesi için hangisi doğrudur?","options":["Sıfırdır","Maksimumdur","Sonsuzdur","Genlikle aynıdır","Hızına eşittir"],"answer":0,"answerLetter":"A","solution":"a=-ω²x ve denge konumunda x=0 olduğundan ivme sıfırdır."},
-{"id":15,"difficulty":"hard","category":"Periyot ve enerji","question":"Yay sabiti dört katına çıkarılırsa aynı kütle için periyot nasıl değişir?","options":["Yarıya iner","2 katına çıkar","4 katına çıkar","Değişmez","Dörtte birine iner"],"answer":0,"answerLetter":"A","solution":"T=2π√(m/k); k dört katına çıkarsa periyot yarıya iner."},
-{"id":16,"difficulty":"medium","category":"Kuvvet-uzanım","question":"Basit harmonik harekette uzanımın işareti neyi belirler?","options":["Geri çağırıcı kuvvetin yönünü","Kütlenin değerini","Periyodun birimini","Genliğin kesin değerini","Yer çekimi ivmesini"],"answer":0,"answerLetter":"A","solution":"F=-kx olduğundan uzanımın işareti kuvvetin yönünü belirler."},
-{"id":17,"difficulty":"hard","category":"Hız-uzanım ilişkisi","question":"Genliği A olan bir SHM’de cisim x=A/2 konumundayken hızı için hangi ifade doğrudur?","options":["ω√(A²-A²/4)","ωA/2 kesinlikle","ωA","0","ωA²"],"answer":0,"answerLetter":"A","solution":"v=ω√(A²-x²) olduğundan x=A/2 için v=ω√(A²-A²/4)."},
-{"id":18,"difficulty":"medium","category":"Denge konumu","question":"Düşey yay sisteminde denge konumu hangi durumda belirlenir?","options":["Yay kuvveti ağırlığı dengelediğinde","Yay kuvveti sıfırken","Kütle yokken","Hız maksimumken her zaman","İp uzunluğu maksimumken"],"answer":0,"answerLetter":"A","solution":"Denge konumunda net kuvvet sıfırdır; düşey sistemde kx=mg olur."},
-{"id":19,"difficulty":"hard","category":"Grafik yorumu","question":"Uzanım-zaman grafiğinin eğimi hangi niceliği verir?","options":["Hızı","İvmeyi","Enerjiyi","Geri çağırıcı kuvveti","Periyodu"],"answer":0,"answerLetter":"A","solution":"Konum-zaman grafiğinin eğimi anlık hızı verir."},
-{"id":20,"difficulty":"hard","category":"Genel analiz","question":"Basit harmonik harekette denge konumundan uç konuma gidildikçe hangi nicelik artar?","options":["Geri çağırıcı kuvvetin büyüklüğü","Hızın büyüklüğü","Kinetik enerji","İvmenin sıfırlanması","Frekans"],"answer":0,"answerLetter":"A","solution":"Uzanım arttıkça |F|=k|x| ve |a| artar; hız ve kinetik enerji azalır."
-}]}
+{
+  "id": "ayt-fizik-basit-harmonik-hareket-test-1",
+  "title": "Basit Harmonik Hareket Testi",
+  "lesson": "AYT Fizik",
+  "description": "Yay ve sarkaç sistemlerinde basit harmonik hareket konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Yay sabiti 36 N/m olan yayın ucuna bağlı 4 kg kütleli cisim, sürtünmesiz yatay düzlemde basit harmonik hareket yapıyor.\nHareketin periyodu kaç saniyedir? (π = 3)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "T = 2π√(m/k) = 6·√(4/36) = 2 s'dir."
+    },
+    {
+      "id": 2,
+      "question": "İp uzunluğu 40 cm olan basit sarkacın küçük genlikli salınımlarının periyodu kaç saniyedir? (g = 10 m/s², π = 3)",
+      "options": [
+        "0,6",
+        "1,2",
+        "1,5",
+        "2",
+        "2,4"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "T = 2π√(L/g) = 6·√(0,04) = 1,2 s'dir."
+    },
+    {
+      "id": 3,
+      "question": "Açısal frekansı 5 rad/s, genliği 20 cm olan basit harmonik hareketteki cismin en büyük sürati kaç m/s'dir?",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "5",
+        "25"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "vₘₐₖₛ = ω·A = 5·0,2 = 1 m/s'dir."
+    },
+    {
+      "id": 4,
+      "question": "Açısal frekansı 5 rad/s, genliği 20 cm olan basit harmonik hareketteki cismin en büyük ivmesi kaç m/s²'dir?",
+      "options": [
+        "1",
+        "2",
+        "5",
+        "10",
+        "25"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "aₘₐₖₛ = ω²·A = 25·0,2 = 5 m/s²'dir."
+    },
+    {
+      "id": 5,
+      "question": "Genliği 5 cm, açısal frekansı 2 rad/s olan basit harmonik hareketteki cismin, uzanımı 3 cm iken sürati kaç cm/s'dir?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "16"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "v = ω√(A² − x²) = 2·√(25 − 9) = 8 cm/s'dir."
+    },
+    {
+      "id": 6,
+      "question": "Basit bir sarkacın ip uzunluğu 4 katına çıkarılırsa periyodu kaç katına çıkar?",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "8",
+        "16"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "T, √L ile orantılıdır: √4 = 2."
+    },
+    {
+      "id": 7,
+      "question": "Yatay düzlemde titreşen bir yay sarkacında, aynı yaya bağlı cismin kütlesi 9 katına çıkarılırsa periyot kaç katına çıkar?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "6",
+        "9"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "T = 2π√(m/k) olduğundan periyot √9 = 3 katına çıkar."
+    },
+    {
+      "id": 8,
+      "question": "Yay sabitleri 30 N/m ve 60 N/m olan iki yay uç uca (seri) bağlanıyor.\nEş değer yay sabiti kaç N/m'dir?",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "15",
+        "20"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "1/k = 1/30 + 1/60 = 3/60 olduğundan k = 20 N/m'dir."
+    },
+    {
+      "id": 9,
+      "question": "Yay sabitleri 40 N/m ve 60 N/m olan iki yay, aynı cisme paralel olarak bağlanıyor.\nEş değer yay sabiti kaç N/m'dir?",
+      "options": [
+        "20",
+        "24",
+        "50",
+        "100",
+        "120"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Paralel bağlamada yay sabitleri toplanır: 40 + 60 = 100 N/m."
+    },
+    {
+      "id": 10,
+      "question": "Yay sabiti k olan homojen bir yay ortasından ikiye kesiliyor.\nParçalardan birinin yay sabiti kaç k'dir?",
+      "options": [
+        "1/4",
+        "1/2",
+        "1",
+        "2",
+        "4"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Yay sabiti yayın boyuyla ters orantılıdır. Boy yarıya inince yay sabiti 2k olur."
+    },
+    {
+      "id": 11,
+      "question": "Sürtünmesiz yatay düzlemde basit harmonik hareket yapan yaya bağlı bir cisim denge noktasından geçerken,\nI. Sürati en büyük değerindedir.\nII. İvmesi sıfırdır.\nIII. Yayın esneklik potansiyel enerjisi en büyük değerindedir.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Denge noktasında uzanım sıfırdır. Bu nedenle ivme ve yayın potansiyel enerjisi de sıfırdır."
+    },
+    {
+      "id": 12,
+      "question": "Basit harmonik hareket yapan bir cisim, hareketin uç noktasındayken,\nI. Sürati sıfırdır.\nII. İvmesinin büyüklüğü en büyük değerindedir.\nIII. İvmesi denge noktasına doğrudur.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Uç noktada cisim anlık durur. a = ω²x olduğundan ivme en büyüktür ve geri çağırıcı kuvvet denge noktasına yöneliktir."
+    },
+    {
+      "id": 13,
+      "question": "Periyodu 12 s olan basit harmonik harekette cisim, denge noktasından genliğin yarısı kadar uzaktaki noktaya en az kaç saniyede ulaşır?",
+      "options": [
+        "1",
+        "1,5",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "sin(ωt) = 1/2 ise ωt = π/6 ve t = T/12 = 1 s'dir."
+    },
+    {
+      "id": 14,
+      "question": "Bir cisim, K ve N noktaları arasında 12 s periyotla basit harmonik hareket yapıyor. Eşit aralıklı noktalar sırasıyla K, L, O, M ve N'dir; O denge noktasıdır.\nCisim L'den M'ye doğrudan kaç saniyede gider?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "L-O ve O-M aralıklarının her biri T/12 = 1 s sürer. Toplam 2 s'dir.",
+      "image": "gorseller/ayt/aytFizik/harmonik-14.png",
+      "imageQuestion": "Cisim K-N arasında 12 s periyotla basit harmonik hareket yapıyor. Noktalar eşit aralıklıdır. Cisim L'den M'ye doğrudan kaç saniyede gider?"
+    },
+    {
+      "id": 15,
+      "question": "Dünya'daki periyotları bilinen bir yay sarkacı ile bir basit sarkaç Ay'a götürülüyor.\nPeriyotları için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Her iki sarkacın da periyodu artar.",
+        "Yay sarkacınınki artar, basit sarkacınki değişmez.",
+        "Basit sarkacınki azalır, yay sarkacınınki değişmez.",
+        "Basit sarkacınki artar, yay sarkacınınki değişmez.",
+        "Her iki sarkacın da periyodu azalır."
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Basit sarkaçta T = 2π√(L/g) olduğundan g küçülünce periyot artar. Yay sarkacının periyodu g'ye bağlı değildir."
+    },
+    {
+      "id": 16,
+      "question": "Yay sabiti 200 N/m olan yaya bağlı cisim, sürtünmesiz yatay düzlemde 10 cm genlikle basit harmonik hareket yapıyor.\nSistemin toplam mekanik enerjisi kaç J'dür?",
+      "options": [
+        "1",
+        "2",
+        "5",
+        "10",
+        "20"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "E = ½kA² = ½·200·0,01 = 1 J'dür."
+    },
+    {
+      "id": 17,
+      "question": "Basit harmonik hareket yapan bir yay sarkacında uzanım genliğin yarısına eşitken, cismin kinetik enerjisinin toplam enerjiye oranı kaçtır?",
+      "options": [
+        "3/4",
+        "1/4",
+        "1/2",
+        "1/3",
+        "2/3"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Potansiyel enerji ½k(A/2)², yani toplamın 1/4'üdür. Kinetik enerji toplamın 3/4'ü olur."
+    },
+    {
+      "id": 18,
+      "question": "Tavanında basit sarkaç asılı olan bir asansör, yukarı doğru hızlanmaya başlıyor.\nSarkacın periyodu ve nedeni için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Artar, çünkü etkin çekim ivmesi küçülür.",
+        "Değişmez, çünkü ipin boyu sabittir.",
+        "Artar, çünkü cismin kütlesi büyür.",
+        "Azalır, çünkü ipin boyu kısalır.",
+        "Azalır, çünkü etkin çekim ivmesi büyür."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Yukarı hızlanan asansörde etkin ivme g + a olur. T = 2π√(L/(g + a)) olduğundan periyot azalır."
+    },
+    {
+      "id": 19,
+      "question": "Basit harmonik hareket yapan cismin uzanımı x = 4·sin(2t) bağıntısıyla veriliyor (x cm, t saniye cinsindendir).\nCismin en büyük sürati kaç cm/s'dir?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "16"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Genlik 4 cm, açısal frekans 2 rad/s'dir. vₘₐₖₛ = 2·4 = 8 cm/s olur."
+    },
+    {
+      "id": 20,
+      "question": "Bir yay sarkacı 0,1 m genlikle titreşirken periyodu T'dir.\nGenlik 0,2 m yapılırsa periyot kaç T olur? (Yay esneklik sınırı içindedir, sürtünme yoktur.)",
+      "options": [
+        "1/2",
+        "√2",
+        "2",
+        "4",
+        "1"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "T = 2π√(m/k) bağıntısında genlik yoktur; periyot değişmez."
+    }
+  ]
+}

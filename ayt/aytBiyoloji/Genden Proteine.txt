@@ -40,7 +40,7 @@
     </div>
 
     <h2>1. NÜKLEİK ASİTLERİN YAPISI VE KARŞILAŞTIRILMASI</h2>
-    <p>Tüm canlılarda kalıtsal bilgiyi taşıyan ve hücre yönetimini sağlayan dev organik moleküllere <b>nükleik asitler (yönetici moleküller)</b> denir. Nükleik asitlerin en küçük yapı birimlerine <b>nükleotit</b> adı verilir. Bir nükleotit daima üç grubun birleşmesiyle oluşur: *Azotlu Organik Baz*, *5 Karbonlu Pentoz Şekeri* ve *Fosfat Grubu ($H_3PO_4$)*.</p>
+    <p>Tüm canlılarda kalıtsal bilgiyi taşıyan ve hücre yönetimini sağlayan dev organik moleküllere <b>nükleik asitler (yönetici moleküller)</b> denir. Nükleik asitlerin en küçük yapı birimlerine <b>nükleotit</b> adı verilir. Bir nükleotit daima üç grubun birleşmesiyle oluşur: <em>Azotlu Organik Baz</em>, <em>5 Karbonlu Pentoz Şekeri</em> ve <em>Fosfat Grubu ($H_3PO_4$)</em>.</p>
     <ul>
         <li><b>Azotlu Bazlar:</b> Çift halkalı büyük bazlara <b>Pürin</b> (Adenin-A, Guanin-G), tek halkalı küçük bazlara ise <b>Pirimidin</b> (Timin-T, Urasil-U, Sitozin-C) denir.</li>
         <li><b>Pentoz Şekeri:</b> DNA'nın yapısında <b>Deoksiriboz</b>, RNA'nın yapısında ise <b>Riboz</b> şekeri bulunur. Riboz şekerinde deoksiriboza göre tam 1 oksijen atomu fazladır.</li>
@@ -96,29 +96,38 @@
     <h3>Replikasyonda Görev Alan Ana Enzimler:</h3>
     <ol>
         <li><b>DNA Helikaz:</b> İki azotlu baz arasındaki zayıf hidrojen bağlarını kopararak DNA sarmalını bir fermuar gibi açar. Replikasyon çatalını oluşturur. Sentez bitene kadar ATP harcar.</li>
-        <li><b>DNA Polimeraz:</b> Açılan kalıp zincirin karşısına uygun serbest nükleotitleri (A yerine T, G yerine C) getirerek yeni zinciri sentezler. **Yeni zinciri daima 5' &rarr; 3' yönünde sentezleyebilir.** Bu kuraldan dolayı, bir zincir kesintisiz akarken (leading strand), diğer zincir kesintili olarak parça parça sentezlenir. Bu küçük parçalara <b>Okazaki fragmanları</b> denir.</li>
+        <li><b>DNA Polimeraz:</b> Açılan kalıp zincirin karşısına uygun serbest nükleotitleri (A yerine T, G yerine C) getirerek yeni zinciri sentezler. <strong>Yeni zinciri daima 5' &rarr; 3' yönünde sentezleyebilir.</strong> Bu kuraldan dolayı, bir zincir kesintisiz akarken (leading strand), diğer zincir kesintili olarak parça parça sentezlenir. Bu küçük parçalara <b>Okazaki fragmanları</b> denir.</li>
         <li><b>DNA Ligaz:</b> Kesintili sentezlenen Okazaki parçacıklarını fosfodiester bağları kurarak birbirine sımsıkı yapıştırır. Kesintisiz, tek parça dev bir zincir üretilmesini tamamlar.</li>
     </ol>
 
     <h2>3. SANTRAL DOGMA VE PROTEİN SENTEZİ</h2>
-    <p>Hücredeki genetik bilginin protein molekülüne dönüşmesi sürecine <b>Santral Dogma</b> denir. Santral dogma üç büyük adımdan oluşur: *Replikasyon* (DNA eşlenmesi - protein sentezinde şart değildir), *Transkripsiyon* (DNA'dan RNA yazılması) ve *Translasyon* (tRNA'ların aminoasitleri ribozoma getirip dizmesi).</p>
+    <p>Hücredeki genetik bilginin protein molekülüne dönüşmesi sürecine <b>Santral Dogma</b> denir. Santral dogma üç büyük adımdan oluşur: <em>Replikasyon</em> (DNA eşlenmesi - protein sentezinde şart değildir), <em>Transkripsiyon</em> (DNA'dan RNA yazılması) ve <em>Translasyon</em> (tRNA'ların aminoasitleri ribozoma getirip dizmesi).</p>
     <p></p>
     <ul>
         <li><b>Genetik Şifre Kalıpları:</b> DNA üzerindeki 3'lü nükleotit gruplarına <b>Genetik Kod</b>, bu kodlara karşılık mRNA üzerinde sentezlenen 3'lü gruplara <b>Kodon</b>, tRNA üzerindeki eşleşen 3'lü gruplara ise <b>Antikodon</b> denir.
         <br>&bull; Doğada toplam 64 çeşit kodon bulunur. 
-        <br>&bull; <b>AUG Kodonu:</b> Protein sentezini başlatan tek kodondur (**Başlangıç / Start Kodonu**). Metiyonin aminoasitini şifreler.
-        <br>&bull; <b>UAA, UAG, UGA Kodonları:</b> Protein sentezini bitiren kodonlardır (**Durdurma / Stop Kodonları**). Bu kodonların karşılığı olan hiçbir aminoasit ve antikodon doğada <u>bulunmaz</u>. Bu yüzden 64 kodon olmasına rağmen, en fazla 61 çeşit antikodon ve tRNA bulunur.
+        <br>&bull; <b>AUG Kodonu:</b> Protein sentezini başlatan tek kodondur (<strong>Başlangıç / Start Kodonu</strong>). Metiyonin aminoasitini şifreler.
+        <br>&bull; <b>UAA, UAG, UGA Kodonları:</b> Protein sentezini bitiren kodonlardır (<strong>Durdurma / Stop Kodonları</strong>). Bu kodonların karşılığı olan hiçbir aminoasit ve antikodon doğada <u>bulunmaz</u>. Bu yüzden 64 kodon olmasına rağmen, en fazla 61 çeşit antikodon ve tRNA bulunur.
         </li>
     </ul>
 
     <h3>Protein Sentezinin Mekanik Basamakları:</h3>
-    <p>1) DNA'nın ilgili gen bölgesi RNA polimeraz ile açılır ve kalıp zincirden **mRNA sentezlenir (Transkripsiyon)**. 
+    <p>1) DNA'nın ilgili gen bölgesi RNA polimeraz ile açılır ve kalıp zincirden <strong>mRNA sentezlenir (Transkripsiyon)</strong>. 
     <br>2) Sentezlenen mRNA çekirdekten çıkıp sitoplazmadaki ribozomun küçük alt birimine tutunur. 
     <br>3) İlk tRNA, AUG kodonuna karşılık gelen antikodonuyla (UAC) gelip eşleşir. Ribozomun büyük alt birimi de komplekse katılır ve ribozom aktifleşir. 
-    <br>4) Sırasıyla kodonlara uygun tRNA'lar aminoasitleri taşır. Yan yana gelen aminoasitler arasında ribozomda **Peptit bağları** kurulur ve su açığa çıkar (Dehidrasyon sentezi). 
+    <br>4) Sırasıyla kodonlara uygun tRNA'lar aminoasitleri taşır. Yan yana gelen aminoasitler arasında ribozomda <strong>Peptit bağları</strong> kurulur ve su açığa çıkar (Dehidrasyon sentezi). 
     <br>5) Ribozom mRNA boyunca 5' &rarr; 3' yönünde kayar. Ne zaman ki durdurma kodonlarından (UAA, UAG, UGA) biri gelirse, sentez biter. Protein zinciri serbest kalır.</p>
 
-    <h2>4. ÜNİTE PEKİŞTİRME SORULARI (DETAYLI AKADEMİK ÇÖZÜMLÜ)</h2>
+    <h2>4. BİYOTEKNOLOJİ VE GENETİK MÜHENDİSLİĞİ</h2>
+    <p>Canlıların ya da canlılardan elde edilen yapıların ürün ve hizmet üretiminde kullanılmasına <b>biyoteknoloji</b>, genlerin üzerinde değişiklik yapılması ve genlerin canlılar arasında aktarılması çalışmalarına <b>genetik mühendisliği</b> denir.</p>
+    <ul>
+        <li><b>Rekombinant DNA:</b> Farklı kaynaklardan alınan DNA parçalarının birleştirilmesiyle elde edilir. DNA, <b>restriksiyon enzimleriyle</b> belirli dizilerden kesilir, <b>DNA ligazla</b> birleştirilir. Gen, plazmit gibi bir taşıyıcı (vektör) ile alıcı hücreye aktarılır. İnsan insülini bakterilerde bu yolla üretilir.</li>
+        <li><b>PCR (polimeraz zincir tepkimesi):</b> Belirli bir DNA bölgesinin laboratuvarda çok sayıda çoğaltılmasıdır.</li>
+        <li><b>DNA parmak izi:</b> Bireyler arasında farklılık gösteren DNA bölgelerinin karşılaştırılmasıdır. Adli olaylarda ve akrabalık belirlemede kullanılır.</li>
+        <li><b>Klonlama:</b> Genetik olarak özdeş DNA, hücre veya canlı elde edilmesidir.</li>
+    </ul>
+
+    <h2>5. ÜNİTE PEKİŞTİRME SORULARI (DETAYLI AKADEMİK ÇÖZÜMLÜ)</h2>
 
     <div class="question-block">
         <div class="question-title"><b>Soru 1:</b> Toplam 1000 nükleotitten oluşan çift zincirli doğrusal bir DNA molekülünde Guanin nükleotitlerinin sayısı 300 olarak saptanmıştır. Buna göre bu DNA molekülünün replikasyonu sırasında kurulması gereken toplam <b>Zayıf Hidrojen Bağı</b> sayısı kaçtır?</div>
@@ -177,7 +186,7 @@
             <br>• Verilen mRNA kodonlarını sırasıyla çözümleyelim:
             <br>&nbsp;&nbsp;&nbsp;&nbsp; 1. Kodon: <b>AUG</b> &rarr; Başlangıç kodonudur, 1. aminoasit (Metiyonin) gelir (1 tRNA görev alır).
             <br>&nbsp;&nbsp;&nbsp;&nbsp; 2. Kodon: <b>CCG</b> &rarr; Prolin aminoasitini şifreler, 2. aminoasit gelir (1 tRNA görev alır).
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; 3. Kodon: <b>UAA</b> &rarr; ÖSYM'nin en sevdiği final tuzağıdır. UAA bir **Durdurma (Stop) Kodonudur**. Protein sentezini anında bitirir. Durdurma kodonunun doğada hiçbir aminoasit ve <u>tRNA/antikodon karşılığı yoktur</u>. Dolayısıyla bu kodon için ribozoma tRNA gelmez.
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; 3. Kodon: <b>UAA</b> &rarr; ÖSYM'nin en sevdiği final tuzağıdır. UAA bir <strong>Durdurma (Stop) Kodonudur</strong>. Protein sentezini anında bitirir. Durdurma kodonunun doğada hiçbir aminoasit ve <u>tRNA/antikodon karşılığı yoktur</u>. Dolayısıyla bu kodon için ribozoma tRNA gelmez.
             <br>• Toplam getirilen aminoasit sayısı = 2 adettir. Görev alan toplam tRNA sayısı da <b>2</b> olur.
             <br>• Peptit bağı sayısı aminoasit sayısının 1 eksiğidir ($n-1$): 2 - 1 = <b>1 adet peptit bağı</b> kurulur. Doğru şık B'dir.
         </div>
@@ -188,7 +197,7 @@
         <ul class="options-list">
             <li>A) Bir aminoasit çeşidi, birden fazla farklı kodon tarafından şifrelenebilir.</li>
             <li>B) Bir kodon çeşidi, birden fazla farklı aminoasit çeşidini şifreleyebilir.</li>
-            <li>C) Evrensel başlangıç kodonu olan AUG, aynı zamanda Metiyonin aminoasitini şifreler.
+            <li>C) Evrensel başlangıç kodonu olan AUG, aynı zamanda Metiyonin aminoasitini şifreler.</li>
             <li>D) Üç adet durdurma kodonunun (UAA, UAG, UGA) karşılığı olan bir antikodon yoktur.</li>
             <li>E) Genetik kod sistemi neredeyse tüm canlı organizmalarda ortaktır (evrenseldir).</li>
         </ul>
@@ -196,7 +205,7 @@
             <div class="solution-title">✓ Doğru Cevap: B</div>
             <b>Geniş Çözüm Analizi:</b> 
             <br>• Genetik kod yapısının kurallarını inceleyelim: Doğa mutasyonlara karşı koruma sağlamak için bir aminoasiti birden fazla kodonla şifreleme (A şıkkı doğru - dejenere kod) yeteneğine sahiptir (Örn: Glisin 4 farklı kodonla şifrelenir). 
-            <br>• Ancak bunun tam tersi kesinlikle imkansızdır; yani **hiçbir kodon çeşidi birden fazla farklı aminoasiti şifreleyemez**. Bir kodonun (örn: CCU) anlamı tektir, sadece spesifik bir aminoasiti (prolin) çağırabilir, aksi halde protein sentezinde kaos çıkardı. Bu yüzden B seçeneğindeki ifade net bir şekilde yanlıştır.
+            <br>• Ancak bunun tam tersi kesinlikle imkansızdır; yani <strong>hiçbir kodon çeşidi birden fazla farklı aminoasiti şifreleyemez</strong>. Bir kodonun (örn: CCU) anlamı tektir, sadece spesifik bir aminoasiti (prolin) çağırabilir, aksi halde protein sentezinde kaos çıkardı. Bu yüzden B seçeneğindeki ifade net bir şekilde yanlıştır.
         </div>
     </div>
 

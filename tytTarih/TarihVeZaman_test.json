@@ -9,323 +9,283 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Tarih ve Zaman",
-      "question": "Tarih biliminin temel konusu aşağıdakilerden hangisidir?",
+      "question": "Tarihçi, incelediği olayı yeniden yaşatamaz ve laboratuvarda deneyle sınayamaz.\nBuna göre tarihçi bilgiye öncelikle hangi yolla ulaşır?",
       "options": [
-        "Gelecekte yaşanacak olaylar",
-        "Yalnızca savaşların sonuçları",
-        "İnsan topluluklarının geçmişteki faaliyetleri",
-        "Doğa olaylarının fiziksel nedenleri",
-        "Canlıların biyolojik yapıları"
+        "Olayı aynı koşullarda tekrarlayarak",
+        "Yalnızca kendi tahminlerine dayanarak",
+        "Olayların genel yasalarını hesaplayarak",
+        "Geçmişten kalan kaynakları inceleyerek",
+        "Gelecekte olacakları gözlemleyerek"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Tarih, insan topluluklarının geçmişteki faaliyetlerini yer ve zaman göstererek inceler."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Tarihî olaylar tekrarlanamaz; tarihçi belge, bulgu ve tanıklıklardan yararlanır."
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Tarih ve Zaman",
-      "question": "Aşağıdakilerden hangisi birinci elden tarihî kaynağa örnektir?",
+      "question": "\"İstanbul, 1453'te Osmanlı ordusu tarafından fethedildi. Fetih, Osmanlı Devleti'nin merkezî yapısını güçlendirdi.\"\nBu ifadede yer alan birinci ve ikinci cümle sırasıyla aşağıdakilerden hangisine örnektir?",
       "options": [
-        "Günümüzde yazılmış ders kitabı",
-        "Tarihî roman",
-        "Belgesel filmi",
-        "Modern ansiklopedi",
-        "Döneme ait bir ferman"
+        "Olgu – Neden",
+        "Neden – Olgu",
+        "Olay – Sonuç",
+        "Sonuç – Neden",
+        "Olgu – Olay"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Olayın yaşandığı döneme ait belgeler birinci elden kaynaklardır."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Birinci cümle yeri ve zamanı belli bir olayı, ikinci cümle bu olayın sonucunu bildirir."
     },
     {
       "id": 3,
-      "difficulty": "easy",
-      "category": "Tarih ve Zaman",
-      "question": "Milattan önceki tarihlerde geçmişe doğru gidildikçe yıl sayıları nasıl değişir?",
+      "question": "Aşağıdakilerden hangisi tarihî olguya örnektir?",
       "options": [
-        "Önce azalır sonra artar",
-        "Artar",
-        "Azalır",
-        "Değişmez",
-        "Sıfırlanır"
+        "Anadolu'nun Türkleşmesi",
+        "Malazgirt Savaşı'nın yapılması",
+        "İstanbul'un fethedilmesi",
+        "Cumhuriyet'in ilan edilmesi",
+        "Kavimler Göçü'nün başlaması"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "MÖ tarihlerde geçmişe doğru gidildikçe sayısal değer büyür."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Olgu uzun süreçte gerçekleşir ve genel nitelik taşır. Diğerleri yeri ve zamanı belli olaylardır."
     },
     {
       "id": 4,
-      "difficulty": "easy",
-      "category": "Tarih ve Zaman",
-      "question": "Bir yüzyıl kaç yıldan oluşur?",
+      "question": "Bir tarihçi, Kurtuluş Savaşı'na katılan bir askerin günlüğünü incelemektedir.\nBu günlük tarihçi için hangi tür kaynaktır?",
       "options": [
-        "50",
-        "500",
-        "1000",
-        "100",
-        "10"
+        "İkinci elden yazılı kaynak",
+        "Sözlü kaynak",
+        "Arkeolojik kaynak",
+        "Görsel kaynak",
+        "Birinci elden yazılı kaynak"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Bir yüzyıl 100 yıldır."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Olayın geçtiği dönemde, olayın tanığı tarafından yazılmış olduğundan birinci elden kaynaktır."
     },
     {
       "id": 5,
-      "difficulty": "easy",
-      "category": "Tarih ve Zaman",
-      "question": "1453 yılı kaçıncı yüzyıldadır?",
+      "question": "Tarihî bir belgenin gerçek mi sahte mi olduğu, yazarının ve yazıldığı tarihin doğru olup olmadığı incelenmektedir.\nTarih araştırmasının bu basamağı aşağıdakilerden hangisidir?",
       "options": [
-        "15. yüzyıl",
-        "13. yüzyıl",
-        "14. yüzyıl",
-        "16. yüzyıl",
-        "17. yüzyıl"
+        "Tenkit (eleştiri)",
+        "Tasnif (sınıflandırma)",
+        "Tahlil (çözümleme)",
+        "Terkip (sentez)",
+        "Kaynak arama"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "1401-1500 arasındaki yıllar 15. yüzyıldır."
+      "solution": "Tenkitte belgenin güvenilirliği sınanır. Sıralama: kaynak arama, tasnif, tahlil, tenkit, terkip."
     },
     {
       "id": 6,
-      "difficulty": "easy",
-      "category": "Tarih ve Zaman",
-      "question": "Tarih araştırmalarında olayların oluş sırasına konulmasına ne ad verilir?",
+      "question": "Eski paraları inceleyerek bir devletin ekonomisi ve hükümdarları hakkında bilgi veren bilim dalı aşağıdakilerden hangisidir?",
       "options": [
-        "Diplomatik",
-        "Etnografya",
+        "Epigrafi",
+        "Paleografya",
+        "Heraldik",
         "Kronoloji",
-        "Arkeoloji",
-        "Paleografya"
+        "Nümizmatik"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Kronoloji olayların zamanını ve oluş sırasını inceler."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Epigrafi yazıtları, paleografya eski yazıları, heraldik armaları, kronoloji zaman sıralamasını inceler."
     },
     {
       "id": 7,
-      "difficulty": "medium",
-      "category": "Tarih ve Zaman",
-      "question": "Yazıların tür ve şekillerini inceleyen yardımcı bilim dalı hangisidir?",
+      "question": "Göktürk (Orhun) Yazıtları'nı okumak ve değerlendirmek isteyen bir tarihçinin öncelikle yararlanacağı bilim dalları aşağıdakilerden hangisidir?",
       "options": [
-        "Nümizmatik",
-        "Heraldik",
-        "Antropoloji",
-        "Coğrafya",
-        "Paleografya"
+        "Nümizmatik ve heraldik",
+        "Coğrafya ve kimya",
+        "Epigrafi ve filoloji",
+        "Antropoloji ve sigilografi",
+        "Heraldik ve arkeometri"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Paleografya eski yazıları ve yazı çeşitlerini inceler."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Epigrafi taş üzerindeki yazıtları, filoloji dili inceler."
     },
     {
       "id": 8,
-      "difficulty": "medium",
-      "category": "Tarih ve Zaman",
-      "question": "Eski paraları inceleyen bilim dalı hangisidir?",
+      "question": "Organik kalıntıların yaşını belirlemede kullanılan Karbon-14 yöntemi tarihçiye hangi bilim dalı aracılığıyla katkı sağlar?",
       "options": [
+        "Kimya",
         "Sosyoloji",
-        "Nümizmatik",
-        "Epigrafi",
-        "Paleografya",
-        "Filoloji"
+        "Felsefe",
+        "Etnografya",
+        "Diplomatik"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Nümizmatik eski para ve sikkeleri inceler."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Karbon-14 yöntemi organik maddelerdeki radyoaktif karbonun azalmasına dayanır; kimya biliminin yöntemleriyle uygulanır."
     },
     {
       "id": 9,
-      "difficulty": "medium",
-      "category": "Tarih ve Zaman",
-      "question": "Kitabeleri inceleyen yardımcı bilim dalı hangisidir?",
+      "question": "Bir tarihçi, 16. yüzyılda yaşayan bir devlet adamının kararlarını bugünün değer yargılarıyla eleştirmektedir.\nBu tutum tarih biliminin hangi ilkesine aykırıdır?",
       "options": [
-        "Nümizmatik",
-        "Arkeometri",
-        "Antropoloji",
-        "Epigrafi",
-        "Kronoloji"
+        "Yer ve zaman belirtme",
+        "Olayı kendi döneminin koşullarında değerlendirme",
+        "Neden – sonuç ilişkisi kurma",
+        "Belgeye dayanma",
+        "Kaynakları sınıflandırma"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Epigrafi yazıt ve kitabeleri inceler."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Tarihî olaylar, dönemin koşulları dikkate alınarak yorumlanmalıdır."
     },
     {
       "id": 10,
-      "difficulty": "medium",
-      "category": "Tarih ve Zaman",
-      "question": "Tarihî olayların deney ve gözlem yoluyla tekrarlanamamasının temel nedeni nedir?",
+      "question": "I. Yer ve zaman belirtme\nII. Belgelere dayanma\nIII. Taraf tutma\nBunlardan hangileri bilimsel bir tarih çalışmasında bulunması gereken özelliklerdendir?",
       "options": [
-        "Geçmişte ve kendine özgü koşullarda gerçekleşmeleri",
-        "Kaynakların hiç bulunmaması",
-        "Tarihçilerin tarafsız olamaması",
-        "Takvimlerin farklı olması",
-        "Coğrafyanın değişmemesi"
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Tarihî olaylar belirli zaman ve koşullarda bir kez gerçekleştiği için laboratuvar ortamında aynen tekrarlanamaz."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Tarihçi nesnel olmaya çalışır; taraf tutmak bilimsel tutuma aykırıdır."
     },
     {
       "id": 11,
-      "difficulty": "medium",
-      "category": "Tarih ve Zaman",
-      "question": "Bir araştırmacının topladığı belgelerin gerçek olup olmadığını ve verdiği bilginin güvenilirliğini incelediği aşama hangisidir?",
+      "question": "Herodot, duyduklarını ve gördüklerini neden – sonuç ilişkisi üzerinde fazla durmadan aktarmıştır.\nBu tür tarih yazıcılığına ne ad verilir?",
       "options": [
-        "Tarama",
-        "Tasnif (sınıflandırma)",
-        "Tenkit (eleştiri)",
-        "Tahlil (çözümleme)",
-        "Terkip (sentez)"
+        "Öğretici tarih",
+        "Araştırmacı tarih",
+        "Sosyal tarih",
+        "Kronik tarih",
+        "Hikâyeci (rivayetçi) tarih"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Tarih yönteminde aşamalar tarama, tasnif, tahlil, tenkit ve terkiptir; güvenilirlik tenkitte sınanır."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Olayları anlatmaya dayanan ilk tarih yazıcılığı hikâyeci tarihtir; temsilcisi Herodot'tur. Öğretici tarihin temsilcisi Thukydides'tir."
     },
     {
       "id": 12,
-      "difficulty": "medium",
-      "category": "Tarih ve Zaman",
-      "question": "Bir padişahın savaş sırasında yazdırdığı mektup ile bu savaşı anlatan günümüz romanı arasındaki fark hangisidir?",
+      "question": "Miladi takvime göre 1453 yılı hangi yüzyıldadır ve yüzyılın hangi yarısındadır?",
       "options": [
-        "Roman birinci elden kaynaktır, mektup değildir",
-        "İkisi de birinci elden kaynaktır",
-        "İkisi de yazılı kaynak değildir",
-        "Mektup hiçbir zaman yanlış bilgi içermez",
-        "Mektup birinci elden kaynaktır, roman değildir"
+        "14. yüzyıl, ikinci yarı",
+        "14. yüzyıl, birinci yarı",
+        "15. yüzyıl, birinci yarı",
+        "15. yüzyıl, ikinci yarı",
+        "16. yüzyıl, birinci yarı"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Mektup olayın yaşandığı dönemden kalmadır; roman sonradan yazılmış kurgusal bir metindir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "1401-1500 arası 15. yüzyıldır; 1451-1500 yılları ikinci yarısıdır."
     },
     {
       "id": 13,
-      "difficulty": "medium",
-      "category": "Tarih ve Zaman",
-      "question": "MÖ 350 yılında doğup MÖ 290 yılında ölen bir kişi kaç yıl yaşamıştır?",
+      "question": "MÖ 1280 ile MS 1071 yılları arasında geçen süre yaklaşık kaç yıldır? (Milat hesabı için iki sayı toplanacaktır.)",
       "options": [
-        "640",
-        "60",
-        "50",
-        "70",
-        "40"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Milattan önce yıllar geçmişten miladi başlangıca doğru küçülür: 350 − 290 = 60."
-    },
-    {
-      "id": 14,
-      "difficulty": "medium",
-      "category": "Tarih ve Zaman",
-      "question": "İstanbul'un fethi (1453) ile Kanuni'nin tahta çıkışı (1520) arasında kaç yıl vardır?",
-      "options": [
-        "73",
-        "57",
-        "77",
-        "67",
-        "33"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "1520 − 1453 = 67 yıl."
-    },
-    {
-      "id": 15,
-      "difficulty": "hard",
-      "category": "Tarih ve Zaman",
-      "question": "Malazgirt Savaşı 1071'de yapılmıştır. Bu tarih hangi yüzyılın hangi yarısındadır?",
-      "options": [
-        "11. yüzyılın ikinci yarısı",
-        "10. yüzyılın ikinci yarısı",
-        "11. yüzyılın birinci yarısı",
-        "12. yüzyılın birinci yarısı",
-        "10. yüzyılın birinci yarısı"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "1001–1100 arası 11. yüzyıldır; 71, 50'den büyük olduğundan ikinci yarıdadır."
-    },
-    {
-      "id": 16,
-      "difficulty": "hard",
-      "category": "Tarih ve Zaman",
-      "question": "Osmanlı Devleti'nde resmî işler için hazırlanan ve Güneş yılını esas alan takvim hangisidir?",
-      "options": [
-        "Hicri takvim",
-        "On İki Hayvanlı Türk takvimi",
-        "Rumi takvim",
-        "Celali takvimi",
-        "Jülyen takvimi"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Hicri takvim Ay yılına dayandığından mali işlerde aksama oluyordu; Rumi takvim bu nedenle kullanıldı."
-    },
-    {
-      "id": 17,
-      "difficulty": "hard",
-      "category": "Tarih ve Zaman",
-      "question": "Bir antlaşma metninin biçimini, dilini ve resmî özelliklerini inceleyen yardımcı bilim dalı hangisidir?",
-      "options": [
-        "Arkeoloji",
-        "Antropoloji",
-        "Nümizmatik",
-        "Coğrafya",
-        "Diplomatik"
+        "209",
+        "1071",
+        "1280",
+        "2251",
+        "2351"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Diplomatik; ferman, berat, antlaşma gibi resmî belgeleri inceler."
+      "solution": "Milattan önceki ve sonraki tarihler arasındaki süre toplanarak bulunur: 1280 + 1071 = 2351. (0 yılı olmadığı için kesin hesapta 1 çıkarılır.)"
     },
     {
-      "id": 18,
-      "difficulty": "hard",
-      "category": "Tarih ve Zaman",
-      "question": "Toprak altında kalmış bir höyükte kazı yapan bilim insanı öncelikle hangi alanda çalışmaktadır?",
+      "id": 14,
+      "question": "Hicri takvimle ilgili aşağıdakilerden hangisi doğrudur?",
       "options": [
-        "Filoloji",
-        "Arkeoloji",
-        "Sosyoloji",
-        "Heraldik",
-        "Kronoloji"
+        "Güneş yılını esas alır, başlangıcı Hicret'tir.",
+        "Ay'ın hareketlerini esas alır, başlangıcı Hicret'tir.",
+        "Ay yılını esas alır, başlangıcı Hz. İsa'nın doğumudur.",
+        "Güneş yılını esas alır, ilk kez Mısırlılar kullanmıştır.",
+        "Ay yılını esas alır, Melikşah adına hazırlanmıştır."
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Arkeoloji, kazılarla ortaya çıkarılan maddi kalıntıları inceler."
+      "solution": "Hicri takvim Hz. Ömer döneminde düzenlenmiştir; başlangıcı 622'deki Hicret'tir ve ay yılına dayanır."
     },
     {
-      "id": 19,
-      "difficulty": "hard",
-      "category": "Tarih ve Zaman",
-      "question": "Toplumların gelenek, görenek ve yaşayışlarını inceleyerek tarihe yardımcı olan bilim dalı hangisidir?",
+      "id": 15,
+      "question": "Türklerin tarih boyunca kullandığı takvimlerden Güneş yılını esas alan ve Büyük Selçuklu Sultanı Melikşah adına hazırlanan takvim aşağıdakilerden hangisidir?",
       "options": [
-        "Epigrafi",
-        "Kimya",
-        "Paleografya",
-        "Etnografya",
-        "Kronoloji"
+        "On İki Hayvanlı Türk Takvimi",
+        "Celali Takvim",
+        "Hicri Takvim",
+        "Rumi Takvim",
+        "Miladi Takvim"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Etnografya; halkların giyim, tören, araç gereç gibi kültürel özelliklerini inceler."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Celali Takvim, Ömer Hayyam'ın da içinde bulunduğu bir kurul tarafından Melikşah (Celaleddin) adına hazırlanmıştır."
     },
     {
-      "id": 20,
-      "difficulty": "hard",
-      "category": "Tarih ve Zaman",
-      "question": "Bir tarihçinin 16. yüzyıldaki bir olayı o dönemin koşullarına göre değerlendirmesi neden gereklidir?",
+      "id": 16,
+      "question": "On İki Hayvanlı Türk Takvimi'nde yılların sayı yerine hayvan adlarıyla anılması aşağıdakilerden hangisinde güçlük yaratır?",
       "options": [
-        "Günümüz ölçütleriyle yanlış yargılara varmamak için",
-        "Olayı yeniden yaşatmak için",
-        "Belge kullanmamak için",
-        "Olayı deneyle kanıtlamak için",
-        "Kendi görüşünü kabul ettirmek için"
+        "Mevsimleri ayırt etmede",
+        "Bir günü bölümlere ayırmada",
+        "Uzun dönemli tarihlendirmede",
+        "Güneş yılını hesaplamada",
+        "Yıllara ad vermede"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Aynı hayvan adı 12 yılda bir yinelendiği için olayın hangi döngüye ait olduğunu belirlemek zorlaşır."
+    },
+    {
+      "id": 17,
+      "question": "Türkiye Cumhuriyeti'nin Miladi takvimi kabul etmesinin (1925 yasası, 1926 uygulama) temel amacı aşağıdakilerden hangisidir?",
+      "options": [
+        "Dinî bayramları kaldırmak",
+        "Uluslararası ilişkilerde uyum sağlamak",
+        "Ay yılına geçmek",
+        "Tarım vergilerini artırmak",
+        "Selçuklu geleneğini sürdürmek"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Batılı devletlerle ticari, resmî ve sosyal ilişkilerde birlik sağlamak amaçlanmıştır."
+    },
+    {
+      "id": 18,
+      "question": "Tarihin çağlara ayrılmasıyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Öğrenmeyi ve incelemeyi kolaylaştırmak için yapılır.",
+        "Bütün toplumların aynı anda çağ değiştirdiğini gösterir.",
+        "Çağları başlatan olayların etkisi yalnızca bir kenti kapsar.",
+        "Çağların süreleri birbirine eşittir.",
+        "Tarih öncesi, yazının bulunmasından sonraki dönemdir."
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Geçmişi bugünün değerleriyle yargılamak (anakronizm) nesnel değerlendirmeyi engeller."
+      "solution": "Çağ ayrımında geniş etkili olaylar ölçüt alınır; toplumlar bu aşamaları aynı anda yaşamamıştır. Tarih çağları yazıyla başlar."
+    },
+    {
+      "id": 19,
+      "question": "Osmanlı'da saray tarihçisi olan vakanüvislerin yazdığı eserleri kullanan bir araştırmacının özellikle dikkat etmesi gereken nokta aşağıdakilerden hangisidir?",
+      "options": [
+        "Eserin sözlü kaynak olduğu",
+        "Eserin arkeolojik bulgu olduğu",
+        "Eserin olaylardan önce yazıldığı",
+        "Eserin resmî bakış açısını yansıtabileceği",
+        "Eserin tarih için hiç kullanılamayacağı"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Vakanüvisler devlet görevlisiydi. Eserleri değerlidir ancak başka kaynaklarla karşılaştırılmalıdır."
+    },
+    {
+      "id": 20,
+      "question": "Geleneksel giysi, halk oyunu, el sanatı gibi kültür ögelerini inceleyen bilim dalı aşağıdakilerden hangisidir?",
+      "options": [
+        "Epigrafi",
+        "Paleografya",
+        "Nümizmatik",
+        "Etnografya",
+        "Antropometri"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Etnografya toplumların kültürel özelliklerini, yaşayış ve geleneklerini inceler."
     }
   ]
 }

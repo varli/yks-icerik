@@ -9,323 +9,283 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Canlıların Temel Bileşenleri",
-      "question": "Canlıların yapısında en fazla bulunan inorganik bileşik genellikle hangisidir?",
+      "question": "Aşağıdaki maddelerden,\nI. su,\nII. mineral,\nIII. glikoz\nhangileri inorganiktir?",
       "options": [
-        "DNA",
-        "Vitamin",
-        "Su",
-        "Protein",
-        "Glikojen"
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Su canlıların yapısında yüksek oranda bulunan temel inorganik bileşiktir."
+      "solution": "Su, mineral, asit, baz ve tuzlar inorganiktir. Glikoz karbonhidrattır ve organiktir."
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Canlıların Temel Bileşenleri",
-      "question": "Karbonhidratların yapı taşı aşağıdakilerden hangisidir?",
-      "options": [
-        "Monosakkarit",
-        "Amino asit",
-        "Yağ asidi",
-        "Nükleotit",
-        "Gliserol"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Karbonhidratların monomerleri monosakkaritlerdir."
-    },
-    {
-      "id": 3,
-      "difficulty": "easy",
-      "category": "Canlıların Temel Bileşenleri",
-      "question": "Proteinlerin yapı taşı nedir?",
-      "options": [
-        "Nükleotit",
-        "Gliserol",
-        "Yağ asidi",
-        "Amino asit",
-        "Glikoz"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Proteinler amino asitlerin birleşmesiyle oluşur."
-    },
-    {
-      "id": 4,
-      "difficulty": "easy",
-      "category": "Canlıların Temel Bileşenleri",
-      "question": "Nükleik asitlerin yapı birimine ne denir?",
-      "options": [
-        "Peptit",
-        "Nükleotit",
-        "Amino asit",
-        "Monosakkarit",
-        "Yağ asidi"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "DNA ve RNA nükleotitlerden oluşur."
-    },
-    {
-      "id": 5,
-      "difficulty": "easy",
-      "category": "Canlıların Temel Bileşenleri",
-      "question": "Enzimlerin temel görevi nedir?",
-      "options": [
-        "Enerji depolamak",
-        "Genetik bilgiyi taşımak",
-        "Hücreyi bölmek",
-        "Oksijen üretmek",
-        "Kimyasal tepkimeleri hızlandırmak"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Enzimler aktivasyon enerjisini düşürerek biyokimyasal tepkimeleri hızlandırır."
-    },
-    {
-      "id": 6,
-      "difficulty": "easy",
-      "category": "Canlıların Temel Bileşenleri",
-      "question": "Aşağıdakilerden hangisi yağların görevlerinden biridir?",
-      "options": [
-        "Hücre bölünmesini başlatmak",
-        "Enzim üretmeden sindirim yapmak",
-        "Uzun süreli enerji depolamak",
-        "Genetik şifreyi taşımak",
-        "Protein sentezlemek"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Yağlar yüksek miktarda enerji depolayan organik bileşiklerdir."
-    },
-    {
-      "id": 7,
-      "difficulty": "medium",
-      "category": "Canlıların Temel Bileşenleri",
-      "question": "DNA ve RNA'nın yapısında ortak olarak bulunan organik baz hangisidir?",
-      "options": [
-        "Adenin",
-        "Timin",
-        "Urasil",
-        "Yalnız sitozin",
-        "Hiçbiri"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Adenin hem DNA hem RNA'da bulunur."
-    },
-    {
-      "id": 8,
-      "difficulty": "medium",
-      "category": "Canlıların Temel Bileşenleri",
-      "question": "Vitaminlerle ilgili hangisi doğrudur?",
-      "options": [
-        "Monomerleri amino asittir",
-        "DNA'nın yapısına katılırlar",
-        "Tüm vitaminler vücutta sentezlenir",
-        "Düzenleyici olarak görev yapabilirler",
-        "Temel enerji kaynağıdırlar"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Vitaminler metabolik süreçlerde düzenleyici rol oynar."
-    },
-    {
-      "id": 9,
-      "difficulty": "medium",
-      "category": "Canlıların Temel Bileşenleri",
-      "question": "Minerallerle ilgili hangisi doğrudur?",
-      "options": [
-        "Yalnız bitkilerde bulunurlar",
-        "İnorganik maddelerdir",
-        "Enerji verirler",
-        "Sindirilerek monomere ayrılırlar",
-        "Protein yapılıdırlar"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Mineraller inorganik yapılı ve düzenleyici görevleri olan maddelerdir."
-    },
-    {
-      "id": 10,
-      "difficulty": "medium",
-      "category": "Canlıların Temel Bileşenleri",
-      "question": "Glikozun fazlası hayvanlarda hangi polisakkarit olarak depolanır?",
-      "options": [
-        "Nişasta",
-        "Selüloz",
-        "Kitin",
-        "Maltoz",
-        "Glikojen"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Hayvanlarda glikozun depo polisakkariti glikojendir."
-    },
-    {
-      "id": 11,
-      "difficulty": "medium",
-      "category": "Canlıların Temel Bileşenleri",
-      "question": "Suyun canlılar için önemli olan aşağıdaki özelliklerinden hangisi vücut sıcaklığının ani değişmesini önler?",
+      "question": "Suyun aşağıdaki özelliklerinden hangisi vücut sıcaklığının korunmasında doğrudan etkilidir?",
       "options": [
         "Renksiz olması",
         "Kokusuz olması",
+        "İnorganik olması",
         "Öz ısısının yüksek olması",
-        "Saydam olması",
-        "Organik olmaması"
+        "Enerji vermemesi"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Öz ısısı yüksek olan su, ısı alışverişinde sıcaklığını az değiştirir. Terin buharlaşması da vücudu soğutur."
+    },
+    {
+      "id": 3,
+      "question": "Mineral – görev eşleştirmelerinden hangisi yanlıştır?",
+      "options": [
+        "Demir – Hemoglobin yapısına katılma",
+        "Kalsiyum – Kanın pıhtılaşması",
+        "Magnezyum – Klorofil yapısına katılma",
+        "Fosfor – ATP ve DNA yapısına katılma",
+        "İyot – Kemiğe sertlik verme"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "İyot tiroit hormonunun (tiroksin) yapısına katılır; eksikliğinde guatr görülür."
+    },
+    {
+      "id": 4,
+      "question": "Karbonhidratlardan hangisi disakkarittir?",
+      "options": [
+        "Glikoz",
+        "Laktoz",
+        "Selüloz",
+        "Glikojen",
+        "Riboz"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Laktoz (süt şekeri) glikoz ve galaktozdan oluşur. Glikoz ve riboz monosakkarit, selüloz ve glikojen polisakkarittir."
+    },
+    {
+      "id": 5,
+      "question": "İki glikoz molekülünden maltoz oluşurken bir molekül su açığa çıkar.\nBu tepkimenin türü aşağıdakilerden hangisidir?",
+      "options": [
+        "Dehidrasyon sentezi",
+        "Hidroliz",
+        "Fotosentez",
+        "Oksijenli solunum",
+        "Denatürasyon"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Küçük moleküllerin su çıkararak birleşmesi dehidrasyondur; tersi hidrolizdir."
+    },
+    {
+      "id": 6,
+      "question": "Dehidrasyon senteziyle 100 glikoz molekülünden düz zincirli bir nişasta molekülü oluşurken kaç molekül su açığa çıkar?",
+      "options": [
+        "50",
+        "98",
+        "99",
+        "100",
+        "101"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Öz ısısı yüksek olan su, çok ısı alıp verse de sıcaklığı yavaş değişir."
+      "solution": "Düz zincirde bağ sayısı ve çıkan su sayısı monomer sayısından bir eksiktir: 100 − 1 = 99."
+    },
+    {
+      "id": 7,
+      "question": "Bitkilerde ve hayvanlarda glikozun depolanma biçimleri sırasıyla aşağıdakilerin hangisinde verilmiştir?",
+      "options": [
+        "Glikojen – Nişasta",
+        "Selüloz – Kitin",
+        "Nişasta – Selüloz",
+        "Nişasta – Glikojen",
+        "Kitin – Glikojen"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Bitkiler nişasta, hayvanlar (karaciğer ve kasta) glikojen depolar. Selüloz ve kitin yapısaldır."
+    },
+    {
+      "id": 8,
+      "question": "Kutup bölgelerinde yaşayan hayvanların deri altında kalın yağ tabakası bulunmasının sağladığı yararlardan biri aşağıdakilerden hangisidir?",
+      "options": [
+        "Isı yalıtımı sağlaması",
+        "Kalıtsal bilgiyi taşıması",
+        "Oksijen taşıması",
+        "Tepkimeleri hızlandırması",
+        "Vücudu mikroplara karşı savunması"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Yağ, ısıyı kötü iletir; enerji deposudur ve solunumla parçalandığında su da açığa çıkarır."
+    },
+    {
+      "id": 9,
+      "question": "Bir nötral yağ (trigliserit) molekülü hidroliz edildiğinde oluşan yapı taşları aşağıdakilerden hangisidir?",
+      "options": [
+        "3 yağ asidi ve 1 gliserol",
+        "1 yağ asidi ve 3 gliserol",
+        "3 amino asit ve 1 glikoz",
+        "2 yağ asidi ve 2 gliserol",
+        "3 glikoz ve 1 gliserol"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Trigliserit, bir gliserole üç yağ asidinin ester bağlarıyla bağlanmasıyla oluşur; hidrolizinde 3 su harcanır."
+    },
+    {
+      "id": 10,
+      "question": "Hücre zarının yapısında çift tabaka oluşturan lipit çeşidi aşağıdakilerden hangisidir?",
+      "options": [
+        "Trigliserit",
+        "Kolesterol esteri",
+        "Steroit hormon",
+        "Fosfolipit",
+        "Yağ asidi tuzu"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Fosfolipitlerin suyu seven baş ve suyu sevmeyen kuyruk kısımları zarın çift tabakasını oluşturur."
+    },
+    {
+      "id": 11,
+      "question": "Proteinlerin birbirinden farklı olmasını sağlayan etken aşağıdakilerden hangisi olamaz?",
+      "options": [
+        "Amino asitlerin sayısı",
+        "Amino asitlerin çeşidi",
+        "Amino asitlerin dizilişi",
+        "Polipeptidin üç boyutlu yapısı",
+        "Amino asitler arasındaki bağın türü"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Bütün proteinlerde amino asitler peptit bağıyla bağlanır; bağın türü ortaktır."
     },
     {
       "id": 12,
-      "difficulty": "medium",
-      "category": "Canlıların Temel Bileşenleri",
-      "question": "İki glikozun birleşmesiyle maltoz oluşurken aşağıdakilerden hangisi açığa çıkar?",
+      "question": "Haşlanan yumurtanın akının katılaşıp eski hâline dönmemesi aşağıdakilerden hangisiyle açıklanır?",
       "options": [
-        "Bir molekül su",
-        "Bir molekül oksijen",
-        "Bir molekül karbondioksit",
-        "İki molekül su",
-        "Bir molekül amonyak"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Dehidrasyon sentezinde kurulan her bağ için bir molekül su açığa çıkar."
-    },
-    {
-      "id": 13,
-      "difficulty": "medium",
-      "category": "Canlıların Temel Bileşenleri",
-      "question": "100 amino asitten oluşan tek zincirli bir proteinde kaç peptit bağı bulunur?",
-      "options": [
-        "98",
-        "100",
-        "101",
-        "99",
-        "50"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Tek zincirde peptit bağı sayısı, amino asit sayısının bir eksiğidir: 100−1=99."
-    },
-    {
-      "id": 14,
-      "difficulty": "medium",
-      "category": "Canlıların Temel Bileşenleri",
-      "question": "Aşağıdakilerden hangisi RNA'da bulunup DNA'da bulunmaz?",
-      "options": [
-        "Fosfat grubu",
-        "Riboz şekeri",
-        "Adenin bazı",
-        "Guanin bazı",
-        "Sitozin bazı"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "RNA'nın şekeri riboz, DNA'nınki deoksiribozdur; fosfat, adenin, guanin ve sitozin ortaktır."
-    },
-    {
-      "id": 15,
-      "difficulty": "hard",
-      "category": "Canlıların Temel Bileşenleri",
-      "question": "İnsan vücudundaki enzimlerin yüksek sıcaklıkta çalışamaz hâle gelmesinin nedeni nedir?",
-      "options": [
-        "Substrat miktarının artması",
-        "Aktivasyon enerjisinin sıfırlanması",
-        "Suyun bütünüyle yok olması",
-        "Amino asitlerin yağa dönüşmesi",
-        "Protein yapılarının bozulması"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Yüksek sıcaklık enzimin üç boyutlu protein yapısını bozar; enzim substratına bağlanamaz."
-    },
-    {
-      "id": 16,
-      "difficulty": "hard",
-      "category": "Canlıların Temel Bileşenleri",
-      "question": "Eşit kütlede karbonhidrat, protein ve yağ tam olarak yakıldığında açığa çıkan enerji için hangisi doğrudur?",
-      "options": [
-        "En çok enerjiyi karbonhidrat verir",
-        "En çok enerjiyi protein verir",
-        "En çok enerjiyi yağ verir",
-        "Üçü de eşit enerji verir",
-        "Yağ enerji vermez"
+        "Proteinin hidrolizi",
+        "Yağın sabunlaşması",
+        "Proteinin denatürasyonu",
+        "Nişastanın sindirimi",
+        "Vitaminlerin sentezi"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Yağların gramı yaklaşık 9 kcal, karbonhidrat ve proteinlerin gramı yaklaşık 4 kcal enerji verir."
+      "solution": "Yüksek sıcaklık proteinin üç boyutlu yapısını bozar; peptit bağları ise kopmaz."
     },
     {
-      "id": 17,
-      "difficulty": "hard",
-      "category": "Canlıların Temel Bileşenleri",
-      "question": "DNA'nın bir zincirindeki baz dizilimi A-T-G-C ise karşı zincirdeki dizilim hangisidir?",
+      "id": 13,
+      "question": "Enzimlerle ilgili,\nI. Tepkimenin aktivasyon enerjisini düşürürler.\nII. Tepkimeden değişmeden çıkarlar.\nIII. Yalnızca hücre içinde çalışırlar.\nyargılarından hangileri doğrudur?",
       "options": [
-        "T-A-C-G",
-        "A-T-G-C",
-        "U-A-C-G",
-        "G-C-A-T",
-        "C-G-T-A"
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "DNA'da adeninin karşısına timin, guaninin karşısına sitozin gelir."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Sindirim enzimleri gibi bazı enzimler hücre dışında da çalışır."
     },
     {
-      "id": 18,
-      "difficulty": "hard",
-      "category": "Canlıların Temel Bileşenleri",
-      "question": "Aşağıdaki vitaminlerden hangisinin fazlası idrarla kolayca atılır?",
+      "id": 14,
+      "question": "Bir enzimin etkinliği 0 °C'de çok azdır, 37 °C'de en yüksek değerdedir, 65 °C'de ise sıfırdır.\nEnzim, sıcaklığı 65 °C olan ortamdan 37 °C'ye alındığında etkinlik göstermemiştir.\nBunun nedeni aşağıdakilerden hangisidir?",
       "options": [
-        "A vitamini",
-        "D vitamini",
-        "E vitamini",
-        "C vitamini",
-        "K vitamini"
+        "Substratın tükenmesi",
+        "Ortamda suyun bulunmaması",
+        "Enzimin soğukta durması",
+        "Enzimin yapısının bozulması",
+        "Aktivasyon enerjisinin sıfır olması"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "B ve C vitaminleri suda çözünür ve fazlası idrarla atılır; A, D, E, K yağda çözünür ve depolanabilir."
+      "solution": "Yüksek sıcaklık enzimin protein yapısını bozar ve bu genellikle geri dönüşsüzdür. Düşük sıcaklıkta ise enzim bozulmaz, etkinliği azalır."
     },
     {
-      "id": 19,
-      "difficulty": "hard",
-      "category": "Canlıların Temel Bileşenleri",
-      "question": "Hemoglobinin yapısına katılan ve eksikliğinde kansızlık görülen mineral hangisidir?",
+      "id": 15,
+      "question": "Substrat miktarı bol olan bir ortamda enzim miktarı artırılırsa tepkime hızı nasıl değişir?",
       "options": [
-        "İyot",
-        "Demir",
-        "Flor",
-        "Kalsiyum",
-        "Sodyum"
+        "Azalır",
+        "Artar",
+        "Değişmez",
+        "Önce azalır, sonra durur",
+        "Sıfıra iner"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Demir, alyuvarlarda oksijen taşıyan hemoglobinin yapısında bulunur."
+      "solution": "Substrat yeterliyse enzim miktarı arttıkça birim zamanda oluşan ürün artar."
     },
     {
-      "id": 20,
-      "difficulty": "hard",
-      "category": "Canlıların Temel Bileşenleri",
-      "question": "Bitki hücresinin çeperini oluşturan yapısal polisakkarit hangisidir?",
+      "id": 16,
+      "question": "Bir et parçası kuşbaşı doğrandığında kıyma hâline getirilene göre enzimlerle daha geç sindirilmektedir.\nBu farkın nedeni aşağıdakilerden hangisidir?",
       "options": [
-        "Glikojen",
-        "Nişasta",
-        "Kitin",
-        "Sükroz",
-        "Selüloz"
+        "Substrat yüzeyinin farklı olması",
+        "Enzim çeşidinin farklı olması",
+        "Etin protein içermemesi",
+        "Kıymanın su kaybetmesi",
+        "Kuşbaşının pH değerinin sıfır olması"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Kıymada yüzey alanı daha geniştir; enzim yüzeyden etki ettiği için tepkime hızlanır."
+    },
+    {
+      "id": 17,
+      "question": "Vitaminlerle ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Sindirilerek kana geçerler.",
+        "Enerji vermezler, düzenleyicidirler.",
+        "En çok enerji veren besinlerdir.",
+        "İnorganik bileşiklerdir.",
+        "Hepsi suda çözünür."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Vitaminler organiktir, sindirilmeden emilir. A, D, E, K yağda; B grubu ve C suda çözünür."
+    },
+    {
+      "id": 18,
+      "question": "C vitamini eksikliğinde aşağıdakilerden hangisi görülür?",
+      "options": [
+        "Gece körlüğü",
+        "Raşitizm",
+        "Guatr",
+        "Şeker hastalığı",
+        "Skorbüt"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Selüloz bitkilerde yapısal, nişasta ise depo polisakkarittir."
+      "solution": "A vitamini eksikliğinde gece körlüğü, D vitamini eksikliğinde raşitizm, iyot eksikliğinde guatr görülür."
+    },
+    {
+      "id": 19,
+      "question": "DNA ve RNA ile ilgili aşağıdakilerden hangisi yanlıştır?",
+      "options": [
+        "DNA'da deoksiriboz şekeri vardır.",
+        "İkisi de nükleotitlerden oluşur.",
+        "DNA genellikle çift zincirlidir.",
+        "İkisinde de adenin bazı bulunur.",
+        "RNA'nın yapısında timin bazı bulunur."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "RNA'da timin yerine urasil vardır; şekeri ribozdur."
+    },
+    {
+      "id": 20,
+      "question": "Çift zincirli bir DNA molekülünde toplam 1000 nükleotit vardır ve bunların 200'ü adenindir.\nBu molekülde kaç guanin nükleotidi bulunur?",
+      "options": [
+        "200",
+        "300",
+        "400",
+        "600",
+        "800"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "A = T = 200, toplam 400'dür. Kalan 600'ün yarısı guanindir: 300."
     }
   ]
 }

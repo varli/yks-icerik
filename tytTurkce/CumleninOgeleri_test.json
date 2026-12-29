@@ -9,323 +9,283 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Özne",
-      "question": "Aşağıdaki cümlelerin hangisinde özne açıkça belirtilmiştir?",
+      "question": "Aşağıdaki cümlelerin hangisinde belirtisiz nesne vardır?",
       "options": [
-        "Sabah erkenden yola çıkıldı.",
-        "Çocuklar bahçede neşeyle oynuyordu.",
-        "Bu sokakta geceleri çok gürültü oluyor.",
-        "Dün akşam uzun uzun konuşuldu.",
-        "Buraya yeni bir bina yapılacak."
+        "Bahçeye fidan dikti.",
+        "Fidanı bahçeye dikti.",
+        "Fidanlar kısa sürede büyüdü.",
+        "Fidanları her sabah suladı.",
+        "Fidanın dalı kırıldı."
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "'Çocuklar' sözcüğü 'oynuyordu' yükleminin bildirdiği işi yapan açık öznedir."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "\"Ne dikti?\" sorusunun cevabı olan \"fidan\", belirtme eki almamıştır."
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Yüklem",
-      "question": "Aşağıdaki cümlelerin hangisinde yüklem isim soylu bir sözcüktür?",
+      "question": "Edilgen çatılı yüklemlerin öznesine sözde özne denir.\nAşağıdaki cümlelerin hangisinde sözde özne vardır?",
       "options": [
-        "Kardeşim odasında kitap okuyor.",
-        "Çocuklar biraz önce dışarı çıktı.",
-        "Bu ev mahallenin en eski binasıdır.",
-        "Annem akşam yemeğini hazırladı.",
-        "Otobüs durağa biraz geç geldi."
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "'Mahallenin en eski binasıdır' söz grubu isim soylu bir yüklemdir."
-    },
-    {
-      "id": 3,
-      "difficulty": "easy",
-      "category": "Nesne",
-      "question": "Aşağıdaki cümlelerin hangisinde belirtili nesne vardır?",
-      "options": [
-        "Bahçede saatlerce çalıştı.",
-        "Kitabı dün akşam bitirdim.",
-        "Sabah erkenden uyandı.",
-        "Arkadaşlarıyla parka gitti.",
-        "Bu sabah çok hızlı yürüdü."
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "'Kitabı' sözcüğü yükleme 'neyi?' sorusu sorularak bulunan belirtili nesnedir."
-    },
-    {
-      "id": 4,
-      "difficulty": "easy",
-      "category": "Nesne",
-      "question": "Aşağıdaki cümlelerin hangisinde belirtisiz nesne vardır?",
-      "options": [
-        "Masadaki kitabı çantasına koydu.",
-        "Çocuklara güzel bir hikâye anlattı.",
-        "Okuldan eve yürüyerek döndü.",
-        "Dün seni uzun süre bekledim.",
-        "Bahçede arkadaşlarıyla konuştu."
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "'Güzel bir hikâye' yükleme 'ne?' sorusu sorularak bulunan belirtisiz nesnedir."
-    },
-    {
-      "id": 5,
-      "difficulty": "easy",
-      "category": "Yer Tamlayıcısı",
-      "question": "Aşağıdaki cümlelerin hangisinde yer tamlayıcısı vardır?",
-      "options": [
-        "Sabah erkenden uyandım.",
-        "Kardeşim okula koşarak gitti.",
-        "Çocuk sessizce bekliyordu.",
-        "Dün çok yorulmuş.",
-        "Akşam uzun uzun konuştuk."
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "'Okula' sözcüğü yükleme 'nereye?' sorusunun cevabıdır ve yer tamlayıcısıdır."
-    },
-    {
-      "id": 6,
-      "difficulty": "medium",
-      "category": "Zarf Tamlayıcısı",
-      "question": "Aşağıdaki cümlelerin hangisinde zarf tamlayıcısı kullanılmıştır?",
-      "options": [
-        "Defteri masaya bıraktı.",
-        "Arkadaşını okulda gördü.",
-        "Soruları dikkatlice çözdü.",
-        "Kitabı kardeşine verdi.",
-        "Çocuklar sınıfa girdi."
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "'Dikkatlice' sözcüğü eylemin nasıl yapıldığını bildirerek zarf tamlayıcısı olur."
-    },
-    {
-      "id": 7,
-      "difficulty": "medium",
-      "category": "Gizli Özne",
-      "question": "Aşağıdaki cümlelerin hangisinde gizli özne vardır?",
-      "options": [
-        "Öğrenciler sınıfa girdi.",
-        "Sabah erkenden kalkıp yürüyüşe çıktım.",
-        "Bu kitap çok beğenildi.",
-        "Sokaklar yağmurdan sonra temizlendi.",
-        "Bahçedeki çiçekler açmış."
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "'Çıktım' yükleminin öznesi cümlede yazılmamış olan 'ben'dir; bu nedenle gizli özne vardır."
-    },
-    {
-      "id": 8,
-      "difficulty": "medium",
-      "category": "Sözde Özne",
-      "question": "Aşağıdaki cümlelerin hangisinde sözde özne vardır?",
-      "options": [
-        "Görevli kapıları açtı.",
-        "Çocuklar camı kırdı.",
-        "Sınıflar dün temizlendi.",
-        "Annem perdeleri yıkadı.",
-        "Öğrenciler soruları çözdü."
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Edilgen 'temizlendi' yükleminde işi yapan belli değildir; 'sınıflar' yapılan işten etkilendiği için sözde öznedir."
-    },
-    {
-      "id": 9,
-      "difficulty": "medium",
-      "category": "Cümle Ögeleri",
-      "question": "'Öğretmen, öğrencilere yeni konuyu ayrıntılı biçimde anlattı.' cümlesinde 'öğrencilere' sözcüğü hangi ögedir?",
-      "options": [
-        "Özne",
-        "Belirtili nesne",
-        "Yer tamlayıcısı",
-        "Zarf tamlayıcısı",
-        "Yüklem"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "'Öğrencilere' sözcüğü 'kime?' sorusuna cevap verdiğinden yer tamlayıcısıdır."
-    },
-    {
-      "id": 10,
-      "difficulty": "medium",
-      "category": "Cümle Ögeleri",
-      "question": "'Babam dün pazardan taze meyveler aldı.' cümlesinde 'taze meyveler' söz grubu hangi ögedir?",
-      "options": [
-        "Özne",
-        "Belirtili nesne",
-        "Belirtisiz nesne",
-        "Yer tamlayıcısı",
-        "Zarf tamlayıcısı"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "'Babam ne aldı?' sorusunun cevabı olan 'taze meyveler' belirtisiz nesnedir."
-    },
-    {
-      "id": 11,
-      "difficulty": "medium",
-      "category": "Cümle Ögeleri",
-      "question": "'Genç sporcu yarışmayı büyük bir farkla kazandı.' cümlesinin öznesi aşağıdakilerden hangisidir?",
-      "options": [
-        "Genç sporcu",
-        "yarışmayı",
-        "büyük bir farkla",
-        "farkla",
-        "kazandı"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "'Kim kazandı?' sorusunun cevabı 'genç sporcu'dur; dolayısıyla cümlenin öznesidir."
-    },
-    {
-      "id": 12,
-      "difficulty": "medium",
-      "category": "Zarf Tamlayıcısı",
-      "question": "'Akşamüstü arkadaşlarımla sahilde uzun uzun yürüdüm.' cümlesinde aşağıdakilerden hangisi zarf tamlayıcısıdır?",
-      "options": [
-        "arkadaşlarımla",
-        "sahilde",
-        "uzun uzun",
-        "arkadaşlarımla sahilde",
-        "yürüdüm"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "'Uzun uzun' eylemin nasıl yapıldığını belirttiği için zarf tamlayıcısıdır."
-    },
-    {
-      "id": 13,
-      "difficulty": "medium",
-      "category": "Yer Tamlayıcısı",
-      "question": "Aşağıdaki cümlelerin hangisinde birden fazla yer tamlayıcısı vardır?",
-      "options": [
-        "Çocuk odasında sessizce çalışıyordu.",
-        "Kitapları raftan masaya taşıdı.",
-        "Sabah erkenden evden çıktı.",
-        "Arkadaşına güzel bir hediye aldı.",
-        "Bahçede neşeyle oynadılar."
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "'Raftan' ve 'masaya' sözcükleri sırasıyla 'nereden?' ve 'nereye?' sorularına cevap veren iki yer tamlayıcısıdır."
-    },
-    {
-      "id": 14,
-      "difficulty": "medium",
-      "category": "Özne-Nesne",
-      "question": "Aşağıdaki cümlelerin hangisinde hem özne hem belirtili nesne açıkça verilmiştir?",
-      "options": [
-        "Dün akşam geç saatlere kadar çalışıldı.",
-        "Öğrenciler soruları dikkatlice çözdü.",
-        "Sabah erkenden okula gidildi.",
-        "Bu sokakta yeni binalar yapılıyor.",
-        "Akşam yemeğinden sonra yürüyüşe çıkıldı."
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "'Öğrenciler' özne, 'soruları' ise belirtili nesnedir."
-    },
-    {
-      "id": 15,
-      "difficulty": "hard",
-      "category": "Öge Dizilişi",
-      "question": "'Küçük çocuk, kırmızı topunu bahçede neşeyle oynattı.' cümlesinin öge dizilişi aşağıdakilerden hangisidir?",
-      "options": [
-        "Özne - Belirtili nesne - Yer tamlayıcısı - Zarf tamlayıcısı - Yüklem",
-        "Özne - Yer tamlayıcısı - Belirtili nesne - Zarf tamlayıcısı - Yüklem",
-        "Belirtili nesne - Özne - Yer tamlayıcısı - Zarf tamlayıcısı - Yüklem",
-        "Özne - Belirtisiz nesne - Yer tamlayıcısı - Zarf tamlayıcısı - Yüklem",
-        "Özne - Belirtili nesne - Zarf tamlayıcısı - Yer tamlayıcısı - Yüklem"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "'Küçük çocuk' özne, 'kırmızı topunu' belirtili nesne, 'bahçede' yer tamlayıcısı, 'neşeyle' zarf tamlayıcısı ve 'oynattı' yüklemdir."
-    },
-    {
-      "id": 16,
-      "difficulty": "hard",
-      "category": "Öge Dizilişi",
-      "question": "'Dün akşam kardeşim bana eski fotoğrafları gösterdi.' cümlesinin öge dizilişi aşağıdakilerden hangisidir?",
-      "options": [
-        "Zarf tamlayıcısı - Özne - Yer tamlayıcısı - Belirtili nesne - Yüklem",
-        "Özne - Zarf tamlayıcısı - Yer tamlayıcısı - Belirtili nesne - Yüklem",
-        "Zarf tamlayıcısı - Özne - Belirtili nesne - Yer tamlayıcısı - Yüklem",
-        "Yer tamlayıcısı - Özne - Zarf tamlayıcısı - Belirtili nesne - Yüklem",
-        "Zarf tamlayıcısı - Belirtili nesne - Özne - Yer tamlayıcısı - Yüklem"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "'Dün akşam' zarf tamlayıcısı, 'kardeşim' özne, 'bana' yer tamlayıcısı, 'eski fotoğrafları' belirtili nesne, 'gösterdi' yüklemdir."
-    },
-    {
-      "id": 17,
-      "difficulty": "hard",
-      "category": "Ara Söz",
-      "question": "'Ahmet, sınıfın en çalışkan öğrencisi, yarışmada birinci oldu.' cümlesinde ara söz hangi ögenin açıklayıcısıdır?",
-      "options": [
-        "Yüklemin",
-        "Öznenin",
-        "Nesnenin",
-        "Yer tamlayıcısının",
-        "Zarf tamlayıcısının"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "'Sınıfın en çalışkan öğrencisi' ara sözü, cümlenin öznesi olan 'Ahmet'i açıklamaktadır."
-    },
-    {
-      "id": 18,
-      "difficulty": "hard",
-      "category": "Vurgu",
-      "question": "Aşağıdaki cümlelerin hangisinde yer tamlayıcısı vurgulanmıştır?",
-      "options": [
-        "Ali dün kitabı okulda okudu.",
-        "Ali kitabı dün okulda okudu.",
-        "Dün okulda kitabı Ali okudu.",
-        "Ali dün okulda kitabı okudu.",
-        "Kitabı okulda dün Ali okudu."
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Kurallı fiil cümlelerinde yüklemden hemen önceki öge vurgulanır. A seçeneğinde yüklemden önce 'okulda' yer tamlayıcısı bulunmaktadır."
-    },
-    {
-      "id": 19,
-      "difficulty": "hard",
-      "category": "Öge Bulma",
-      "question": "'Bu başarılı romanı genç yazar geçen yıl İstanbul'da kaleme aldı.' cümlesinde aşağıdaki ögelerden hangisi yoktur?",
-      "options": [
-        "Özne",
-        "Belirtili nesne",
-        "Yer tamlayıcısı",
-        "Zarf tamlayıcısı",
-        "Belirtisiz nesne"
+        "Usta duvarları boyadı.",
+        "Çocuk erkenden giyindi.",
+        "Herkes birden sustu.",
+        "Kardeşim eve döndü.",
+        "Duvarlar maviye boyandı."
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Cümlede 'genç yazar' özne, 'bu başarılı romanı' belirtili nesne, 'geçen yıl' zarf tamlayıcısı, 'İstanbul'da' yer tamlayıcısıdır; belirtisiz nesne yoktur."
+      "solution": "Boyama işini yapan belli değildir; \"duvarlar\" işten etkilenen sözde öznedir."
     },
     {
-      "id": 20,
-      "difficulty": "hard",
-      "category": "Öge Ortaklığı",
-      "question": "'Öğretmen sınıfa girdi, öğrencileri selamladı ve derse başladı.' cümlesindeki yüklemlerin ortak ögesi aşağıdakilerden hangisidir?",
+      "id": 3,
+      "question": "\"Yaşlı bahçıvan her sabah gülleri özenle sulardı.\"\nBu cümlenin ögeleri sırasıyla aşağıdakilerin hangisinde doğru verilmiştir?",
       "options": [
-        "Özne",
-        "Belirtili nesne",
-        "Yer tamlayıcısı",
-        "Zarf tamlayıcısı",
-        "Yüklem"
+        "Özne – zarf tamlayıcısı – belirtili nesne – zarf tamlayıcısı – yüklem",
+        "Özne – yer tamlayıcısı – belirtili nesne – zarf tamlayıcısı – yüklem",
+        "Özne – zarf tamlayıcısı – belirtisiz nesne – zarf tamlayıcısı – yüklem",
+        "Zarf tamlayıcısı – özne – belirtili nesne – zarf tamlayıcısı – yüklem",
+        "Özne – zarf tamlayıcısı – yer tamlayıcısı – zarf tamlayıcısı – yüklem"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "'Girdi', 'selamladı' ve 'başladı' yüklemlerinin işi yapanı aynı kişidir: öğretmen. Bu nedenle ortak öge öznedir."
+      "solution": "Yaşlı bahçıvan (özne) / her sabah (ne zaman) / gülleri (neyi) / özenle (nasıl) / sulardı (yüklem)."
+    },
+    {
+      "id": 4,
+      "question": "Aşağıdaki cümlelerin hangisinde yer tamlayıcısı (dolaylı tümleç) vardır?",
+      "options": [
+        "Çocuk hızla koştu.",
+        "Kitabı dün bitirdi.",
+        "Bu sabah erken uyandı.",
+        "Kuşlar neşeyle ötüyor.",
+        "Anahtarı komşuya bıraktı."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "\"Kime bıraktı?\" sorusunun cevabı \"komşuya\"dır."
+    },
+    {
+      "id": 5,
+      "question": "\"En sevdiğim kitap, dedemin bana armağan ettiği romandı.\"\nBu cümlenin yüklemi aşağıdakilerden hangisidir?",
+      "options": [
+        "romandı",
+        "armağan ettiği romandı",
+        "dedemin bana armağan ettiği romandı",
+        "bana armağan ettiği romandı",
+        "kitap"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Tamlamalar ve söz öbekleri bölünmez; sıfat-fiil öbeği \"roman\" ismini nitelediği için yüklemin parçasıdır."
+    },
+    {
+      "id": 6,
+      "question": "\"Köşedeki kitapçıda çalışan genç bizi içeri çağırdı.\"\nBu cümlenin öznesi aşağıdakilerden hangisidir?",
+      "options": [
+        "Köşedeki kitapçıda çalışan genç",
+        "genç",
+        "Köşedeki kitapçıda",
+        "çalışan genç",
+        "bizi"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "\"Çağıran kim?\" sorusunun cevabı, bütün nitelemeleriyle birlikte öznedir."
+    },
+    {
+      "id": 7,
+      "question": "Yüklemi fiil olan cümlelerde vurgu genellikle yüklemden hemen önceki ögededir.\n\"Bu haberi bana dün kardeşim verdi.\" cümlesinde vurgulanan öge aşağıdakilerden hangisidir?",
+      "options": [
+        "Belirtili nesne",
+        "Yer tamlayıcısı",
+        "Özne",
+        "Zarf tamlayıcısı",
+        "Belirtisiz nesne"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Yükleme en yakın öge \"kardeşim\" sözcüğüdür ve özne görevindedir."
+    },
+    {
+      "id": 8,
+      "question": "Aşağıdaki cümlelerin hangisinde \"-dan / -den\" eki almış sözcük zarf tamlayıcısıdır?",
+      "options": [
+        "Evden erken çıktı.",
+        "Heyecandan sesi titriyordu.",
+        "Dolaptan bir tabak aldı.",
+        "Okuldan yeni döndü.",
+        "Trenden en son indi."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "\"Heyecandan\" eylemin nedenini bildirir. Diğerleri \"nereden\" sorusuna cevap veren yer tamlayıcılarıdır."
+    },
+    {
+      "id": 9,
+      "question": "Aşağıdaki cümlelerin hangisinde \"-a / -e\" eki almış sözcük zarf tamlayıcısıdır?",
+      "options": [
+        "Okula yürüyerek gitti.",
+        "Kitabı masaya koydu.",
+        "Uzun süre bana baktı.",
+        "Akşama yağmur yağacakmış.",
+        "Hediyeyi annesine verdi."
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "\"Akşama\" sözcüğü \"ne zaman\" sorusuna cevap verir. Diğerleri yer tamlayıcısıdır."
+    },
+    {
+      "id": 10,
+      "question": "Aşağıdaki soru cümlelerinin hangisi yer tamlayıcısını buldurmaya yöneliktir?",
+      "options": [
+        "Bu kitabı kim aldı?",
+        "Kırtasiyeden neyi aldın?",
+        "Bu kitabı ne zaman aldın?",
+        "Bu kitabı nasıl buldun?",
+        "Bu kitabı kime aldın?"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "\"Kime\" sorusu yer tamlayıcısını buldurur. Diğerleri sırasıyla özne, nesne ve zarf tamlayıcısını buldurur."
+    },
+    {
+      "id": 11,
+      "question": "Aşağıdaki cümlelerin hangisinde ara söz, öznenin açıklayıcısıdır?",
+      "options": [
+        "Oraya, çocukluğumun köyüne, yeniden döndüm.",
+        "Kardeşim, ailenin en küçüğü, bugün okula başladı.",
+        "Onu, eski dostumu, hemen tanıdım.",
+        "Dün, bayramın ilk günü, buluştuk.",
+        "Size, değerli okurlarıma, yazıyorum."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "\"Ailenin en küçüğü\" sözü \"kardeşim\" öznesini açıklar. Diğerlerinde yer tamlayıcısı, nesne ve zarf açıklanmıştır."
+    },
+    {
+      "id": 12,
+      "question": "Aşağıdaki cümlelerin hangisinde cümle dışı unsur vardır?",
+      "options": [
+        "Arkadaşlar bizimle geldi.",
+        "Arkadaşlarımı durakta bekledim.",
+        "Arkadaşlar, ben de sizinle geliyorum.",
+        "Bu yolu arkadaşlarım biliyor.",
+        "Arkadaşlarım erkenden kalktı."
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "\"Arkadaşlar\" sözü bir seslenmedir; yükleme sorulan sorulara cevap vermez."
+    },
+    {
+      "id": 13,
+      "question": "\"Öğretmen dün bize sınav sonuçlarını açıkladı.\"\nBu cümle kaç ögeden oluşmuştur?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Öğretmen (özne) / dün (zarf) / bize (yer tamlayıcısı) / sınav sonuçlarını (nesne) / açıkladı (yüklem)."
+    },
+    {
+      "id": 14,
+      "question": "(I) Genç ressam, (II) ilk tablosunu (III) bir yıl boyunca (IV) küçük atölyesinde (V) sabırla yaptı.\nBu cümledeki numaralanmış ögelerden hangisi nesnedir?",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "\"Neyi yaptı?\" sorusunun cevabı \"ilk tablosunu\"dur."
+    },
+    {
+      "id": 15,
+      "question": "Aşağıdaki cümlelerin hangisi yalnızca özne ve yüklemden oluşmuştur?",
+      "options": [
+        "Rüzgâr çınarı devirdi.",
+        "Çınar dün gece devrildi.",
+        "Köyün en yaşlı çınarı devrildi.",
+        "Çınar yola devrildi.",
+        "Çınar gürültüyle devrildi."
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "\"Köyün en yaşlı çınarı\" tek ögedir (özne). Diğerlerinde nesne, zarf ya da yer tamlayıcısı da vardır."
+    },
+    {
+      "id": 16,
+      "question": "Aşağıdaki cümlelerin hangisinde özne, cümlede ayrı bir sözcük olarak yer almamıştır (gizli öznedir)?",
+      "options": [
+        "Yarın amcam bize uğrayacak.",
+        "Yarın size mutlaka uğrayacağım.",
+        "Bu işi ben yaparım.",
+        "Herkes yarını bekliyor.",
+        "Yağmur yarın dinecek."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Özne, yüklemdeki kişi ekinden anlaşılan \"ben\" zamiridir."
+    },
+    {
+      "id": 17,
+      "question": "Aşağıdaki sıralı cümlelerin hangisinde nesne ortaktır?",
+      "options": [
+        "Mektubu açtı, bir solukta okudu.",
+        "Kapı açıldı, içeri girdik.",
+        "Hava karardı, kuşlar sustu.",
+        "Eve geldi, hemen uyudu.",
+        "Yağmur dindi, güneş çıktı."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "\"Mektubu\" hem \"açtı\" hem \"okudu\" yükleminin nesnesidir."
+    },
+    {
+      "id": 18,
+      "question": "Aşağıdaki cümlelerin hangisinde zarf tamlayıcısı, eylemin miktarını bildirmektedir?",
+      "options": [
+        "Bu konuyu dün konuştuk.",
+        "Bu konuyu sessizce konuştuk.",
+        "Bu konuyu akşama konuşuruz.",
+        "Bu konuyu yüz yüze konuştuk.",
+        "Bu konuyu epey konuştuk."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "\"Ne kadar konuştuk?\" sorusunun cevabı \"epey\"dir. Diğerleri zaman ya da durum bildirir."
+    },
+    {
+      "id": 19,
+      "question": "\"Anlatılmaz bir huzur var bu evde.\"\nBu cümlenin öznesi aşağıdakilerden hangisidir?",
+      "options": [
+        "bu evde",
+        "huzur",
+        "var",
+        "Anlatılmaz bir huzur",
+        "bu ev"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Yüklem \"var\" sözcüğüdür. \"Var olan ne?\" sorusunun cevabı \"anlatılmaz bir huzur\"dur."
+    },
+    {
+      "id": 20,
+      "question": "I. Kitabı masaya bıraktı.\nII. Sabaha döneriz.\nIII. Çocuk denize bakıyor.\nBu cümlelerin hangilerinde yer tamlayıcısı vardır?",
+      "options": [
+        "Yalnız I",
+        "Yalnız III",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "\"Masaya\" ve \"denize\" yer tamlayıcısıdır. \"Sabaha\" zaman bildirdiği için zarf tamlayıcısıdır."
     }
   ]
 }

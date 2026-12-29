@@ -53,7 +53,7 @@
 
     <div class="tip-box">
         <strong>⚠️ ÖSYM TUZAĞI (Ortalama Hız ve Ortalama Sürat):</strong>
-        <br>Dairesel veya dikey bir pistte tur atıp ilk başladığı noktaya geri dönen bir koşucunun yer değiştirmesi sıfırdır. Bu yüzden bu koşucunun dairesel pistteki yer değiştirmesi sıfır olduğundan <strong>Ortalama Hızı da sıfırdır.</strong> Ancak pist çevresinde yol katettiği için <strong>Ortalama Sürati sıfırdan farklıdır.</strong> Sorularda "hız" ve "sürat" kelimelerine çok dikkat edilmelidir.
+        <br>Dairesel bir pistte tur atıp ilk başladığı noktaya geri dönen bir koşucunun yer değiştirmesi sıfırdır. Bu yüzden bu koşucunun dairesel pistteki yer değiştirmesi sıfır olduğundan <strong>Ortalama Hızı da sıfırdır.</strong> Ancak pist çevresinde yol katettiği için <strong>Ortalama Sürati sıfırdan farklıdır.</strong> Sorularda "hız" ve "sürat" kelimelerine çok dikkat edilmelidir.
     </div>
 
     <h2>2. NEWTON'IN HAREKET KANUNLARI (DİNAMİK)</h2>
@@ -61,11 +61,11 @@
     <ul>
         <li><strong>1. Eylemsizlik Yasası:</strong> Bir cisme etki eden net kuvvet sıfır ise (F<sub>net</sub> = 0), cisim o anki hareket durumunu korur. Duruyorsa durmaya devam eder, hareket halindeyse sabit hızla düzgün doğrusal hareketine devam eder. Ani fren yapan otobüste ileri fırlamamız eylemsizlik sonucudur.</li>
         <li><strong>2. Dinamiğin Temel Prensibi:</strong> Bir cisme sıfırdan farklı bir net kuvvet etki ederse cisim kuvvet doğrultusunda ivmeli (hızlanan veya yavaşlayan) hareket yapar. Uygulanan net kuvvetin, cismin kazandığı ivmeye oranı sabittir ve bu oran cismin kütlesini verir. Formülü: <strong>F<sub>net</sub> = m . a</strong> şeklindedir. (F: Kuvvet [Newton], m: Kütle [kg], a: İvme [m/s<sup>2</sup>]).</li>
-        <li><strong>3. Etki - Tepki Yasası:</strong> Doğada kuvvetler asla tek başına bulunmaz, daima çiftler halindedir. Bir A cismi B cismine bir etki kuvveti uyguladığında, B cismi de A cismine <strong>eşit büyüklükte fakat zıt yönde</strong> bir tepki kuvveti uygular. Etki ve tepki kuvvetleri <u>farklı cisimler üzerinde olduğu için birbirini yok edemez veya net kuvveti sıfırlayamaz.</u> (Örn: Duvara vurulduğunda elin acıması, masanın üzerindeki kitaba masanın uyguladığı dik kuvvet).</li>
+        <li><strong>3. Etki - Tepki Yasası:</strong> Doğada kuvvetler asla tek başına bulunmaz, daima çiftler halindedir. Bir A cismi B cismine bir etki kuvveti uyguladığında, B cismi de A cismine <strong>eşit büyüklükte fakat zıt yönde</strong> bir tepki kuvveti uygular. Etki ve tepki kuvvetleri <u>farklı cisimler üzerinde olduğu için birbirini yok edemez veya net kuvveti sıfırlayamaz.</u> (Örn: Duvara vurulduğunda elin acıması, kitabın masaya uyguladığı kuvvet ile masanın kitaba uyguladığı dik kuvvet).</li>
     </ul>
 
     <h2>3. SÜRTÜNME KUVVETİ (STATİK VE KİNETİK REJİM)</h2>
-    <p>Birbirine temas eden yüzeyler arasında, cismin hareketine ya da hareket eğilimine karşı koyan engelleyici kuvvete <strong>sürtünme kuvveti (F<sub>s</sub>)</strong> denir. Sürtünme kuvveti cismin kütlesine ve yüzeyin dik tepki kuvvetine (N) bağlıdır. İki aşamada incelenir:</p>
+    <p>Birbirine temas eden yüzeyler arasında, cismin hareketine ya da hareket eğilimine karşı koyan engelleyici kuvvete <strong>sürtünme kuvveti (F<sub>s</sub>)</strong> denir. Sürtünme kuvveti sürtünen yüzeylerin cinsine ve yüzeyin dik tepki kuvvetine (N) bağlıdır; temas yüzeyinin alanına bağlı değildir. İki aşamada incelenir:</p>
     <table>
         <thead>
             <tr>
@@ -83,7 +83,7 @@
             <tr>
                 <td><strong>Kinetik Sürtünme Kuvveti</strong></td>
                 <td>Hareket halindeki cisimler</td>
-                <td>Cisim harekete geçtikten sonra etki eden sürtünmedir. Değeri sabittir, hareket hızı artsa da değişmez. Formülü: F<sub>s(kinetik)</sub> = k<sub>k</sub> . N şeklindedir. Kinetik sürtünme değeri, statik sürtünmenin maksimum değerinden her zaman <u>biraz daha küçüktür.</u></td>
+                <td>Cisim harekete geçtikten sonra etki eden sürtünmedir. Değeri sabittir, hareket hızı artsa da değişmez. Formülü: F<sub>s(kinetik)</sub> = k<sub>k</sub> . N şeklindedir. Kinetik sürtünme değeri, statik sürtünmenin maksimum değerinden genellikle <u>biraz daha küçüktür.</u></td>
             </tr>
         </tbody>
     </table>
@@ -122,7 +122,7 @@
         </ul>
         <div class="solution-box">
             <div class="solution-title">✓ Doğru Cevap: C</div>
-            <strong>Geniş Çözüm Analizi:</strong> Statik sürtünme kuvvetinin formülle hesaplanan değeri (burada 10 N) o yüzeyin gösterebileceği **maksimum direnç sınırıdır**. Cisim henüz hareket etmiyorken, ona uygulanan yatay kuvvet (6 N) bu maksimum sınırı (10 N) aşamadığı için cisim eylemsizliğini korur ve durmaya devam eder. Durmakta olan cisimlerde net kuvvet sıfır olmak zorundadır. Bu nedenle, cisim harekete geçene kadar yüzeyin gösterdiği statik sürtünme kuvveti, uygulanan kuvvete büyüklükçe tam eşit olur. Sürtünme kuvveti de tam 6 Newton'dır. Cevap C şıkkıdır.
+            <strong>Geniş Çözüm Analizi:</strong> Statik sürtünme kuvvetinin formülle hesaplanan değeri (burada 10 N) o yüzeyin gösterebileceği <strong>maksimum direnç sınırıdır</strong>. Cisim henüz hareket etmiyorken, ona uygulanan yatay kuvvet (6 N) bu maksimum sınırı (10 N) aşamadığı için cisim eylemsizliğini korur ve durmaya devam eder. Durmakta olan cisimlerde net kuvvet sıfır olmak zorundadır. Bu nedenle, cisim harekete geçene kadar yüzeyin gösterdiği statik sürtünme kuvveti, uygulanan kuvvete büyüklükçe tam eşit olur. Sürtünme kuvveti de tam 6 Newton'dır. Cevap C şıkkıdır.
         </div>
     </div>
 
@@ -138,13 +138,13 @@
         </ul>
         <div class="solution-box">
             <div class="solution-title">✓ Doğru Cevap: B</div>
-            <strong>Geniş Çözüm Analizi:</strong> Asansör yukarı doğru hızlanırken, Ahmet'in gövdesi **eylemsizlik** prensibi gereği eski hareket durumunu (durma halini) korumak ister. Bu yüzden asansör tabanı yukarı doğru ivmelenirken Ahmet'in vücudu zemine doğru fazladan bir baskı uygular. Baskülün tepki kuvveti artar ve Ahmet kendisini daha ağır hisseder. Bu durum tamamen Newton'ın Eylemsizlik Yasası'nın bir sonucudur. Cevap B şıkkıdır.
+            <strong>Geniş Çözüm Analizi:</strong> Asansör yukarı doğru hızlanırken, Ahmet'in gövdesi <strong>eylemsizlik</strong> prensibi gereği eski hareket durumunu (durma halini) korumak ister. Bu yüzden asansör tabanı yukarı doğru ivmelenirken Ahmet'in vücudu zemine doğru fazladan bir baskı uygular. Baskülün tepki kuvveti artar ve Ahmet kendisini daha ağır hisseder. Bu durum eylemsizlikle açıklanır; büyüklüğü ise Newton'ın 2. Yasası ile hesaplanır (N - m.g = m.a, yani N > m.g). Cevap B şıkkıdır.
         </div>
     </div>
 
     <div class="question-block">
         <div class="question-title"><strong>Soru 4:</strong> Yatay bir masa üzerinde durmakta olan kalın bir fizik kitabına, yer çekiminden ötürü dünyanın uyguladığı bir kütle çekim kuvveti (ağırlık) etki etmektedir. Masanın yüzeyi de kitaba dik doğrultuda bir tepki kuvveti uygulamaktadır.<br><br>
-        Newton'ın Etki-Tepki Yasası dikkate alındığında, bu sistemdeki masanın kitaba uyguladığı dik tepki kuvvetinin <strong>"tepki eşiği (etki çifti)"</strong> aşağıdakilerden hangisidir?</div>
+        Newton'ın Etki-Tepki Yasası dikkate alındığında, bu sistemdeki masanın kitaba uyguladığı dik tepki kuvvetinin <strong>"etki-tepki çifti"</strong> aşağıdakilerden hangisidir?</div>
         <ul class="options-list">
             <li>A) Dünyanın kitaba uyguladığı kütle çekim kuvveti</li>
             <li>B) Kitabın masa yüzeyine uyguladığı dik baskı kuvveti</li>
@@ -159,7 +159,7 @@
     </div>
 
     <div class="question-block">
-        <div class="question-title"><strong>Soru 5:</strong> Sürtünmeli yatay bir düzlemde bulunan 4 kg kütleli bir koliyi harekete geçirebilmek için yatay doğrultuda 24 Newton büyüklüğünde bir net kuvvet uygulanıyor. Yüzeyin kinetik sürtünme katsayısı k = 0,2 olarak ölçülmüştür. (g = 10 m/s<sup>2</sup> alınız)<br><br>
+        <div class="question-title"><strong>Soru 5:</strong> Sürtünmeli yatay bir düzlemde bulunan 4 kg kütleli bir koliyi harekete geçirebilmek için yatay doğrultuda 24 Newton büyüklüğünde bir kuvvet uygulanıyor. Yüzeyin kinetik sürtünme katsayısı k = 0,2 olarak ölçülmüştür. (g = 10 m/s<sup>2</sup> alınız)<br><br>
         Buna göre, kolinin hareketi esnasında kazanacağı ivmenin büyüklüğü kaç m/s<sup>2</sup>'dir?</div>
         <ul class="options-list">
             <li>A) 2</li>

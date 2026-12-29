@@ -1,22 +1,294 @@
-{"id":"ayt-fizik-bir-boyutta-hareket-test-1","title":"Bir Boyutta Sabit İvmeli Hareket Testi","lesson":"AYT Fizik","description":"Bir boyutta sabit ivmeli hareket ve serbest düşme konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"İvme","question":"İvme hangi büyüklüğün zamana göre değişimidir?","options":["Hızın","Konumun","Kütlenin","Enerjinin","Süratin toplamının"],"answer":0,"answerLetter":"A","solution":"İvme hız değişiminin zamana oranıdır."},
-{"id":2,"difficulty":"easy","category":"Sabit hız","question":"Sabit hızlı doğrusal harekette ivme kaçtır?","options":["0","1","Hıza eşit","Sonsuz","Kütleye eşit"],"answer":0,"answerLetter":"A","solution":"Hız değişmediği için ivme sıfırdır."},
-{"id":3,"difficulty":"medium","category":"Hız","question":"Sabit ivmeli harekette son hız hangi bağıntıyla bulunur?","options":["v=v0+at","v=v0/t","v=at²","v=x/t²","v=m/a"],"answer":0,"answerLetter":"A","solution":"Sabit ivmede hız zamanla v0+at bağıntısına göre değişir."},
-{"id":4,"difficulty":"medium","category":"Yer değiştirme","question":"Sabit ivmeli harekette yer değiştirme bağıntısı hangisidir?","options":["x=v0t+½at²","x=at","x=v0/t","x=ma","x=t/a"],"answer":0,"answerLetter":"A","solution":"Başlangıç hızı olan sabit ivmeli harekette x=v0t+½at² olur."},
-{"id":5,"difficulty":"medium","category":"Serbest düşme","question":"Hava direnci yok sayıldığında serbest düşen cisimlerin ivmesi nedir?","options":["Yer çekimi ivmesi g","Sıfır","Kütleye bağlı değişken","Hıza eşit","Yüksekliğe eşit"],"answer":0,"answerLetter":"A","solution":"Serbest düşmede tüm cisimler yaklaşık g ivmesiyle hızlanır."},
-{"id":6,"difficulty":"hard","category":"Serbest düşme","question":"Serbest bırakılan bir cismin ilk saniyedeki yer değiştirmesi hangi ifadeyle bulunur?","options":["½g","g","2g","g²","0"],"answer":0,"answerLetter":"A","solution":"v0=0 ve t=1 s için x=½gt²=½g olur."},
-{"id":7,"difficulty":"medium","category":"Düşey atış","question":"Yukarı doğru atılan cismin en yüksek noktada hangi büyüklüğü sıfırdır?","options":["Anlık hızı","Yer çekimi ivmesi","Kütlesi","Enerjisi","Konumu"],"answer":0,"answerLetter":"A","solution":"En yüksek noktada hız anlık olarak sıfırdır; ivme g olmaya devam eder."},
-{"id":8,"difficulty":"hard","category":"Düşey atış","question":"Yukarı atılan cismin çıkış süresi hangi değişkene bağlıdır?","options":["İlk hızına ve g’ye","Kütlesine yalnızca","Rengine","Hacmine","Yalnızca yüksekliğe"],"answer":0,"answerLetter":"A","solution":"Çıkış süresi t=v0/g bağıntısıyla bulunur."},
-{"id":9,"difficulty":"medium","category":"Grafikler","question":"Hız-zaman grafiğinin eğimi neyi verir?","options":["İvmeyi","Konumu","Kütleyi","Enerjiyi","Kuvvetin yönünü"],"answer":0,"answerLetter":"A","solution":"v-t grafiğinin eğimi hız değişimini, yani ivmeyi verir."},
-{"id":10,"difficulty":"medium","category":"Grafikler","question":"Hız-zaman grafiğinin altında kalan alan neyi verir?","options":["Yer değiştirmeyi","İvmeyi","Kuvveti","Kütleyi","Sürati"],"answer":0,"answerLetter":"A","solution":"v-t grafiği altında kalan cebirsel alan yer değiştirmedir."},
-{"id":11,"difficulty":"hard","category":"Konum grafiği","question":"Konum-zaman grafiğinin eğimi neyi gösterir?","options":["Hızı","İvmeyi","Kuvveti","Enerjiyi","Kütleyi"],"answer":0,"answerLetter":"A","solution":"x-t grafiğinin eğimi anlık hızı verir."},
-{"id":12,"difficulty":"medium","category":"Yavaşlama","question":"Hareket yönüne zıt ivme uygulanan cisim için ne söylenir?","options":["Yavaşlar","Kesin hızlanır","Durgun kalır","Kütlesi azalır","Yönü anında değişir"],"answer":0,"answerLetter":"A","solution":"İvme hız vektörüne zıt yöndeyse cismin sürati azalır."},
-{"id":13,"difficulty":"hard","category":"Göreli hareket","question":"Aynı doğrultuda sabit ivmeli iki cismin bağıl ivmesi nasıl bulunur?","options":["İvmelerin vektörel farkıyla","İvmelerin çarpımıyla","Kütlelerin toplamıyla","Hızların toplamıyla","Konumların çarpımıyla"],"answer":0,"answerLetter":"A","solution":"Bağıl ivme aAB=aA−aB olarak bulunur."},
-{"id":14,"difficulty":"medium","category":"Ortalama hız","question":"Toplam yer değiştirme sıfır olan bir hareketin ortalama hızı nedir?","options":["0","Maksimum hız","İvme","Toplam yol","Kütle"],"answer":0,"answerLetter":"A","solution":"Ortalama hız net yer değiştirmenin zamana oranıdır."},
-{"id":15,"difficulty":"medium","category":"Ortalama sürat","question":"Ortalama sürat hangi oranla bulunur?","options":["Toplam yol/toplam zaman","Net yer değiştirme/zaman","İvme/zaman","Kuvvet/kütle","Hız×zaman"],"answer":0,"answerLetter":"A","solution":"Ortalama sürat toplam alınan yolun toplam zamana oranıdır."},
-{"id":16,"difficulty":"hard","category":"Serbest düşme","question":"Aynı yükseklikten farklı kütleli iki cisim serbest bırakılırsa hava direnci yokken yere nasıl ulaşırlar?","options":["Aynı anda","Ağır olan önce","Hafif olan önce","Hızları sıfır olarak","Kütleye bağlı bilinemez"],"answer":0,"answerLetter":"A","solution":"Yer çekimi ivmesi kütleden bağımsızdır."},
-{"id":17,"difficulty":"medium","category":"İvme yönü","question":"Negatif ivme ifadesi neyi belirtir?","options":["Seçilen pozitif yöne göre ivmenin ters yönlü olduğunu","İvmenin kesinlikle sıfır olduğunu","Kütlenin negatif olduğunu","Hızın yok olduğunu","Cismin durduğunu"],"answer":0,"answerLetter":"A","solution":"İşaret seçilen eksene göre yön bilgisidir."},
-{"id":18,"difficulty":"hard","category":"Hız değişimi","question":"Sabit ivmeli harekette eşit zaman aralıklarındaki hız değişimleri nasıldır?","options":["Eşittir","Giderek azalır","Giderek artar","Sıfırdır","Rastgeledir"],"answer":0,"answerLetter":"A","solution":"Sabit ivmede eşit zamanlarda eşit hız değişimi olur."},
-{"id":19,"difficulty":"medium","category":"Birimler","question":"İvmenin SI birimi hangisidir?","options":["m/s²","m/s","N","J","kg"],"answer":0,"answerLetter":"A","solution":"İvme hızın zamana oranıdır ve birimi m/s²’dir."},
-{"id":20,"difficulty":"hard","category":"Hareket analizi","question":"Bir cismin hızının zamanla doğrusal arttığı grafikte hareket türü nedir?","options":["Sabit ivmeli hareket","Sabit hızlı hareket","Dairesel hareket zorunlu olarak","Durgunluk","Rastgele hareket"],"answer":0,"answerLetter":"A","solution":"Hızın zamana göre doğrusal değişmesi sabit ivmeyi gösterir."}
-]}
+{
+  "id": "ayt-fizik-bir-boyutta-hareket-test-1",
+  "title": "Bir Boyutta Sabit İvmeli Hareket Testi",
+  "lesson": "AYT Fizik",
+  "description": "Bir boyutta sabit ivmeli hareket ve serbest düşme konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Durmakta olan bir araç 4 m/s² büyüklüğünde sabit ivmeyle hızlanıyor.\nAraç ilk 5 saniyede kaç m yol alır?",
+      "options": [
+        "50",
+        "80",
+        "100",
+        "120",
+        "140"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "x = ½at² = ½·4·25 = 50 m'dir."
+    },
+    {
+      "id": 2,
+      "question": "Hızı 10 m/s olan bir araç sabit ivmeyle hızlanarak 4 saniyede 30 m/s hıza ulaşıyor.\nBu sürede aracın aldığı yol kaç m'dir?",
+      "options": [
+        "30",
+        "40",
+        "60",
+        "80",
+        "100"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Ortalama hız (10 + 30)/2 = 20 m/s, yol 20·4 = 80 m'dir."
+    },
+    {
+      "id": 3,
+      "question": "20 m/s hızla giden bir araç frene basıldıktan sonra düzgün yavaşlayarak 40 m sonra duruyor.\nAracın ivmesinin büyüklüğü kaç m/s²'dir?",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "5",
+        "8"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "v² = 2ax bağıntısından 400 = 2·a·40, a = 5 m/s² bulunur."
+    },
+    {
+      "id": 4,
+      "question": "Doğrusal yolda duruştan harekete geçen bir araç 0-4 s arasında düzgün hızlanarak 20 m/s hıza ulaşıyor, 4-8 s arasında bu hızla gidiyor ve 8-10 s arasında düzgün yavaşlayarak duruyor.\nAracın 10 saniyede aldığı yol kaç m'dir?",
+      "options": [
+        "140",
+        "160",
+        "200",
+        "240",
+        "280"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Hız-zaman grafiğinin altındaki alan: 40 + 80 + 20 = 140 m'dir.",
+      "image": "gorseller/ayt/aytFizik/ivme-04.png",
+      "imageQuestion": "Hız-zaman grafiği verilen aracın 0-10 s aralığında aldığı yol kaç m'dir?"
+    },
+    {
+      "id": 5,
+      "question": "Hava direncinin önemsenmediği ortamda 80 m yükseklikten serbest bırakılan cisim yere kaç saniyede düşer? (g = 10 m/s²)",
+      "options": [
+        "4",
+        "5",
+        "8",
+        "10",
+        "12"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "h = ½gt² bağıntısından 80 = 5t², t = 4 s bulunur."
+    },
+    {
+      "id": 6,
+      "question": "Hava direncinin önemsenmediği ortamda serbest bırakılan bir cisim yere düşmeden önceki son 1 saniyede 35 m yol alıyor.\nCismin bırakıldığı yükseklik kaç m'dir? (g = 10 m/s²)",
+      "options": [
+        "45",
+        "60",
+        "80",
+        "100",
+        "125"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "1. saniyede 5, 2. saniyede 15, 3. saniyede 25, 4. saniyede 35 m yol alınır. Toplam 80 m'dir."
+    },
+    {
+      "id": 7,
+      "question": "Yerden düşey yukarı 30 m/s hızla atılan cismin çıkabileceği en büyük yükseklik kaç m'dir? (g = 10 m/s², hava direnci önemsizdir.)",
+      "options": [
+        "30",
+        "45",
+        "60",
+        "75",
+        "90"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "h = v₀²/2g = 900/20 = 45 m'dir."
+    },
+    {
+      "id": 8,
+      "question": "Yerden düşey yukarı 40 m/s hızla atılan bir cismin 6 saniye sonraki hızı için aşağıdakilerden hangisi doğrudur? (g = 10 m/s², hava direnci önemsizdir.)",
+      "options": [
+        "Aşağı yönde 20 m/s",
+        "Yukarı yönde 20 m/s",
+        "Aşağı yönde 60 m/s",
+        "Yukarı yönde 10 m/s",
+        "Aşağı yönde 40 m/s"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "v = 40 − 10·6 = −20 m/s'dir. Eksi işareti hızın aşağı yönlü olduğunu gösterir."
+    },
+    {
+      "id": 9,
+      "question": "Yerden 25 m yükseklikteki bir noktadan düşey yukarı 20 m/s hızla atılan cisim kaç saniye sonra yere düşer? (g = 10 m/s², hava direnci önemsizdir.)",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "−25 = 20t − 5t² ise t² − 4t − 5 = 0, t = 5 s bulunur."
+    },
+    {
+      "id": 10,
+      "question": "40 m yükseklikten düşey aşağı 10 m/s hızla atılan cisim yere kaç m/s hızla çarpar? (g = 10 m/s², hava direnci önemsizdir.)",
+      "options": [
+        "10",
+        "15",
+        "20",
+        "25",
+        "30"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "v² = 100 + 2·10·40 = 900 olduğundan v = 30 m/s'dir."
+    },
+    {
+      "id": 11,
+      "question": "Havada serbest bırakılan bir cisim bir süre sonra limit hıza ulaşıyor.\nBu hareketle ilgili,\nI. Limit hıza ulaşıldığında cisme etki eden net kuvvet sıfırdır.\nII. Limit hıza ulaşılıncaya kadar cismin ivmesi azalır.\nIII. Cismin en geniş kesit alanı daha büyük olsaydı limit hızı da daha büyük olurdu.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Hız arttıkça hava direnci artar, net kuvvet ve ivme azalır. Kesit alanı büyüdükçe limit hız küçülür."
+    },
+    {
+      "id": 12,
+      "question": "Aynı havada düşen, aynı biçim ve büyüklükteki iki küreden L'nin kütlesi K'nin kütlesinin 4 katıdır. Hava direnci hızın karesiyle doğru orantılıdır.\nL'nin limit hızı K'nin limit hızının kaç katıdır?",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "8",
+        "16"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "mg = kAv² bağıntısında v, √m ile doğru orantılıdır. √4 = 2 kattır."
+    },
+    {
+      "id": 13,
+      "question": "Doğrusal yolda hareket eden bir cisim için,\nI. Konum-zaman grafiğinin eğimi hızı verir.\nII. Hız-zaman grafiğinin eğimi ivmeyi verir.\nIII. İvme-zaman grafiğinin altındaki alan hızdaki değişimi verir.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Hız konumun, ivme hızın zamana göre değişim hızıdır. İvme-zaman grafiğindeki alan ise Δv'ye eşittir."
+    },
+    {
+      "id": 14,
+      "question": "72 km/h hızla giden bir sürücü engeli gördükten 0,5 s sonra frene basıyor ve araç 5 m/s² büyüklüğünde ivmeyle yavaşlayarak duruyor.\nEngelin görüldüğü andan itibaren araç kaç m yol alır?",
+      "options": [
+        "20",
+        "30",
+        "40",
+        "45",
+        "50"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "72 km/h = 20 m/s'dir. Tepki süresinde 10 m, frenlemede 400/10 = 40 m alınır; toplam 50 m'dir."
+    },
+    {
+      "id": 15,
+      "question": "K aracı 10 m/s sabit hızla L aracının yanından geçtiği anda, durmakta olan L aracı 2 m/s² sabit ivmeyle aynı yönde harekete başlıyor.\nL aracı K aracına kaç saniye sonra yetişir?",
+      "options": [
+        "5",
+        "8",
+        "10",
+        "15",
+        "20"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "10t = ½·2·t² eşitliğinden t = 10 s bulunur."
+    },
+    {
+      "id": 16,
+      "question": "Yüksek bir kuleden önce K cismi, 1 saniye sonra aynı noktadan L cismi serbest bırakılıyor.\nK bırakıldıktan 3 saniye sonra cisimler arasındaki uzaklık kaç m'dir? (g = 10 m/s², hava direnci önemsizdir; cisimler henüz yere düşmemiştir.)",
+      "options": [
+        "5",
+        "15",
+        "20",
+        "25",
+        "45"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "K 45 m, L ise 2 saniyede 20 m düşmüştür. Fark 25 m'dir."
+    },
+    {
+      "id": 17,
+      "question": "Serbest düşen bir cismin 3. saniye içinde (2. ve 3. saniyeler arasında) aldığı yol kaç m'dir? (g = 10 m/s², hava direnci önemsizdir.)",
+      "options": [
+        "20",
+        "25",
+        "35",
+        "45",
+        "55"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "3 saniyede 45 m, 2 saniyede 20 m düşer. Aradaki fark 25 m'dir."
+    },
+    {
+      "id": 18,
+      "question": "Havası boşaltılmış uzun bir tüpte bir tüy ile demir bilye aynı yükseklikten aynı anda serbest bırakılıyor.\nBuna göre,\nI. Tüpün tabanına aynı anda ulaşırlar.\nII. Tabana çarpma hızları eşittir.\nIII. Tabana çarpma anındaki kinetik enerjileri eşittir.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Havasız ortamda ivme kütleye bağlı değildir. Kinetik enerji ise kütleye bağlı olduğundan demir bilyeninki daha büyüktür."
+    },
+    {
+      "id": 19,
+      "question": "Doğrusal yolda 5 m/s hızla giden bir aracın ivmesi önce 3 saniye boyunca 2 m/s², sonra 4 saniye boyunca −1 m/s² oluyor.\nAracın 7. saniye sonundaki hızı kaç m/s'dir?",
+      "options": [
+        "5",
+        "7",
+        "11",
+        "15",
+        "18"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "v = 5 + 2·3 − 1·4 = 7 m/s'dir.",
+      "image": "gorseller/ayt/aytFizik/ivme-19.png",
+      "imageQuestion": "t = 0 anında hızı 5 m/s olan aracın ivme-zaman grafiği verilmiştir. Aracın 7. saniye sonundaki hızı kaç m/s'dir?"
+    },
+    {
+      "id": 20,
+      "question": "Hava direncinin önemsenmediği ortamda düşey yukarı atılan bir cisim için tepe noktasında aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Hızı ve ivmesi sıfırdır.",
+        "Hızı en büyük, ivmesi sıfırdır.",
+        "Hızı sıfır, ivmesi en büyüktür.",
+        "Hızı ve ivmesi g kadardır.",
+        "Hızı sıfır, ivmesi g kadardır."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Tepe noktasında cisim anlık olarak durur. Ağırlık her an etki ettiğinden ivme hareket boyunca g'dir ve değişmez."
+    }
+  ]
+}

@@ -6,25 +6,285 @@
   "questionCount": 20,
   "version": 1,
   "questions": [
-    {"id":1,"difficulty":"orta","category":"Cumhuriyetçilik","question":"Millî egemenlik ve halkın yönetime katılması hangi Atatürk ilkesiyle ilgilidir?","options":["Cumhuriyetçilik","Milliyetçilik","Laiklik","Devletçilik","İnkılapçılık"],"answer":0,"answerLetter":"A","solution":"Cumhuriyetçilik, egemenliğin millete ait olmasını ve halkın yönetime katılmasını savunur."},
-    {"id":2,"difficulty":"orta","category":"Milliyetçilik","question":"Atatürk milliyetçiliğinin temel özelliği aşağıdakilerden hangisidir?","options":["Birleştirici ve vatandaşlık esaslı olması","Irk üstünlüğünü savunması","Yayılmacı olması","Din temelli olması","Sınıf ayrımını artırması"],"answer":0,"answerLetter":"A","solution":"Atatürk milliyetçiliği, ortak vatan ve vatandaşlık bağına dayanan birleştirici bir anlayıştır."},
-    {"id":3,"difficulty":"orta","category":"Halkçılık","question":"Kanun önünde eşitlik ve ayrıcalıkların reddi hangi ilkeyle ilgilidir?","options":["Halkçılık","Devletçilik","Laiklik","İnkılapçılık","Cumhuriyetçilik"],"answer":0,"answerLetter":"A","solution":"Halkçılık, herkesin kanun önünde eşit olmasını ve sınıf ayrıcalıklarının reddini ifade eder."},
-    {"id":4,"difficulty":"orta","category":"Laiklik","question":"Din ve devlet işlerinin birbirinden ayrılması hangi ilkeyle açıklanır?","options":["Laiklik","Milliyetçilik","Halkçılık","Devletçilik","Cumhuriyetçilik"],"answer":0,"answerLetter":"A","solution":"Laiklik, devlet yönetiminde dinî kurallar yerine akıl ve hukuk esaslarının benimsenmesidir."},
-    {"id":5,"difficulty":"orta","category":"Devletçilik","question":"Devletçilik ilkesinin ekonomik alandaki temel amacı nedir?","options":["Devletin gerektiğinde ekonomiye öncülük etmesi","Özel girişimin tamamen yasaklanması","Ticaretin durdurulması","Tarımın kaldırılması","Dışa bağımlılığın artırılması"],"answer":0,"answerLetter":"A","solution":"Atatürk’ün devletçiliği özel girişimi reddetmez; devletin gerektiğinde yatırım ve düzenlemede rol almasını öngörür."},
-    {"id":6,"difficulty":"orta","category":"İnkılapçılık","question":"Toplumun ihtiyaçlarına göre yeniliklerin sürdürülmesi hangi ilkeyle ilgilidir?","options":["İnkılapçılık","Halkçılık","Laiklik","Milliyetçilik","Devletçilik"],"answer":0,"answerLetter":"A","solution":"İnkılapçılık, çağdaşlaşma ve yenileşme hareketlerinin sürdürülmesini ifade eder."},
-    {"id":7,"difficulty":"orta","category":"Hukuk inkılabı","question":"Türk Medeni Kanunu’nun kabul edilmesiyle aşağıdakilerden hangisi amaçlanmıştır?","options":["Aile ve toplum hayatında kadın-erkek eşitliğini güçlendirmek","Saltanatı yeniden kurmak","Kapitülasyonları genişletmek","Medreseleri açmak","Tekke sayısını artırmak"],"answer":0,"answerLetter":"A","solution":"Medeni Kanun, aile hukukunu düzenlemiş ve kadınların hukuki statüsünü güçlendirmiştir."},
-    {"id":8,"difficulty":"orta","category":"Eğitim inkılabı","question":"Tevhid-i Tedrisat Kanunu’nun amacı nedir?","options":["Eğitim kurumlarını devletin denetiminde birleştirmek","Eğitimi dinî kurumlara bırakmak","Okulları kapatmak","Yabancı okulları artırmak","Üniversiteleri kaldırmak"],"answer":0,"answerLetter":"A","solution":"Tevhid-i Tedrisat ile eğitim ve öğretim kurumları tek çatı altında birleştirilmiştir."},
-    {"id":9,"difficulty":"orta","category":"Harf İnkılabı","question":"Harf İnkılabı’nın temel amacı aşağıdakilerden hangisidir?","options":["Okuma yazmayı kolaylaştırmak ve yaygınlaştırmak","Osmanlıca eğitimi zorunlu kılmak","Eğitimi sınırlamak","Yabancı dil eğitimini kaldırmak","Matbaayı kapatmak"],"answer":0,"answerLetter":"A","solution":"Yeni Türk harfleri okuma yazmayı kolaylaştırmak ve okuryazarlığı artırmak amacıyla kabul edilmiştir."},
-    {"id":10,"difficulty":"orta","category":"Kılık kıyafet","question":"Şapka Kanunu ve kıyafet düzenlemeleri hangi amaçla yapılmıştır?","options":["Toplumsal görünümde çağdaşlaşmayı sağlamak","Siyasi partileri kapatmak","Ekonomiyi devletleştirmek","Hukuk birliğini kaldırmak","Dini eğitimi artırmak"],"answer":0,"answerLetter":"A","solution":"Kıyafet düzenlemeleri, toplumun çağdaş görünüm kazanmasına yönelik inkılaplardandır."},
-    {"id":11,"difficulty":"orta","category":"Takvim ve ölçüler","question":"Miladi takvim, uluslararası saat ve ölçülerin kabul edilmesinin temel amacı nedir?","options":["Dünya ile ekonomik ve sosyal uyumu kolaylaştırmak","Osmanlı kurumlarını geri getirmek","Ölçü birliğini bozmak","Ticareti sınırlamak","Eğitimi kaldırmak"],"answer":0,"answerLetter":"A","solution":"Batı ile uyumlu takvim ve ölçülerin kabulü ticari ve sosyal ilişkileri kolaylaştırmıştır."},
-    {"id":12,"difficulty":"orta","category":"Kadın hakları","question":"Kadınlara seçme ve seçilme hakkının verilmesi hangi anlayışı güçlendirir?","options":["Demokratik ve eşitlikçi yönetimi","Saltanat yönetimini","Sınıf ayrıcalığını","Teokratik yönetimi","Sömürgeciliği"],"answer":0,"answerLetter":"A","solution":"Kadınların siyasi hakları demokratik katılım ve vatandaşlık eşitliğini güçlendirmiştir."},
-    {"id":13,"difficulty":"orta","category":"Dış politika","question":"Atatürk dönemi dış politikasının temel ilkesi aşağıdakilerden hangisidir?","options":["Yurtta sulh, cihanda sulh","Yayılmacılık","Sürekli savaş","Sömürgecilik","Bloklaşma"],"answer":0,"answerLetter":"A","solution":"Atatürk dış politikada barışçı, bağımsız ve gerçekçi bir yaklaşım benimsemiştir."},
-    {"id":14,"difficulty":"orta","category":"Musul sorunu","question":"Musul sorunu hangi devletle yaşanmıştır?","options":["İngiltere","Fransa","İtalya","Yunanistan","Sovyetler Birliği"],"answer":0,"answerLetter":"A","solution":"Musul sorunu Türkiye ile İngiltere arasında yaşanmış ve Milletler Cemiyeti’ne taşınmıştır."},
-    {"id":15,"difficulty":"orta","category":"Balkan Antantı","question":"Balkan Antantı’nın kuruluş amacı aşağıdakilerden hangisidir?","options":["Balkanlarda barış ve sınır güvenliğini korumak","İtalya’yı desteklemek","Sovyetleri parçalamak","Osmanlı’yı yeniden kurmak","Sömürge paylaşmak"],"answer":0,"answerLetter":"A","solution":"Balkan Antantı, Balkan devletleri arasında barış ve mevcut sınırları koruma amacı taşımıştır."},
-    {"id":16,"difficulty":"orta","category":"Sadabat Paktı","question":"Sadabat Paktı hangi bölgenin güvenliği için kurulmuştur?","options":["Orta Doğu","Balkanlar","Kafkasya’nın tamamı","Batı Avrupa","Kuzey Afrika"],"answer":0,"answerLetter":"A","solution":"Sadabat Paktı, Türkiye, İran, Irak ve Afganistan arasında bölgesel güvenlik amacıyla kurulmuştur."},
-    {"id":17,"difficulty":"orta","category":"Montrö","question":"Montrö Boğazlar Sözleşmesi’nin Türkiye açısından önemi nedir?","options":["Boğazlar üzerindeki egemenliğin güçlenmesi","Kapitülasyonların başlaması","Musul’un alınması","Hatay’ın kaybedilmesi","Saltanatın kaldırılması"],"answer":0,"answerLetter":"A","solution":"Montrö ile Türkiye Boğazlar üzerinde askerî ve siyasi denetimini güçlendirmiştir."},
-    {"id":18,"difficulty":"orta","category":"Hatay","question":"Hatay hangi yıl Türkiye’ye katılmıştır?","options":["1939","1923","1926","1934","1945"],"answer":0,"answerLetter":"A","solution":"Hatay, 1939’da halk oylaması ve siyasi süreç sonucunda Türkiye’ye katılmıştır."},
-    {"id":19,"difficulty":"orta","category":"Atatürk ilkeleri","question":"Atatürk ilkelerinin ortak amacı aşağıdakilerden hangisidir?","options":["Türkiye’yi çağdaş, bağımsız ve demokratik bir devlet hâline getirmek","Saltanatı güçlendirmek","Toplumsal değişimi durdurmak","Dışa bağımlılığı artırmak","Sınıf ayrımını korumak"],"answer":0,"answerLetter":"A","solution":"İlkeler, millî egemenlik ve çağdaşlaşma doğrultusunda bağımsız Türkiye’yi güçlendirmeyi amaçlar."},
-    {"id":20,"difficulty":"zor","category":"Atatürkçülük ve dış politika","question":"Aşağıdaki eşleştirmelerden hangisi yanlıştır?","options":["Montrö – Boğazlar üzerinde Türk egemenliğinin güçlenmesi","Hatay – 1939’da Türkiye’ye katılım","Balkan Antantı – Bölgesel barış","Sadabat Paktı – Orta Doğu güvenliği","Musul – Fransa ile sorun"],"answer":4,"answerLetter":"E","solution":"Musul sorunu İngiltere ile yaşanmıştır; Fransa ile değil."}
+    {
+      "id": 1,
+      "question": "Cumhuriyet'in ilanından önce Ekim 1923'te yaşanan hükûmet bunalımı, bakanların meclisçe tek tek seçilmesinden kaynaklanmıştır.\n\nCumhuriyet'in ilanıyla bu sorunun çözümü için aşağıdakilerden hangisi benimsenmiştir?",
+      "options": [
+        "Güçler birliğinin kaldırılması",
+        "Çift meclisli yapı",
+        "Saltanat danışma kurulu",
+        "Kabine sistemi",
+        "Yarı başkanlık sistemi"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Meclis hükûmeti sisteminden kabine sistemine geçilmiş; cumhurbaşkanının başbakanı, başbakanın da bakanları seçmesi yöntemi getirilmiştir."
+    },
+    {
+      "id": 2,
+      "question": "3 Mart 1924'te kabul edilen yasalar arasında aşağıdakilerden hangisi yer almaz?",
+      "options": [
+        "Medeni Kanun",
+        "Halifeliğin kaldırılması",
+        "Tevhid-i Tedrisat Kanunu",
+        "Şer'iyye ve Evkaf Vekâleti'nin kaldırılması",
+        "Erkân-ı Harbiye Vekâleti'nin kaldırılması"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Türk Medeni Kanunu 17 Şubat 1926'da kabul edilmiştir. Diğerleri aynı gün gerçekleşmiştir."
+    },
+    {
+      "id": 3,
+      "question": "Terakkiperver Cumhuriyet Fırkası ile Serbest Cumhuriyet Fırkası'nın ortak yönü aşağıdakilerden hangisidir?",
+      "options": [
+        "Çok partili yaşama geçiş denemeleri olmaları",
+        "Mustafa Kemal'in isteğiyle kurulmaları",
+        "Takrir-i Sükûn Kanunu'yla kapatılmaları",
+        "Fethi Okyar tarafından yönetilmeleri",
+        "Seçimleri kazanarak hükûmet kurmaları"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "İki parti de muhalefet denemesidir. Mustafa Kemal'in isteğiyle kurulan Serbest Fırka'dır; Takrir-i Sükûn'a dayanılarak kapatılan ise Terakkiperver'dir."
+    },
+    {
+      "id": 4,
+      "question": "1925'te çıkan Şeyh Sait İsyanı'nın dış politikadaki sonucu aşağıdakilerden hangisidir?",
+      "options": [
+        "Hatay'ın Türkiye'ye katılmasının hızlanması",
+        "Boğazların Türkiye'ye geçmesinin gecikmesi",
+        "Musul Sorunu'nda Türkiye'nin elinin zayıflaması",
+        "Yunanistan'la mübadelenin sona ermesi",
+        "Milletler Cemiyeti'ne üyeliğin sağlanması"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Ordu isyanla uğraşmak zorunda kalmış, 1926 Ankara Antlaşması'yla Musul Irak'a bırakılmıştır."
+    },
+    {
+      "id": 5,
+      "question": "Türk kadınına siyasi hakların tanınma sırası aşağıdakilerin hangisinde doğru verilmiştir?",
+      "options": [
+        "Belediye seçimleri - muhtarlık seçimleri - milletvekili seçimleri",
+        "Milletvekili seçimleri - belediye seçimleri - muhtarlık seçimleri",
+        "Muhtarlık seçimleri - milletvekili seçimleri - belediye seçimleri",
+        "Belediye seçimleri - milletvekili seçimleri - muhtarlık seçimleri",
+        "Muhtarlık seçimleri - belediye seçimleri - milletvekili seçimleri"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Kadınlar 1930'da belediye, 1933'te muhtarlık, 1934'te milletvekili seçimlerine katılma hakkı kazanmıştır."
+    },
+    {
+      "id": 6,
+      "question": "Atatürk, \"Türkiye Cumhuriyeti'ni kuran Türkiye halkına Türk milleti denir.\" demiştir.\n\nBu tanıma göre Atatürk milliyetçiliği aşağıdakilerden hangisini temel alır?",
+      "options": [
+        "Aynı ırktan gelme koşulunu",
+        "Aynı dine inanma zorunluluğunu",
+        "Ortak yurttaşlığı ve birlikte yaşama iradesini",
+        "Yalnızca kan bağına dayanan ayrıcalığı",
+        "Belirli bir sınıfın üstünlüğünü"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Tanımda ırk, din ya da sınıf değil, Türkiye Cumhuriyeti'ni birlikte kuran halk esas alınmıştır; birleştirici bir anlayıştır."
+    },
+    {
+      "id": 7,
+      "question": "1928'de \"Devletin dini İslam'dır.\" maddesinin anayasadan çıkarılması ve 1937'de laiklik ilkesinin anayasaya girmesiyle aşağıdakilerden hangisi sağlanmıştır?",
+      "options": [
+        "Dinî inançların ve ibadetlerin yasaklanması",
+        "Din görevlilerinin yönetime ortak edilmesi",
+        "Devletin inançlar karşısında tarafsızlığının güvence altına alınması",
+        "Azınlıklara ayrı hukuk kurallarının uygulanması",
+        "Halifelik kurumunun yeniden kurulması"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Laiklik, din ve devlet işlerinin ayrılmasıyla birlikte herkesin inanç ve ibadet özgürlüğünü güvence altına alır."
+    },
+    {
+      "id": 8,
+      "question": "Aşar vergisinin kaldırılması, soyadı yasasıyla ağa, bey, paşa gibi unvanların yasaklanması ve kadın-erkek eşitliğinin sağlanması ortak olarak aşağıdaki ilkelerden hangisiyle ilişkilidir?",
+      "options": [
+        "Devletçilik",
+        "Halkçılık",
+        "Laiklik",
+        "Cumhuriyetçilik",
+        "Milliyetçilik"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Halkçılık; ayrıcalıkların kaldırılmasını, yasalar önünde eşitliği ve halkın refahının artırılmasını amaçlar."
+    },
+    {
+      "id": 9,
+      "question": "Atatürk'ün \"Bir ulusun asker ordusu ne denli güçlü olursa olsun, kazandığı zafer ne denli yüce olursa olsun, bir ulus bilim ordusuna sahip değilse savaş meydanlarında kazanılmış zaferlerin sonu olacaktır.\" sözü aşağıdakilerden hangisini vurgular?",
+      "options": [
+        "Ordunun siyasetten uzak tutulması gerektiğini",
+        "Askerî gücün tek başına yeterli olduğunu",
+        "Ekonominin devlet eliyle yönetilmesi gerektiğini",
+        "Kalıcı başarının eğitim ve bilimle sağlanacağını",
+        "Barışın yalnızca antlaşmalarla korunacağını"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Sözde askerî zaferlerin sürekliliği bilim ordusunun varlığına, yani eğitim ve bilime bağlanmıştır."
+    },
+    {
+      "id": 10,
+      "question": "Teşvikisanayi Kanunu (1927) ile özel girişimin desteklenmesine karşın istenen sanayileşme sağlanamamıştır. 1929 Dünya Ekonomik Bunalımı da ekonomiyi olumsuz etkilemiştir.\n\nBu gelişmeler aşağıdakilerden hangisine yol açmıştır?",
+      "options": [
+        "Aşar vergisinin yeniden konulmasına",
+        "Kapitülasyonların geri getirilmesine",
+        "Özel girişimin tümüyle yasaklanmasına",
+        "İzmir İktisat Kongresi'nin toplanmasına",
+        "Devletçilik ilkesinin uygulanmasına"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Özel sermayenin yetersizliği nedeniyle devlet yatırım yapmaya başlamıştır. Devletçilik özel girişimi yasaklamamış, karma ekonomi uygulanmıştır."
+    },
+    {
+      "id": 11,
+      "question": "Türk Tarih Kurumu (1931) ile Türk Dil Kurumu'nun (1932) kurulmasının,\n\nI. millî kültürü araştırıp geliştirme,\nII. Türkçeyi yabancı dillerin etkisinden kurtarma,\nIII. eğitimi dinî esaslara dayandırma\n\namaçlarından hangilerini taşıdığı söylenebilir?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Kurumlar Türk tarihini ve dilini bilimsel yöntemlerle incelemek için kurulmuştur. Eğitimde ise laiklik esas alınmıştır."
+    },
+    {
+      "id": 12,
+      "question": "Türkiye Cumhuriyeti'nin Lozan'dan sonra yabancı okulların Türkçe, tarih ve coğrafya derslerini Türk öğretmenlerce okutmasını istemesi, Fransa'nın itirazını ise 'iç sorunumuzdur' diyerek reddetmesi aşağıdakilerden hangisini gösterir?",
+      "options": [
+        "Yabancı okulların tümünün kapatıldığını",
+        "Egemenlik haklarına sahip çıkıldığını",
+        "Fransa'yla savaşa girildiğini",
+        "Eğitimin yabancılara bırakıldığını",
+        "Konunun Milletler Cemiyeti'ne götürüldüğünü"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Türkiye konuyu iç işi saymış, başka devletlerin karışmasını kabul etmemiştir. Bu, bağımsızlık anlayışının gereğidir."
+    },
+    {
+      "id": 13,
+      "question": "1934 Balkan Antantı'na katılan devletler aşağıdakilerin hangisinde doğru verilmiştir?",
+      "options": [
+        "Türkiye - Bulgaristan - Arnavutluk - Romanya",
+        "Türkiye - Yunanistan - Bulgaristan - Yugoslavya",
+        "Türkiye - İran - Irak - Afganistan",
+        "Türkiye - Macaristan - Arnavutluk - Yunanistan",
+        "Türkiye - Yunanistan - Yugoslavya - Romanya"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Bulgaristan ve Arnavutluk antanta katılmamıştır. Türkiye, İran, Irak ve Afganistan ise 1937 Sadabat Paktı'nın üyeleridir."
+    },
+    {
+      "id": 14,
+      "question": "Türkiye'nin 1936'da Boğazların durumunu yeniden görüşmek istemesinde aşağıdakilerden hangisi etkili olmuştur?",
+      "options": [
+        "Sovyetler Birliği'nin dağılması ve Soğuk Savaş'ın bitmesi",
+        "Yunanistan'ın Batı Anadolu'ya yeniden asker çıkarması",
+        "Hatay'ın Türkiye topraklarına katılmasına karar verilmesi",
+        "Türkiye'nin NATO'ya üyelik başvurusunun kabul edilmesi",
+        "İtalya'nın Habeşistan'ı işgali ve Almanya'nın silahlanması"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Milletler Cemiyeti saldırganlığı önleyememiş, Boğazların güvenliği tehlikeye girmiştir. Türkiye değişen koşulları gerekçe göstererek görüşme istemiştir."
+    },
+    {
+      "id": 15,
+      "question": "Türkiye II. Dünya Savaşı'nın sonunda, Şubat 1945'te Almanya ve Japonya'ya savaş ilan etmiştir.\n\nBu kararın temel amacı aşağıdakilerden hangisidir?",
+      "options": [
+        "Birleşmiş Milletlerin kurucu üyeleri arasında yer almak",
+        "Almanya'dan toprak ve savaş tazminatı almak",
+        "Pasifik'te Japonya'ya karşı asker göndermek",
+        "Sovyetler Birliği'yle ortak bir devlet kurmak",
+        "Balkanlarda yeni bir cephe açmak"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "San Francisco Konferansı'na katılmanın koşulu, belirlenen tarihe kadar Mihver devletlerine savaş ilan etmekti. Türkiye fiilen savaşmamıştır."
+    },
+    {
+      "id": 16,
+      "question": "ABD'nin Sovyet tehdidine karşı Türkiye ve Yunanistan'a askerî ve ekonomik yardım yapılmasını öngören 1947 tarihli politikası aşağıdakilerden hangisidir?",
+      "options": [
+        "Monroe Doktrini",
+        "Truman Doktrini",
+        "Schuman Planı",
+        "Eisenhower Doktrini",
+        "Wilson İlkeleri"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Truman Doktrini 1947'de Türkiye ve Yunanistan'a yardımı öngörmüştür. Marshall Planı daha geniş bir Avrupa kalkınma programıdır."
+    },
+    {
+      "id": 17,
+      "question": "Türkiye'nin 1950'de Kore Savaşı'na asker göndermesinin dış politikadaki sonucu aşağıdakilerden hangisidir?",
+      "options": [
+        "Varşova Paktı'na katılınması",
+        "NATO üyeliğinin kolaylaşması",
+        "Sadabat Paktı'nın kurulması",
+        "Milletler Cemiyeti'ne girilmesi",
+        "Kıbrıs'ta garantörlüğün yitirilmesi"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Kore'deki katkı Batı Bloku'yla yakınlaşmayı güçlendirmiş, Türkiye 1952'de NATO'ya üye olmuştur."
+    },
+    {
+      "id": 18,
+      "question": "Aşağıdaki örgütlerden hangisi Soğuk Savaş döneminde Doğu Bloku tarafından kurulmuştur?",
+      "options": [
+        "NATO",
+        "Avrupa Konseyi",
+        "CENTO",
+        "Comecon",
+        "Avrupa Ekonomik Topluluğu"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Comecon (Karşılıklı Ekonomik Yardımlaşma Konseyi) 1949'da SSCB önderliğinde kurulmuştur. Diğerleri Batı ülkelerinin ya da Batı yanlısı devletlerin örgütleridir."
+    },
+    {
+      "id": 19,
+      "question": "Türkiye'nin 20 Temmuz 1974'te Kıbrıs Barış Harekâtı'nı düzenlemesinin hukuki dayanağı aşağıdakilerden hangisidir?",
+      "options": [
+        "Kuzey Atlantik Antlaşması",
+        "Lozan Barış Antlaşması",
+        "Montrö Boğazlar Sözleşmesi",
+        "Garanti Antlaşması",
+        "Helsinki Nihai Senedi"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "1960'ta yürürlüğe giren Garanti Antlaşması; Türkiye, Yunanistan ve İngiltere'ye adadaki düzeni koruma hakkı tanımıştır."
+    },
+    {
+      "id": 20,
+      "question": "1991'de SSCB'nin dağılmasıyla aşağıdaki Türk cumhuriyetlerinden hangileri bağımsızlığını kazanmıştır?",
+      "options": [
+        "Azerbaycan, Gagavuzya, Kırgızistan, Tataristan, Türkmenistan",
+        "Kazakistan, Başkurdistan, Özbekistan, Tataristan, Azerbaycan",
+        "Türkmenistan, Çuvaşistan, Kırgızistan, Kazakistan, Yakutistan",
+        "Özbekistan, Doğu Türkistan, Kazakistan, Kırım, Azerbaycan",
+        "Azerbaycan, Kazakistan, Kırgızistan, Özbekistan, Türkmenistan"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "1991'de beş Türk cumhuriyeti bağımsız olmuştur. Tataristan, Başkurdistan, Çuvaşistan ve Yakutistan Rusya'ya bağlı; Gagavuzya ise Moldova'ya bağlı özerk bölgelerdir."
+    }
   ]
 }

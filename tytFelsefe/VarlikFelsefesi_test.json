@@ -9,323 +9,283 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Varlık Felsefesi",
-      "question": "Varlığı varlık olmak bakımından inceleyen felsefe dalına ne denir?",
+      "question": "Bilim, varlığı var kabul ederek onun belli bölümlerini inceler. Felsefe ise varlığı bütün olarak ele alır ve önce \"Varlık var mıdır?\" diye sorar.\nBu parçadan aşağıdakilerden hangisine ulaşılır?",
       "options": [
-        "Ontoloji",
-        "Epistemoloji",
-        "Etik",
-        "Estetik",
-        "Mantık"
+        "Bilim varlığın var olduğunu reddeder.",
+        "Felsefe yalnızca canlıları inceler.",
+        "Felsefe varlığın var oluşunu da sorgular.",
+        "Bilim varlığı bütün olarak ele alır.",
+        "Felsefe ile bilimin yöntemi aynıdır."
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Ontoloji varlığın ne olduğunu, türlerini ve temel yapısını sorgular."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Bilim varlığı baştan kabul eder; felsefe bu kabulü de sorgular."
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Varlık Felsefesi",
-      "question": "Varlığın temelinde maddenin bulunduğunu savunan görüş hangisidir?",
+      "question": "Varlığın ilk ve temel nedenlerini, ana ilkelerini inceleyen felsefe alanı aşağıdakilerden hangisidir?",
       "options": [
-        "Düalizm",
-        "Nihilizm",
-        "Fenomenoloji",
-        "Materyalizm",
-        "İdealizm"
+        "Epistemoloji",
+        "Etik",
+        "Estetik",
+        "Metafizik (ontoloji)",
+        "Siyaset felsefesi"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Materyalizm gerçekliğin temelinin madde olduğunu savunur."
+      "solution": "Epistemoloji bilgiyi, etik ahlakı, estetik güzeli konu edinir."
     },
     {
       "id": 3,
-      "difficulty": "easy",
-      "category": "Varlık Felsefesi",
-      "question": "Varlığın temelinde düşünce veya idea bulunduğunu savunan yaklaşım hangisidir?",
+      "question": "Lao Tse'ye göre görünen dünyadaki varlıklar geçici ve aldatıcıdır; gerçek olan, adlandırılamayan bir düzendir.\nBu görüş aşağıdakilerden hangisidir?",
       "options": [
-        "Pozitivizm",
-        "İdealizm",
-        "Materyalizm",
         "Realizm",
-        "Nihilizm"
+        "Materyalizm",
+        "Pozitivizm",
+        "Taoizm",
+        "Pragmatizm"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "İdealizm gerçekliğin temelini düşünsel veya tinsel bir ilkeye dayandırır."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Taoizmde evrenin temelinde \"Tao\" (yol) vardır; duyularla algılanan dünya gerçek sayılmaz."
     },
     {
       "id": 4,
-      "difficulty": "easy",
-      "category": "Varlık Felsefesi",
-      "question": "Varlığın hem madde hem ruh olmak üzere iki temel tözden oluştuğunu savunan görüş hangisidir?",
+      "question": "\"Hiçbir şey gerçekten var değildir; değer ve anlam da yoktur.\" diyen görüş aşağıdakilerden hangisidir?",
       "options": [
-        "Monizm",
-        "Materyalizm",
+        "Realizm",
         "İdealizm",
-        "Nihilizm",
-        "Düalizm"
+        "Düalizm",
+        "Egzistansiyalizm",
+        "Nihilizm"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Düalizm varlığı iki temel töz veya ilkeyle açıklar."
+      "solution": "Nihilizm (hiççilik) varlığı ve değerleri reddeder; Gorgias ilk temsilcilerden sayılır."
     },
     {
       "id": 5,
-      "difficulty": "easy",
-      "category": "Varlık Felsefesi",
-      "question": "Varlığın tek bir temel ilkeye dayandığını savunan görüşe ne denir?",
+      "question": "Herakleitos: \"Aynı nehirde iki kez yıkanılmaz.\"\nBu söz varlıkla ilgili aşağıdaki görüşlerden hangisini anlatır?",
       "options": [
-        "Nihilizm",
-        "Septisizm",
-        "Monizm",
-        "Düalizm",
-        "Plüralizm"
+        "Varlığın sürekli bir oluş içinde olduğunu",
+        "Varlığın hiçbir zaman değişmediğini",
+        "Varlığın yalnızca düşüncede bulunduğunu",
+        "Varlığın sayılardan oluştuğunu",
+        "Varlığın bilinemeyeceğini"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Monizm varlığın temelinde tek bir töz veya ilke bulunduğunu savunur."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Herakleitos'a göre her şey akar; değişmeyen tek şey değişimdir (logos düzenine göre)."
     },
     {
       "id": 6,
-      "difficulty": "easy",
-      "category": "Varlık Felsefesi",
-      "question": "Varlığın birden çok temel ilkeye dayandığını savunan görüş hangisidir?",
+      "question": "Platon'a göre duyularla algıladığımız varlıklar, değişmeyen ve kusursuz ideaların kopyalarıdır.\nBu görüş aşağıdakilerden hangisidir?",
       "options": [
-        "Plüralizm",
-        "Monizm",
+        "Materyalizm",
         "Düalizm",
-        "Determinizm",
-        "Rasyonalizm"
+        "Nihilizm",
+        "Fenomenalizm",
+        "İdealizm"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Plüralizm gerçekliği birden çok temel töz veya ilkeyle açıklar."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Asıl varlık idea olduğundan görüş idealisttir."
     },
     {
       "id": 7,
-      "difficulty": "medium",
-      "category": "Varlık Felsefesi",
-      "question": "Herakleitos'un varlık anlayışında öne çıkan düşünce hangisidir?",
+      "question": "Aristoteles'e göre form (biçim) maddeden ayrı bir dünyada değildir; varlık, madde ve formun birliğidir.\nBu görüş Platon'un hangi düşüncesine yöneltilmiş bir eleştiridir?",
       "options": [
-        "Gerçeklik yalnızca ideadır",
-        "Hiçbir şey var değildir",
-        "Bilgi yalnızca deneydir",
-        "Her şey değişir",
-        "Varlık değişmez"
+        "Duyuların yanıltıcı olabilmesi",
+        "Aklın bilgi kaynağı olması",
+        "İdeaların ayrı bir dünyada bulunması",
+        "Değişmeyen bir gerçekliğin olması",
+        "Ruhun insan için önemli olması"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Herakleitos evrendeki oluş ve değişimi temel kabul eder."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Aristoteles, özün nesnenin içinde bulunduğunu savunarak idealar dünyasının ayrılığını eleştirir."
     },
     {
       "id": 8,
-      "difficulty": "medium",
-      "category": "Varlık Felsefesi",
-      "question": "Parmenides'in varlık anlayışına göre hangisi doğrudur?",
+      "question": "Demokritos'a göre evren, bölünemeyen maddi parçacıklardan ve boşluktan oluşur; ruh da bu parçacıklardan meydana gelir.\nBu görüş aşağıdakilerden hangisine örnektir?",
       "options": [
-        "Varlık iki tözden oluşur",
-        "Varlık vardır ve değişmez",
-        "Her şey sürekli değişir",
-        "Varlık yalnızca maddedir",
-        "Hiçbir bilgi mümkün değildir"
+        "Materyalizm",
+        "İdealizm",
+        "Düalizm",
+        "Taoizm",
+        "Varoluşçuluk"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Parmenides gerçek varlığın bir ve değişmez olduğunu savunur."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Her şeyi maddeyle (atom) açıkladığı için materyalisttir."
     },
     {
       "id": 9,
-      "difficulty": "medium",
-      "category": "Varlık Felsefesi",
-      "question": "Varlığın insan bilincinden bağımsız olarak bulunduğunu savunan görüş hangisidir?",
+      "question": "Thomas Hobbes, düşünceyi de içinde olmak üzere her şeyi maddenin hareketiyle açıklar.\nBu görüşe karşıt olan yaklaşım aşağıdakilerden hangisidir?",
       "options": [
-        "İdealizm",
-        "Nihilizm",
-        "Septisizm",
-        "Solipsizm",
-        "Realizm"
+        "Atomların evreni oluşturduğunu savunan görüş",
+        "Varlığın temelinin düşünce olduğunu savunan görüş",
+        "Yalnızca maddenin var olduğunu savunan görüş",
+        "Ruhu maddeye indirgeyen görüş",
+        "Bilinci maddenin ürünü sayan görüş"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Realizm dış dünyanın zihinden bağımsız bir gerçekliğe sahip olduğunu savunur."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Karşıtı idealizmdir. Diğer seçenekler materyalizmin farklı ifadeleridir."
     },
     {
       "id": 10,
-      "difficulty": "medium",
-      "category": "Varlık Felsefesi",
-      "question": "Varlık felsefesinin temel sorularından biri hangisidir?",
+      "question": "Descartes'a göre ruhun özü düşünmek, maddenin özü yer kaplamaktır; bu iki töz birbirinden farklıdır.\nBu görüş aşağıdakilerden hangisidir?",
       "options": [
-        "Bilginin kaynağı nedir?",
-        "Devlet nasıl yönetilmelidir?",
-        "Varlık nedir?",
-        "Doğru davranış nedir?",
-        "Güzel nedir?"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Varlık felsefesi varlığın ne olduğu ve temel yapısı gibi sorularla ilgilenir."
-    },
-    {
-      "id": 11,
-      "difficulty": "medium",
-      "category": "Varlık Felsefesi",
-      "question": "Varlığı ele alırken bilim ile felsefe arasındaki fark hangisidir?",
-      "options": [
-        "Bilim varlığın var olduğunu kabul eder, felsefe bunu da sorgular",
-        "Bilim varlığı yadsır, felsefe kabul eder",
-        "İkisi de yalnızca deney yapar",
-        "Felsefe yalnızca canlıları inceler",
-        "Bilim varlığı bütün olarak, felsefe parça parça inceler"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Bilim varlığı veri olarak alıp parçalara ayırarak inceler; felsefe \"Varlık var mıdır?\" diye de sorar."
-    },
-    {
-      "id": 12,
-      "difficulty": "medium",
-      "category": "Varlık Felsefesi",
-      "question": "\"Düşünce, beynin bir ürünüdür.\" yargısı hangi filozofun görüşüne en yakındır?",
-      "options": [
-        "Platon",
-        "Hegel",
-        "Berkeley",
-        "La Mettrie",
-        "Gorgias"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "La Mettrie materyalisttir; zihinsel olayları maddeyle açıklar ve insanı makineye benzetir."
-    },
-    {
-      "id": 13,
-      "difficulty": "medium",
-      "category": "Varlık Felsefesi",
-      "question": "Platon'a göre duyularla algıladığımız dünya nasıldır?",
-      "options": [
-        "Tek gerçekliktir",
-        "İdeaların gölgesi, kopyasıdır",
-        "Yalnızca atomlardan oluşur",
-        "Hiçbir biçimde var değildir",
-        "Değişmez ve kusursuzdur"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Platon'da asıl gerçeklik idealar dünyasıdır; duyusal dünya onun yansımasıdır."
-    },
-    {
-      "id": 14,
-      "difficulty": "medium",
-      "category": "Varlık Felsefesi",
-      "question": "Ruh ve bedeni birbirine indirgenemeyen iki ayrı töz sayan filozof kimdir?",
-      "options": [
-        "Demokritos",
-        "Thales",
-        "Spinoza",
-        "Marx",
-        "Descartes"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Descartes düalisttir; düşünen töz ile yer kaplayan tözü ayırır."
-    },
-    {
-      "id": 15,
-      "difficulty": "hard",
-      "category": "Varlık Felsefesi",
-      "question": "Thales'in \"su\", Anaksimenes'in \"hava\" cevabını verdiği soru hangisidir?",
-      "options": [
-        "Doğru bilgi mümkün müdür?",
-        "Mutluluk nedir?",
-        "Evrenin ana maddesi (arkhe) nedir?",
-        "Devlet neden gereklidir?",
-        "Güzelin ölçütü nedir?"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "İlk filozoflar her şeyin kendisinden çıktığı ilk maddeyi, arkheyi aramıştır."
-    },
-    {
-      "id": 16,
-      "difficulty": "hard",
-      "category": "Varlık Felsefesi",
-      "question": "Empedokles varlığın temelinde toprak, su, hava ve ateşin bulunduğunu savunur. Bu görüş hangisine örnektir?",
-      "options": [
-        "Plüralizm",
         "Monizm",
         "Düalizm",
         "Nihilizm",
-        "İdealizm"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Varlığın temelinde ikiden çok unsur kabul eden görüş plüralizmdir (çokçuluk)."
-    },
-    {
-      "id": 17,
-      "difficulty": "hard",
-      "category": "Varlık Felsefesi",
-      "question": "\"Aynı ırmağa iki kez girilmez.\" sözüyle anlatılmak istenen nedir?",
-      "options": [
-        "Varlığın hiç değişmediği",
-        "Bilginin imkânsız olduğu",
-        "Irmakların tehlikeli olduğu",
-        "Varlığın sürekli değişim içinde olduğu",
-        "Varlığın ideadan ibaret olduğu"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Herakleitos bu sözle oluşu anlatır: İkinci girişte hem ırmak hem insan değişmiştir."
-    },
-    {
-      "id": 18,
-      "difficulty": "hard",
-      "category": "Varlık Felsefesi",
-      "question": "Elealı Zenon'un hareketin bir yanılsama olduğunu göstermeye çalışan paradoksları hangi görüşü destekler?",
-      "options": [
-        "Herakleitos'un oluş anlayışını",
-        "Parmenides'in değişmeyen varlık anlayışını",
-        "Demokritos'un atomculuğunu",
-        "Marx'ın materyalizmini",
-        "Empedokles'in çokçuluğunu"
+        "Materyalizm",
+        "Taoizm"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Zenon, hocası Parmenides'in \"varlık birdir ve değişmez\" görüşünü savunmuştur."
+      "solution": "Varlığı birbirine indirgenemeyen iki ilkeyle açıklayan görüş düalizmdir (ikicilik)."
     },
     {
-      "id": 19,
-      "difficulty": "hard",
-      "category": "Varlık Felsefesi",
-      "question": "\"Kimse bakmasa da dağlar orada durmaya devam eder.\" diyen kişi hangi görüştedir?",
+      "id": 11,
+      "question": "Hegel'e göre evrendeki gelişme, bir düşüncenin karşıtını doğurması ve ikisinin daha üst bir birlikte aşılmasıyla gerçekleşir.\nBu süreç aşağıdakilerin hangisinde doğru sıralanmıştır?",
       "options": [
-        "Nihilizm",
-        "Solipsizm",
-        "Öznel idealizm",
-        "Septisizm",
-        "Realizm"
+        "Antitez – Sentez – Tez",
+        "Sentez – Tez – Antitez",
+        "Tez – Sentez – Antitez",
+        "Sentez – Antitez – Tez",
+        "Tez – Antitez – Sentez"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Varlığın onu algılayan zihinden bağımsız var olduğunu savunan görüş realizmdir."
+      "solution": "Diyalektik süreçte sentez yeni bir teze dönüşür. Hegel varlığın temeline mutlak tini (geist) koyar."
     },
     {
-      "id": 20,
-      "difficulty": "hard",
-      "category": "Varlık Felsefesi",
-      "question": "Aristoteles'e göre bir heykelin yapıldığı mermer hangi nedene karşılık gelir?",
+      "id": 12,
+      "question": "Karl Marx, diyalektiği düşünceye değil maddi ve ekonomik koşullara dayandırmıştır.\nMarx'ın bu yaklaşımı aşağıdakilerden hangisidir?",
       "options": [
-        "Formel neden",
-        "Fail neden",
-        "Maddi neden",
-        "Ereksel neden",
-        "Rastlantısal neden"
+        "Mutlak idealizm",
+        "Diyalektik materyalizm",
+        "Varoluşçuluk",
+        "Fenomenoloji",
+        "Kritisizm"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Marx için belirleyici olan bilinç değil, maddi yaşam koşullarıdır."
+    },
+    {
+      "id": 13,
+      "question": "Husserl'e göre varlık, bilincin yöneldiği ve bilince görünen özdür.\nBu görüşe göre varlık aşağıdakilerden hangisidir?",
+      "options": [
+        "Atom",
+        "Fenomen",
+        "Mutlak tin",
+        "Oluş",
+        "İrade"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Fenomenolojide varlık, bilinçte beliren öz (fenomen) olarak ele alınır."
+    },
+    {
+      "id": 14,
+      "question": "Sartre'a göre bir makas, yapılmadan önce ustasının zihninde ne işe yarayacağı belli olarak tasarlanır. İnsan ise önce var olur, sonra kendini seçimleriyle oluşturur.\nBu görüşü özetleyen ifade aşağıdakilerden hangisidir?",
+      "options": [
+        "İnsanda öz varoluştan önce gelir.",
+        "İnsanın geleceği baştan belirlenmiştir.",
+        "İnsanda varoluş özden önce gelir.",
+        "İnsan ile nesneler arasında fark yoktur.",
+        "İnsan seçimlerinden sorumlu değildir."
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Dört nedende mermer maddi, heykelin biçimi formel, heykeltıraş fail, yapılış amacı ereksel nedendir."
+      "solution": "Egzistansiyalizme göre insan özünü kendi seçimleriyle yaratır, bu nedenle özgür ve sorumludur."
+    },
+    {
+      "id": 15,
+      "question": "Varoluşçu düşüncede insanın \"özgürlüğe mahkûm\" olması ne anlama gelir?",
+      "options": [
+        "Bütün eylemlerinin önceden belirlenmesi",
+        "Toplum kurallarını koyamaması",
+        "Bilgiye hiçbir zaman ulaşamaması",
+        "Doğayı bütünüyle denetleyebilmesi",
+        "Seçim yapmaktan ve sorumluluktan kaçamaması"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Seçmemek de bir seçimdir; insan yaptıklarının sorumluluğunu taşır."
+    },
+    {
+      "id": 16,
+      "question": "Varlığın temelinde birden çok ilke bulunduğunu savunan görüşe çokçuluk (plüralizm) denir.\nBuna göre,\nI. Empedokles'in toprak, su, hava ve ateş görüşü,\nII. Thales'in su görüşü,\nIII. Anaksimenes'in hava görüşü\nhangileri çokçuluğa örnektir?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Thales ve Anaksimenes tek ilke (arkhe) öne sürer; bu birciliktir. Empedokles dört temel öge kabul eder."
+    },
+    {
+      "id": 17,
+      "question": "Farabi, varlığı \"zorunlu varlık\" ve \"mümkün varlık\" olarak ikiye ayırır.\nBuna göre mümkün varlıkların özelliği aşağıdakilerden hangisidir?",
+      "options": [
+        "Var olmayı kendi özlerinden almaları",
+        "Başka her şeyin nedeni olmaları",
+        "Var olmak için başka bir nedene gerek duymaları",
+        "Hiçbir biçimde var olamamaları",
+        "Zorunlu varlığın da nedeni olmaları"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Zorunlu varlık (Tanrı) varlığını kendinden alır; mümkün varlıklar ona bağlıdır."
+    },
+    {
+      "id": 18,
+      "question": "Realizme (gerçekçilik) göre varlık için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "İnsan zihninden bağımsız olarak vardır.",
+        "Yalnızca insan onu düşündüğünde vardır.",
+        "Bütünüyle bir yanılsamadan oluşur.",
+        "Yalnızca kişisel algılardan oluşur.",
+        "Hiçbir biçimde bilinemez ve yoktur."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Realizm varlığın bilinçten bağımsız olarak var olduğunu savunur."
+    },
+    {
+      "id": 19,
+      "question": "Parmenides'e göre değişim, duyuların yanılgısıdır; varlık birdir ve değişmez.\nBu görüşün karşısında yer alan filozof aşağıdakilerden hangisidir?",
+      "options": [
+        "Platon",
+        "Zenon",
+        "Farabi",
+        "Herakleitos",
+        "Descartes"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Herakleitos varlığın özünün değişim olduğunu savunur. Zenon ise Parmenides'in öğrencisidir ve onu destekler."
+    },
+    {
+      "id": 20,
+      "question": "\"Dünya bir makine gibi mekanik yasalarla mı işler yoksa bir amaca mı yönelmiştir?\" sorusu varlık felsefesinin hangi problemiyle ilgilidir?",
+      "options": [
+        "Bilginin sınırlarının olup olmadığı",
+        "Devletin gerekli olup olmadığı",
+        "Güzelliğin göreceli olup olmadığı",
+        "Evrende amaçlılık olup olmadığı",
+        "Eylemlerin ahlaki olup olmadığı"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Mekanizm evreni neden – sonuç yasalarıyla, teleoloji (erekçilik) amaçlarla açıklar."
     }
   ]
 }

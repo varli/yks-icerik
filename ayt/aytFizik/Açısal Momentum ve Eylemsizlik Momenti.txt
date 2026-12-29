@@ -55,7 +55,7 @@
     <div class="highlight-box">
         <strong>⚠️ AÇISAL MOMENTUMUN KORUNUMU İLKESİ:</strong>
         <br>Bir sisteme dönme merkezine göre dışarıdan etki eden net bir dış tork yoksa ($\Sigma\tau_{dış} = 0$), sistemin toplam açısal momentumu kesinlikle değişmez, korunur: <b>L<sub>ilk</sub> = L<sub>son</sub> &rarr; I<sub>1</sub> . &omega;<sub>1</sub> = I<sub>2</sub> . &omega;<sub>2</sub></b>.
-        <br>• <i>Örnek:</i> Kollarını kapatan bir buz patencisinin kütlesi merkeze yaklaştığı için r küçülür, eylemsizlik momenti ($I$) azalır. Açısal momentum ($L$) korunmak zorunda olduğundan, sporcunun açısal hızı ($\omega$) artar ve daha hızlı dönmeye başlar. Bu esnada dışarıdan bir tork uygulanmadığı için yapılan net iş sıfırdır, ancak kas enerjisi harcandığı için dönme kinetik enerjisi artar.
+        <br>• <i>Örnek:</i> Kollarını kapatan bir buz patencisinin kütlesi merkeze yaklaştığı için r küçülür, eylemsizlik momenti ($I$) azalır. Açısal momentum ($L$) korunmak zorunda olduğundan, sporcunun açısal hızı ($\omega$) artar ve daha hızlı dönmeye başlar. Bu sırada dış tork sıfırdır; ancak sporcunun kasları kolları içeri çekerken iş yaptığı için dönme kinetik enerjisi artar.
     </div>
 
     <h2>3. KÜTLE ÇEKİM KUVVETİ VE KEPLER YASALARI</h2>
@@ -64,7 +64,7 @@
     <h3>Kepler'in Gezegen Yasaları (Üç Ana Kanun):</h3>
     <ol>
         <li><b>Yörüngeler Kanunu:</b> Tüm gezegenler, odaklarından birinde Güneş bulunan <b>eliptik yörüngelerde</b> hareket ederler.</li>
-        <li><b>Alanlar Kanunu:</b> Gezegeni Güneş'e bağlayan yarıçap vektörü, eşit zaman aralıklarında **eşit alanlar tarar**. (Gezegen Güneş'e yaklaştıkça kütle çekim kuvveti artar, hızlanır ve açısal hızı büyür; uzaklaştıkça yavaşlar. Açısal momentum ($L$) ise yörünge boyunca sabittir).</li>
+        <li><b>Alanlar Kanunu:</b> Gezegeni Güneş'e bağlayan yarıçap vektörü, eşit zaman aralıklarında <strong>eşit alanlar tarar</strong>. (Gezegen Güneş'e yaklaştıkça kütle çekim kuvveti artar, hızlanır ve açısal hızı büyür; uzaklaştıkça yavaşlar. Açısal momentum ($L$) ise yörünge boyunca sabittir).</li>
         <li><b>Periyotlar Kanunu:</b> Gezegenlerin yörünge yarıçaplarının ortalamasının (ortalama yarıçap $R$) küpünün, dolanım periyotlarının ($T$) karesine oranı tüm gezegenler için aynı sabite eşittir:
         <p style="text-align: center; font-weight: bold; margin: 10px 0;">R<sup>3</sup> / T<sup>2</sup> = Sabit</p></li>
     </ol>
@@ -103,7 +103,7 @@
         <div class="solution-box">
             <div class="solution-title">✓ Doğru Cevap: A</div>
             <b>Geniş Çözüm Analizi:</b> 
-            <br>• Çocuğa dönme eksenine göre dışarıdan etki eden net bir dış tork bulunmadığı için **açısal momentum (L) kesinlikle değişmez, korunur**.
+            <br>• Çocuğa dönme eksenine göre dışarıdan etki eden net bir dış tork bulunmadığı için <strong>açısal momentum (L) kesinlikle değişmez, korunur</strong>.
             <br>• Çocuk kollarını kapattığında vücut kütlesi dönme eksenine yaklaşır, yani ortalama yörünge yarıçapı ($r$) küçülür. Eylemsizlik momenti $I = m\cdot r^2$ bağıntısına bağlı olduğundan çocuğun eylemsizlik momenti (dönmeye karşı direnci) <b>azalır</b>.
             <br>• Açısal momentumun korunum denklemine bakalım: L = I . &omega; = Sabit. Açısal momentumun sabit kalabilmesi için, eylemsizlik momenti ($I$) azalırken açısal hızın ($\omega$) dengeli olarak <b>artması</b> gerekir. Çocuk aniden hızlanır.
         </div>
@@ -141,7 +141,7 @@
         <div class="solution-box">
             <div class="solution-title">✓ Doğru Cevap: A</div>
             <b>Geniş Çözüm Analizi:</b> 
-            <br>• Güneş'in gezegene uyguladığı kütle çekim kuvveti doğrultu olarak tam dönme merkezinden (Güneş'ten) geçtiği için sistemde net bir dış tork sıfırdır ($\tau = 0$). Bu yüzden gezegenin yörünge hareketi boyunca **açısal momentumu (L) kesinlikle değişmez**.
+            <br>• Güneş'in gezegene uyguladığı kütle çekim kuvveti doğrultu olarak tam dönme merkezinden (Güneş'ten) geçtiği için sistemde net bir dış tork sıfırdır ($\tau = 0$). Bu yüzden gezegenin yörünge hareketi boyunca <strong>açısal momentumu (L) kesinlikle değişmez</strong>.
             <br>• Gezegen Güneş'ten uzaklaştıkça yörünge yarıçapı ($r$) artar. Alanlar kanunu uyarınca, eşit zamanda eşit alan tarayabilmesi veya $L = m\cdot v\cdot r$ korunumunun sağlanabilmesi için mesafe ($r$) büyürken çizgisel süratin ($v$) <b>azalması</b> gerekir. Gezegen uzaklaştıkça yavaşlar.
         </div>
     </div>

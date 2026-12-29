@@ -235,7 +235,7 @@
             Pay ve paydadaki tüm ifadeleri ortak olan <span class="math">2</span> tabanına dönüştürerek çözüme başlayalım:
             <br/><br/>
             <strong>Pay kısmı için:</strong> 4 tane <span class="math">2<sup>18</sup></span> sayısının toplamı mevcuttur. Çarpmanın toplama üzerine dağılmasından yararlanalım:
-            <div class="math-block"><span class="math">2<sup>18</sup> + 2<sup>18</sup> + 20<sup>18</sup> + 2<sup>18</sup> = 4 &times; 2<sup>18</sup> = 2<sup>2</sup> &times; 2<sup>18</sup> = 2<sup>2+18</sup> = 2<sup>20</sup></span></div>
+            <div class="math-block"><span class="math">2<sup>18</sup> + 2<sup>18</sup> + 2<sup>18</sup> + 2<sup>18</sup> = 4 &times; 2<sup>18</sup> = 2<sup>2</sup> &times; 2<sup>18</sup> = 2<sup>2+18</sup> = 2<sup>20</sup></span></div>
             
             <strong>Payda kısmı için:</strong> Tabanları 2'nin kuvveti olarak yazalım:
             <ul>

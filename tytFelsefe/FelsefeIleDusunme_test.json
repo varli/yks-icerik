@@ -9,323 +9,283 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Felsefe ile Düşünme",
-      "question": "Bir düşüncenin kendi içinde çelişki barındırmamasına ne denir?",
+      "question": "\"Bütün insanlar ölümlüdür. Sokrates insandır. O hâlde Sokrates ölümlüdür.\"\nBu akıl yürütme aşağıdakilerden hangisidir?",
       "options": [
-        "Tutarlılık",
-        "Öznellik",
-        "Dogmatiklik",
-        "Sezgisellik",
-        "Görecelilik"
+        "Tümevarım",
+        "Analoji",
+        "Genelleme",
+        "Tümdengelim",
+        "Sezgi"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Tutarlılık, düşüncelerin kendi içinde çelişmemesidir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Genel bir önermeden özel bir sonuca ulaşılmıştır; öncüller doğruysa sonuç zorunlu olarak doğrudur."
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Felsefe ile Düşünme",
-      "question": "Bir görüşü desteklemek amacıyla sunulan gerekçelere ne ad verilir?",
+      "question": "\"Gördüğüm birinci, ikinci ve yüzüncü kuğu beyazdı. O hâlde bütün kuğular beyazdır.\"\nBu akıl yürütmeyle ilgili aşağıdakilerden hangisi doğrudur?",
       "options": [
-        "Dogma",
-        "Sezgi",
-        "Slogan",
-        "Argüman",
-        "Önyargı"
+        "Tümdengelimdir ve sonucu zorunludur.",
+        "Analojidir ve sonucu zorunludur.",
+        "Tümevarımdır ve sonucu olasıdır.",
+        "Tümevarımdır ve sonucu zorunludur.",
+        "Tümdengelimdir ve sonucu olasıdır."
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Argüman, bir iddiayı gerekçelendirmek amacıyla kullanılan öncül ve sonuçlardan oluşur."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Tek tek örneklerden genele gidilmiştir. Siyah kuğunun bulunması sonucu geçersiz kılabilir; bu nedenle sonuç kesin değildir."
     },
     {
       "id": 3,
-      "difficulty": "easy",
-      "category": "Felsefe ile Düşünme",
-      "question": "Doğruluğu veya yanlışlığı hakkında yargıda bulunulabilen cümleye ne denir?",
+      "question": "\"Dünya'da atmosfer ve su vardır, yaşam görülür. X gezegeninde de atmosfer ve su vardır. O hâlde X gezegeninde de yaşam olabilir.\"\nBu akıl yürütme aşağıdakilerden hangisidir?",
       "options": [
-        "Dilek",
-        "Önerme",
-        "Soru",
-        "Emir",
-        "Ünlem"
+        "Analoji",
+        "Tümdengelim",
+        "Tümevarım",
+        "Çelişki",
+        "Döngüsel akıl yürütme"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Önerme doğru ya da yanlış değer alabilen yargı bildiren ifadedir."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "İki şey arasındaki benzerliklerden yola çıkarak birinde bulunan özelliğin öbüründe de olabileceği sonucuna varılmıştır."
     },
     {
       "id": 4,
-      "difficulty": "easy",
-      "category": "Felsefe ile Düşünme",
-      "question": "Bir argümanda desteklenmeye çalışılan temel yargıya ne denir?",
+      "question": "Bir argümanda sonucu desteklemek için öne sürülen önermelere ne ad verilir?",
       "options": [
-        "Öncül",
+        "Sonuç",
         "Kavram",
-        "Soru",
-        "Tanım",
-        "Sonuç"
+        "Terim",
+        "Çelişki",
+        "Öncül"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Sonuç, öncüllerin desteklemek üzere ileri sürüldüğü yargıdır."
+      "solution": "Argüman, bir ya da daha çok öncül ve bunlara dayanan bir sonuçtan oluşur."
     },
     {
       "id": 5,
-      "difficulty": "easy",
-      "category": "Felsefe ile Düşünme",
-      "question": "Sonucu desteklemek için kullanılan yargılara ne ad verilir?",
+      "question": "I. Kapıyı kapatır mısın?\nII. Ankara bir ildir.\nIII. Keşke yağmur yağsa!\nBu cümlelerden hangileri önermedir?",
       "options": [
-        "Paradigma",
-        "Dogma",
-        "Öncül",
-        "Sonuç",
-        "Sentez"
+        "Yalnız I",
+        "Yalnız II",
+        "Yalnız III",
+        "I ve II",
+        "II ve III"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Öncüller argümanın sonucunu destekleyen gerekçelerdir."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Önerme, doğru ya da yanlış değer alabilen yargı bildiren cümledir. Soru ve dilek cümleleri önerme değildir."
     },
     {
       "id": 6,
-      "difficulty": "easy",
-      "category": "Felsefe ile Düşünme",
-      "question": "Felsefi düşüncenin soru sormaya ve sorgulamaya dayanması hangi özelliğini gösterir?",
+      "question": "Aşağıdaki argümanlardan hangisinde sonuç öncülden zorunlu olarak çıkar?",
       "options": [
-        "Sorgulayıcı olma",
-        "Dogmatik olma",
-        "Değişmez olma",
-        "Ezbere dayanma",
-        "Deneyselliğe indirgenme"
+        "Bütün kuşlar yumurtlar; serçe kuştur; serçe yumurtlar.",
+        "İki arkadaşım gözlüklü; herkes gözlüklüdür.",
+        "Dün yağmur yağdı; yarın da yağacaktır.",
+        "Ali çalışkandır; kardeşi de çalışkandır.",
+        "Bu elma tatlı; sepettekilerin hepsi tatlıdır."
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Felsefi düşünce hazır kabulleri sorgular ve gerekçelerini araştırır."
+      "solution": "Öncüller kabul edildiğinde sonuç reddedilemez; bu, geçerli bir tümdengelimdir."
     },
     {
       "id": 7,
-      "difficulty": "medium",
-      "category": "Felsefe ile Düşünme",
-      "question": "Felsefi düşüncenin konuları tek yönlü değil, farklı boyutlarıyla ele alması hangi özelliğidir?",
+      "question": "\"Bütün balıklar uçar. Hamsi balıktır. O hâlde hamsi uçar.\"\nBu argümanla ilgili aşağıdakilerden hangisi söylenebilir?",
       "options": [
-        "Kesin olma",
-        "Deneysel olma",
-        "Yerel olma",
-        "Bütüncül olma",
-        "Dogmatik olma"
+        "Geçersizdir ve bütün öncülleri doğrudur.",
+        "Geçerlidir ve sonucu gerçeğe uygundur.",
+        "Geçersizdir çünkü sonucu yanlıştır.",
+        "Tümevarımdır ve sonucu olasıdır.",
+        "Geçerlidir ancak bir öncülü yanlıştır."
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Felsefi düşünce problemleri farklı yönleriyle ve bütünlük içinde değerlendirmeye çalışır."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Geçerlilik biçimle ilgilidir: sonuç öncüllerden zorunlu çıkar. \"Bütün balıklar uçar\" öncülü ise gerçeğe uygun değildir."
     },
     {
       "id": 8,
-      "difficulty": "medium",
-      "category": "Felsefe ile Düşünme",
-      "question": "Bir kavramın anlamını belirginleştirmek için yapılan açıklamaya ne denir?",
+      "question": "\"Bu düşünce doğrudur çünkü ünlü bir oyuncu öyle söylüyor.\"\nBu ifadedeki akıl yürütme hatası aşağıdakilerden hangisidir?",
       "options": [
-        "Paradoks",
-        "Tanım",
-        "Argüman",
-        "Çıkarım",
-        "Önerme"
+        "Döngüsel akıl yürütme",
+        "Aceleci genelleme",
+        "Uzman olmayan otoriteye başvurma",
+        "Kişiye saldırma",
+        "Sahte ikilem oluşturma"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Tanım, bir kavramın ne anlama geldiğini belirlemeye yönelik açıklamadır."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Kişinin ünlü olması, söylediğinin doğru olduğuna kanıt değildir."
     },
     {
       "id": 9,
-      "difficulty": "medium",
-      "category": "Felsefe ile Düşünme",
-      "question": "Birden fazla önermeden hareketle yeni bir yargıya ulaşmaya ne denir?",
+      "question": "\"Onun ekonomi hakkındaki görüşlerine güvenmeyin; zaten çok dağınık bir insan.\"\nBu ifadede yapılan hata aşağıdakilerden hangisidir?",
       "options": [
-        "Tanım",
-        "Soru",
-        "Kavram",
-        "Betimleme",
-        "Çıkarım"
+        "Görüş yerine kişiyi hedef almak",
+        "Çok az örnekten genelleme yapmak",
+        "Sonucu öncül olarak kullanmak",
+        "Yalnızca iki seçenek sunmak",
+        "Çoğunluğun görüşüne dayanmak"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Çıkarım, öncüllerden mantıksal olarak bir sonuca ulaşma işlemidir."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Argüman çürütülmemiş, kişinin ilgisiz bir özelliğine saldırılmıştır (ad hominem)."
     },
     {
       "id": 10,
-      "difficulty": "medium",
-      "category": "Felsefe ile Düşünme",
-      "question": "Felsefi tartışmada karşıt görüşlerin gerekçeleriyle değerlendirilmesi hangi tutumu gerektirir?",
+      "question": "\"Bu kitap iyidir çünkü kaliteli bir kitaptır; kalitelidir çünkü iyidir.\"\nBu ifadedeki yanlış aşağıdakilerden hangisidir?",
       "options": [
-        "Dogmatizm",
-        "Taklit",
-        "Eleştirel düşünme",
-        "Körü körüne kabul",
-        "Önyargı"
+        "Yanlış neden",
+        "Döngüsel akıl yürütme",
+        "Kişiye saldırı",
+        "Duygulara başvurma",
+        "Zayıf benzetme"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Eleştirel düşünme iddiaları ve gerekçeleri sorgulayıp değerlendirmeyi gerektirir."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Kanıtlanması gereken sonuç öncül olarak kullanılmıştır."
     },
     {
       "id": 11,
-      "difficulty": "medium",
-      "category": "Felsefe ile Düşünme",
-      "question": "\"Hiçbir genelleme doğru değildir.\" sözü neden sorunludur?",
+      "question": "\"Kendi içinde çelişmeyen, birbiriyle uyumlu düşünceler\" aşağıdaki kavramlardan hangisiyle ifade edilir?",
       "options": [
-        "Kendisi de bir genelleme olduğu için kendisiyle çelişir",
-        "Bir soru cümlesi olduğu için",
-        "Çok uzun olduğu için",
-        "Duygu bildirdiği için",
-        "Deneyle kanıtlandığı için"
+        "Gerçeklik",
+        "Olgusallık",
+        "Öznellik",
+        "Görelilik",
+        "Tutarlılık"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Söz doğru kabul edilirse kendisi de yanlış olur; bu bir iç tutarsızlıktır."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Tutarlılık, önermelerin birbiriyle çelişmemesidir."
     },
     {
       "id": 12,
-      "difficulty": "medium",
-      "category": "Felsefe ile Düşünme",
-      "question": "\"Bütün insanlar ölümlüdür. Sokrates insandır. O hâlde Sokrates ölümlüdür.\" akıl yürütmesinin sonucu hangisidir?",
+      "question": "\"Masanın üstünde bir kalem vardır.\" önermesi, masada gerçekten kalem varsa doğrudur.\nBuna göre gerçeklik ile doğruluk arasındaki ilişki aşağıdakilerin hangisinde doğru verilmiştir?",
       "options": [
-        "Bütün insanlar ölümlüdür",
-        "Sokrates insandır",
-        "İnsanlar Sokrates'tir",
-        "Sokrates ölümlüdür",
-        "Sokrates filozoftur"
+        "Doğruluk varlığın, gerçeklik önermenin özelliğidir.",
+        "İkisi de yalnızca nesnelerin özelliğidir.",
+        "İkisi de yalnızca önermelerin özelliğidir.",
+        "Gerçeklik varlığın, doğruluk önermenin özelliğidir.",
+        "İkisi arasında hiçbir ilişki yoktur."
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "\"O hâlde\" ifadesinden sonra gelen yargı sonuçtur; diğer ikisi öncüldür."
+      "solution": "Kalemin varlığı gerçekliktir. Doğruluk, bu gerçekliği dile getiren önermeye ilişkin bir değerdir."
     },
     {
       "id": 13,
-      "difficulty": "medium",
-      "category": "Felsefe ile Düşünme",
-      "question": "Aşağıdaki cümlelerden hangisi bir önermedir?",
+      "question": "Bir düşüncenin gerekçelerle desteklenerek savunulmasına ne ad verilir?",
       "options": [
-        "Kapıyı kapat!",
-        "Ankara, Türkiye'nin başkentidir.",
-        "Yarın gelecek misin?",
-        "Keşke yaz gelse!",
-        "Eyvah!"
+        "Betimleme",
+        "Temellendirme",
+        "Çelişme",
+        "Sezme",
+        "Adlandırma"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Yalnızca doğru ya da yanlış denebilen yargı cümleleri önermedir; emir, soru, dilek ve ünlem değildir."
+      "solution": "Felsefede görüşler akla uygun gerekçelerle temellendirilir."
     },
     {
       "id": 14,
-      "difficulty": "medium",
-      "category": "Felsefe ile Düşünme",
-      "question": "Tek tek gözlemlerden genel bir yargıya ulaşan akıl yürütme türü hangisidir?",
+      "question": "Bir hukukçu \"adalet\" sözcüğünü kullanırken bir başkası bu sözcükten \"herkese eşit pay\" anlamını, diğeri \"herkese hak ettiği kadar\" anlamını çıkarmaktadır.\nBu tartışmanın verimli olabilmesi için öncelikle ne yapılmalıdır?",
       "options": [
-        "Tümdengelim",
-        "Analoji",
-        "Diyalektik",
-        "Sezgi",
-        "Tümevarım"
+        "Tartışmadan bütünüyle vazgeçilmelidir.",
+        "Çoğunluğun görüşü doğru sayılmalıdır.",
+        "Kavramın anlamı açık hâle getirilmelidir.",
+        "Konu deneyle sınanmalıdır.",
+        "Farklı görüşler yasaklanmalıdır."
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Tümevarım özelden genele gider; tümdengelim ise genelden özele iner."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Kavramların belirsiz kullanılması anlaşmazlığa yol açar; felsefe kavram çözümlemesine önem verir."
     },
     {
       "id": 15,
-      "difficulty": "hard",
-      "category": "Felsefe ile Düşünme",
-      "question": "\"Dünya'da su ve yaşam var. Mars'ta da su izleri var. Öyleyse Mars'ta da yaşam olabilir.\" akıl yürütmesi hangisidir?",
+      "question": "Varlıkların ortak özelliklerini taşıyan zihinsel tasarıma ve bu tasarımın dildeki karşılığına sırasıyla ne ad verilir?",
       "options": [
-        "Tümdengelim",
-        "Kıyas",
-        "Analoji",
-        "Paradoks",
-        "Tanım"
+        "Terim – Kavram",
+        "Önerme – Öncül",
+        "Kavram – Terim",
+        "Öncül – Sonuç",
+        "Sonuç – Önerme"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "İki şey arasındaki benzerlikten yola çıkarak sonuca varmak analojidir (benzetme)."
+      "solution": "Kavram zihindeki tasarımdır; terim onun dildeki ifadesidir."
     },
     {
       "id": 16,
-      "difficulty": "hard",
-      "category": "Felsefe ile Düşünme",
-      "question": "Karl Jaspers'in \"Felsefe yolda olmaktır.\" sözü felsefenin hangi yönünü vurgular?",
+      "question": "Wittgenstein'ın \"Dilimin sınırları, dünyamın sınırlarıdır.\" sözüyle aşağıdakilerden hangisi vurgulanmaktadır?",
       "options": [
-        "Arayışın sürekli ve bitmemiş olması",
-        "Kesin sonuçlara ulaşması",
-        "Yalnızca geçmişle ilgilenmesi",
-        "Deneye dayanması",
-        "Pratik fayda sağlaması"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Söz, felsefede cevaplardan çok süren sorgulamanın önemli olduğunu anlatır."
-    },
-    {
-      "id": 17,
-      "difficulty": "hard",
-      "category": "Felsefe ile Düşünme",
-      "question": "Bir filozofun insanı yalnızca biyolojik değil; ahlaki, toplumsal ve tarihsel yönleriyle birlikte ele alması felsefenin hangi özelliğini gösterir?",
-      "options": [
-        "Öznelliği",
-        "Kesinliği",
-        "Deneyselliği",
-        "Bütünlük arayışı",
-        "Birikimli ilerlemesi"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Felsefe konuyu parçalara ayırıp bırakmaz; yönleri arasındaki ilişkiyi bütün olarak kavramaya çalışır."
-    },
-    {
-      "id": 18,
-      "difficulty": "hard",
-      "category": "Felsefe ile Düşünme",
-      "question": "\"Bekâr, evlenmemiş kişidir.\" cümlesi aşağıdakilerden hangisine örnektir?",
-      "options": [
-        "Argüman",
-        "Tanım",
-        "Çelişki",
-        "Tümevarım",
-        "Öngörü"
+        "Bütün dillerin aynı kökenden geldiği",
+        "Düşünme ile dilin sıkı ilişkisi",
+        "Dünyanın yalnızca duyularla bilindiği",
+        "Dilin düşünceye hiç etkisi olmadığı",
+        "Çok dil bilmenin gereksiz olduğu"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Cümle bir kavramın ne anlama geldiğini açıklar; gerekçe ya da çıkarım içermez."
+      "solution": "İnsanın dünyayı kavrayıp anlatması dilin olanaklarıyla ilişkilidir."
     },
     {
-      "id": 19,
-      "difficulty": "hard",
-      "category": "Felsefe ile Düşünme",
-      "question": "\"Bütün kuşlar uçar. Penguen kuştur. O hâlde penguen uçar.\" akıl yürütmesi için hangisi doğrudur?",
+      "id": 17,
+      "question": "Aşağıdaki akıl yürütmelerden,\nI. \"Bütün metaller iletkendir, bakır metaldir; bakır iletkendir.\"\nII. \"Demir, bakır, çinko iletkendir; bütün metaller iletkendir.\"\nIII. \"Ayşe, annesi gibi uzun boyludur; onun gibi müziği de sevebilir.\"\nhangileri kesin olmayan, olası sonuç verir?",
       "options": [
-        "Geçersizdir ama öncülleri doğrudur",
-        "Hem geçerli hem öncülleri doğrudur",
-        "Bir tümevarımdır",
-        "Sonucu öncüllerinden çıkmaz",
-        "Geçerlidir ama ilk öncülü yanlıştır"
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "II ve III"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Sonuç öncüllerden zorunlu olarak çıkar, yani biçimce geçerlidir; ancak \"Bütün kuşlar uçar.\" yargısı yanlıştır."
+      "solution": "I tümdengelimdir, sonucu zorunludur. II tümevarım, III analojidir; sonuçları olasıdır."
+    },
+    {
+      "id": 18,
+      "question": "Bir öğrenci \"Ya bizimle aynı düşünürsün ya da düşmanımızsın.\" sözünü eleştirirken başka olasılıkların göz ardı edildiğini belirtmiştir.\nÖğrencinin fark ettiği yanlış aşağıdakilerden hangisidir?",
+      "options": [
+        "Sahte ikilem",
+        "Döngüsellik",
+        "Yanlış benzetme",
+        "Kişiye saldırı",
+        "Aceleci genelleme"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "İkiden çok olasılık varken yalnızca iki seçenek sunulmuştur."
+    },
+    {
+      "id": 19,
+      "question": "Felsefi bir metni anlamak için aşağıdakilerden hangisi öncelikle yapılmalıdır?",
+      "options": [
+        "Yazarın görüşünü metni okumadan bütünüyle reddetmek",
+        "Metindeki kavramları ezberleyip geçmek",
+        "Metnin yalnızca son cümlesini okumak",
+        "Metnin sorusunu, savını ve gerekçelerini belirlemek",
+        "Metni kendi inancına göre değiştirmek"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Problem, sav (tez) ve gerekçelerin bulunması metnin çözümlenmesini sağlar."
     },
     {
       "id": 20,
-      "difficulty": "hard",
-      "category": "Felsefe ile Düşünme",
-      "question": "Bir haberi paylaşmadan önce kaynağını ve kanıtlarını araştıran kişi hangi tutumu sergiler?",
+      "question": "\"Üç gün üst üste geç kaldı; o hâlde her zaman geç kalır.\"\nBu ifadedeki akıl yürütme hatası aşağıdakilerden hangisidir?",
       "options": [
-        "Dogmatizm",
-        "Otoriteye boyun eğme",
-        "Eleştirel düşünme",
-        "Taklitçilik",
-        "Kadercilik"
+        "Döngüsel akıl yürütme",
+        "Kişiye saldırı",
+        "Otoriteye başvurma",
+        "Aceleci genelleme",
+        "Sahte ikilem"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Bilgiyi olduğu gibi kabul etmeyip dayanaklarını sınamak eleştirel düşünmedir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Yetersiz sayıda örnekten genel bir sonuca ulaşılmıştır."
     }
   ]
 }

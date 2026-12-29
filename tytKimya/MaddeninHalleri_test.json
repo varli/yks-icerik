@@ -9,323 +9,285 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Maddenin Halleri",
-      "question": "Belirli şekil ve hacme sahip madde hâli hangisidir?",
+      "question": "Katı tanecikleri düzenli bir yapıda dizilmiş olan maddelere kristal katı denir.\nAşağıdakilerden hangisi kristal katı değildir?",
       "options": [
-        "Buhar",
-        "Katı",
-        "Sıvı",
-        "Gaz",
-        "Plazma"
+        "Cam",
+        "Sofra tuzu",
+        "Elmas",
+        "Bakır",
+        "Buz"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Katılar belirli şekil ve hacme sahiptir."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Cam amorf katıdır; tanecikleri düzensizdir ve belirli bir erime noktası yoktur."
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Maddenin Halleri",
-      "question": "Belirli hacmi olup bulunduğu kabın şeklini alan madde hâli hangisidir?",
+      "question": "Aşağıdaki kristal katı türü – örnek eşleştirmelerinden hangisi yanlıştır?",
       "options": [
-        "Gaz",
-        "Plazma",
-        "Kristal",
-        "Sıvı",
-        "Katı"
+        "İyonik – NaCl",
+        "Moleküler – Buz",
+        "Kovalent – Kuvars",
+        "Metalik – Elmas",
+        "Metalik – Demir"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Sıvılar belirli hacme sahipken kabın şeklini alır."
+      "solution": "Elmas, karbon atomlarının kovalent bağlarla bağlandığı kovalent kristaldir."
     },
     {
       "id": 3,
-      "difficulty": "easy",
-      "category": "Maddenin Halleri",
-      "question": "Bulunduğu kabın tamamını dolduran ve kolay sıkıştırılabilen hâl hangisidir?",
+      "question": "Aynı sıcaklıkta bal, sudan daha yavaş akar.\nBu farklılık hangi özellikle açıklanır?",
       "options": [
-        "Gaz",
-        "Katı",
-        "Sıvı",
-        "Kristal",
-        "Amorf katı"
+        "Buhar basıncı",
+        "Yüzey gerilimi",
+        "Viskozite",
+        "Kaynama noktası",
+        "Buharlaşma hızı"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Gazların belirli şekil ve hacmi yoktur."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Viskozite akmaya karşı dirençtir; balın viskozitesi suyunkinden büyüktür."
     },
     {
       "id": 4,
-      "difficulty": "easy",
-      "category": "Maddenin Halleri",
-      "question": "Katının sıvıya dönüşmesine ne denir?",
+      "question": "Bir sıvının viskozitesiyle ilgili,\nI. Sıcaklık arttıkça genellikle azalır.\nII. Moleküller arası etkileşim güçlendikçe artar.\nIII. Sıvının miktarı arttıkça artar.\nyargılarından hangileri doğrudur?",
       "options": [
-        "Süblimleşme",
-        "Kırağılaşma",
-        "Erime",
-        "Donma",
-        "Yoğuşma"
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Katıdan sıvıya geçiş erimedir."
+      "solution": "Viskozite sıvının cinsine ve sıcaklığa bağlıdır; sıvının miktarına bağlı değildir."
     },
     {
       "id": 5,
-      "difficulty": "easy",
-      "category": "Maddenin Halleri",
-      "question": "Sıvının katıya dönüşmesine ne denir?",
+      "question": "Deniz düzeyinde 100 °C'de kaynayan saf su, yüksek bir dağda daha düşük sıcaklıkta kaynar.\nBunun nedeni aşağıdakilerden hangisidir?",
       "options": [
-        "Erime",
-        "Buharlaşma",
-        "Yoğuşma",
-        "Süblimleşme",
-        "Donma"
+        "Yükseklerde suyun saflığının artması",
+        "Yükseklerde dış basıncın daha düşük olması",
+        "Yükseklerde suyun kütlesinin azalması",
+        "Yükseklerde ısıtıcının daha güçlü olması",
+        "Yükseklerde suyun öz ısısının sıfır olması"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Sıvıdan katıya geçiş donmadır."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Sıvı, buhar basıncı dış basınca eşit olunca kaynar. Dış basınç düşükse bu eşitlik daha düşük sıcaklıkta sağlanır."
     },
     {
       "id": 6,
-      "difficulty": "easy",
-      "category": "Maddenin Halleri",
-      "question": "Sıvının gaz hâline geçmesine ne denir?",
+      "question": "Buharlaşma ve kaynamayla ilgili aşağıdakilerden hangisi yanlıştır?",
       "options": [
-        "Erime",
-        "Buharlaşma",
-        "Yoğuşma",
-        "Donma",
-        "Kırağılaşma"
+        "Buharlaşma her sıcaklıkta olur.",
+        "Sıcaklık arttıkça buharlaşma hızlanır.",
+        "Kaynama sabit basınçta belirli sıcaklıkta olur.",
+        "Kaynama yalnızca sıvının yüzeyinde olur.",
+        "Buharlaşma sırasında çevreden ısı alınır."
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Sıvı yüzeyinden gaz hâline geçiş buharlaşmadır."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Kaynama sıvının her yerinde olur; yüzeyde gerçekleşen buharlaşmadır."
     },
     {
       "id": 7,
-      "difficulty": "medium",
-      "category": "Maddenin Halleri",
-      "question": "Gazın sıvıya dönüşmesine ne denir?",
+      "question": "Bir öğrenci ıslak bir havluyu beş farklı ortamda kurutmayı denemiştir.\nHavlunun en geç kuruması beklenen ortam aşağıdakilerden hangisidir?",
       "options": [
-        "Erime",
-        "Süblimleşme",
-        "Donma",
-        "Yoğuşma",
-        "Buharlaşma"
+        "Serin, nemli ve rüzgârsız",
+        "Sıcak, kuru ve rüzgârlı",
+        "Sıcak, kuru ve rüzgârsız",
+        "Serin, kuru ve rüzgârlı",
+        "Sıcak, nemli ve rüzgârlı"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Gazdan sıvıya hâl değişimi yoğuşmadır."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Buharlaşma; sıcaklık ve rüzgâr arttıkça hızlanır, havadaki nem arttıkça yavaşlar."
     },
     {
       "id": 8,
-      "difficulty": "medium",
-      "category": "Maddenin Halleri",
-      "question": "Katının doğrudan gaz hâline geçmesine ne denir?",
+      "question": "Aynı sıcaklıkta su, etil alkol ve eterin buhar basınçları arasında eter > etil alkol > su ilişkisi vardır.\nBu sıvıların aynı dış basınçtaki kaynama noktaları arasındaki ilişki aşağıdakilerden hangisidir?",
       "options": [
-        "Süblimleşme",
-        "Kırağılaşma",
-        "Yoğuşma",
-        "Donma",
-        "Erime"
+        "Eter > Etil alkol > Su",
+        "Su > Etil alkol > Eter",
+        "Etil alkol > Su > Eter",
+        "Su > Eter > Etil alkol",
+        "Su = Etil alkol = Eter"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Katıdan doğrudan gaza geçiş süblimleşmedir."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Aynı sıcaklıkta buhar basıncı büyük olan sıvı daha uçucudur ve daha düşük sıcaklıkta kaynar."
     },
     {
       "id": 9,
-      "difficulty": "medium",
-      "category": "Maddenin Halleri",
-      "question": "Gazın doğrudan katıya dönüşmesine ne denir?",
+      "question": "Gazlarla ilgili aşağıdakilerden hangisi yanlıştır?",
       "options": [
-        "Erime",
-        "Kaynama",
-        "Kırağılaşma",
-        "Süblimleşme",
-        "Buharlaşma"
+        "Bulundukları kabı doldururlar.",
+        "Sıkıştırılabilirler.",
+        "Belirli bir hacimleri vardır.",
+        "Birbirleriyle türdeş karışırlar.",
+        "Tanecikleri gelişigüzel hareket eder."
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Gazdan doğrudan katıya geçiş kırağılaşmadır."
+      "solution": "Gazların belirli şekli ve hacmi yoktur; bulundukları kabın hacmini alırlar."
     },
     {
       "id": 10,
-      "difficulty": "medium",
-      "category": "Maddenin Halleri",
-      "question": "Buharlaşma sıvının hangi kısmında gerçekleşebilir?",
+      "question": "Sabit hacimli kapalı bir kaptaki gaz ısıtılırsa gazın basıncı artar.\nBunun nedeni aşağıdakilerden hangisidir?",
       "options": [
-        "Yalnız tabanında",
-        "Yalnız ortasında",
-        "Sadece kaynama noktasında",
-        "Hiçbir yerinde",
-        "Yüzeyinde"
+        "Taneciklerin sayısının artması",
+        "Taneciklerin hacminin büyümesi",
+        "Taneciklerin kaba daha sık ve hızlı çarpması",
+        "Kabın hacminin küçülmesi",
+        "Taneciklerin kütlesinin artması"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Buharlaşma her sıcaklıkta sıvının yüzeyinden gerçekleşebilir."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Sıcaklık artınca taneciklerin ortalama kinetik enerjisi artar; kabın çeperine daha hızlı ve sık çarparlar."
     },
     {
       "id": 11,
-      "difficulty": "medium",
-      "category": "Maddenin Halleri",
-      "question": "Aşağıdakilerden hangisi amorf katıdır?",
+      "question": "127 °C'deki bir gazın mutlak sıcaklığı kaç kelvindir?",
       "options": [
-        "Yemek tuzu",
-        "Cam",
-        "Elmas",
-        "Şeker kristali",
-        "Demir"
+        "146",
+        "227",
+        "254",
+        "373",
+        "400"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Camın tanecikleri düzensizdir ve belirli bir erime noktası yoktur; diğerleri kristal katıdır."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "K = 127 + 273 = 400 K."
     },
     {
       "id": 12,
-      "difficulty": "medium",
-      "category": "Maddenin Halleri",
-      "question": "Sıvılarda viskozite (akmaya karşı direnç) için hangisi doğrudur?",
+      "question": "Basıncı 1 atm olan bir gazın basıncı kaç mmHg'dır?",
       "options": [
-        "Sıcaklık arttıkça genellikle artar",
-        "Tüm sıvılarda aynıdır",
-        "Suyunki baldan büyüktür",
-        "Sıcaklık arttıkça genellikle azalır",
-        "Yalnızca gazlarda görülür"
+        "76",
+        "100",
+        "101",
+        "760",
+        "1000"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Isınan balın daha kolay akması buna örnektir."
+      "solution": "1 atm = 760 mmHg = 76 cmHg'dır."
     },
     {
       "id": 13,
-      "difficulty": "medium",
-      "category": "Maddenin Halleri",
-      "question": "Sabit sıcaklıkta kapalı bir gazın hacmi yarıya indirilirse basıncı nasıl değişir?",
+      "question": "Sıcaklık – zaman grafiğine göre −10 °C'deki saf bir katı düzenli ısıtılmakta; 5-15. dakikalar arasında sıcaklığı 20 °C'de, 25-40. dakikalar arasında 80 °C'de sabit kalmaktadır.\nMaddenin 20. dakikadaki hâli aşağıdakilerden hangisidir?",
       "options": [
-        "2 katına çıkar",
-        "Yarıya iner",
-        "Değişmez",
-        "4 katına çıkar",
-        "Sıfır olur"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Sabit sıcaklıkta P·V sabittir; hacim yarıya inerse basınç iki katı olur."
-    },
-    {
-      "id": 14,
-      "difficulty": "medium",
-      "category": "Maddenin Halleri",
-      "question": "Katı hâlden sıvı hâle geçen saf bir madde için aşağıdakilerden hangisi doğrudur?",
-      "options": [
-        "Dışarıya ısı verir",
-        "Kimyasal yapısı değişir",
-        "Dışarıdan ısı alır",
-        "Kütlesi azalır",
-        "Taneciklerinin düzeni artar"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Erime endotermiktir; madde aynı kalır, tanecikler daha düzensiz olur."
-    },
-    {
-      "id": 15,
-      "difficulty": "hard",
-      "category": "Maddenin Halleri",
-      "question": "Kışın yollara tuz dökülmesinin nedeni hangisidir?",
-      "options": [
-        "Suyun donma noktasını yükseltmek",
-        "Buzun rengini değiştirmek",
-        "Yolun özkütlesini artırmak",
-        "Suyun buharlaşmasını önlemek",
-        "Suyun donma noktasını düşürmek"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Tuzlu su, saf sudan daha düşük sıcaklıkta donar."
-    },
-    {
-      "id": 16,
-      "difficulty": "hard",
-      "category": "Maddenin Halleri",
-      "question": "Islak çamaşırların aşağıdaki havalardan hangisinde en çabuk kuruması beklenir?",
-      "options": [
-        "Soğuk, durgun ve nemli",
-        "Sıcak, rüzgârlı ve kuru",
-        "Sıcak, durgun ve nemli",
-        "Soğuk, rüzgârlı ve nemli",
-        "Soğuk, durgun ve kuru"
+        "Katı",
+        "Sıvı",
+        "Gaz",
+        "Katı – sıvı",
+        "Sıvı – gaz"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Sıcaklık ve rüzgâr buharlaşmayı hızlandırır; havadaki nem ise yavaşlatır."
+      "solution": "5-15. dakikalarda madde erir, 25-40. dakikalarda kaynar. İkisi arasındaki 20. dakikada tümüyle sıvıdır.",
+      "image": "gorseller/tytKimya/haller-13.png",
+      "imageQuestion": "Düzenli ısıtılan saf bir katının sıcaklık – zaman grafiği verilmiştir. Maddenin 20. dakikadaki hâli aşağıdakilerden hangisidir?"
     },
     {
-      "id": 17,
-      "difficulty": "hard",
-      "category": "Maddenin Halleri",
-      "question": "Soğuk içecek bardağının dışında su damlacıkları oluşmasının nedeni hangisidir?",
-      "options": [
-        "Bardağın su sızdırması",
-        "İçeceğin buharlaşması",
-        "Camın erimesi",
-        "Havadaki su buharının yoğuşması",
-        "Buzun süblimleşmesi"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Havadaki su buharı soğuk yüzeyde ısı kaybederek sıvılaşır."
-    },
-    {
-      "id": 18,
-      "difficulty": "hard",
-      "category": "Maddenin Halleri",
-      "question": "Naftalinin dolapta zamanla küçülmesi hangi olaya örnektir?",
+      "id": 14,
+      "question": "Naftalinin zamanla küçülmesi ve kuru buzun sıvılaşmadan gaza dönüşmesi hangi hâl değişimine örnektir?",
       "options": [
         "Süblimleşme",
         "Erime",
+        "Kırağılaşma",
         "Yoğuşma",
-        "Donma",
-        "Çözünme"
+        "Buharlaşma"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Naftalin sıvı hâle geçmeden doğrudan gaza dönüşür."
+      "solution": "Katının sıvılaşmadan doğrudan gaz hâline geçmesi süblimleşmedir. Tersi kırağılaşmadır."
     },
     {
-      "id": 19,
-      "difficulty": "hard",
-      "category": "Maddenin Halleri",
-      "question": "25 °C sıcaklıktaki havada en çok 20 g/m³ su buharı bulunabilir. Havada 10 g/m³ su buharı varsa bağıl nem yüzde kaçtır?",
+      "id": 15,
+      "question": "I. Erime\nII. Yoğuşma\nIII. Süblimleşme\nBu hâl değişimlerinden hangileri gerçekleşirken madde çevreden ısı alır?",
       "options": [
-        "10",
-        "20",
-        "50",
-        "25",
-        "200"
+        "Yalnız I",
+        "Yalnız III",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Bağıl nem = (bulunan/en çok bulunabilen)×100 = (10/20)×100 = %50."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Erime ve süblimleşme ısı alan, yoğuşma ısı veren olaydır."
     },
     {
-      "id": 20,
-      "difficulty": "hard",
-      "category": "Maddenin Halleri",
-      "question": "Deniz seviyesinden yüksek bir dağa çıkıldığında suyun kaynama noktası nasıl değişir ve neden?",
+      "id": 16,
+      "question": "Hava sıcaklığı 25 °C iken havadaki nemin fazla olması insanın sıcaklığı daha yüksek hissetmesine yol açar.\nBunun nedeni aşağıdakilerden hangisidir?",
       "options": [
-        "Yükselir; dış basınç azalır",
-        "Düşer; dış basınç artar",
-        "Yükselir; hava soğuktur",
-        "Değişmez; su saftır",
-        "Düşer; dış basınç azalır"
+        "Vücudun daha az ısı üretmesi",
+        "Havanın öz ısısının sıfır olması",
+        "Terin donma noktasının düşmesi",
+        "Havadaki oksijenin artması",
+        "Terin buharlaşmasının yavaşlaması"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Sıvı, buhar basıncı dış basınca eşit olunca kaynar; yüksekte dış basınç düşüktür."
+      "solution": "Nemli havada ter yavaş buharlaşır, vücut yeterince soğuyamaz; hissedilen sıcaklık artar."
+    },
+    {
+      "id": 17,
+      "question": "Plazma hâliyle ilgili aşağıdakilerden hangisi yanlıştır?",
+      "options": [
+        "İyon ve elektron içerir.",
+        "Yıldırım örnek verilir.",
+        "Güneş'te bulunur.",
+        "Bütününde yüksüze yakındır.",
+        "Elektriği iletmez."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Plazmadaki yüklü tanecikler hareketlidir; plazma elektriği iletir."
+    },
+    {
+      "id": 18,
+      "question": "Kapalı bir kapta sıvısıyla dengede bulunan suyun buhar basıncı,\nI. sıcaklık,\nII. sıvı miktarı,\nIII. kabın hacmi\nniceliklerinden hangilerine bağlıdır?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Denge buhar basıncı sıvının cinsine ve sıcaklığa bağlıdır; dengede sıvı bulunduğu sürece miktara ve hacme bağlı değildir."
+    },
+    {
+      "id": 19,
+      "question": "Sıvılaştırılmış petrol gazı (LPG) aşağıdakilerden hangilerinin karışımıdır?",
+      "options": [
+        "Metan ve etan",
+        "Propan ve bütan",
+        "Azot ve oksijen",
+        "Metan ve hidrojen",
+        "Bütan ve azot"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "LPG başlıca propan ve bütandan oluşur; basınç altında sıvılaştırılarak depolanır. Doğal gazın büyük bölümü metandır."
+    },
+    {
+      "id": 20,
+      "question": "Saf bir sıvı kaynarken sıcaklığı sabit kalır.\nBu sürede verilen ısı aşağıdakilerden hangisini sağlar?",
+      "options": [
+        "Taneciklerin ortalama kinetik enerjisinin artmasını",
+        "Molekül içindeki bağların kopmasını",
+        "Taneciklerin kütlesinin azalmasını",
+        "Sıvının özkütlesinin sürekli artmasını",
+        "Tanecikler arasındaki etkileşimlerin yenilmesini"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Hâl değişiminde verilen ısı tanecikler arası etkileşimleri yenmeye harcanır; potansiyel enerji artar, sıcaklık değişmez."
     }
   ]
 }

@@ -1,22 +1,292 @@
-{"id":"ayt-kimya-organik-bilesikler-test-1","title":"Organik Bileşikler Testi","lesson":"AYT Kimya","description":"Organik bileşiklerin fonksiyonel grupları, adlandırılması ve temel tepkimeleri konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Alkoller","question":"Alkollerin karakteristik fonksiyonel grubu hangisidir?","options":["-OH","-COOH","-NH2","-CHO","-COO-"],"answer":0,"answerLetter":"A","solution":"Alkollerde hidroksil grubu (-OH) bulunur."},
-{"id":2,"difficulty":"easy","category":"Eterler","question":"Eterlerin genel fonksiyonel grubu hangisidir?","options":["R-O-R","R-OH","R-COOH","R-CHO","R-NH2"],"answer":0,"answerLetter":"A","solution":"Eterlerde oksijen iki karbon grubuna bağlıdır: R-O-R."},
-{"id":3,"difficulty":"easy","category":"Aldehitler","question":"Aldehitlerin fonksiyonel grubu hangisidir?","options":["-CHO","-OH","-COOH","-CO-","-NH2"],"answer":0,"answerLetter":"A","solution":"Aldehitlerde karbonil karbonuna bir hidrojen bağlıdır ve grup -CHO’dur."},
-{"id":4,"difficulty":"easy","category":"Ketonlar","question":"Ketonlarda karbonil grubu nerededir?","options":["Karbon zincirinin içinde","Zincirin en ucunda hidrojenle birlikte","Yalnızca oksijende","Azot üzerinde","Halka dışında zorunlu olarak"],"answer":0,"answerLetter":"A","solution":"Ketonlarda karbonil karbonu iki karbon grubuna bağlıdır."},
-{"id":5,"difficulty":"medium","category":"Karboksilik asit","question":"Karboksilik asitlerin fonksiyonel grubu hangisidir?","options":["-COOH","-OH","-CHO","-O-","-NH2"],"answer":0,"answerLetter":"A","solution":"Karboksil grubu -COOH karboksilik asitlerin ayırt edici grubudur."},
-{"id":6,"difficulty":"medium","category":"Aminler","question":"Aminlerin temel fonksiyonel grubu hangisidir?","options":["-NH2","-OH","-COOH","-CHO","-COO-"],"answer":0,"answerLetter":"A","solution":"Birincil aminlerde amino grubu -NH2 bulunur."},
-{"id":7,"difficulty":"medium","category":"Esterler","question":"Esterler genellikle hangi tepkimeyle oluşur?","options":["Karboksilik asit ile alkolün tepkimesiyle","Alkanın yanmasıyla","Aminin ayrışmasıyla","Alkenin polimerleşmesiyle yalnızca","Tuzun çözünmesiyle"],"answer":0,"answerLetter":"A","solution":"Asit ve alkolün esterleşme tepkimesi sonucunda ester ve su oluşur."},
-{"id":8,"difficulty":"medium","category":"Esterleşme","question":"Esterleşme tepkimesinde yan ürün olarak ne oluşur?","options":["Su","Hidrojen","Oksijen","Amonyak","Metan"],"answer":0,"answerLetter":"A","solution":"Karboksilik asit+alkol tepkimesinde ester ve su oluşur."},
-{"id":9,"difficulty":"easy","category":"Etanol","question":"Etanolün molekül formülü hangisidir?","options":["C2H5OH","CH3OH","C3H7OH","C2H4","CH3COOH"],"answer":0,"answerLetter":"A","solution":"İki karbonlu alkol etanol C2H5OH’tur."},
-{"id":10,"difficulty":"medium","category":"Metanol","question":"Metanol için hangisi doğrudur?","options":["Zehirli bir alkoldür","İçme suyu olarak kullanılabilir","Bir ketondur","Formülü C2H5OH’tur","Karbon içermez"],"answer":0,"answerLetter":"A","solution":"Metanol zehirlidir ve tüketilmesi ciddi sağlık riski oluşturur."},
-{"id":11,"difficulty":"medium","category":"Asetik asit","question":"Sirkenin karakteristik asidi olan asetik asidin formülü hangisidir?","options":["CH3COOH","HCOOH","C2H5OH","CH3CHO","CH3OCH3"],"answer":0,"answerLetter":"A","solution":"Asetik asit CH3COOH formüllü karboksilik asittir."},
-{"id":12,"difficulty":"hard","category":"Yükseltgenme","question":"Birincil alkol kontrollü yükseltgendiğinde önce hangi bileşik oluşur?","options":["Aldehit","Keton","Eter","Amin","Ester"],"answer":0,"answerLetter":"A","solution":"Birincil alkoller önce aldehitlere, daha ileri yükseltgenmede asitlere dönüşür."},
-{"id":13,"difficulty":"hard","category":"Yükseltgenme","question":"İkincil alkol yükseltgendiğinde genellikle ne oluşur?","options":["Keton","Aldehit","Eter","Alkan","Amin"],"answer":0,"answerLetter":"A","solution":"İkincil alkollerin yükseltgenmesi keton verir."},
-{"id":14,"difficulty":"medium","category":"Polimer","question":"Etilenin polimerleşmesiyle hangi polimer elde edilir?","options":["Polietilen","PVC","Naylon","Teflon","Polistiren"],"answer":0,"answerLetter":"A","solution":"Etilen monomerlerinin katılma polimerleşmesi polietilen oluşturur."},
-{"id":15,"difficulty":"medium","category":"Polimerleşme","question":"Katılma polimerleşmesinde monomerlerde genellikle hangi bağ bulunur?","options":["C=C çift bağı","Yalnızca C-C tek bağı","İyonik bağ","Metal bağı","Peptit bağı"],"answer":0,"answerLetter":"A","solution":"Alkenlerdeki çift bağ açılarak zincir polimeri oluşur."},
-{"id":16,"difficulty":"hard","category":"Aromatik bileşik","question":"Benzen halkasının molekül formülü hangisidir?","options":["C6H6","C6H12","C6H14","C5H6","C7H8"],"answer":0,"answerLetter":"A","solution":"Benzenin molekül formülü C6H6’dır."},
-{"id":17,"difficulty":"medium","category":"İzomerlik","question":"Organik bileşiklerde yapı izomerliği neyi ifade eder?","options":["Aynı molekül formülünde farklı bağlanma düzenini","Farklı formülde aynı yapıyı","Yalnızca optik dönüşü","Kütle değişimini","Elektron sayısının yok olmasını"],"answer":0,"answerLetter":"A","solution":"Yapı izomerlerinde atomların bağlanma biçimleri farklıdır."},
-{"id":18,"difficulty":"hard","category":"Sabunlaşma","question":"Esterlerin kuvvetli bazlarla hidrolizine ne ad verilir?","options":["Sabunlaşma","Polimerleşme","Esterleşme","Yanma","İndirgenme"],"answer":0,"answerLetter":"A","solution":"Yağ asidi esterlerinin bazik hidrolizi sabunlaşma olarak adlandırılır."},
-{"id":19,"difficulty":"medium","category":"Organik tepkime","question":"Alkenlere hidrojen katılması hangi ürün sınıfını oluşturabilir?","options":["Alkan","Alkol zorunlu olarak","Aldehit","Karboksilik asit","Eter"],"answer":0,"answerLetter":"A","solution":"Çift bağa H2 katılması doymuş alkan oluşturur."},
-{"id":20,"difficulty":"hard","category":"Genel özellik","question":"Organik bileşiklerin çoğunun suda az çözünmesinin temel nedenlerinden biri nedir?","options":["Kovalent ve çoğunlukla apolar yapıda olmaları","Hepsinin iyonik olması","Suyun apolar olması","Karbonsuz olmaları","Hidrojen içermemeleri"],"answer":0,"answerLetter":"A","solution":"Birçok organik bileşik apolar veya zayıf polar olduğundan polar suyla sınırlı çözünür."
-}]}
+{
+  "id": "ayt-kimya-organik-bilesikler-test-1",
+  "title": "Organik Bileşikler Testi",
+  "lesson": "AYT Kimya",
+  "description": "Organik bileşiklerin fonksiyonel grupları, adlandırılması ve temel tepkimeleri konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "CH₃−CH(CH₃)−CH₂−CH₃ bileşiğinin IUPAC adı aşağıdakilerden hangisidir?",
+      "options": [
+        "2-metilbütan",
+        "3-metilbütan",
+        "pentan",
+        "2-metilpropan",
+        "2-etilpropan"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "En uzun zincir 4 karbonludur ve metil 2. karbondadır. Numaralama dallanmaya yakın uçtan yapılır.",
+      "image": "gorseller/ayt/aytKimya/organik-01.png",
+      "imageQuestion": "Yapı formülü verilen bileşiğin IUPAC adı aşağıdakilerden hangisidir?"
+    },
+    {
+      "id": 2,
+      "question": "CH₃−CH=CH−CH₃ bileşiğinin adı aşağıdakilerden hangisidir?",
+      "options": [
+        "1-büten",
+        "bütan",
+        "2-bütin",
+        "3-büten",
+        "2-büten"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Dört karbonlu zincirde ikili bağ 2. karbondan başlar."
+    },
+    {
+      "id": 3,
+      "question": "8 karbonlu, düz zincirli alkanın molekül formülü aşağıdakilerden hangisidir?",
+      "options": [
+        "C₈H₁₈",
+        "C₈H₁₆",
+        "C₈H₁₄",
+        "C₈H₁₀",
+        "C₈H₂₀"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Halkasız alkanların genel formülü CₙH₂ₙ₊₂'dir: 2·8 + 2 = 18."
+    },
+    {
+      "id": 4,
+      "question": "C₅H₁₂ formülüne sahip kaç yapı izomeri vardır?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Pentan, 2-metilbütan ve 2,2-dimetilpropan olmak üzere 3 izomer vardır."
+    },
+    {
+      "id": 5,
+      "question": "Propene (CH₃−CH=CH₂) HBr katıldığında Markovnikov kuralına göre ana ürün aşağıdakilerden hangisidir?",
+      "options": [
+        "1-bromopropan",
+        "1,2-dibromopropan",
+        "2-bromopropen",
+        "bromoetan",
+        "2-bromopropan"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Hidrojen, ikili bağdaki hidrojeni çok olan karbona; brom ise diğer karbona bağlanır."
+    },
+    {
+      "id": 6,
+      "question": "Aşağıdaki hidrokarbonlardan hangisi bromlu suyun rengini oda koşullarında ve karanlıkta giderir?",
+      "options": [
+        "Metan",
+        "Propan",
+        "Eten",
+        "Bütan",
+        "Benzen"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Eten bromu çift bağına katar. Alkanlar ışık, benzen katalizör olmadan bromla bu koşullarda tepkime vermez."
+    },
+    {
+      "id": 7,
+      "question": "Aşağıdaki alkinlerden hangisi amonyaklı AgNO₃ çözeltisiyle çökelek oluşturur?",
+      "options": [
+        "1-bütin",
+        "2-bütin",
+        "2-pentin",
+        "3-heksin",
+        "2-heksin"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Uç alkinlerde üçlü bağ karbonuna bağlı hidrojen Ag⁺ ile yer değiştirir."
+    },
+    {
+      "id": 8,
+      "question": "0,2 mol C₃H₈ gazını tam yakmak için kaç mol O₂ gerekir?",
+      "options": [
+        "0,4",
+        "0,6",
+        "0,8",
+        "1",
+        "2"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O olduğundan 0,2·5 = 1 mol O₂ gerekir."
+    },
+    {
+      "id": 9,
+      "question": "Fonksiyonel grubu −COOH olan bileşik sınıfı aşağıdakilerden hangisidir?",
+      "options": [
+        "Aldehit",
+        "Keton",
+        "Karboksilik asit",
+        "Ester",
+        "Eter"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "−COOH karboksil grubudur. Aldehitte −CHO, esterde −COO−, eterde −O− bulunur."
+    },
+    {
+      "id": 10,
+      "question": "Primer bir alkol olan etanol bir basamak yükseltgendiğinde oluşan ürün aşağıdakilerden hangisidir?",
+      "options": [
+        "Propanon",
+        "Etanal",
+        "Etanoik asit",
+        "Dietil eter",
+        "Eten"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Primer alkoller önce aldehide, sonra karboksilik aside yükseltgenir. Etanolden etanal (asetaldehit) oluşur."
+    },
+    {
+      "id": 11,
+      "question": "Aşağıdaki alkollerden hangisi yükseltgendiğinde keton oluşturur?",
+      "options": [
+        "1-propanol",
+        "etanol",
+        "2-metil-2-propanol",
+        "2-propanol",
+        "metanol"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Sekonder alkoller ketona yükseltgenir. 2-propanolden propanon (aseton) oluşur."
+    },
+    {
+      "id": 12,
+      "question": "Aşağıdaki alkollerden hangisi tersiyer alkoldür?",
+      "options": [
+        "1-bütanol",
+        "2-bütanol",
+        "2-metil-1-propanol",
+        "2-propanol",
+        "2-metil-2-propanol"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "−OH grubunun bağlı olduğu karbon, üç karbon atomuna bağlıysa alkol tersiyerdir."
+    },
+    {
+      "id": 13,
+      "question": "C₂H₆O formülüne sahip iki izomer aşağıdakilerden hangisidir?",
+      "options": [
+        "Etanol ve etanal",
+        "Etanol ve dimetil eter",
+        "Metanol ve dimetil eter",
+        "Etanoik asit ve etanol",
+        "Etanal ve dimetil eter"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Aynı karbon sayılı doymuş monoalkoller ile eterler fonksiyonel grup izomeridir."
+    },
+    {
+      "id": 14,
+      "question": "Propanal ile propanonu ayırt etmek için aşağıdakilerden hangisi kullanılabilir?",
+      "options": [
+        "Saf su",
+        "NaCl çözeltisi",
+        "Tollens çözeltisi",
+        "Turnusol kâğıdı",
+        "Etanol"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Aldehitler Tollens çözeltisiyle gümüş aynası oluşturur; ketonlar oluşturmaz."
+    },
+    {
+      "id": 15,
+      "question": "CH₃COOH ile C₂H₅OH'nin asit katalizörlüğündeki tepkimesinden oluşan organik ürün aşağıdakilerden hangisidir?",
+      "options": [
+        "Metil asetat",
+        "Dietil eter",
+        "Etil asetat",
+        "Asetaldehit",
+        "Metil propanoat"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Etanoik asit ile etanol, su çıkışıyla etil etanoat (etil asetat) oluşturur."
+    },
+    {
+      "id": 16,
+      "question": "Mol kütleleri yakın olan aşağıdaki bileşiklerden hangisinin 1 atm'deki kaynama noktası en yüksektir?",
+      "options": [
+        "Bütan (58 g/mol)",
+        "Etanoik asit (60 g/mol)",
+        "Etil metil eter (60 g/mol)",
+        "Propanal (58 g/mol)",
+        "1-propanol (60 g/mol)"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Karboksilik asitler molekülleri arasında iki hidrojen bağıyla ikili yapılar oluşturabildiği için kaynama noktaları yüksektir."
+    },
+    {
+      "id": 17,
+      "question": "Sodyum metali aşağıdaki organik bileşiklerden hangisiyle tepkimeye girerek H₂ gazı çıkarır?",
+      "options": [
+        "Etanol",
+        "Dimetil eter",
+        "Hekzan",
+        "Benzen",
+        "Bütan"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Alkollerin −OH hidrojeni aktif metallerle yer değiştirir: 2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂."
+    },
+    {
+      "id": 18,
+      "question": "Aşağıdaki alkenlerden hangisinin cis-trans izomeri vardır?",
+      "options": [
+        "1-büten",
+        "propen",
+        "2-metilpropen",
+        "2-büten",
+        "eten"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "İkili bağdaki karbonların her birine iki farklı grup bağlı olmalıdır. Yalnızca 2-büten bu koşulu sağlar."
+    },
+    {
+      "id": 19,
+      "question": "Benzen halkasına −CH₃ grubu bağlanmasıyla oluşan bileşik aşağıdakilerden hangisidir?",
+      "options": [
+        "Fenol",
+        "Anilin",
+        "Naftalin",
+        "Toluen",
+        "Benzoik asit"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Metilbenzene toluen denir. Fenolde −OH, anilinde −NH₂, benzoik asitte −COOH bağlıdır."
+    },
+    {
+      "id": 20,
+      "question": "Benzenle (C₆H₆) ilgili,\nI. Halkadaki karbon-karbon bağlarının uzunlukları eşittir.\nII. Karbon atomları sp² hibritleşmesi yapmıştır.\nIII. Uygun katalizörle yer değiştirme tepkimesi verir.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Pi elektronları bütün halkaya yayılmıştır. Bu kararlılık nedeniyle katılmadan çok yer değiştirme tepkimesi verir."
+    }
+  ]
+}

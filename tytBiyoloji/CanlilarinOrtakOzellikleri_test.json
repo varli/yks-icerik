@@ -9,323 +9,283 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Canlıların Ortak Özellikleri",
-      "question": "Aşağıdakilerden hangisi tüm canlılarda ortak olarak görülür?",
+      "question": "Aşağıdaki yapılardan,\nI. DNA,\nII. ribozom,\nIII. çekirdek zarı\nhangileri bütün hücrelerin ortak yapısı arasında yer alır?",
       "options": [
-        "Eşeyli üreme",
-        "Çok hücrelilik",
-        "Hücresel yapı",
-        "Fotosentez",
-        "Aktif hareket"
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Tüm canlılar en az bir hücreden oluşur."
+      "solution": "Prokaryot hücrelerde çekirdek zarı yoktur. DNA ve ribozom bütün hücrelerde vardır (olgun alyuvar gibi özelleşmiş hücreler dışında)."
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Canlıların Ortak Özellikleri",
-      "question": "Canlıların enerji elde etmek için gerçekleştirdiği yapım ve yıkım tepkimelerinin tümüne ne denir?",
+      "question": "Glikozun hücrede parçalanarak ATP üretilmesi aşağıdakilerden hangisidir?",
       "options": [
-        "Metabolizma",
-        "Homeostazi",
-        "Adaptasyon",
         "Boşaltım",
-        "Üreme"
+        "Hücresel solunum",
+        "Fotosentez",
+        "Dehidrasyon sentezi",
+        "Beslenme"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Canlıdaki yapım ve yıkım tepkimelerinin tümü metabolizmadır."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Canlılar gereksinim duydukları enerjiyi hücresel solunumla besinlerden elde eder."
     },
     {
       "id": 3,
-      "difficulty": "easy",
-      "category": "Canlıların Ortak Özellikleri",
-      "question": "Canlıların iç ortamlarını belirli sınırlar içinde dengede tutmasına ne ad verilir?",
+      "question": "Kendi besinini kendisi üretemeyen, hazır alan canlılara ne ad verilir?",
       "options": [
-        "Modifikasyon",
-        "Fermantasyon",
-        "Adaptasyon",
-        "Homeostazi",
-        "Mutasyon"
+        "Heterotrof",
+        "Ototrof",
+        "Kemoototrof",
+        "Fotoototrof",
+        "Üretici"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Homeostazi, iç çevrenin kararlı tutulmasıdır."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Hayvanlar, mantarlar ve birçok bakteri heterotroftur. Ototroflar inorganik maddelerden besin üretir."
     },
     {
       "id": 4,
-      "difficulty": "easy",
-      "category": "Canlıların Ortak Özellikleri",
-      "question": "Canlıların çevreden gelen değişikliklere tepki göstermesi hangi ortak özelliktir?",
+      "question": "Protein sentezi, fotosentez ve dehidrasyon tepkimeleri aşağıdakilerden hangisine örnektir?",
       "options": [
-        "Çok hücrelilik",
-        "Uyarılara tepki",
-        "Üreme",
+        "Katabolizma",
+        "Boşaltım",
         "Sindirim",
-        "Fotosentez"
+        "Anabolizma",
+        "Homeostazi"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Canlılar ışık, sıcaklık ve kimyasal maddeler gibi uyaranlara tepki verebilir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Küçük moleküllerden büyük moleküllerin yapıldığı tepkimeler anabolizmadır (yapım)."
     },
     {
       "id": 5,
-      "difficulty": "easy",
-      "category": "Canlıların Ortak Özellikleri",
-      "question": "Canlıların nesillerini devam ettirmesini sağlayan olay hangisidir?",
+      "question": "Bir çocuğun kemik kütlesi ve boyu hızla artmaktadır.\nBu çocukta metabolizma olaylarıyla ilgili aşağıdakilerden hangisi doğrudur?",
       "options": [
-        "Boşaltım",
-        "Solunum",
-        "Beslenme",
-        "Homeostazi",
-        "Üreme"
+        "Yapım olayları yıkım olaylarından fazladır.",
+        "Yıkım olayları yapım olaylarından fazladır.",
+        "Yapım ve yıkım olayları eşittir.",
+        "Yıkım olayları tümüyle durmuştur.",
+        "Yapım olayları tümüyle durmuştur."
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Üreme türün devamını sağlar."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Büyüme döneminde anabolizma katabolizmadan hızlıdır; yaşlılıkta bunun tersi görülür."
     },
     {
       "id": 6,
-      "difficulty": "easy",
-      "category": "Canlıların Ortak Özellikleri",
-      "question": "Canlılarda protein sentezinin gerçekleştiği yapı hangisidir?",
+      "question": "Hava sıcaklığı 40 °C'ye çıktığında insanın terleyerek vücut sıcaklığını yaklaşık 37 °C'de tutması aşağıdakilerden hangisine örnektir?",
       "options": [
-        "Koful",
-        "Golgi aygıtı",
-        "Ribozom",
-        "Lizozom",
-        "Sentrozom"
+        "Üreme",
+        "Büyüme",
+        "Organizasyon",
+        "Adaptasyonun kalıtılması",
+        "Homeostazi"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Ribozom tüm hücrelerde protein sentezinden sorumludur."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "İç dengenin değişen dış koşullara karşın belli sınırlar içinde korunmasına homeostazi denir."
     },
     {
       "id": 7,
-      "difficulty": "medium",
-      "category": "Canlıların Ortak Özellikleri",
-      "question": "Canlının yapısına yeni maddeler katması ve hacimce artmasına ne denir?",
+      "question": "Tatlı suda yaşayan paramesyumun hücresine giren fazla suyu kontraktil koful ile dışarı atması öncelikle aşağıdakilerden hangisini sağlar?",
       "options": [
-        "Büyüme",
-        "Boşaltım",
-        "Adaptasyon",
-        "Solunum",
-        "Uyarılma"
+        "İç dengenin korunmasını",
+        "Besin üretilmesini",
+        "Eşeyli üremeyi",
+        "Hücre sayısının artmasını",
+        "Oksijen üretilmesini"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Büyüme canlıda madde ve hacim artışıdır."
+      "solution": "Fazla su atılmazsa hücre patlayabilir. Kontraktil koful su dengesini, yani homeostaziyi sağlar."
     },
     {
       "id": 8,
-      "difficulty": "medium",
-      "category": "Canlıların Ortak Özellikleri",
-      "question": "Metabolik faaliyetler sonucu oluşan zararlı veya fazla maddelerin vücuttan uzaklaştırılmasına ne denir?",
+      "question": "Çöl tilkisinin iri kulaklara, kutup tilkisinin küçük kulaklara sahip olması aşağıdakilerden hangisiyle ilgilidir?",
       "options": [
-        "Üreme",
-        "Sindirim",
-        "Büyüme",
+        "Eşeysiz üreme",
+        "Metabolizma hızı eşitliği",
         "Boşaltım",
-        "Beslenme"
+        "Adaptasyon",
+        "Organizasyon"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Boşaltım metabolik atıkların uzaklaştırılmasıdır."
+      "solution": "Kalıtsal olan ve canlının yaşadığı ortamda yaşama ve üreme şansını artıran özellikler adaptasyondur."
     },
     {
       "id": 9,
-      "difficulty": "medium",
-      "category": "Canlıların Ortak Özellikleri",
-      "question": "Canlıların yaşamsal faaliyetlerini sürdürebilmek için enerjiye ihtiyaç duyması hangi olayla doğrudan ilişkilidir?",
+      "question": "Bir hücreli canlılarda hücre bölünmesi, çok hücreli canlılarda ise hücre bölünmesi ve hücre büyümesi görülür.\nBuna göre bir hücreli ökaryot bir canlıda mitoz bölünme aşağıdakilerden hangisini sağlar?",
       "options": [
-        "Eşeyli üreme",
-        "Solunum",
-        "Sınıflandırma",
-        "Mutasyon",
-        "Döllenme"
+        "Doku onarımını",
+        "Üremeyi",
+        "Gamet oluşumunu",
+        "Organ gelişimini",
+        "Hücre farklılaşmasını"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Hücresel solunumla besinlerdeki kimyasal enerjiden ATP üretilir."
+      "solution": "Bir hücrelilerde mitoz birey sayısını artırır; çok hücrelilerde büyüme, gelişme ve onarım sağlar."
     },
     {
       "id": 10,
-      "difficulty": "medium",
-      "category": "Canlıların Ortak Özellikleri",
-      "question": "Bir canlının yaşadığı çevrede hayatta kalma ve üreme başarısını artıran kalıtsal özelliklerine ne denir?",
+      "question": "Çok hücreli bir canlıda organizasyon basamakları küçükten büyüğe aşağıdakilerin hangisinde doğru sıralanmıştır?",
       "options": [
-        "Modifikasyon",
-        "Homeostazi",
-        "Metabolizma",
-        "Boşaltım",
-        "Adaptasyon"
+        "Doku – Hücre – Organ – Sistem",
+        "Hücre – Organ – Doku – Sistem",
+        "Organ – Doku – Hücre – Sistem",
+        "Hücre – Doku – Sistem – Organ",
+        "Hücre – Doku – Organ – Sistem"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Adaptasyon çevreye uyumu artıran kalıtsal özelliklerdir."
+      "solution": "Benzer hücreler dokuyu, dokular organı, organlar sistemi, sistemler organizmayı oluşturur."
     },
     {
       "id": 11,
-      "difficulty": "medium",
-      "category": "Canlıların Ortak Özellikleri",
-      "question": "Aşağıdakilerden hangisi bir bakteri ile bir insan hücresinde ortak olarak bulunur?",
+      "question": "Küstüm otunun yapraklarına dokunulunca yapraklarını kapatması canlıların hangi ortak özelliğine örnektir?",
       "options": [
-        "Çekirdek zarı",
-        "Mitokondri",
-        "Ribozom",
-        "Golgi aygıtı",
-        "Kloroplast"
+        "Boşaltım",
+        "Üreme",
+        "Uyarılara tepki verme",
+        "Beslenme",
+        "Solunum"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Ribozom zarsız bir organeldir ve prokaryot, ökaryot tüm hücrelerde bulunur."
+      "solution": "Canlılar çevreden gelen uyarıları algılar ve tepki gösterir."
     },
     {
       "id": 12,
-      "difficulty": "medium",
-      "category": "Canlıların Ortak Özellikleri",
-      "question": "Yeşil bir bitki ile bir mantar, beslenme biçimi bakımından karşılaştırıldığında aşağıdakilerden hangisi söylenebilir?",
+      "question": "Üreme, canlıların ortak özelliklerindendir ancak bireyin yaşamını sürdürmesi için zorunlu değildir.\nÜremenin asıl önemi aşağıdakilerden hangisidir?",
       "options": [
-        "Bitki ototrof, mantar heterotroftur",
-        "İkisi de ototroftur",
-        "İkisi de heterotroftur",
-        "Bitki heterotrof, mantar ototroftur",
-        "İkisi de kemosentez yapar"
+        "Bireyin enerji ihtiyacını karşılaması",
+        "Türün devamlılığını sağlaması",
+        "Atık maddeleri uzaklaştırması",
+        "Vücut sıcaklığını düzenlemesi",
+        "Bireyin ömrünü uzatması"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Bitkiler fotosentezle kendi besinini üretir; mantarlar organik besini dışarıdan hazır alır."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Üremeyen birey yaşayabilir; ancak üreme olmazsa türün devamı sağlanamaz."
     },
     {
       "id": 13,
-      "difficulty": "medium",
-      "category": "Canlıların Ortak Özellikleri",
-      "question": "Sıcak bir günde insanın terlemesi öncelikle aşağıdakilerden hangisine hizmet eder?",
+      "question": "Aşağıdakilerden,\nI. terleme,\nII. idrar oluşturma,\nIII. solunumla CO₂ verme\nhangileri boşaltıma örnektir?",
       "options": [
-        "Üremeyi hızlandırmaya",
-        "Hücre sayısını artırmaya",
-        "Besinleri sindirmeye",
-        "Vücut sıcaklığını dengede tutmaya",
-        "Kalıtsal çeşitliliği artırmaya"
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Ter buharlaşırken vücuttan ısı alır; böylece iç sıcaklık belirli sınırlar içinde kalır."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Metabolizma atıklarının vücuttan uzaklaştırılması boşaltımdır; üçü de buna örnektir."
     },
     {
       "id": 14,
-      "difficulty": "medium",
-      "category": "Canlıların Ortak Özellikleri",
-      "question": "Küstüm otunun dokunulduğunda yapraklarını kapatması canlıların hangi ortak özelliğine örnektir?",
+      "question": "Virüsler canlı hücre dışında çoğalamaz, metabolizma faaliyeti göstermez ve hücre yapısında değildir.\nVirüslerin kalıtsal madde taşıması ve hücre içinde çoğalabilmesi ise canlılara benzeyen özellikleridir.\nBuna göre virüslerin bir canlı âlemine yerleştirilmemesinin temel nedeni aşağıdakilerden hangisidir?",
       "options": [
-        "Boşaltım",
-        "Uyarılara tepki verme",
-        "Üreme",
-        "Beslenme",
-        "Organizasyon"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Dokunma bir uyarıdır; bitkinin yaprağını kapatması bu uyarıya verilen tepkidir."
-    },
-    {
-      "id": 15,
-      "difficulty": "hard",
-      "category": "Canlıların Ortak Özellikleri",
-      "question": "Aşağıdaki canlılık olaylarından hangisi bireyin yaşamını sürdürmesi için zorunlu değildir?",
-      "options": [
-        "Solunum",
-        "Beslenme",
-        "Boşaltım",
-        "Metabolizma",
-        "Üreme"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Üremeyen birey yaşamını sürdürebilir; üreme bireyin değil türün devamı için gereklidir."
-    },
-    {
-      "id": 16,
-      "difficulty": "hard",
-      "category": "Canlıların Ortak Özellikleri",
-      "question": "Tek hücreli bir canlıda büyüme aşağıdakilerden hangisiyle gerçekleşir?",
-      "options": [
-        "Hücre sayısının artmasıyla",
-        "Doku oluşmasıyla",
-        "Hücrenin hacim ve kütlece artmasıyla",
-        "Organların farklılaşmasıyla",
-        "Zigotun bölünmesiyle"
+        "Kalıtsal madde taşımaları",
+        "Hastalık yapabilmeleri",
+        "Hücresel yapıya sahip olmamaları",
+        "Çok küçük olmaları",
+        "Mutasyona uğrayabilmeleri"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Tek hücrelilerde hücre bölünmesi üremeyi sağlar; büyüme hücrenin hacim ve kütlesinin artmasıdır."
+      "solution": "Bütün canlılar hücrelerden oluşur. Virüslerde hücre yapısı ve kendine ait metabolizma yoktur."
     },
     {
-      "id": 17,
-      "difficulty": "hard",
-      "category": "Canlıların Ortak Özellikleri",
-      "question": "Amipte fazla suyun dışarı atılmasını sağlayan ve boşaltıma yardımcı olan yapı hangisidir?",
+      "id": 15,
+      "question": "Bir araştırmacı, bulduğu mikroskobik yapının canlı olup olmadığını anlamak istiyor.\nAşağıdaki gözlemlerden hangisi yapının canlı olduğuna en güçlü kanıttır?",
       "options": [
-        "Kontraktil koful",
-        "Kloroplast",
-        "Sentrozom",
-        "Ribozom",
-        "Kamçı"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Tatlı suda yaşayan amip, içine giren fazla suyu kontraktil kofulla dışarı atar."
-    },
-    {
-      "id": 18,
-      "difficulty": "hard",
-      "category": "Canlıların Ortak Özellikleri",
-      "question": "Aşağıdakilerden hangisi yıkım (katabolizma) tepkimesine örnektir?",
-      "options": [
-        "Amino asitlerden protein sentezi",
-        "Glikozlardan nişasta oluşması",
-        "Fotosentezle glikoz üretilmesi",
-        "Glikozun karbondioksit ve suya parçalanması",
-        "Nükleotitlerden DNA eşlenmesi"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Büyük moleküllerin daha küçüklere parçalandığı tepkimeler katabolizmadır; diğerleri yapım tepkimesidir."
-    },
-    {
-      "id": 19,
-      "difficulty": "hard",
-      "category": "Canlıların Ortak Özellikleri",
-      "question": "Oksijenli ve oksijensiz solunumda ortak olan durum hangisidir?",
-      "options": [
-        "Mitokondri kullanılması",
-        "ATP üretilmesi",
-        "Oksijen tüketilmesi",
-        "Su oluşması",
-        "Etil alkol oluşması"
+        "Suyla birlikte sürüklenmesi",
+        "Besin alıp ATP üretmesi ve bölünerek çoğalması",
+        "Belirli bir şeklinin olması",
+        "Yapısında karbon bulunması",
+        "Işık altında parlaması"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Solunum yolları farklı olsa da tümünde besinlerdeki enerjiden ATP üretilir."
+      "solution": "Metabolizma ve üreme canlılara özgüdür. Diğerleri cansız varlıklarda da görülebilir."
     },
     {
-      "id": 20,
-      "difficulty": "hard",
-      "category": "Canlıların Ortak Özellikleri",
-      "question": "Kutup tilkisinin kulaklarının çöl tilkisine göre küçük olması aşağıdakilerden hangisiyle açıklanır?",
+      "id": 16,
+      "question": "Aşağıdaki olaylardan hangisi yalnızca ototrof canlılarda görülür?",
       "options": [
-        "Yaşam boyu kazanılan bir alışkanlık olmasıyla",
-        "Beslenme yetersizliğiyle",
-        "Mevsimlik bir modifikasyon olmasıyla",
-        "Yaşlanmayla",
-        "Isı kaybını azaltan bir adaptasyon olmasıyla"
+        "Dışarıdan hazır organik besin alma",
+        "Protein sentezleme",
+        "Boşaltım yapma",
+        "Uyarılara tepki verme",
+        "İnorganik maddelerden organik besin üretme"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Küçük yüzey ısı kaybını azaltır. Soğuk çevreye uyum sağlayan bu özellik kalıtsaldır."
+      "solution": "Fotosentez ya da kemosentezle inorganik maddelerden organik besin üretimi ototroflara özgüdür."
+    },
+    {
+      "id": 17,
+      "question": "Bir insanın yaşlanmayla birlikte kas kütlesinin azalması ve yaralarının geç iyileşmesi aşağıdakilerden hangisiyle açıklanır?",
+      "options": [
+        "Hücresel solunumun tümüyle durması",
+        "Homeostazinin hiç gerçekleşmemesi",
+        "Anabolizmanın katabolizmadan hızlı olması",
+        "Katabolizmanın anabolizmadan hızlı olması",
+        "Hücrelerin ribozomlarını kaybetmesi"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Yaşlılıkta yıkım olayları yapım olaylarına göre baskındır."
+    },
+    {
+      "id": 18,
+      "question": "Bütün canlılarda,\nI. ATP üretimi,\nII. oksijenli solunum,\nIII. enzim kullanımı\nolaylarından hangileri ortaktır?",
+      "options": [
+        "Yalnız I",
+        "Yalnız III",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Bütün canlılar ATP üretir ve enzim kullanır. Bazı canlılar oksijensiz solunum ya da fermantasyon yapar."
+    },
+    {
+      "id": 19,
+      "question": "Bitkilerde aktif olarak yer değiştirme görülmez; ancak yönelim (tropizma) gibi durum değiştirme hareketleri vardır.\nBuna göre aşağıdakilerden hangisi söylenebilir?",
+      "options": [
+        "Hareket, canlılarda farklı biçimlerde görülür.",
+        "Bitkiler hiçbir biçimde hareket etmez.",
+        "Yer değiştirmeyen varlıklar cansızdır.",
+        "Hareket yalnızca hayvanlara özgüdür.",
+        "Tropizma besin üretme biçimidir."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Hayvanların çoğu yer değiştirir; bitkiler ışık, su gibi uyaranlara yönelerek ya da ırganarak hareket eder."
+    },
+    {
+      "id": 20,
+      "question": "Bir çiftçi, aynı tarladaki buğdayların kısa sürede boy attığını, yeni yapraklar oluşturduğunu ve başak verdiğini gözlemlemiştir.\nBuğdayın yeni organlar oluşturarak olgunlaşması aşağıdaki kavramlardan hangisiyle ifade edilir?",
+      "options": [
+        "Boşaltım",
+        "Homeostazi",
+        "Gelişme",
+        "Katabolizma",
+        "Adaptasyon"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Hücre sayısı ve hacminin artması büyüme; yeni yapıların oluşup olgunlaşması gelişmedir."
     }
   ]
 }

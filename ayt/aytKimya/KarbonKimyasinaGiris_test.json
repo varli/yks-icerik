@@ -1,22 +1,292 @@
-{"id":"ayt-kimya-karbon-kimyasina-giris-test-1","title":"Karbon Kimyasına Giriş Testi","lesson":"AYT Kimya","description":"Karbonun özellikleri, hidrokarbonlar ve organik bileşiklere giriş konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Karbon atomu","question":"Karbon atomunun değerlik elektron sayısı kaçtır?","options":["4","2","6","8","1"],"answer":0,"answerLetter":"A","solution":"Karbonun atom numarası 6, elektron dizilimi 2,4 olduğundan değerlik elektron sayısı 4’tür."},
-{"id":2,"difficulty":"easy","category":"Organik kimya","question":"Organik bileşiklerin temel elementi hangisidir?","options":["Karbon","Sodyum","Demir","Kalsiyum","Argon"],"answer":0,"answerLetter":"A","solution":"Organik kimyanın temelini karbon bileşikleri oluşturur."},
-{"id":3,"difficulty":"medium","category":"Bağ yapısı","question":"Karbonun dört bağ yapabilme özelliğine ne ad verilir?","options":["Dört değerliklilik","İyonlaşma","Metaliklik","Asallık","Soygazlık"],"answer":0,"answerLetter":"A","solution":"Karbon dört kovalent bağ oluşturabildiği için tetravalanstır."},
-{"id":4,"difficulty":"medium","category":"Katenasyon","question":"Karbon atomlarının birbirleriyle uzun zincirler oluşturabilmesine ne ad verilir?","options":["Katenasyon","İyonlaşma","Elektroliz","Polarlanma","Süblimleşme"],"answer":0,"answerLetter":"A","solution":"Karbonun kendisiyle bağlanarak zincir ve halka oluşturmasına katenasyon denir."},
-{"id":5,"difficulty":"easy","category":"Hidrokarbon","question":"Yalnızca karbon ve hidrojenden oluşan bileşiklere ne ad verilir?","options":["Hidrokarbon","Alkol","Amin","Ester","Asit"],"answer":0,"answerLetter":"A","solution":"Hidrokarbonlar sadece C ve H içerir."},
-{"id":6,"difficulty":"medium","category":"Alkanlar","question":"Alkanların genel formülü hangisidir?","options":["C_nH_(2n+2)","C_nH_(2n)","C_nH_(2n-2)","C_nH_n","C_nH_(n+2)"],"answer":0,"answerLetter":"A","solution":"Doymuş açık zincirli hidrokarbonlar C_nH_(2n+2) formülündedir."},
-{"id":7,"difficulty":"medium","category":"Alkenler","question":"Alkenlerin ayırt edici bağı hangisidir?","options":["Karbon-karbon çift bağı","Karbon-karbon üçlü bağı","Yalnızca tek bağ","İyonik bağ","Metal bağı"],"answer":0,"answerLetter":"A","solution":"Alkenlerde en az bir C=C çift bağı bulunur."},
-{"id":8,"difficulty":"medium","category":"Alkinler","question":"Alkinlerde hangi bağ bulunur?","options":["Karbon-karbon üçlü bağı","Karbon-karbon çift bağı yoktur","Yalnızca C-H bağı","İyonik bağ","Hidrojen bağı"],"answer":0,"answerLetter":"A","solution":"Alkinlerin yapısında en az bir C≡C üçlü bağı vardır."},
-{"id":9,"difficulty":"easy","category":"Metan","question":"Metanın molekül formülü hangisidir?","options":["CH4","C2H6","C2H4","C2H2","CH3OH"],"answer":0,"answerLetter":"A","solution":"En basit alkan olan metan CH4’tür."},
-{"id":10,"difficulty":"medium","category":"İzomerlik","question":"Molekül formülü aynı, yapı ve özellikleri farklı bileşiklere ne ad verilir?","options":["İzomer","İyon","Alaşım","Elektrolit","Polimer"],"answer":0,"answerLetter":"A","solution":"Aynı molekül formülüne sahip farklı yapılara izomer denir."},
-{"id":11,"difficulty":"hard","category":"Doymuşluk","question":"Doymuş hidrokarbonlar için hangisi doğrudur?","options":["Karbonlar arasında yalnızca tek bağ bulunur","Çift bağ zorunludur","Üçlü bağ içerir","Yalnızca halka yapıdadır","Oksijen içerir"],"answer":0,"answerLetter":"A","solution":"Alkanlar doymuş hidrokarbonlardır ve C-C tek bağları içerir."},
-{"id":12,"difficulty":"medium","category":"Yanma","question":"Bir hidrokarbonun tam yanması sonucunda hangi ürünler oluşur?","options":["CO2 ve H2O","CO ve H2","C ve H2","O2 ve H2O","CO2 ve O2"],"answer":0,"answerLetter":"A","solution":"Yeterli oksijende hidrokarbonların tam yanma ürünleri CO2 ve H2O’dur."},
-{"id":13,"difficulty":"easy","category":"Fonksiyonel grup","question":"-OH fonksiyonel grubunu içeren bileşik sınıfı hangisidir?","options":["Alkoller","Aminler","Esterler","Aldehitler","Eterler"],"answer":0,"answerLetter":"A","solution":"Hidroksil grubu (-OH) alkollerin karakteristik grubudur."},
-{"id":14,"difficulty":"medium","category":"Fonksiyonel grup","question":"-COOH grubu hangi bileşik sınıfının özelliğidir?","options":["Karboksilik asitler","Alkanlar","Aminler","Eterler","Alkenler"],"answer":0,"answerLetter":"A","solution":"Karboksil grubu -COOH, karboksilik asitlerde bulunur."},
-{"id":15,"difficulty":"medium","category":"Adlandırma","question":"CH3-CH2-CH3 bileşiğinin adı nedir?","options":["Propan","Etan","Bütan","Propen","Metan"],"answer":0,"answerLetter":"A","solution":"Üç karbonlu doymuş hidrokarbon propandır."},
-{"id":16,"difficulty":"hard","category":"Hibritleşme","question":"Alkanlardaki karbon atomlarının hibritleşmesi genellikle hangisidir?","options":["sp3","sp2","sp","s","p3"],"answer":0,"answerLetter":"A","solution":"Tek bağ yapan tetrahedral karbonlar sp3 hibritleşmesi gösterir."},
-{"id":17,"difficulty":"hard","category":"Hibritleşme","question":"Karbon-karbon çift bağında bulunan karbonların hibritleşmesi hangisidir?","options":["sp2","sp3","sp","s2","p2"],"answer":0,"answerLetter":"A","solution":"Alkenlerde çift bağ yapan karbonlar sp2 hibritleşmiştir."},
-{"id":18,"difficulty":"medium","category":"Polimerleşme","question":"Çok sayıda küçük molekülün birleşerek büyük molekül oluşturmasına ne ad verilir?","options":["Polimerleşme","Hidroliz","Yanma","Nötrleşme","İyonlaşma"],"answer":0,"answerLetter":"A","solution":"Monomerlerin birleşerek polimer oluşturması polimerleşmedir."},
-{"id":19,"difficulty":"hard","category":"Organik tepkime","question":"Alkenlere hidrojen eklenmesi hangi tepkime türüne örnektir?","options":["Katılma","Ayrışma","Nötrleşme","Çökelme","Yanma"],"answer":0,"answerLetter":"A","solution":"Çift bağ açılarak yeni atomların eklenmesi katılma tepkimesidir."},
-{"id":20,"difficulty":"medium","category":"Genel özellik","question":"Organik bileşiklerin çoğu için hangisi doğrudur?","options":["Kovalent bağ içerir ve genellikle moleküler yapıdadır","İyonik kristal oluşturur","Yalnızca metal içerir","Suda her zaman tamamen çözünür","Yanıcı değildir"],"answer":0,"answerLetter":"A","solution":"Organik bileşiklerin çoğu kovalent bağlı moleküler yapılardır; birçoğu yanıcıdır."
-}]}
+{
+  "id": "ayt-kimya-karbon-kimyasina-giris-test-1",
+  "title": "Karbon Kimyasına Giriş Testi",
+  "lesson": "AYT Kimya",
+  "description": "Karbonun özellikleri, hidrokarbonlar ve organik bileşiklere giriş konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Aşağıdakilerden hangisi organik bir bileşiktir?",
+      "options": [
+        "CaCO₃",
+        "CO₂",
+        "KCN",
+        "CH₃COOH",
+        "H₂CO₃"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Karbonatlar, karbon oksitler, karbonik asit ve siyanür tuzları karbon içerdiği hâlde anorganik sayılır."
+    },
+    {
+      "id": 2,
+      "question": "Aşağıdakilerden hangisi karbon içerdiği hâlde anorganik bir bileşiktir?",
+      "options": [
+        "CH₄",
+        "C₂H₅OH",
+        "C₆H₆",
+        "CO(NH₂)₂",
+        "NaHCO₃"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Bikarbonat tuzları anorganiktir. CO(NH₂)₂ üredir ve organiktir."
+    },
+    {
+      "id": 3,
+      "question": "C, H ve O'dan oluşan bir bileşikte kütlece %40 C, %6,7 H ve %53,3 O vardır.\nBileşiğin basit formülü aşağıdakilerden hangisidir? (H: 1, C: 12, O: 16)",
+      "options": [
+        "CHO",
+        "CH₂O",
+        "C₂H₄O",
+        "CH₄O",
+        "CH₃O₂"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Mol oranları 40/12 = 3,33; 6,7/1 = 6,7; 53,3/16 = 3,33'tür. Oran 1 : 2 : 1 olur."
+    },
+    {
+      "id": 4,
+      "question": "Basit formülü CH₂ ve mol kütlesi 56 g/mol olan hidrokarbonun molekül formülü aşağıdakilerden hangisidir? (H: 1, C: 12)",
+      "options": [
+        "C₄H₈",
+        "C₂H₄",
+        "C₃H₆",
+        "C₄H₁₀",
+        "C₅H₁₀"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "CH₂'nin kütlesi 14'tür. 56/14 = 4 olduğundan molekül formülü C₄H₈'dir."
+    },
+    {
+      "id": 5,
+      "question": "Bir hidrokarbonun 0,1 molü tam yandığında 0,3 mol CO₂ ve 0,4 mol H₂O oluşuyor.\nHidrokarbonun molekül formülü aşağıdakilerden hangisidir?",
+      "options": [
+        "C₃H₄",
+        "C₃H₆",
+        "C₄H₈",
+        "C₃H₈",
+        "C₄H₁₀"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "1 molünde 3 mol C ve 2·4 = 8 mol H vardır."
+    },
+    {
+      "id": 6,
+      "question": "Elmas ve grafitle ilgili,\nI. Karbonun allotroplarıdır.\nII. Grafit elektriği iletir, elmas iletmez.\nIII. Elmasta karbon atomları sp², grafitte sp³ hibritleşmesi yapar.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Elmasta karbon sp³, grafitte sp² hibritleşmesi yapar."
+    },
+    {
+      "id": 7,
+      "question": "Tek atom kalınlığında, karbon atomlarının altıgenlerle bal peteği biçiminde dizildiği karbon allotropu aşağıdakilerden hangisidir?",
+      "options": [
+        "Grafen",
+        "Elmas",
+        "Fulleren",
+        "Kok kömürü",
+        "Karbon nanotüp"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Grafen, grafitin tek bir tabakasıdır. Silindir biçiminde kıvrılmış hâline karbon nanotüp denir."
+    },
+    {
+      "id": 8,
+      "question": "CH₄ molekülünde karbonun hibritleşme türü ve molekülün geometrisi aşağıdakilerden hangisidir?",
+      "options": [
+        "sp³, düzgün dörtyüzlü",
+        "sp², düzlem üçgen",
+        "sp, doğrusal",
+        "sp³, üçgen piramit",
+        "sp², düzgün dörtyüzlü"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Karbon dört eş sigma bağı yapar; bağ açısı 109,5°'dir."
+    },
+    {
+      "id": 9,
+      "question": "NH₃ molekülünün geometrisi aşağıdakilerden hangisidir? (₁H, ₇N)",
+      "options": [
+        "Düzlem üçgen",
+        "Düzgün dörtyüzlü",
+        "Kırık doğru",
+        "Üçgen piramit",
+        "Doğrusal"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Azotun çevresinde 3 bağ ve 1 ortaklanmamış elektron çifti vardır (AX₃E)."
+    },
+    {
+      "id": 10,
+      "question": "Aşağıdaki moleküllerden hangisinin geometrisi düzlem üçgendir? (₁H, ₅B, ₆C, ₇N, ₈O, ₉F)",
+      "options": [
+        "NH₃",
+        "CH₄",
+        "H₂O",
+        "CO₂",
+        "BF₃"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Borun çevresinde 3 bağ vardır ve ortaklanmamış elektron çifti yoktur (AX₃)."
+    },
+    {
+      "id": 11,
+      "question": "CH₃−CH=CH₂ molekülünde kaç sigma ve kaç pi bağı vardır?",
+      "options": [
+        "7 sigma, 2 pi",
+        "9 sigma, 1 pi",
+        "8 sigma, 1 pi",
+        "8 sigma, 2 pi",
+        "6 sigma, 1 pi"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "6 C−H ve 2 C−C sigma bağı ile ikili bağda 1 pi bağı vardır.",
+      "image": "gorseller/ayt/aytKimya/karbon-11.png",
+      "imageQuestion": "Yapı formülü verilen propen molekülünde kaç sigma ve kaç pi bağı vardır?"
+    },
+    {
+      "id": 12,
+      "question": "CH≡C−CH₃ molekülünde kaç tane sp hibritleşmesi yapmış karbon atomu vardır?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Üçlü bağ yapan iki karbon sp, CH₃'teki karbon sp³ hibritleşmesi yapar."
+    },
+    {
+      "id": 13,
+      "question": "CO₂ molekülünde karbon atomunun hibritleşme türü ve molekülün polarlığı aşağıdakilerden hangisidir? (₆C, ₈O)",
+      "options": [
+        "sp², polar",
+        "sp³, apolar",
+        "sp, polar",
+        "sp, apolar",
+        "sp², apolar"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Molekül doğrusaldır; iki eş C=O bağının polarlıkları birbirini götürür."
+    },
+    {
+      "id": 14,
+      "question": "H₂O, NH₃ ve CH₄ moleküllerinin bağ açıları arasındaki ilişki aşağıdakilerden hangisidir? (₁H, ₆C, ₇N, ₈O)",
+      "options": [
+        "H₂O > NH₃ > CH₄",
+        "CH₄ > NH₃ > H₂O",
+        "NH₃ > CH₄ > H₂O",
+        "CH₄ > H₂O > NH₃",
+        "NH₃ > H₂O > CH₄"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Ortaklanmamış elektron çiftleri bağları daha çok iter. Açılar yaklaşık 109,5°, 107° ve 104,5°'dir."
+    },
+    {
+      "id": 15,
+      "question": "Bir azot atomunun NH₃ molekülünde kaç ortaklanmamış elektron çifti vardır? (₁H, ₇N)",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Azotun 5 değerlik elektronundan 3'ü bağa katılır; kalan 2 elektron 1 çift oluşturur."
+    },
+    {
+      "id": 16,
+      "question": "CH₂=CH₂ molekülündeki pi bağı hangi orbitallerin örtüşmesiyle oluşur?",
+      "options": [
+        "Hibritleşmeye katılmayan p orbitallerinin yan yana",
+        "İki sp² orbitalinin uç uca",
+        "İki sp³ orbitalinin uç uca",
+        "Bir sp² ile bir s orbitalinin uç uca",
+        "İki s orbitalinin yan yana"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Karbonlar arasındaki sigma bağı sp² orbitallerinin uç uca, pi bağı p orbitallerinin yanal örtüşmesiyle oluşur."
+    },
+    {
+      "id": 17,
+      "question": "Organik bileşiklerin genel özellikleriyle ilgili,\nI. Yapılarında karbon atomu bulunur.\nII. Atomları arasındaki bağlar genellikle kovalenttir.\nIII. Erime noktaları genellikle iyonik bileşiklerinkinden yüksektir.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Organik bileşiklerin erime noktaları genellikle iyonik bileşiklerinkinden düşüktür."
+    },
+    {
+      "id": 18,
+      "question": "1828'de amonyum siyanattan üre elde ederek organik bileşiklerin laboratuvarda üretilebileceğini gösteren bilim insanı kimdir?",
+      "options": [
+        "Antoine Lavoisier",
+        "Friedrich Wöhler",
+        "John Dalton",
+        "Linus Pauling",
+        "Dmitri Mendeleyev"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Bu sentez, organik bileşiklerin yalnızca canlılarda oluşabileceği düşüncesini sarsmıştır."
+    },
+    {
+      "id": 19,
+      "question": "Aşağıdaki moleküllerden hangisinin Lewis yapısında üçlü bağ vardır? (₁H, ₆C, ₇N, ₈O)",
+      "options": [
+        "CO₂",
+        "O₂",
+        "C₂H₄",
+        "H₂CO",
+        "HCN"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "HCN'de karbon ile azot arasında üçlü bağ bulunur: H−C≡N."
+    },
+    {
+      "id": 20,
+      "question": "₆C atomunun CH₄ oluştururken dört eş bağ yapabilmesi aşağıdakilerden hangisiyle açıklanır?",
+      "options": [
+        "1s orbitalindeki elektronların bağa katılmasıyla",
+        "Karbonun d orbitallerini kullanmasıyla",
+        "Karbonun dört elektron vererek iyonlaşmasıyla",
+        "Yalnızca 2p orbitallerinin kullanılmasıyla",
+        "2s ve 2p orbitallerinin hibritleşmesiyle"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Bir 2s ve üç 2p orbitali karışarak eş enerjili dört sp³ orbitali oluşturur."
+    }
+  ]
+}

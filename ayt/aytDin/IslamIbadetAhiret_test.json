@@ -6,25 +6,285 @@
   "questionCount": 20,
   "version": 1,
   "questions": [
-    {"id":1,"difficulty":"orta","category":"İbadet","question":"İbadet kavramı aşağıdakilerden hangisini ifade eder?","options":["Allah’a kulluk amacıyla yapılan davranışlar","Sadece maddi yardım","Toplumsal eğlence","Dünyevi başarı","Kişisel çıkar"],"answer":0,"answerLetter":"A","solution":"İbadet, Allah’a kulluk ve O’nun rızasını kazanma amacıyla yapılan söz, davranış ve uygulamalardır."},
-    {"id":2,"difficulty":"orta","category":"İbadet amacı","question":"İbadetlerin temel amacı aşağıdakilerden hangisidir?","options":["Allah’ın rızasını kazanmak ve kulluk bilincini geliştirmek","İnsanlara üstünlük sağlamak","Gösteriş yapmak","Maddi kazanç elde etmek","Sorumluluktan kaçmak"],"answer":0,"answerLetter":"A","solution":"İbadetlerin amacı Allah’a kulluk etmek, O’nun rızasını kazanmak ve insanın manevi gelişimini sağlamaktır."},
-    {"id":3,"difficulty":"orta","category":"Niyet","question":"İbadetin Allah rızası için yapılmasına ne ad verilir?","options":["İhlas","Riya","Kibir","İsraf","Gaflet"],"answer":0,"answerLetter":"A","solution":"İbadeti yalnızca Allah’ın rızasını gözeterek yapmak ihlastır."},
-    {"id":4,"difficulty":"orta","category":"Namaz","question":"Namaz ibadetinin insan hayatına katkılarından biri aşağıdakilerden hangisidir?","options":["Düzen ve sorumluluk bilinci kazandırmak","İnsanları küçümsetmek","Çalışmayı engellemek","Bencilliği artırmak","Zamanı değersiz kılmak"],"answer":0,"answerLetter":"A","solution":"Namaz, kişiye düzen, zaman bilinci, sorumluluk ve Allah’ı hatırlama alışkanlığı kazandırır."},
-    {"id":5,"difficulty":"orta","category":"Oruç","question":"Oruç ibadetinin kazandırmayı amaçladığı temel değerlerden biri hangisidir?","options":["Takva ve irade eğitimi","İsraf","Kibir","Öfke","Tembellik"],"answer":0,"answerLetter":"A","solution":"Oruç, kişinin nefsini kontrol etmesine, sabır ve takva bilinci kazanmasına yardımcı olur."},
-    {"id":6,"difficulty":"orta","category":"Zekât","question":"Zekât ibadetinin toplumsal amaçlarından biri aşağıdakilerden hangisidir?","options":["Dayanışmayı ve sosyal adaleti güçlendirmek","Zenginliği tek elde toplamak","Yoksulları dışlamak","Tüketimi artırmak","Bencilliği yaymak"],"answer":0,"answerLetter":"A","solution":"Zekât, ihtiyaç sahiplerine yardım edilmesini ve toplumda dayanışmanın güçlenmesini sağlar."},
-    {"id":7,"difficulty":"orta","category":"Hac","question":"Hac ibadetinin Müslümanlar arasındaki etkisi aşağıdakilerden hangisidir?","options":["Ümmet bilincini ve kardeşliği güçlendirmek","Irk üstünlüğünü artırmak","Ayrımcılığı yaymak","İbadeti bireysel çıkara dönüştürmek","Dünyevi rekabeti büyütmek"],"answer":0,"answerLetter":"A","solution":"Hac, farklı milletlerden Müslümanları bir araya getirerek kardeşlik ve ümmet bilincini pekiştirir."},
-    {"id":8,"difficulty":"orta","category":"Kurban","question":"Kurban ibadetinin temel anlamlarından biri aşağıdakilerden hangisidir?","options":["Allah’a yakınlaşma ve paylaşma","Gösteriş yapma","Maddi üstünlük kurma","İsraf etme","Başkalarını küçümseme"],"answer":0,"answerLetter":"A","solution":"Kurban, Allah’a teslimiyet ve yakınlaşmayı; etin paylaşılması ise dayanışmayı ifade eder."},
-    {"id":9,"difficulty":"orta","category":"İbadet ve ahlak","question":"İbadetlerin davranışlara yansıması aşağıdakilerden hangisiyle açıklanabilir?","options":["İnsanı kötülüklerden uzaklaştırıp güzel ahlaka yöneltmesi","Kişiyi sorumsuz yapması","Toplumdan koparması","Adaleti önemsizleştirmesi","Yalanı meşrulaştırması"],"answer":0,"answerLetter":"A","solution":"Gerçek ibadet, insanın davranışlarını güzelleştirir ve onu kötülüklerden uzaklaştırır."},
-    {"id":10,"difficulty":"orta","category":"Ahiret inancı","question":"Ahiret inancı aşağıdakilerden hangisini ifade eder?","options":["Dünya hayatından sonra başlayacak sonsuz hayatı","Sadece dünya hayatını","Ruhun yok olmasını","Ölümün anlamsızlığını","İnsanın sorumsuzluğunu"],"answer":0,"answerLetter":"A","solution":"Ahiret, ölümden sonra başlayacak ve sonsuz olarak devam edecek hayatı ifade eder."},
-    {"id":11,"difficulty":"orta","category":"Ölüm","question":"İslam’a göre ölüm aşağıdakilerden hangisidir?","options":["Dünya hayatının sona ermesi ve ahiret hayatına geçiş","Varlığın tamamen yok olması","Sorumlulukların bitmesi","İyiliklerin anlamsızlaşması","Ruhun doğaya karışması"],"answer":0,"answerLetter":"A","solution":"İslam’a göre ölüm, dünya hayatının sona ermesi ve ahiret hayatına geçiş aşamasıdır."},
-    {"id":12,"difficulty":"orta","category":"Kıyamet","question":"Dünya hayatının sona ermesi ve evren düzeninin bozulması olayına ne ad verilir?","options":["Kıyamet","Ba's","Haşir","Mizan","Sırat"],"answer":0,"answerLetter":"A","solution":"Evrenin düzeninin bozulup dünya hayatının sona ermesine kıyamet denir."},
-    {"id":13,"difficulty":"orta","category":"Ba's","question":"Ölümden sonra insanların yeniden diriltilmesine ne ad verilir?","options":["Ba's","Kıyamet","Mizan","Sırat","Mahşer"],"answer":0,"answerLetter":"A","solution":"Ölülerin yeniden diriltilmesine ba's denir."},
-    {"id":14,"difficulty":"orta","category":"Haşir","question":"Diriltilen insanların hesap vermek üzere bir araya toplanmasına ne ad verilir?","options":["Haşir","Ba's","Kıyamet","Cennet","Berzah"],"answer":0,"answerLetter":"A","solution":"İnsanların diriltildikten sonra hesap için toplanması haşir olarak adlandırılır."},
-    {"id":15,"difficulty":"orta","category":"Mizan","question":"Ahirette amellerin tartılacağı adalet ölçüsüne ne ad verilir?","options":["Mizan","Sırat","Berzah","Mahşer","Kabir"],"answer":0,"answerLetter":"A","solution":"Amellerin değerlendirildiği ilahî adalet ölçüsü mizandır."},
-    {"id":16,"difficulty":"orta","category":"Hesap","question":"Ahiret inancına göre insanların dünya hayatındaki davranışlarından sorgulanmasına ne denir?","options":["Hesap","Hicret","İnfak","İcma","Tebliğ"],"answer":0,"answerLetter":"A","solution":"İnsanların yaptıklarından sorgulanması ve sonuçlarının ortaya konması hesap olarak ifade edilir."},
-    {"id":17,"difficulty":"orta","category":"Cennet ve cehennem","question":"Cennet ve cehennem inancı insana aşağıdakilerden hangisini kazandırır?","options":["Sorumluluk ve davranışlarının sonucunu düşünme bilinci","Dünyayı değersiz görüp çalışmama","Başkalarına zarar verme","Adaleti reddetme","İbadetleri bırakma"],"answer":0,"answerLetter":"A","solution":"Ahiret inancı, insanın davranışlarından sorumlu olduğunu ve bunların sonuçları bulunduğunu hatırlatır."},
-    {"id":18,"difficulty":"orta","category":"Berzah","question":"Ölüm ile yeniden diriliş arasındaki ara döneme ne ad verilir?","options":["Berzah","Mahşer","Mizan","Sırat","Cennet"],"answer":0,"answerLetter":"A","solution":"Ölümden sonra kıyamete kadar devam eden ara dönem berzah olarak adlandırılır."},
-    {"id":19,"difficulty":"orta","category":"Sırat","question":"Ahiret inancında insanların üzerinden geçeceği bildirilen köprü aşağıdakilerden hangisidir?","options":["Sırat","Mizan","Berzah","Mahşer","Araf"],"answer":0,"answerLetter":"A","solution":"Sırat, ahiret inancında cehennem üzerinden geçildiğine inanılan köprüdür."},
-    {"id":20,"difficulty":"zor","category":"İbadet ve ahiret","question":"Aşağıdakilerden hangisi ibadet ile ahiret inancı arasındaki ilişkiyi en doğru açıklar?","options":["İbadetler sorumluluk bilincini güçlendirir ve ahiret hazırlığına katkı sağlar","İbadetler yalnızca toplumsal gösteridir","Ahiret inancı ibadetleri gereksiz kılar","İbadetlerin ahlakla hiçbir ilişkisi yoktur","Ahiret inancı insanı bütün görevlerden uzaklaştırır"],"answer":0,"answerLetter":"A","solution":"İbadetler insanın Allah’a karşı sorumluluk bilincini ve güzel ahlakını geliştirerek ahiret hazırlığına katkı sağlar."}
+    {
+      "id": 1,
+      "question": "\"O, hanginizin daha güzel iş yapacağını sınamak için ölümü ve hayatı yaratandır.\" (Mülk suresi, 2. ayet)\n\nBu ayetten dünya hayatıyla ilgili aşağıdakilerden hangisi çıkarılabilir?",
+      "options": [
+        "Ahiret hayatından daha değerlidir.",
+        "İnsan için bir imtihan yeridir.",
+        "Sonsuza kadar sürecektir.",
+        "Bütünüyle terk edilmelidir.",
+        "Belli bir amacı yoktur."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Ayette yaşam ve ölümün, insanların hangisinin daha güzel iş yapacağının sınanması için yaratıldığı bildirilir. Dünya bir sınav yeridir."
+    },
+    {
+      "id": 2,
+      "question": "\"Allah'ın sana verdiği şeylerde ahiret yurdunu ara; dünyadan da nasibini unutma.\" (Kasas suresi, 77. ayet)\n\nAşağıdakilerden hangisi bu ayetin öğütlediği tutuma uygundur?",
+      "options": [
+        "Yalnızca ibadet etmek için çalışmayı ve ailesini bırakmak",
+        "Kazancını tümüyle kendi eğlencesine harcamak",
+        "Ahireti düşünmeyi yaşlılığa ertelemek",
+        "Malını kimseye söylemeden saklamak",
+        "Kazancıyla hem ailesini geçindirip hem yoksula yardım etmek"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Ayet dünya ile ahiret arasında denge kurmayı öğütler. Dünya nimetlerinden yararlanırken onları iyilik yolunda kullanmak bu dengeyi sağlar."
+    },
+    {
+      "id": 3,
+      "question": "Ölümle başlayan ve yeniden dirilişe kadar süren döneme I, Sûr'a ikinci kez üflenmesiyle insanların diriltilmesine II, dirilenlerin hesap için bir araya getirilmesine III denir.\n\nParçada I, II ve III ile gösterilen kavramlar sırasıyla aşağıdakilerden hangisidir?",
+      "options": [
+        "Ba's - Berzah - Haşr",
+        "Haşr - Mizan - Ba's",
+        "Berzah - Haşr - Sırat",
+        "Berzah - Ba's - Haşr",
+        "Mizan - Ba's - Berzah"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Berzah ölüm ile diriliş arasındaki dönem, ba's yeniden diriliş, haşr ise dirilenlerin mahşerde toplanmasıdır."
+    },
+    {
+      "id": 4,
+      "question": "\"Kendi yaratılışını unutarak bize bir örnek getirdi: 'Çürümüş kemikleri kim diriltecek?' dedi. De ki: Onları ilk defa yaratan diriltecek.\" (Yâsîn suresi, 78-79. ayetler)\n\nBu ayetlerde yeniden diriliş hangi delille açıklanmaktadır?",
+      "options": [
+        "Meleklerin buna tanıklık etmesiyle",
+        "İnsanın bunu istemesiyle",
+        "Geçmiş toplumların haberleriyle",
+        "İlk yaratılışın gerçekleşmiş olmasıyla",
+        "Rüyaların bunu göstermesiyle"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Yoktan yaratan Allah'ın yeniden yaratmaya da gücü yeter. Ayetler ilk yaratılışı dirilişin delili olarak gösterir."
+    },
+    {
+      "id": 5,
+      "question": "\"Biz kıyamet günü için adalet terazileri kurarız. Artık hiç kimseye haksızlık edilmez...\" (Enbiyâ suresi, 47. ayet)\n\nBu ayet aşağıdaki kavramlardan hangisiyle ilgilidir?",
+      "options": [
+        "Berzah",
+        "Mizan",
+        "Ba's",
+        "Sûr",
+        "Ecel"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Mizan, ahirette amellerin adaletle ölçülmesidir. Ayetteki \"adalet terazileri\" ifadesi bunu anlatır."
+    },
+    {
+      "id": 6,
+      "question": "\"Kim zerre kadar iyilik yaparsa onu görür. Kim zerre kadar kötülük yaparsa onu görür.\" (Zilzâl suresi, 7-8. ayetler)\n\nBu ayetlerden,\nI. En küçük iyilik bile karşılıksız kalmaz.\nII. İnsan yaptıklarından sorumludur.\nIII. Küçük kötülüklerin hesabı sorulmaz.\nyargılarından hangilerine ulaşılabilir?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Zerre kadar iyiliğin de kötülüğün de karşılığının görüleceği bildirilir. Bu nedenle küçük kötülüklerin hesabının sorulmayacağı söylenemez."
+    },
+    {
+      "id": 7,
+      "question": "Bir genç, ahiret inancını benimsediğini söylerken \"Bu inanç bana, kimsenin görmediği yerde de yaptıklarımın bir karşılığı olacağını hatırlatıyor.\" demiştir.\n\nBu sözde ahiret inancının hangi etkisi vurgulanmıştır?",
+      "options": [
+        "Ölüm acısını hafifletmesi",
+        "Sıkıntılara sabrı artırması",
+        "Sorumluluk bilinci kazandırması",
+        "Adaletsizlik karşısında umut vermesi",
+        "Dünya nimetlerini değersiz kılması"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Görülmediği yerde de hesabını vereceğini düşünen kişi davranışlarını denetler. Bu, sorumluluk bilincidir."
+    },
+    {
+      "id": 8,
+      "question": "Hz. Muhammed'in \"Akıllı kişi, nefsini hesaba çeken ve ölümden sonrası için çalışandır.\" hadisine göre kişiden aşağıdakilerden hangisi beklenir?",
+      "options": [
+        "Kendi davranışlarını değerlendirmesi",
+        "Başkalarının hatalarını araştırması",
+        "Dünya işlerinden el çekmesi",
+        "Geleceği bilmeye çalışması",
+        "Ölümden sürekli korkması"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Nefsini hesaba çekmek, insanın kendi davranışlarını gözden geçirip düzeltmesidir (nefis muhasebesi)."
+    },
+    {
+      "id": 9,
+      "question": "\"Oysa onlar, dini yalnız O'na has kılarak Allah'a kulluk etmekle... emrolunmuşlardı.\" (Beyyine suresi, 5. ayet)\n\nAyette vurgulanan ilkeye aykırı davranan kişi aşağıdakilerden hangisidir?",
+      "options": [
+        "Hastalandığı için namazını oturarak kılan",
+        "Yardımını kimseye duyurmayan",
+        "Yolculukta orucunu erteleyen",
+        "Övülmek için cömert davranan",
+        "Dua ederken içinden konuşan"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Ayet, kulluğun yalnızca Allah için yapılmasını, yani ihlası vurgular. Övülmek için iyilik yapmak riyadır, ihlasa aykırıdır."
+    },
+    {
+      "id": 10,
+      "question": "\"Bizi dosdoğru yola ilet.\" (Fâtiha suresi, 6. ayet)\n\nBu ayette geçen \"dosdoğru yol\" ifadesinin Kur'an'daki karşılığı aşağıdakilerden hangisidir?",
+      "options": [
+        "Salih amel",
+        "Üsve-i hasene",
+        "Sırat-ı müstakim",
+        "Takva",
+        "Cihat"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Sırat-ı müstakim, Allah'ın gösterdiği dosdoğru yoldur. Müslümanlar her namazda Fâtiha suresini okuyarak bu yolu isterler."
+    },
+    {
+      "id": 11,
+      "question": "I. Bozuk kaldırımı onararak geçenleri kazadan korumak\nII. Allah rızası için bir öğrenciye karşılıksız ders vermek\nIII. İşini özenle ve dürüstçe yapmak\n\nBir müminin iyi niyetle yaptığı bu davranışların ortak adı aşağıdakilerden hangisidir?",
+      "options": [
+        "Farz-ı ayn",
+        "Hidayet",
+        "Salih amel",
+        "İtikat",
+        "İçtihat"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "İman ederek Allah rızası için yapılan yararlı her iş salih ameldir. Salih amel yalnızca namaz ve oruç gibi ibadetlerle sınırlı değildir."
+    },
+    {
+      "id": 12,
+      "question": "Bir öğrenci cihat kavramını yalnızca savaşmak olarak tanımlamış; öğretmeni bu tanımın eksik olduğunu söylemiştir.\n\nÖğretmenin tanımı tamamlamak için aşağıdakilerden hangisini söylemesi uygundur?",
+      "options": [
+        "İnsanları zorla İslam dinine sokmaktır.",
+        "Başka dinlerden kişilerle ilişkiyi kesmektir.",
+        "Yalnızca devlet görevlilerinin işidir.",
+        "Hac sırasında yapılan bir ibadettir.",
+        "Allah yolunda gösterilen her türlü çabadır."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Cihat; nefisle mücadele, ilim öğrenmek, malla yardım ve gerektiğinde yurdu savunmak gibi her çabayı kapsar. \"Dinde zorlama yoktur.\" (Bakara suresi, 256. ayet)"
+    },
+    {
+      "id": 13,
+      "question": "\"Bu, kendisinde şüphe olmayan kitaptır; muttakiler için bir hidayettir.\" (Bakara suresi, 2. ayet)\n\nAyetteki \"hidayet\" kavramının anlamı aşağıdakilerden hangisidir?",
+      "options": [
+        "Günahları bağışlama",
+        "Doğru yolu gösterme",
+        "Sabırla bekleme",
+        "Geçmişi anlatma",
+        "Adaletle hükmetme"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Hidayet, Allah'ın insana doğru yolu göstermesi ve insanın doğru yolu bulmasıdır. Karşıtı dalalettir."
+    },
+    {
+      "id": 14,
+      "question": "Bir Müslüman, haram olup olmadığından emin olamadığı bir kazançtan \"Allah'ın hoşnutluğunu yitirebilirim.\" diyerek uzak durmuştur.\n\nBu kişinin davranışı aşağıdaki kavramlardan hangisini en iyi örnekler?",
+      "options": [
+        "Şefaat",
+        "Tevhid",
+        "İkrar",
+        "Kaza",
+        "Takva"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Takva, Allah'a karşı sorumluluk bilinciyle günahlardan ve şüpheli şeylerden titizlikle kaçınmaktır."
+    },
+    {
+      "id": 15,
+      "question": "İslam'da doğru bilginin kaynakları selim akıl, sağlam duyular ve doğru haberdir. Çok sayıda insanın birbirinden bağımsız olarak aktardığı ve yalan üzerinde anlaşmalarının düşünülemeyeceği haber, doğru haberin bir türüdür.\n\nTanımlanan haber aşağıdakilerden hangisidir?",
+      "options": [
+        "Ahad haber",
+        "Mütevatir haber",
+        "Haber-i resul",
+        "Keşif ve ilham",
+        "Zanna dayalı haber"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Yalan üzerinde birleşmeleri olanaksız bir topluluğun aktardığı habere mütevatir haber denir. Haber-i resul ise peygamberin getirdiği haberdir."
+    },
+    {
+      "id": 16,
+      "question": "Aşağıdakilerden hangisi ahiret hayatının evrelerinden biri değildir?",
+      "options": [
+        "Tecdit",
+        "Haşr",
+        "Hesap",
+        "Mizan",
+        "Ba's"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Tecdit yenileme anlamındadır, ahiret evresi değildir. Ba's diriliş, haşr toplanma, hesap sorguya çekilme, mizan amellerin tartılmasıdır."
+    },
+    {
+      "id": 17,
+      "question": "\"Her canlı ölümü tadacaktır. Sizi bir imtihan olarak hayır ile de şer ile de deniyoruz. Ancak bize döndürüleceksiniz.\" (Enbiyâ suresi, 35. ayet)\n\nAşağıdakilerden hangisi bu ayette yer alan düşüncelerden biri değildir?",
+      "options": [
+        "İyi durumların da sınav olabileceği",
+        "Ölümün kaçınılmaz olduğu",
+        "Sonunda Allah'a dönüleceği",
+        "Sıkıntıların birer sınav olabileceği",
+        "Ölüm zamanının önceden bilinebileceği"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Ayette ölümün kaçınılmazlığı, hayır ve şerle sınanma ve Allah'a dönüş bildirilir. Ölümün zamanının bilinebileceğine ilişkin bir ifade yoktur."
+    },
+    {
+      "id": 18,
+      "question": "Bir köyde kurak geçen aylarda bazı kişiler belli bir ağaca bez bağlayarak yağmur beklemekte, bunun dinin gereği olduğunu söylemektedir.\n\nBu inanışın İslam'a göre değerlendirilmesinde aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Hurafedir; dinî bir dayanağı yoktur.",
+        "Sünnettir; uygulanması sevaptır.",
+        "Vaciptir; terk edilmesi günahtır.",
+        "İçtihattır; uzmanlarca belirlenmiştir.",
+        "Ruhsattır; güçlük durumunda yapılır."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Dinî kaynaklarda yeri olmayan, akla ve bilime aykırı inanışlara hurafe (batıl inanç) denir. Dileğin gerçekleşmesi ağaçtan değil, Allah'tan istenir."
+    },
+    {
+      "id": 19,
+      "question": "\"Kim iyi bir iş yaparsa kendi yararınadır, kim de kötülük yaparsa kendi zararınadır. Rabbin kullara asla zulmedici değildir.\" (Fussilet suresi, 46. ayet)\n\nBu ayette aşağıdakilerden hangisi vurgulanmaktadır?",
+      "options": [
+        "Kaderin değiştirilemeyeceği",
+        "İbadetlerin toplu yapılması gerektiği",
+        "İyiliğin yalnızca zenginlere gerekli olduğu",
+        "Sorumluluğun bireysel olduğu",
+        "Ailenin günahlarının çocuğa geçeceği"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "İyilik de kötülük de yapanın kendisine döner. Kimse bir başkasının yaptığından sorumlu tutulmaz."
+    },
+    {
+      "id": 20,
+      "question": "Kıyamet günü kişinin dünyada yaptığı her şeyin yazılı olduğu belirtilen, Kur'an'da \"Kitabını oku; bugün hesap görücü olarak sen kendine yetersin.\" (İsrâ suresi, 14. ayet) sözüyle anılan kavram aşağıdakilerden hangisidir?",
+      "options": [
+        "Amel defteri",
+        "Levh-i mahfuz",
+        "Mushaf",
+        "Sahife",
+        "Mizan"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "İnsanın yaptıklarının kaydedildiği, ahirette kendisine sunulacak kitaba amel defteri denir."
+    }
   ]
 }

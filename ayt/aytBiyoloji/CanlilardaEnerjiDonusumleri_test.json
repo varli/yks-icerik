@@ -1,25 +1,292 @@
 {
-  "id":"ayt-biyoloji-enerji-donusumleri-test-1","title":"Canlılarda Enerji Dönüşümleri Testi","lesson":"AYT Biyoloji","description":"Canlılarda enerji dönüşümleri konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,
-  "questions":[
-    {"id":1,"difficulty":"medium","category":"ATP","question":"ATP ile ilgili aşağıdakilerden hangisi doğrudur?","options":["Hücrelerde uzun süreli enerji deposu olarak biriktirilir.","Yapısındaki fosfat bağlarının kopması enerji açığa çıkarabilir.","Tüm canlılarda hücre dışına salgılanır.","Yalnızca fotosentez yapan hücrelerde üretilir.","DNA’nın temel yapı taşıdır."],"answer":1,"answerLetter":"B","solution":"ATP’nin fosfat bağlarının hidrolizi hücresel işlerde kullanılabilecek enerji sağlar."},
-    {"id":2,"difficulty":"easy","category":"Fotosentez","question":"Fotosentezin ışığa bağımlı tepkimelerinde aşağıdakilerden hangisi gerçekleşir?","options":["Glikozun tamamen parçalanması","Suyun fotoliziyle oksijen oluşması","Karbondioksidin pirüvata dönüşmesi","Krebs döngüsünün gerçekleşmesi","Laktik asit üretilmesi"],"answer":1,"answerLetter":"B","solution":"Işığa bağımlı evrede su parçalanır, oksijen açığa çıkar ve ATP ile NADPH üretilir."},
-    {"id":3,"difficulty":"medium","category":"Fotosentez","question":"Calvin döngüsünün gerçekleşmesi için aşağıdakilerden hangisine doğrudan gerek yoktur?","options":["Karbondioksit","ATP","NADPH","Kloroplast stroması","Oksijen"],"answer":4,"answerLetter":"E","solution":"Calvin döngüsünde CO₂, ATP ve NADPH kullanılır; oksijen doğrudan kullanılmaz."},
-    {"id":4,"difficulty":"medium","category":"Fotosentez","question":"Bir bitkinin ışık şiddeti artırıldığı hâlde fotosentez hızının değişmemesi aşağıdakilerden hangisiyle açıklanabilir?","options":["Işık şiddetinin sınırlayıcı faktör olmaktan çıkması","Klorofilin kesinlikle yok olması","Bitkinin solunum yapamaması","Suyun oksijene dönüşmesi","ATP’nin DNA’ya dönüşmesi"],"answer":0,"answerLetter":"A","solution":"Başka bir faktör, örneğin CO₂ miktarı veya sıcaklık, sınırlayıcı hâle gelmiş olabilir."},
-    {"id":5,"difficulty":"hard","category":"Fotosentez","question":"Kloroplastın granum bölgesinde gerçekleşen olaylardan biri aşağıdakilerden hangisidir?","options":["Glikozun pirüvata parçalanması","Elektron taşıma zinciriyle ATP üretimi","CO₂’nin organik maddeye bağlanması","Pirüvatın asetil KoA’ya dönüşmesi","Krebs döngüsü"],"answer":1,"answerLetter":"B","solution":"Işığa bağımlı tepkimeler tilakoit zarlardaki elektron taşıma sisteminde gerçekleşir."},
-    {"id":6,"difficulty":"medium","category":"Hücresel solunum","question":"Glikolizle ilgili aşağıdakilerden hangisi doğrudur?","options":["Yalnızca mitokondride gerçekleşir.","Oksijen kullanılmadan da gerçekleşebilir.","Karbondioksit üretimi zorunludur.","Doğrudan yalnızca 36 ATP üretir.","Krebs döngüsünün son basamağıdır."],"answer":1,"answerLetter":"B","solution":"Glikoliz sitoplazmada gerçekleşir ve oksijen bulunmasa da başlayabilir."},
-    {"id":7,"difficulty":"medium","category":"Hücresel solunum","question":"Ökaryot bir hücrede pirüvatın asetil KoA’ya dönüştürülmesi hangi yapıda gerçekleşir?","options":["Sitoplazma","Mitokondri matriksi","Ribozom","Çekirdek","Kloroplastın granumu"],"answer":1,"answerLetter":"B","solution":"Pirüvat oksidasyonu mitokondri matriksinde gerçekleşir."},
-    {"id":8,"difficulty":"hard","category":"Krebs döngüsü","question":"Krebs döngüsünde aşağıdakilerden hangisi gerçekleşmez?","options":["CO₂ açığa çıkması","NADH ve FADH₂ oluşması","Substrat düzeyinde ATP üretimi","Glikozun doğrudan pirüvata dönüşmesi","Asetil KoA’dan gelen karbonların işlenmesi"],"answer":3,"answerLetter":"D","solution":"Glikoliz glikozu pirüvata dönüştürür; bu olay Krebs döngüsünde gerçekleşmez."},
-    {"id":9,"difficulty":"hard","category":"Elektron taşıma","question":"Oksijenli solunumda son elektron alıcısı olan oksijenin temel işlevi nedir?","options":["Glikozu doğrudan parçalamak","Elektron ve hidrojenleri alarak su oluşumuna katılmak","Krebs döngüsünü başlatmak","ATP’yi ADP’ye çevirmek","Protein sentezini durdurmak"],"answer":1,"answerLetter":"B","solution":"Elektron taşıma zincirinin sonunda oksijen elektron ve protonları alarak su oluşturur."},
-    {"id":10,"difficulty":"medium","category":"Fermantasyon","question":"Fermantasyonun temel amacı aşağıdakilerden hangisidir?","options":["Çok miktarda ATP depolamak","NAD⁺ yenileyerek glikolizin devamını sağlamak","Krebs döngüsünü hızlandırmak","Oksijeni hücreye taşımak","DNA eşlenmesini gerçekleştirmek"],"answer":1,"answerLetter":"B","solution":"Fermantasyonda NADH yükseltgenerek NAD⁺ yenilenir ve glikoliz sürdürülebilir."},
-    {"id":11,"difficulty":"medium","category":"Fermantasyon","question":"Laktik asit fermantasyonu sırasında aşağıdakilerden hangisi gerçekleşir?","options":["Pirüvatın laktik aside indirgenmesi","Pirüvatın tamamen CO₂ ve suya parçalanması","Mitokondride oksijenli solunum yapılması","FADH₂’nin çok miktarda üretilmesi","Krebs döngüsünün tamamlanması"],"answer":0,"answerLetter":"A","solution":"Laktik asit fermantasyonunda pirüvat elektron alarak laktata dönüşür."},
-    {"id":12,"difficulty":"hard","category":"Fotosentez ve solunum","question":"Fotosentez ve oksijenli solunum arasındaki ilişki için aşağıdakilerden hangisi söylenebilir?","options":["Her ikisi de yalnızca hayvan hücrelerinde gerçekleşir.","Fotosentezde üretilen glikoz ve oksijen solunumda kullanılabilir.","Solunumda üretilen tüm ATP fotosentezde doğrudan kullanılır.","Her ikisinde de yalnızca sitoplazma görev yapar.","Fotosentez, solunumun bütün basamaklarını tersine çevirir."],"answer":1,"answerLetter":"B","solution":"Fotosentezin ürünleri olan glikoz ve oksijen hücresel solunumun girdileridir."},
-    {"id":13,"difficulty":"medium","category":"Kemosentez","question":"Kemosentez yapan canlılarla ilgili aşağıdakilerden hangisi doğrudur?","options":["Enerjiyi inorganik maddelerin oksidasyonundan sağlar.","Kesinlikle kloroplast taşır.","Yalnızca güneş ışığında ATP üretir.","Organik maddeleri dışarıdan almak zorundadır.","Oksijenli solunum yapamaz."],"answer":0,"answerLetter":"A","solution":"Kemosentetik canlılar amonyak, nitrit, demir veya kükürt gibi inorganik maddeleri oksitleyerek enerji elde eder."},
-    {"id":14,"difficulty":"hard","category":"Fotosentez","question":"C4 bitkilerinin sıcak ve kurak ortamlarda avantajlı olmasının temel nedeni aşağıdakilerden hangisidir?","options":["Karbondioksit bağlama mekanizmalarının fotorespirasyonu azaltması","Hiç su kullanmamaları","Klorofil taşımamaları","Solunum yapmamaları","Yalnızca gece fotosentez yapmaları"],"answer":0,"answerLetter":"A","solution":"C4 metabolizması CO₂’yi yoğunlaştırarak Rubisco’nun oksijenaz etkinliğini ve fotorespirasyonu azaltır."},
-    {"id":15,"difficulty":"hard","category":"Fotorespirasyon","question":"Fotorespirasyonun artmasına aşağıdakilerden hangisi neden olur?","options":["Yaprak içindeki CO₂ oranının artması","Sıcaklık ve kuraklık nedeniyle stomaların kapanması","Işık şiddetinin azalması","Rubisco’nun yalnızca karboksilaz olarak çalışması","Su miktarının artması"],"answer":1,"answerLetter":"B","solution":"Stomaların kapanması yaprak içi CO₂’yi azaltır, O₂/CO₂ oranını artırır ve fotorespirasyonu destekler."},
-    {"id":16,"difficulty":"medium","category":"Enerji verimliliği","question":"Bir hücrede oksijenli solunum yerine fermantasyon gerçekleştiğinde aşağıdakilerden hangisi azalır?","options":["Glikolizin gerçekleşme olasılığı","ATP verimi","NAD⁺ yenilenmesi","Pirüvat oluşumu","Sitoplazmadaki enzim etkinliği"],"answer":1,"answerLetter":"B","solution":"Fermantasyonda yalnızca glikolizden net 2 ATP elde edilir; oksijenli solunumun ATP verimi çok daha yüksektir."},
-    {"id":17,"difficulty":"hard","category":"Kemiozmoz","question":"Oksijenli solunumda ATP sentaz enziminin ATP üretmesini sağlayan temel etken aşağıdakilerden hangisidir?","options":["Protonların zarlar arası bölgeden matrikse doğru akması","Glikozun çekirdeğe girmesi","CO₂’nin kloroplasta taşınması","DNA’nın açılması","Ribozomların parçalanması"],"answer":0,"answerLetter":"A","solution":"Elektron taşıma zincirinin oluşturduğu proton gradyanı, protonların ATP sentazdan geçişiyle ATP sentezini sağlar."},
-    {"id":18,"difficulty":"medium","category":"Solunum substratları","question":"Karbonhidratların yanı sıra yağ ve proteinlerin de hücresel solunumda kullanılabilmesi aşağıdakilerden hangisini gösterir?","options":["Solunumun yalnızca glikozla sınırlı olduğunu","Farklı organik moleküllerin ortak metabolik ara ürünlere dönüştürülebildiğini","Proteinlerin ATP içerdiğini","Yağların DNA’ya dönüştüğünü","Karbonhidratların hücrede bulunmadığını"],"answer":1,"answerLetter":"B","solution":"Yağ asitleri ve amino asitler solunum yollarındaki ortak ara ürünlere dönüştürülerek enerji üretiminde kullanılabilir."},
-    {"id":19,"difficulty":"hard","category":"Metabolizma","question":"Bir hücrede ATP tüketiminin ATP üretiminden fazla olması aşağıdakilerden hangisine yol açar?","options":["ATP/ADP oranının artmasına","ADP miktarının artmasına ve üretim yollarının uyarılmasına","Hücrede tüm enzimlerin yok olmasına","Oksijenin kesinlikle tükenmesine","DNA’nın doğrudan ATP’ye dönüşmesine"],"answer":1,"answerLetter":"B","solution":"ATP tüketimi ADP’yi artırır; bu durum enerji üretim yollarının hızlanmasına katkı sağlayabilir."},
-    {"id":20,"difficulty":"hard","category":"Deneysel biyoloji","question":"Bir bitkinin fotosentez hızını belirlemek için yalnızca ortama verilen oksijen miktarının ölçülmesi neden yeterli olmayabilir?","options":["Oksijenin fotosentezle hiçbir ilgisi yoktur.","Oksijen solunumda da tüketildiği için net değişim fotosentez hızını tam göstermeyebilir.","Bitkiler oksijen üretmez.","Fotosentez yalnızca köklerde gerçekleşir.","Oksijen yalnızca DNA sentezinde kullanılır."],"answer":1,"answerLetter":"B","solution":"Bitki aynı anda solunum yaptığı için ölçülen oksijen, üretim ve tüketimin net sonucudur."}
+  "id": "ayt-biyoloji-enerji-donusumleri-test-1",
+  "title": "Canlılarda Enerji Dönüşümleri Testi",
+  "lesson": "AYT Biyoloji",
+  "description": "Canlılarda enerji dönüşümleri konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Fotosentezin ışığa bağımlı tepkimelerinde aşağıdakilerden hangisi gerçekleşir?",
+      "options": [
+        "CO₂'nin organik moleküle bağlanması",
+        "Glikozun sentezlenmesi",
+        "ATP'nin besin yapımında harcanması",
+        "Suyun parçalanıp O₂ açığa çıkması",
+        "NADPH'nin yükseltgenmesi"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Suyun fotolizi, ATP ve NADPH sentezi tilakoit zarda gerçekleşir."
+    },
+    {
+      "id": 2,
+      "question": "Işığa bağımlı tepkimelerden Calvin döngüsüne aktarılan ürünler aşağıdakilerden hangisidir?",
+      "options": [
+        "ATP ve O₂",
+        "CO₂ ve NADPH",
+        "ATP ve NADPH",
+        "ADP ve NADP⁺",
+        "O₂ ve glikoz"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "ATP ve NADPH, stromada CO₂'nin indirgenmesinde kullanılır."
+    },
+    {
+      "id": 3,
+      "question": "Bitkilerin fotosentezde açığa çıkardığı oksijenin kaynağı aşağıdakilerden hangisidir?",
+      "options": [
+        "Su",
+        "Karbondioksit",
+        "Glikoz",
+        "ATP",
+        "Klorofil"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Ağır oksijen (¹⁸O) ile yapılan deneyler, O₂'nin sudan geldiğini göstermiştir."
+    },
+    {
+      "id": 4,
+      "question": "Diğer koşullar sabitken ışık şiddeti artırıldığında fotosentez hızı bir değere kadar artıp sabitleniyor.\nHızın sabitlenmesinin nedeni hangisi olabilir?",
+      "options": [
+        "Işığın klorofille etkileşmemesi",
+        "Fotosentezin tamamen durması",
+        "Oksijen üretiminin sıfır olması",
+        "Suyun fotolizinin geri dönmesi",
+        "CO₂ miktarının sınırlayıcı olması"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Hızı, miktarı en az olan etken belirler (minimum yasası). Işık yeterliyken CO₂ veya sıcaklık sınırlayıcı olabilir.",
+      "image": "gorseller/ayt/aytBiyoloji/enerji-04.png",
+      "imageQuestion": "Işık şiddeti-fotosentez hızı grafiğinde hızın sabitlenmesinin nedeni aşağıdakilerden hangisi olabilir?"
+    },
+    {
+      "id": 5,
+      "question": "Aşağıdaki ışık renklerinden hangisinde bitkilerin fotosentez hızı diğerlerine göre genellikle en düşüktür?",
+      "options": [
+        "Yeşil",
+        "Mavi",
+        "Kırmızı",
+        "Mor",
+        "Turuncu"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Klorofil yeşil ışığı az soğurur, büyük ölçüde yansıtır."
+    },
+    {
+      "id": 6,
+      "question": "Fotosentez ve kemosentezle ilgili,\nI. İkisinde de inorganik maddeden organik madde üretilir.\nII. İkisinde de ATP sentezlenir.\nIII. İkisinde de klorofil bulunması zorunludur.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Kemosentezde enerji inorganik maddelerin oksitlenmesinden sağlanır; ışık ve klorofil gerekmez."
+    },
+    {
+      "id": 7,
+      "question": "Aşağıdaki canlılardan hangisi kemosentez yapar?",
+      "options": [
+        "Mantarlar",
+        "Siyanobakteriler",
+        "Öglena",
+        "Yoğurt bakterileri",
+        "Nitrit bakterileri"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Nitrit bakterileri amonyağı oksitleyerek elde ettiği enerjiyle organik madde üretir. Siyanobakteriler ve öglena fotosentetiktir."
+    },
+    {
+      "id": 8,
+      "question": "Glikolizle ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Yalnızca mitokondrisi olan hücrelerde gerçekleşir.",
+        "Sonunda CO₂ açığa çıkar.",
+        "Oksijen kullanılmadan sitoplazmada gerçekleşir.",
+        "Net 4 ATP kazanılır.",
+        "Oksijen son elektron alıcısıdır."
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Glikolizde 2 pirüvat, 2 NADH ve net 2 ATP oluşur; CO₂ çıkmaz."
+    },
+    {
+      "id": 9,
+      "question": "Bir glikoz molekülünün oksijenli solunumunda Krebs döngüsünde toplam kaç CO₂ molekülü açığa çıkar?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Bir glikozdan 2 asetil-CoA oluşur. Her biri için döngüde 2 CO₂ çıkar."
+    },
+    {
+      "id": 10,
+      "question": "Mitokondride ETS'nin son elektron alıcısı ve bu tepkimede oluşan madde aşağıdakilerden hangisidir?",
+      "options": [
+        "O₂ - H₂O",
+        "CO₂ - glikoz",
+        "NAD⁺ - NADH",
+        "H₂O - O₂",
+        "Pirüvat - laktik asit"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Oksijen elektron ve protonları alarak suya dönüşür."
+    },
+    {
+      "id": 11,
+      "question": "Mitokondride oksidatif fosforilasyonla ATP sentezi için gereken enerji doğrudan hangisinden sağlanır?",
+      "options": [
+        "Glikozun ışıkla parçalanmasından",
+        "H⁺ derişim farkından",
+        "CO₂'nin indirgenmesinden",
+        "Laktik asidin birikmesinden",
+        "Suyun fotolizinden"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Zarlar arası boşluktaki H⁺ iyonları ATP sentazdan matrikse geçerken ATP üretilir."
+    },
+    {
+      "id": 12,
+      "question": "Etil alkol fermantasyonunda gerçekleştiği hâlde laktik asit fermantasyonunda gerçekleşmeyen olay hangisidir?",
+      "options": [
+        "NADH'nin yükseltgenmesi",
+        "Net 2 ATP kazanılması",
+        "Glikozun pirüvata parçalanması",
+        "Tepkimelerin sitoplazmada olması",
+        "CO₂ açığa çıkması"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Etil alkol fermantasyonunda pirüvattan CO₂ ayrılarak asetaldehit oluşur."
+    },
+    {
+      "id": 13,
+      "question": "Fermantasyonda pirüvatın laktik asit veya etil alkole dönüştürülmesinin hücreye sağladığı yarar aşağıdakilerden hangisidir?",
+      "options": [
+        "Bu basamakta bol ATP üretilmesi",
+        "Oksijen gazı elde edilmesi",
+        "Pirüvattan glikoz üretilmesi",
+        "FADH₂ molekülünün oluşması",
+        "NAD⁺ yenilenerek glikolizin sürmesi"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Son ürün basamağında ATP üretilmez; NADH yükseltgenerek NAD⁺'ya dönüşür."
+    },
+    {
+      "id": 14,
+      "question": "Kapalı bir kapta maya hücreleri glikoz çözeltisinde oksijensiz ortamda bekletiliyor.\nKapta aşağıdakilerden hangisinin miktarı artmaz?",
+      "options": [
+        "CO₂",
+        "Glikoz",
+        "Etil alkol",
+        "Isı",
+        "Maya hücrelerinin ürettiği atık"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Maya etil alkol fermantasyonu yapar: glikoz azalır; etil alkol, CO₂ ve ısı artar."
+    },
+    {
+      "id": 15,
+      "question": "Yeşil bir bitki hücresinde hem fotosentezde hem oksijenli solunumda aşağıdakilerden hangisi gerçekleşir?",
+      "options": [
+        "Suyun fotolizi",
+        "ETS ile ATP sentezi",
+        "CO₂ tüketimi",
+        "Glikozun yıkılması",
+        "NADP⁺ indirgenmesi"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Kloroplast tilakoitinde ve mitokondri kristasında ETS ile ATP sentezlenir."
+    },
+    {
+      "id": 16,
+      "question": "Aydınlık ortamdaki bir bitkinin O₂ üretimi ile tüketiminin eşit olduğu ışık şiddetinde aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Fotosentez durmuştur.",
+        "Solunum durmuştur.",
+        "Fotosentez hızı solunum hızına eşittir.",
+        "Bitki ortama net O₂ verir.",
+        "Bitki hızla kuru ağırlık kazanır."
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Bu noktada fotosentezde üretilen O₂ solunumda tüketilir; net gaz alışverişi görülmez."
+    },
+    {
+      "id": 17,
+      "question": "Fotosentezin karbon tutma (Calvin) tepkimeleri kloroplastın hangi bölümünde gerçekleşir?",
+      "options": [
+        "Granum",
+        "Stroma",
+        "Tilakoit boşluğu",
+        "Dış zar",
+        "Tilakoit zar"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "CO₂'yi bağlayan enzimler stromadadır."
+    },
+    {
+      "id": 18,
+      "question": "ATP molekülünün yapısında aşağıdakilerden hangisi bulunur?",
+      "options": [
+        "Riboz",
+        "Deoksiriboz",
+        "Timin",
+        "Amino asit",
+        "Yağ asidi"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "ATP; adenin, riboz ve üç fosfat grubundan oluşur."
+    },
+    {
+      "id": 19,
+      "question": "Pirüvatın asetil-CoA'ya dönüştüğü tepkimede aşağıdakilerden hangisi gerçekleşir?",
+      "options": [
+        "ATP harcanır.",
+        "FADH₂ oluşur.",
+        "Oksijen suya dönüşür.",
+        "CO₂ açığa çıkar.",
+        "NADH yükseltgenir."
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Pirüvattan bir CO₂ ayrılır ve NAD⁺ indirgenerek NADH oluşur."
+    },
+    {
+      "id": 20,
+      "question": "Bir canlıda oksijenli solunumun glikoz yerine yağlarla yapılması aynı kütle için ne sağlar?",
+      "options": [
+        "Daha az enerji ve daha çok CO₂",
+        "Azotlu atık oluşumunu",
+        "Oksijen gereksiniminin ortadan kalkmasını",
+        "Daha fazla enerji ve metabolik su",
+        "ETS'nin kullanılmamasını"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Yağların hidrojen oranı yüksektir; eşit kütlede karbonhidrattan daha çok enerji ve su verir."
+    }
   ]
 }

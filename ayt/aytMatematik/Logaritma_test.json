@@ -1,22 +1,290 @@
-{"id":"ayt-matematik-logaritma-test-1","title":"Logaritma Testi","lesson":"AYT Matematik","description":"Logaritmanın tanımı, özellikleri, denklemleri ve eşitsizlikleri konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Tanım","question":"log_a b ifadesinin tanımlı olması için hangi koşullar gerekir?","options":["a>0, a≠1 ve b>0","a<0 ve b>0","a=1 ve b>0","a>0 ve b<0","a≠0 ve b herhangi"],"answer":0,"answerLetter":"A","solution":"Logaritmanın tabanı pozitif ve 1’den farklı, içi ise pozitif olmalıdır."},
-{"id":2,"difficulty":"easy","category":"Temel değer","question":"log_2 8 kaçtır?","options":["3","2","4","8","1/3"],"answer":0,"answerLetter":"A","solution":"2³=8 olduğundan log_2 8=3’tür."},
-{"id":3,"difficulty":"easy","category":"Özel değer","question":"log_a 1 kaçtır?","options":["0","1","a","-1","Tanımsız"],"answer":0,"answerLetter":"A","solution":"Her uygun taban için a⁰=1 olduğundan log_a1=0’dır."},
-{"id":4,"difficulty":"easy","category":"Özel değer","question":"log_a a kaçtır?","options":["1","0","a²","-1","Tanımsız"],"answer":0,"answerLetter":"A","solution":"a¹=a olduğundan log_a a=1’dir."},
-{"id":5,"difficulty":"medium","category":"Çarpım özelliği","question":"log_a(xy) ifadesi hangisine eşittir?","options":["log_a x+log_a y","log_a x·log_a y","log_a(x+y)","log_a x-log_a y","x log_a y"],"answer":0,"answerLetter":"A","solution":"Çarpımın logaritması log_a x+log_a y’dir."},
-{"id":6,"difficulty":"medium","category":"Bölüm özelliği","question":"log_a(x/y) ifadesi hangisine eşittir?","options":["log_a x-log_a y","log_a x+log_a y","log_a(x-y)","x/y log_a","log_a x·log_a y"],"answer":0,"answerLetter":"A","solution":"Bölümün logaritması log_a x−log_a y’dir."},
-{"id":7,"difficulty":"medium","category":"Üs özelliği","question":"log_a(x^n) ifadesi hangisine eşittir?","options":["n log_a x","log_a x/n","(log_a x)^n","log_a(nx)","x log_a n"],"answer":0,"answerLetter":"A","solution":"Üs logaritmanın önüne katsayı olarak iner."},
-{"id":8,"difficulty":"medium","category":"Denklem","question":"log_3(x)=2 ise x kaçtır?","options":["9","6","3","8","1/9"],"answer":0,"answerLetter":"A","solution":"x=3²=9’dur."},
-{"id":9,"difficulty":"hard","category":"Denklem","question":"log_2(x-1)=3 denkleminin çözümü kaçtır?","options":["9","8","7","4","3"],"answer":0,"answerLetter":"A","solution":"x−1=2³=8 olduğundan x=9’dur."},
-{"id":10,"difficulty":"medium","category":"Taban değiştirme","question":"log_a b ifadesi hangi biçimde yazılabilir?","options":["ln b/ln a","ln a/ln b","a ln b","b ln a","ln(ab)"],"answer":0,"answerLetter":"A","solution":"Taban değiştirme formülü log_a b=ln b/ln a’dır."},
-{"id":11,"difficulty":"hard","category":"Logaritmik denklem","question":"log_2 x+log_2(x-2)=3 denkleminin çözümü kaçtır?","options":["4","2","8","-2","1"],"answer":0,"answerLetter":"A","solution":"x(x−2)=8 ⇒ x²−2x−8=0; kökler 4 ve -2, tanım gereği x=4."},
-{"id":12,"difficulty":"medium","category":"Üstel-logaritmik ilişki","question":"a^(log_a x) ifadesi, uygun koşullarda neye eşittir?","options":["x","a+x","log_a x","1/x","a^x"],"answer":0,"answerLetter":"A","solution":"Üstel ve logaritmik fonksiyonlar birbirinin tersidir."},
-{"id":13,"difficulty":"easy","category":"Artanlık","question":"a>1 için log_a x fonksiyonu nasıldır?","options":["Artandır","Azalandır","Sabit fonksiyondur","Çift fonksiyondur","Tek fonksiyondur"],"answer":0,"answerLetter":"A","solution":"Taban 1’den büyükse logaritma fonksiyonu artandır."},
-{"id":14,"difficulty":"medium","category":"Azalanlık","question":"0<a<1 için log_a x fonksiyonu nasıldır?","options":["Azalandır","Artandır","Sabit fonksiyondur","Tanımsızdır","Çift fonksiyondur"],"answer":0,"answerLetter":"A","solution":"Taban 0 ile 1 arasındaysa logaritma fonksiyonu azalır."},
-{"id":15,"difficulty":"hard","category":"Eşitsizlik","question":"log_2 x>3 eşitsizliğinin çözümü hangisidir?","options":["x>8","x<8","x≥3","0<x<3","x>3"],"answer":0,"answerLetter":"A","solution":"Taban 2>1 olduğundan x>2³=8 olur."},
-{"id":16,"difficulty":"hard","category":"Eşitsizlik","question":"log_(1/2) x>2 eşitsizliğinin çözümü hangisidir?","options":["0<x<1/4","x>1/4","x>4","x<2","x≥1/2"],"answer":0,"answerLetter":"A","solution":"Taban 0 ile 1 arasında olduğundan yön değişir: x<(1/2)²=1/4."},
-{"id":17,"difficulty":"medium","category":"Grafik","question":"y=log_a x fonksiyonunun grafiği hangi noktadan geçer?","options":["(1,0)","(0,1)","(a,0)","(1,1)","(0,0)"],"answer":0,"answerLetter":"A","solution":"log_a1=0 olduğundan grafik (1,0) noktasından geçer."},
-{"id":18,"difficulty":"hard","category":"Parametre","question":"log_(m-1) 4 ifadesinin tanımlı olması için m hangi koşulu sağlamalıdır?","options":["m>1 ve m≠2","m<1","m=2","m>0","m≠1"],"answer":0,"answerLetter":"A","solution":"Taban m−1>0 ve m−1≠1 olmalı; m>1 ve m≠2."},
-{"id":19,"difficulty":"medium","category":"Üstel dönüşüm","question":"log_5 25+log_5 125 kaçtır?","options":["5","2","3","6","25"],"answer":0,"answerLetter":"A","solution":"log_5 25=2 ve log_5 125=3; toplam 5’tir."},
-{"id":20,"difficulty":"hard","category":"Genel özellik","question":"Logaritma fonksiyonunun tanım kümesi nedir?","options":["Pozitif gerçek sayılar","Tüm gerçek sayılar","Negatif gerçek sayılar","Sıfır ve pozitifler","Yalnızca tam sayılar"],"answer":0,"answerLetter":"A","solution":"log_a x için x>0 olması gerektiğinden tanım kümesi (0,∞)’dir."
-}]}
+{
+  "id": "ayt-matematik-logaritma-test-1",
+  "title": "Logaritma Testi",
+  "lesson": "AYT Matematik",
+  "description": "Logaritmanın tanımı, özellikleri, denklemleri ve eşitsizlikleri konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "log₂32 − log₃9 işleminin sonucu kaçtır?",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "log₂2⁵ = 5 ve log₃3² = 2; 5 − 2 = 3."
+    },
+    {
+      "id": 2,
+      "question": "log₃(x − 1) = 2 olduğuna göre x kaçtır?",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "x − 1 = 3² = 9 ise x = 10."
+    },
+    {
+      "id": 3,
+      "question": "log₂x + log₂(x − 2) = 3 olduğuna göre x kaçtır?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "x(x − 2) = 8 ise x² − 2x − 8 = 0; x = 4 veya −2. Logaritmanın içi pozitif olmalıdır: x = 4."
+    },
+    {
+      "id": 4,
+      "question": "log2 = a ve log3 = b olduğuna göre log12 aşağıdakilerden hangisine eşittir?",
+      "options": [
+        "a + 2b",
+        "a² + b",
+        "2ab",
+        "a + b",
+        "2a + b"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "log(2²·3) = 2log2 + log3 = 2a + b."
+    },
+    {
+      "id": 5,
+      "question": "log₂3 · log₃5 · log₅8 çarpımı kaçtır?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "8"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Zincir kuralından çarpım log₂8 = 3'tür."
+    },
+    {
+      "id": 6,
+      "question": "f(x) = logₓ₋₂(7 − x) ifadesi kaç farklı x tam sayısı için tanımlıdır?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "7 − x > 0, x − 2 > 0 ve x − 2 ≠ 1 olmalıdır: x; 4, 5, 6."
+    },
+    {
+      "id": 7,
+      "question": "5 üzeri log₅7 ile e üzeri ln2 sayılarının toplamı kaçtır?",
+      "options": [
+        "1",
+        "3",
+        "5",
+        "7",
+        "9"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "a üzeri logₐx = x olduğundan 7 + 2 = 9."
+    },
+    {
+      "id": 8,
+      "question": "log₄8 işleminin sonucu kaçtır?",
+      "options": [
+        "3/2",
+        "2",
+        "1/2",
+        "2/3",
+        "4"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "log₂²2³ = 3/2."
+    },
+    {
+      "id": 9,
+      "question": "log₂5 = a olduğuna göre log5 (10 tabanında) aşağıdakilerden hangisine eşittir?",
+      "options": [
+        "a/(a + 1)",
+        "1/(a + 1)",
+        "a + 1",
+        "(a + 1)/a",
+        "a/2"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "log5 = log₂5/log₂10 = a/(1 + a)."
+    },
+    {
+      "id": 10,
+      "question": "ln e³ + log 0,01 işleminin sonucu kaçtır?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "ln e³ = 3, log10⁻² = −2; toplam 1."
+    },
+    {
+      "id": 11,
+      "question": "log₃(log₂x) = 1 olduğuna göre x kaçtır?",
+      "options": [
+        "8",
+        "9",
+        "16",
+        "18",
+        "20"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "log₂x = 3 ise x = 2³ = 8."
+    },
+    {
+      "id": 12,
+      "question": "log₂(x + 1) < 3 eşitsizliğini sağlayan kaç farklı x tam sayısı vardır?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "0 < x + 1 < 8 ise −1 < x < 7: 0, 1, 2, 3, 4, 5, 6."
+    },
+    {
+      "id": 13,
+      "question": "Bir depremin büyüklüğü, sismograftaki en büyük genliğin 10 tabanına göre logaritmasıyla belirlenmektedir (R = log(A/A₀)).\nBüyüklüğü 7 olan bir depremin genliği, büyüklüğü 5 olan depremin genliğinin kaç katıdır?",
+      "options": [
+        "2",
+        "10",
+        "20",
+        "100",
+        "1000"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "A₁/A₂ = 10⁷/10⁵ = 10² = 100."
+    },
+    {
+      "id": 14,
+      "question": "log₂50 sayısı ardışık hangi iki tam sayı arasındadır?",
+      "options": [
+        "3 ile 4",
+        "4 ile 5",
+        "5 ile 6",
+        "6 ile 7",
+        "7 ile 8"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "2⁵ = 32 < 50 < 64 = 2⁶ olduğundan 5 < log₂50 < 6."
+    },
+    {
+      "id": 15,
+      "question": "(log₃x)² − 4log₃x + 3 = 0 denkleminin köklerinin çarpımı kaçtır?",
+      "options": [
+        "3",
+        "9",
+        "27",
+        "81",
+        "243"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "log₃x = 1 veya 3 ise x = 3 veya 27; çarpım 81."
+    },
+    {
+      "id": 16,
+      "question": "log₂3 = a olduğuna göre log₆12 aşağıdakilerden hangisine eşittir?",
+      "options": [
+        "(a + 1)/(a + 2)",
+        "(2a + 1)/(a + 1)",
+        "a + 2",
+        "2a/(a + 1)",
+        "(a + 2)/(a + 1)"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "log₂12/log₂6 = (2 + a)/(1 + a)."
+    },
+    {
+      "id": 17,
+      "question": "f(x) = 2ˣ⁻¹ + 3 olduğuna göre f⁻¹(11) kaçtır?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "8"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "2ˣ⁻¹ + 3 = 11 ise 2ˣ⁻¹ = 8, x = 4."
+    },
+    {
+      "id": 18,
+      "question": "Bir bakteri kültüründe t saat sonraki bakteri sayısı N(t) = 1000·2^(t/5) ile hesaplanmaktadır.\nBakteri sayısı kaç saat sonra 8000 olur?",
+      "options": [
+        "3",
+        "8",
+        "10",
+        "15",
+        "20"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "2^(t/5) = 8 ise t/5 = 3, t = 15."
+    },
+    {
+      "id": 19,
+      "question": "a = log₂3, b = log₃2 ve c = log₄16 olduğuna göre aşağıdaki sıralamalardan hangisi doğrudur?",
+      "options": [
+        "a < b < c",
+        "c < a < b",
+        "b < c < a",
+        "a < c < b",
+        "b < a < c"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "0 < log₃2 < 1, 1 < log₂3 < 2 ve log₄16 = 2'dir."
+    },
+    {
+      "id": 20,
+      "question": "log2 ≈ 0,301 olduğuna göre 2²⁰ sayısı kaç basamaklıdır?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "20"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "log2²⁰ = 20·0,301 = 6,02 olduğundan sayı 6 + 1 = 7 basamaklıdır."
+    }
+  ]
+}

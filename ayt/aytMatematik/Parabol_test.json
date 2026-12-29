@@ -1,22 +1,294 @@
-{"id":"ayt-matematik-parabol-test-1","title":"Parabol Testi","lesson":"AYT Matematik","description":"Parabolün temel özellikleri, tepe noktası, simetri ekseni ve grafik uygulamaları konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Parabol tanımı","question":"İkinci dereceden y=ax²+bx+c fonksiyonunun grafiği nedir?","options":["Parabol","Doğru","Çember","Elips","Hiperbol"],"answer":0,"answerLetter":"A","solution":"İkinci dereceden fonksiyonların grafikleri paraboldür."},
-{"id":2,"difficulty":"easy","category":"Açılma yönü","question":"y=ax²+bx+c parabolünde a>0 ise kollar hangi yöndedir?","options":["Yukarı","Aşağı","Sağa","Sola","Yatay"],"answer":0,"answerLetter":"A","solution":"a>0 olduğunda parabol yukarı doğru açılır."},
-{"id":3,"difficulty":"easy","category":"Açılma yönü","question":"a<0 olan parabol için hangisi doğrudur?","options":["Kolları aşağı yönelir","Kolları yukarı yönelir","Doğru olur","Tepe noktası yoktur","Her yerde artandır"],"answer":0,"answerLetter":"A","solution":"Baş katsayı negatifse parabol aşağı doğru açılır."},
-{"id":4,"difficulty":"medium","category":"Simetri ekseni","question":"y=ax²+bx+c parabolünün simetri ekseni hangi doğrudur?","options":["x=-b/(2a)","x=b/(2a)","x=-2a/b","y=-b/(2a)","x=c/a"],"answer":0,"answerLetter":"A","solution":"Simetri ekseninin denklemi x=-b/(2a)’dır."},
-{"id":5,"difficulty":"medium","category":"Tepe noktası","question":"y=x²-4x+3 parabolünün tepe noktasının x koordinatı kaçtır?","options":["2","-2","4","3","1"],"answer":0,"answerLetter":"A","solution":"x=-b/(2a)=4/2=2."},
-{"id":6,"difficulty":"medium","category":"Tepe noktası","question":"y=x²-4x+3 parabolünün tepe noktası hangisidir?","options":["(2,-1)","(-2,-1)","(2,1)","(4,3)","(1,2)"],"answer":0,"answerLetter":"A","solution":"x=2 için y=4-8+3=-1; tepe noktası (2,-1)’dir."},
-{"id":7,"difficulty":"medium","category":"Kökler","question":"Bir parabolün x eksenini kestiği noktaların apsisleri neyi verir?","options":["Fonksiyonun köklerini","Tepe noktasını","Simetri eksenini","Y ekseni kesişimini","Maksimum değerini"],"answer":0,"answerLetter":"A","solution":"x ekseninde y=0 olduğundan kesişim apsisleri köklerdir."},
-{"id":8,"difficulty":"hard","category":"Grafik kesişimi","question":"y=x²-5x+6 parabolü x eksenini hangi noktalarda keser?","options":["(2,0) ve (3,0)","(1,0) ve (6,0)","(-2,0) ve (-3,0)","(0,2) ve (0,3)","(5,0) ve (6,0)"],"answer":0,"answerLetter":"A","solution":"x²-5x+6=(x-2)(x-3) olduğundan kökler 2 ve 3’tür."},
-{"id":9,"difficulty":"medium","category":"Y ekseni kesişimi","question":"y=2x²-3x+5 parabolünün y eksenini kestiği nokta hangisidir?","options":["(0,5)","(5,0)","(0,-3)","(2,5)","(3,0)"],"answer":0,"answerLetter":"A","solution":"x=0 için y=5 olduğundan kesişim (0,5)’tir."},
-{"id":10,"difficulty":"hard","category":"Minimum değer","question":"y=x²-6x+11 parabolünün minimum değeri kaçtır?","options":["2","11","3","-2","6"],"answer":0,"answerLetter":"A","solution":"y=(x-3)²+2 olduğundan minimum değer 2’dir."},
-{"id":11,"difficulty":"medium","category":"Maksimum değer","question":"y=-x²+4x+1 parabolünün maksimum değeri kaçtır?","options":["5","1","4","-5","2"],"answer":0,"answerLetter":"A","solution":"Tepe x=2 ve y=-4+8+1=5’tir."},
-{"id":12,"difficulty":"hard","category":"Teğetlik","question":"Bir doğrunun parabole teğet olması ne anlama gelir?","options":["Parabolü tek noktada keser","Parabolü iki noktada keser","Hiç kesmez","Parabolün tamamıyla çakışır","Y eksenine paraleldir"],"answer":0,"answerLetter":"A","solution":"Teğet doğru parabolle yalnızca bir ortak noktaya sahiptir."},
-{"id":13,"difficulty":"medium","category":"Diskriminant grafik","question":"Parabol x eksenine teğetse diskriminant için hangisi doğrudur?","options":["Δ=0","Δ>0","Δ<0","Δ=1","Δ sonsuz"],"answer":0,"answerLetter":"A","solution":"Tek gerçek kök olduğundan diskriminant sıfırdır."},
-{"id":14,"difficulty":"hard","category":"Parabol-doğru kesişimi","question":"Parabol ile doğrunun kesişim noktalarını bulmak için ne yapılır?","options":["Denklemleri eşitlenip oluşan denklem çözülür","Yalnızca tepe noktası bulunur","Katsayılar toplanır","Kökler çarpılır","Grafik çizilemez"],"answer":0,"answerLetter":"A","solution":"Kesişimde iki fonksiyonun y değerleri eşit olduğundan denklemler eşitlenir."},
-{"id":15,"difficulty":"medium","category":"Parabol simetrisi","question":"y=(x-3)²+2 parabolünün simetri ekseni nedir?","options":["x=3","x=-3","y=2","x=2","y=3"],"answer":0,"answerLetter":"A","solution":"Tepe noktası (3,2) olduğundan simetri ekseni x=3’tür."},
-{"id":16,"difficulty":"hard","category":"Parametre","question":"y=x²+mx+4 parabolünün simetri ekseni x=2 ise m kaçtır?","options":["-4","4","2","-2","8"],"answer":0,"answerLetter":"A","solution":"-m/2=2 olduğundan m=-4’tür."},
-{"id":17,"difficulty":"medium","category":"Artan-azalan","question":"Yukarı açılan parabolde fonksiyon hangi aralıktan sonra artar?","options":["Tepe noktasının x koordinatından sonra","Tepe noktasından önce","Her yerde azalır","Yalnızca köklerde","Tanım kümesinde hiçbir yerde"],"answer":0,"answerLetter":"A","solution":"Yukarı açılan parabol tepe noktasına kadar azalır, sonra artar."},
-{"id":18,"difficulty":"hard","category":"Köklerin konumu","question":"Parabolün x ekseninin üstünde kalması için hangi koşul gerekli olabilir?","options":["a>0 ve Δ<0","a<0 ve Δ<0","a>0 ve Δ>0 her zaman","a=0","b=0 zorunlu"],"answer":0,"answerLetter":"A","solution":"a>0 ve gerçek kök yoksa parabol tümüyle x ekseninin üstündedir."},
-{"id":19,"difficulty":"medium","category":"Grafik dönüşümü","question":"y=(x+2)²-5 grafiğinin tepe noktası hangisidir?","options":["(-2,-5)","(2,-5)","(-2,5)","(2,5)","(0,-5)"],"answer":0,"answerLetter":"A","solution":"Tepe noktası formundan (h,k)=(-2,-5) bulunur."},
-{"id":20,"difficulty":"hard","category":"Genel analiz","question":"Bir parabolün minimum veya maksimum değeri hangi noktasında bulunur?","options":["Tepe noktasında","Y ekseni kesişiminde her zaman","Köklerin toplamında","Orijinde her zaman","Tanımsız noktada"],"answer":0,"answerLetter":"A","solution":"Parabolün ekstremum değeri tepe noktasının y koordinatıdır."
-}]}
+{
+  "id": "ayt-matematik-parabol-test-1",
+  "title": "Parabol Testi",
+  "lesson": "AYT Matematik",
+  "description": "Parabolün temel özellikleri, tepe noktası, simetri ekseni ve grafik uygulamaları konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "f(x) = x² − 6x + 5 parabolünün tepe noktası aşağıdakilerden hangisidir?",
+      "options": [
+        "(−3, 32)",
+        "(3, 5)",
+        "(6, 5)",
+        "(3, −4)",
+        "(3, 4)"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "r = 6/2 = 3, k = f(3) = 9 − 18 + 5 = −4."
+    },
+    {
+      "id": 2,
+      "question": "y = x² − 4x + m parabolü x eksenine teğet olduğuna göre m kaçtır?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "16"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Δ = 16 − 4m = 0 ise m = 4."
+    },
+    {
+      "id": 3,
+      "question": "Kolları aşağı doğru olan bir parabol x eksenini −1 ve 3 apsisli noktalarda, y eksenini 3 ordinatlı noktada kesmektedir.\nBu parabolün tepe noktasının ordinatı kaçtır?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "y = a(x + 1)(x − 3), (0, 3) için a = −1. Tepe noktasının apsisi 1'dir: −(2)(−2) = 4.",
+      "image": "gorseller/ayt/aytMatematik/parabol-03.png",
+      "imageQuestion": "Şekilde verilen parabolün tepe noktasının ordinatı kaçtır?"
+    },
+    {
+      "id": 4,
+      "question": "Tepe noktası (2, 5) olan bir parabol (0, 1) noktasından geçmektedir.\nBuna göre bu parabol için f(5) kaçtır?",
+      "options": [
+        "−4",
+        "4",
+        "−1",
+        "−9",
+        "1"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "f(x) = a(x − 2)² + 5, 4a + 5 = 1 ise a = −1. f(5) = −9 + 5 = −4."
+    },
+    {
+      "id": 5,
+      "question": "y = x² + 2x − 3 parabolü ile y = x + 3 doğrusu A ve B noktalarında kesişmektedir.\nA ve B noktalarının ordinatları toplamı kaçtır?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "x² + x − 6 = 0 ise x = −3 veya 2. Ordinatlar 0 ve 5; toplam 5."
+    },
+    {
+      "id": 6,
+      "question": "y = x² + mx + 4 parabolü ile y = 2x doğrusu teğet olduğuna göre m'nin alabileceği değerlerin toplamı kaçtır?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "12"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "x² + (m − 2)x + 4 = 0 için (m − 2)² = 16; m = 6 veya −2. Toplam 4."
+    },
+    {
+      "id": 7,
+      "question": "Yerden dikey olarak yukarı atılan bir topun t saniye sonraki yüksekliği h(t) = −5t² + 20t metredir.\nTopun çıkabileceği en büyük yükseklik kaç metredir?",
+      "options": [
+        "20",
+        "25",
+        "40",
+        "45",
+        "50"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Tepe noktası t = 2'dedir: h(2) = −20 + 40 = 20."
+    },
+    {
+      "id": 8,
+      "question": "f(x) = x² − 8x + 3 fonksiyonunun alabileceği en küçük değer kaçtır?",
+      "options": [
+        "−16",
+        "3",
+        "−8",
+        "−5",
+        "−13"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "f(4) = 16 − 32 + 3 = −13."
+    },
+    {
+      "id": 9,
+      "question": "f(x) = ax² + bx + c parabolü için f(−2) = f(6) olduğuna göre bu parabolün simetri ekseni aşağıdakilerden hangisidir?",
+      "options": [
+        "x = −2",
+        "x = 2",
+        "x = 4",
+        "x = 3",
+        "x = 6"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Eşit değer alan noktalar simetri eksenine eşit uzaklıktadır: (−2 + 6)/2 = 2."
+    },
+    {
+      "id": 10,
+      "question": "Kolları aşağı doğru olan f(x) = ax² + bx + c parabolünün tepe noktası birinci bölgededir ve parabol y eksenini pozitif tarafta kesmektedir.\nBuna göre a, b ve c'nin işaretleri sırasıyla aşağıdakilerden hangisidir?",
+      "options": [
+        "−, +, +",
+        "−, −, +",
+        "+, −, +",
+        "−, +, −",
+        "+, +, +"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Kollar aşağı ise a < 0; tepe apsisi −b/(2a) > 0 ise b > 0; y eksenini kestiği nokta c > 0'dır.",
+      "image": "gorseller/ayt/aytMatematik/parabol-10.png",
+      "imageQuestion": "Şekilde f(x) = ax² + bx + c parabolü verilmiştir. a, b ve c'nin işaretleri sırasıyla aşağıdakilerden hangisidir?"
+    },
+    {
+      "id": 11,
+      "question": "Bir kenarı duvar olan dikdörtgen biçimindeki bir bahçenin diğer üç kenarına toplam 40 metre çit çekilecektir.\nBahçenin alanı en çok kaç metrekare olabilir?",
+      "options": [
+        "200",
+        "300",
+        "400",
+        "475",
+        "550"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Duvara dik kenar x ise alan x(40 − 2x)'tir; x = 10 için 10·20 = 200."
+    },
+    {
+      "id": 12,
+      "question": "Bir atölyenin x adet ürün satışından elde ettiği kâr K(x) = −x² + 60x − 500 (yüz TL) ile modellenmektedir.\nKârın en fazla olması için kaç ürün satılmalıdır?",
+      "options": [
+        "10",
+        "20",
+        "30",
+        "40",
+        "60"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Tepe noktasının apsisi −60/(−2) = 30'dur."
+    },
+    {
+      "id": 13,
+      "question": "y = (x − 2)² + 1 parabolü 3 birim sola ve 2 birim aşağı ötelenirse aşağıdaki parabollerden hangisi elde edilir?",
+      "options": [
+        "y = (x − 5)² − 1",
+        "y = (x + 1)² + 3",
+        "y = (x − 5)² + 3",
+        "y = (x + 1)² − 1",
+        "y = (x − 1)² − 1"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Tepe noktası (2, 1)'den (−1, −1)'e taşınır."
+    },
+    {
+      "id": 14,
+      "question": "f(x) = x² − 2x − 8 parabolünün x eksenini kestiği noktalar A ve B, tepe noktası T'dir.\nATB üçgeninin alanı kaç birimkaredir?",
+      "options": [
+        "18",
+        "24",
+        "27",
+        "36",
+        "54"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Kökler −2 ve 4, T(1, −9)'dur: 6·9/2 = 27."
+    },
+    {
+      "id": 15,
+      "question": "[0, 5] aralığında tanımlı f(x) = x² − 4x + 1 fonksiyonunun en büyük ve en küçük değerlerinin toplamı kaçtır?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "6",
+        "7"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "En küçük değer f(2) = −3, en büyük değer f(5) = 6'dır."
+    },
+    {
+      "id": 16,
+      "question": "y = x² + kx + 9 parabolü x eksenini kesmediğine göre k'nin alabileceği kaç farklı tam sayı değeri vardır?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "11",
+        "12"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Δ = k² − 36 < 0 ise −6 < k < 6: 11 tam sayı."
+    },
+    {
+      "id": 17,
+      "question": "Parabol biçimindeki bir köprü kemerinin yer düzeyindeki genişliği 20 metre, en yüksek noktasının yerden yüksekliği 8 metredir.\nKemerin, orta noktadan 5 metre uzaktaki yüksekliği kaç metredir?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Orta nokta orijin alınırsa y = 8 − (8/100)x²'dir; x = 5 için 8 − 2 = 6."
+    },
+    {
+      "id": 18,
+      "question": "Aşağıdaki parabollerden hangisinin kolları diğerlerine göre daha açıktır?",
+      "options": [
+        "y = −x²/2",
+        "y = x²",
+        "y = −3x²",
+        "y = 2x²",
+        "y = x²/4"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "|a| küçüldükçe kollar açılır. En küçük |a| değeri 1/4'tür."
+    },
+    {
+      "id": 19,
+      "question": "x eksenini 1 ve 5 apsisli noktalarda, y eksenini 10 ordinatlı noktada kesen parabolün tepe noktasının ordinatı kaçtır?",
+      "options": [
+        "−4",
+        "−10",
+        "8",
+        "−6",
+        "−8"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "y = a(x − 1)(x − 5), 5a = 10 ise a = 2. x = 3 için 2·2·(−2) = −8."
+    },
+    {
+      "id": 20,
+      "question": "f(x) = −x² + 4x − 5 parabolü ile ilgili,\nI. x eksenini kesmez.\nII. Kolları aşağı doğrudur.\nIII. En büyük değeri 1'dir.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Δ = 16 − 20 = −4 < 0'dır; a = −1 < 0'dır. En büyük değer f(2) = −1'dir."
+    }
+  ]
+}

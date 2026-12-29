@@ -42,7 +42,7 @@
     <h2>1. FİZİKSEL ANLAMDA İŞ VE GÜÇ</h2>
     <p>Günlük hayatta kullanılan "iş" kelimesi zihinsel veya bedensel her türlü yorucu faaliyeti kapsasa da fizikteki anlamı çok daha sınırlandırılmıştır. Bir kuvvetin fiziksel anlamda <strong>iş (W)</strong> yapabilmesi için, kuvvetin cisme uygulanması ve cismin bu <strong>kuvvet doğrultusunda yer değiştirmesi</strong> gerekir.</p>
     <ul>
-        <li><strong>İş (W):</strong> Skaler bir büyüklüktür. SI sistemindeki birimi <strong>Joule</strong>'dür. Formülü: W = F . &Delta;x şeklindedir (F: Net kuvvet [N], &Delta;x: Yer değiştirme [m]). Eğer bir kuvvet hareket doğrultusuna dik ise (Örn: Çantasını elinde sallamadan düz yolda yürüyen çocuk) fiziksel anlamda iş <u>yapmaz</u>.</li>
+        <li><strong>İş (W):</strong> Skaler bir büyüklüktür. SI sistemindeki birimi <strong>Joule</strong>'dür. Formülü: W = F . &Delta;x şeklindedir (F: Hareket doğrultusundaki kuvvet [N], &Delta;x: Yer değiştirme [m]). Eğer bir kuvvet hareket doğrultusuna dik ise (Örn: Çantasını elinde sallamadan düz yolda yürüyen çocuk) fiziksel anlamda iş <u>yapmaz</u>.</li>
         <li><strong>Güç (P):</strong> Birim zamanda yapılan iş ya da harcanan enerjidir. Skaler bir büyüklüktür. SI sistemindeki birimi <strong>Watt</strong>'tır (Joule / saniye). Formülü: P = W / t şeklindedir (t: Zaman [s]). Aynı işi daha kısa sürede tamamlayan motor veya makine daha güçlüdür.</li>
     </ul>
 
@@ -58,12 +58,12 @@
     <div class="tip-box">
         <strong>⚠️ MEKANİK ENERJİNİN KORUNUMU İLKESİ:</strong>
         <br>Bir sistemdeki Kinetik Enerji ile Potansiyel Enerjinin toplamına <strong>Mekanik Enerji</strong> denir (E<sub>mekanik</sub> = E<sub>k</sub> + E<sub>p</sub>). 
-        <br>• Eğer ortamda sürtünme <u>yoksa</u>, mekanik enerji zamanla asla değişmez, **sabit kalır.** Potansiyel enerji azalırken kinetik enerjiye, kinetik azalırken potansiyel enerjiye dönüşür (Örn: Sürtünmesiz ortamda yukarıdan serbest bırakılan topun aşağı inerken potansiyelinin azalması, kinetiğinin artması).
+        <br>• Eğer ortamda sürtünme <u>yoksa</u>, mekanik enerji zamanla asla değişmez, <strong>sabit kalır.</strong> Potansiyel enerji azalırken kinetik enerjiye, kinetik azalırken potansiyel enerjiye dönüşür (Örn: Sürtünmesiz ortamda yukarıdan serbest bırakılan topun aşağı inerken potansiyelinin azalması, kinetiğinin artması).
         <br>• Eğer ortamda sürtünme <u>varsa</u>, mekanik enerjinin bir kısmı ısı enerjisine dönüşür. Bu durumda mekanik enerji <strong>azalır</strong> fakat evrendeki toplam enerji her zaman korunur.
     </div>
 
     <h2>3. VERİM VE ENERJİ KAYNAKLARI</h2>
-    <p>Bir sisteme veya makineye verilen enerjinin, sistemden alınan yararlı enerjiye oranına <strong>verim</strong> denir. Doğada hiçbir makinenin verimi %100 <u>olamaz</u>; çünkü enerjinin bir kısmı sürtünmelerden dolayı mutlaka ses ve ısıya dönüşür. Verimi artırmak için sürtünmeler azaltılmalı ve enerji tasarruflu cihazlar tercih edilmelidir.</p>
+    <p>Bir sistemden veya makineden alınan yararlı enerjinin, sisteme verilen toplam enerjiye oranına <strong>verim</strong> denir. Doğada hiçbir makinenin verimi %100 <u>olamaz</u>; çünkü enerjinin bir kısmı sürtünmelerden dolayı mutlaka ses ve ısıya dönüşür. Verimi artırmak için sürtünmeler azaltılmalı ve enerji tasarruflu cihazlar tercih edilmelidir.</p>
     <p><strong>Enerji Kaynakları:</strong> Kullanım ömürlerine ve kendilerini yenileme hızlarına göre ikiye ayrılırlar:
     <br>• <strong>Yenilenemez Kaynaklar:</strong> Tüketim hızı, üretim hızından çok daha büyüktür. Zamanla biterler ve çevreye zararlıdırlar (Kömür, petrol, doğal gaz, nükleer/uranyum kaynakları).
     <br>• <strong>Yenilenebilir Kaynaklar:</strong> Doğal süreçlerle sürekli yenilenen, çevre dostu kaynaklardır (Güneş, rüzgar, hidroelektrik, jeotermal, biyokütle, dalga enerjisi).</p>
@@ -76,13 +76,13 @@
         <ul class="options-list">
             <li>A) Yerde duran ağır bir koliye yukarı doğru kuvvet uygulayarak üst rafa kaldırmak</li>
             <li>B) Duran bir bebek arabasını arkasından iterek yatay doğrultuda hızlandırmak</li>
-            <li>C) Ağır bir sırt çantasını takmış olan bir öğrencinin, çantayı sallamadan düz yolda sabit hızla yatay doğrultuda yürütmesi</li>
+            <li>C) Ağır bir sırt çantasını takmış olan bir öğrencinin, çantayı sallamadan düz yolda sabit hızla yatay doğrultuda yürümesi</li>
             <li>D) Merdivenlerden yukarıya doğru sabit hızla koşarak tırmanan bir sporcu</li>
             <li>E) Durmakta olan bir kutuyu iterek ona yatay düzlemde ivme kazandırmak</li>
         </ul>
         <div class="solution-box">
             <div class="solution-title">✓ Doğru Cevap: C</div>
-            <strong>Geniş Çözüm Analizi:</strong> Fizikte bir kuvvetin iş yapabilmesi için cisme uygulanması ve cismin uygulanan kuvvetle **aynı doğrultuda** yer değiştirmesi şarttır. C seçeneğinde öğrenci çantayı taşımak için yukarı yönlü (düşey) bir kuvvet uygulamaktadır; fakat hareket doğrultusu yataydır. Kuvvet ile hareket doğrultusu birbirine dik olduğundan bu süreçte fiziksel anlamda bir iş yapılmamıştır. Cevap C şıkkıdır.
+            <strong>Geniş Çözüm Analizi:</strong> Fizikte bir kuvvetin iş yapabilmesi için cisme uygulanması ve cismin uygulanan kuvvetle <strong>aynı doğrultuda</strong> yer değiştirmesi şarttır. C seçeneğinde öğrenci çantayı taşımak için yukarı yönlü (düşey) bir kuvvet uygulamaktadır; fakat hareket doğrultusu yataydır. Kuvvet ile hareket doğrultusu birbirine dik olduğundan bu süreçte fiziksel anlamda bir iş yapılmamıştır. Cevap C şıkkıdır.
         </div>
     </div>
 
@@ -122,12 +122,12 @@
         </ul>
         <div class="solution-box">
             <div class="solution-title">✓ Doğru Cevap: C</div>
-            <strong>Geniş Çözüm Analizi:</strong> Sistem sürtünmesizdir ancak dışarıdan sürekli bir **kuvvet uygulanarak sisteme enerji pompalanmaktadır**. Sisteme dışarıdan iş yapıldığı için vagonun hızı ve kinetik enerjisi artar (II doğru). Yatay düzlemde yükseklik değişmediğinden potansiyel enerji sabittir; dolayısıyla kinetik enerji potansiyelden dönüşmemiştir (III yanlış). Potansiyel sabitken kinetik arttığı için ikisinin toplamı olan mekanik enerji de zamanla artar (I doğru). Cevap C şıkkıdır.
+            <strong>Geniş Çözüm Analizi:</strong> Sistem sürtünmesizdir ancak dışarıdan sürekli bir <strong>kuvvet uygulanarak sisteme enerji pompalanmaktadır</strong>. Sisteme dışarıdan iş yapıldığı için vagonun hızı ve kinetik enerjisi artar (II doğru). Yatay düzlemde yükseklik değişmediğinden potansiyel enerji sabittir; dolayısıyla kinetik enerji potansiyelden dönüşmemiştir (III yanlış). Potansiyel sabitken kinetik arttığı için ikisinin toplamı olan mekanik enerji de zamanla artar (I doğru). Cevap C şıkkıdır.
         </div>
     </div>
 
     <div class="question-block">
-        <div class="question-title"><strong>Soru 4:</strong> Hava sürtünmesinin tamamen **ihmal edildiği** bir ortamda, yerden h yüksekliğindeki bir kulenin tepesinden serbest bırakılan m kütleli demir bir bilye yer çekimi etkisiyle aşağıya doğru düşmektedir.<br><br>
+        <div class="question-title"><strong>Soru 4:</strong> Hava sürtünmesinin tamamen <strong>ihmal edildiği</strong> bir ortamda, yerden h yüksekliğindeki bir kulenin tepesinden serbest bırakılan m kütleli demir bir bilye yer çekimi etkisiyle aşağıya doğru düşmektedir.<br><br>
         Demir bilyenin yere düşme süreci boyunca sergilediği enerji dönüşümleriyle ilgili aşağıdaki ifadelerden hangisi <u>kesinlikle hatalıdır</u>?</div>
         <ul class="options-list">
             <li>A) Bilyenin yüksekliği azaldığı için yer çekimi potansiyel enerjisi sürekli azalır.</li>
@@ -138,7 +138,7 @@
         </ul>
         <div class="solution-box">
             <div class="solution-title">✓ Doğru Cevap: E</div>
-            <strong>Geniş Çözüm Analizi:</strong> Sürtünmesiz ortamlarda serbest düşen veya fırlatılan cisimlerin **mekanik enerjisi kesinlikle değişmez, sabit kalır** (E şıkkı tamamen hatalıdır). Cismin hızı arttıkça kinetik enerjisi artar ancak aynı oranda potansiyel enerjisi azaldığı için bu iki değerin toplamı olan mekanik enerji düşme süresince korunur. Cevap E şıkkıdır.
+            <strong>Geniş Çözüm Analizi:</strong> Sürtünmesiz ortamlarda serbest düşen veya fırlatılan cisimlerin <strong>mekanik enerjisi kesinlikle değişmez, sabit kalır</strong> (E şıkkı tamamen hatalıdır). Cismin hızı arttıkça kinetik enerjisi artar ancak aynı oranda potansiyel enerjisi azaldığı için bu iki değerin toplamı olan mekanik enerji düşme süresince korunur. Cevap E şıkkıdır.
         </div>
     </div>
 

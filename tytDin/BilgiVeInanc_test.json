@@ -9,323 +9,283 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Bilgi ve İnanç",
-      "question": "İslam düşüncesinde doğru bilgi kaynaklarından biri hangisidir?",
+      "question": "İslam düşüncesinde doğru bilgiye ulaşmanın üç temel yolu vardır: sağlıklı duyular, selim akıl ve doğru haber.\nBuna göre aşağıdakilerden hangisi doğru haber yoluyla elde edilen bilgiye örnektir?",
       "options": [
-        "Taklit",
-        "Akıl",
-        "Hurafe",
-        "Batıl inanç",
-        "Önyargı"
+        "Ahiret hayatının varlığı",
+        "Ateşin yakıcı olması",
+        "İki ile üçün toplamının beş etmesi",
+        "Balın tatlı olması",
+        "Bütünün parçasından büyük olması"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Akıl, doğru haber ve sağlıklı duyular İslam düşüncesinde bilgi kaynakları arasında değerlendirilir."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Ahiretin varlığı duyularla gözlenemez; vahiyle, yani doğru haberle bilinir."
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Bilgi ve İnanç",
-      "question": "Vahiy yoluyla Allah'tan aldığı bilgileri insanlara bildiren kişiye ne denir?",
+      "question": "\"De ki: Hiç bilenlerle bilmeyenler bir olur mu?\" (Zümer suresi, 9. ayet)\nBu ayette asıl vurgulanan aşağıdakilerden hangisidir?",
       "options": [
-        "Tarihçi",
-        "Şair",
-        "Kâhin",
-        "Peygamber",
-        "Filozof"
+        "Herkesin aynı bilgiye sahip olduğu",
+        "Bilginin yalnızca vahiyle elde edildiği",
+        "İnsanların bilgiye ihtiyaç duymadığı",
+        "İnancın bilgiden bağımsız olduğu",
+        "Bilginin insana değer kattığı"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Peygamberler Allah'tan aldıkları vahyi insanlara iletir."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Ayet, bilenlerle bilmeyenlerin bir olmadığını belirterek bilginin değerine dikkat çeker."
     },
     {
       "id": 3,
-      "difficulty": "easy",
-      "category": "Bilgi ve İnanç",
-      "question": "Allah'ın varlığına ve birliğine inanmayı ifade eden kavram hangisidir?",
+      "question": "Bir kimse, ailesinden gördüğü için inanmakta ancak inancının dayanaklarını hiç araştırmamaktadır.\nBu kişinin imanı aşağıdakilerden hangisiyle adlandırılır?",
       "options": [
-        "Tevhit",
-        "Şirk",
-        "Nifak",
-        "İsraf",
-        "Taklit"
+        "Taklidî iman",
+        "Tahkikî iman",
+        "İcmalî iman",
+        "Tafsilî iman",
+        "İhsan"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Tevhit Allah'ın bir ve tek olduğuna inanmayı ifade eder."
+      "solution": "Araştırmaya ve delile dayanmadan, çevreden görerek benimsenen imana taklidî iman denir."
     },
     {
       "id": 4,
-      "difficulty": "easy",
-      "category": "Bilgi ve İnanç",
-      "question": "Allah'a ortak koşmaya ne denir?",
+      "question": "\"Allah birdir. Doğurmamış ve doğurulmamıştır. Hiçbir şey O'na denk değildir.\"\nBu ifadeler İslam inancının hangi temel ilkesini anlatmaktadır?",
       "options": [
-        "İhlas",
+        "Nübüvvet",
+        "Ahiret",
+        "Tekfir",
         "Tevekkül",
-        "Şirk",
-        "Tevhit",
-        "Takva"
+        "Tevhid"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Şirk, Allah'a ortak koşmak anlamına gelir."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "İhlas suresinde anlatılan, Allah'ın bir ve eşsiz olduğu inancı tevhid ilkesidir."
     },
     {
       "id": 5,
-      "difficulty": "easy",
-      "category": "Bilgi ve İnanç",
-      "question": "İmanın esasları arasında aşağıdakilerden hangisi yer alır?",
+      "question": "Kalbiyle inanmadığı hâlde çıkar sağlamak için kendisini inanıyormuş gibi gösteren kişiye İslam'da ne ad verilir?",
       "options": [
-        "Servete iman",
-        "Irka iman",
-        "Mesleğe iman",
-        "Coğrafyaya iman",
-        "Ahirete iman"
+        "Mümin",
+        "Müşrik",
+        "Mürşit",
+        "Münafık",
+        "Mütevekkil"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Ahirete iman, İslam'ın iman esaslarından biridir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Münafık, diliyle inandığını söyler fakat kalbiyle inanmaz."
     },
     {
       "id": 6,
-      "difficulty": "easy",
-      "category": "Bilgi ve İnanç",
-      "question": "İnsanın bilgi edinmesini sağlayan görme, işitme gibi yetiler hangi bilgi kaynağı kapsamında değerlendirilir?",
+      "question": "Bir öğrenci, dolu bir bardaktaki suya batırılan çubuğun kırık göründüğünü, sudan çıkarınca ise düz olduğunu fark etmiştir. Gözünün yanıldığını düşünerek sonucu aklıyla değerlendirmiştir.\nBu örnek aşağıdakilerden hangisini gösterir?",
       "options": [
-        "Taklit",
-        "Sağlıklı duyular",
-        "Hurafe",
-        "Rüya",
-        "Önyargı"
+        "Duyu bilgisinin akılla değerlendirilmesi gerektiğini",
+        "Duyuların hiçbir bilgi vermediğini",
+        "Aklın duyulara hiç ihtiyaç duymadığını",
+        "Vahyin duyularla doğrulandığını",
+        "Her bilginin deneyle elde edildiğini"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Sağlıklı duyular insanın dış dünyadan bilgi edinmesinin temel yollarındandır."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Duyular bilgi verir ama yanılabilir. Akıl, duyulardan gelen bilgiyi değerlendirir ve düzeltir."
     },
     {
       "id": 7,
-      "difficulty": "medium",
-      "category": "Bilgi ve İnanç",
-      "question": "Peygamberlerden aktarılan güvenilir vahiy bilgisi hangi bilgi kaynağıyla ilişkilidir?",
+      "question": "\"Hakkında bilgin bulunmayan şeyin ardına düşme. Çünkü kulak, göz ve kalp, bunların hepsi ondan sorumludur.\" (İsrâ suresi, 36. ayet)\nBu ayete göre aşağıdakilerden hangisi yanlış bir davranıştır?",
       "options": [
-        "Tahmin",
-        "Gelenek",
-        "Önyargı",
-        "Doğru haber",
-        "Sezgi"
+        "Bir konuda uzmanına danışmak",
+        "Bilmediği konuda susmayı tercih etmek",
+        "Bir haberin kaynağını sorgulamak",
+        "Duyduğu bir söylentiyi araştırmadan yaymak",
+        "Karar vermeden önce bilgi toplamak"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Vahiy ve güvenilir aktarım doğru haber kapsamında değerlendirilir."
+      "solution": "Ayet, bilgisizce hareket etmeyi yasaklar. Doğruluğu araştırılmamış söylentiyi yaymak buna aykırıdır."
     },
     {
       "id": 8,
-      "difficulty": "medium",
-      "category": "Bilgi ve İnanç",
-      "question": "Bir şeyi hiçbir araştırma yapmadan sadece başkasından görerek benimsemeye ne denir?",
+      "question": "\"Eğer yerde ve gökte Allah'tan başka ilahlar bulunsaydı ikisinin de düzeni bozulurdu.\" (Enbiyâ suresi, 22. ayet)\nBu ayette Allah'ın birliği hangi yolla temellendirilmektedir?",
       "options": [
-        "Taklit",
-        "Tahkik",
-        "Tefekkür",
-        "Tedebbür",
-        "İstişare"
+        "Geçmiş toplumların yaşantısıyla",
+        "Evrendeki düzen üzerine akıl yürütmeyle",
+        "Rüya ve ilhamla",
+        "Toplumsal geleneklerle",
+        "Duyuların yanılmasıyla"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Taklit, bir görüşü delilini araştırmadan benimsemektir."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Evrende düzen olduğuna göre tek yaratıcı vardır; ayet insanı akıl yürütmeye çağırır."
     },
     {
       "id": 9,
-      "difficulty": "medium",
-      "category": "Bilgi ve İnanç",
-      "question": "İnsanın evren ve yaratılış üzerinde düşünmesi hangi kavramla ifade edilir?",
+      "question": "İslam bilginleri rüya, ilham ve keşfi herkes için bağlayıcı bilgi kaynağı saymamıştır.\nBunun temel nedeni aşağıdakilerden hangisidir?",
       "options": [
-        "Haset",
-        "Riya",
-        "Tefekkür",
-        "Gıybet",
-        "İsraf"
+        "Yalnızca geçmiş dönemlerde yaşanmaları",
+        "Sadece bilginlerin yaşayabilmesi",
+        "Kur'an'da rüyadan hiç söz edilmemesi",
+        "Kişisel olmaları ve doğruluklarının denetlenememesi",
+        "Her zaman yanlış bilgi içermeleri"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Tefekkür, insanın varlıklar ve olaylar üzerinde bilinçli biçimde düşünmesidir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Rüya ve ilham kişiye özeldir; başkaları tarafından sınanamaz. Bu yüzden genel geçer bilgi kaynağı değildir."
     },
     {
       "id": 10,
-      "difficulty": "medium",
-      "category": "Bilgi ve İnanç",
-      "question": "İnancın bilinçli biçimde delillere ve araştırmaya dayanmasına ne ad verilir?",
+      "question": "Kelime-i şehadet getiren bir kişi, \"Şahitlik ederim ki Allah'tan başka ilah yoktur. Yine şahitlik ederim ki Muhammed O'nun kulu ve elçisidir.\" der.\nBu sözde,\nI. Allah'ın birliğine iman,\nII. Hz. Muhammed'in peygamberliğine iman,\nIII. meleklere iman\nesaslarından hangileri açıkça dile getirilmektedir?",
       "options": [
-        "Taklit",
-        "İsraf",
-        "Riya",
-        "Gıybet",
-        "Tahkik"
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Tahkikî iman araştırma, düşünme ve delillere dayalı bilinçli imanı ifade eder."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Kelime-i şehadette tevhid ve Hz. Muhammed'in peygamberliği açıkça söylenir; melekler ayrıca anılmaz."
     },
     {
       "id": 11,
-      "difficulty": "medium",
-      "category": "Bilgi ve İnanç",
-      "question": "Akıl, doğru haber ve sağlıklı duyular İslam düşüncesinde bilgi kaynakları arasında değerlendirilir. Bu açıklamada sözü edilen kavram/kişi/kurum aşağıdakilerden hangisidir?",
+      "question": "İman kalbin onaylaması (tasdik), bu onayın dille söylenmesi ise ikrardır.\nBuna göre konuşamayan ama kalbiyle inanan bir kişi için aşağıdakilerden hangisi söylenebilir?",
       "options": [
-        "Taklit",
-        "Akıl",
-        "Hurafe",
-        "Batıl inanç",
-        "Önyargı"
+        "İkrarı olmadığı için iman etmemiştir.",
+        "İmanı yalnızca taklitten ibarettir.",
+        "İnancı başkalarının onayına bağlıdır.",
+        "Münafık sayılır.",
+        "Tasdiki bulunduğu için iman etmiştir."
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Akıl, doğru haber ve sağlıklı duyular İslam düşüncesinde bilgi kaynakları arasında değerlendirilir."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "İmanın özü kalbin tasdikidir. Dille söyleme engeli olan kişinin imanı geçerlidir."
     },
     {
       "id": 12,
-      "difficulty": "medium",
-      "category": "Bilgi ve İnanç",
-      "question": "Peygamberler Allah'tan aldıkları vahyi insanlara iletir. Bu açıklamada sözü edilen kavram/kişi/kurum aşağıdakilerden hangisidir?",
+      "question": "\"Ey iman edenler! Size bir fasık bir haber getirirse onun doğruluğunu araştırın. Yoksa bilmeden bir topluluğa kötülük edersiniz de yaptığınıza pişman olursunuz.\" (Hucurât suresi, 6. ayet)\nBu ayetten çıkarılabilecek en kapsamlı ilke aşağıdakilerden hangisidir?",
       "options": [
-        "Tarihçi",
-        "Şair",
-        "Kâhin",
-        "Peygamber",
-        "Filozof"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Peygamberler Allah'tan aldıkları vahyi insanlara iletir."
-    },
-    {
-      "id": 13,
-      "difficulty": "medium",
-      "category": "Bilgi ve İnanç",
-      "question": "Tevhit Allah'ın bir ve tek olduğuna inanmayı ifade eder. Bu açıklamada sözü edilen kavram/kişi/kurum aşağıdakilerden hangisidir?",
-      "options": [
-        "Tevhit",
-        "Şirk",
-        "Nifak",
-        "İsraf",
-        "Taklit"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Tevhit Allah'ın bir ve tek olduğuna inanmayı ifade eder."
-    },
-    {
-      "id": 14,
-      "difficulty": "medium",
-      "category": "Bilgi ve İnanç",
-      "question": "Şirk, Allah'a ortak koşmak anlamına gelir. Bu açıklamada sözü edilen kavram/kişi/kurum aşağıdakilerden hangisidir?",
-      "options": [
-        "İhlas",
-        "Tevekkül",
-        "Şirk",
-        "Tevhit",
-        "Takva"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Şirk, Allah'a ortak koşmak anlamına gelir."
-    },
-    {
-      "id": 15,
-      "difficulty": "hard",
-      "category": "Bilgi ve İnanç",
-      "question": "Ahirete iman, İslam'ın iman esaslarından biridir. Bu açıklamada sözü edilen kavram/kişi/kurum aşağıdakilerden hangisidir?",
-      "options": [
-        "Servete iman",
-        "Irka iman",
-        "Mesleğe iman",
-        "Coğrafyaya iman",
-        "Ahirete iman"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Ahirete iman, İslam'ın iman esaslarından biridir."
-    },
-    {
-      "id": 16,
-      "difficulty": "hard",
-      "category": "Bilgi ve İnanç",
-      "question": "Sağlıklı duyular insanın dış dünyadan bilgi edinmesinin temel yollarındandır. Bu açıklamada sözü edilen kavram/kişi/kurum aşağıdakilerden hangisidir?",
-      "options": [
-        "Taklit",
-        "Sağlıklı duyular",
-        "Hurafe",
-        "Rüya",
-        "Önyargı"
+        "Başkalarından gelen haberler dinlenmemelidir.",
+        "Haberin doğruluğunu araştırmadan hüküm verilmemelidir.",
+        "Yalnızca gözle görülen olaylara inanılmalıdır.",
+        "İnsanlara haber vermekten kaçınılmalıdır.",
+        "Pişmanlık duyulan işler tekrarlanmamalıdır."
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Sağlıklı duyular insanın dış dünyadan bilgi edinmesinin temel yollarındandır."
+      "solution": "Ayet haberi tümüyle reddetmeyi değil, doğruluğunu araştırmayı ister."
     },
     {
-      "id": 17,
-      "difficulty": "hard",
-      "category": "Bilgi ve İnanç",
-      "question": "Vahiy ve güvenilir aktarım doğru haber kapsamında değerlendirilir. Bu açıklamada sözü edilen kavram/kişi/kurum aşağıdakilerden hangisidir?",
+      "id": 13,
+      "question": "Evrendeki varlıklar ve olaylar üzerinde derin derin düşünerek bunlardan anlam çıkarmaya ne ad verilir?",
       "options": [
-        "Tahmin",
-        "Gelenek",
-        "Önyargı",
-        "Doğru haber",
-        "Sezgi"
+        "Tevekkül",
+        "Tefekkür",
+        "Tecessüs",
+        "Teberrük",
+        "Tebliğ"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Vahiy ve güvenilir aktarım doğru haber kapsamında değerlendirilir."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Tefekkür, varlıklar üzerinde bilinçli ve derin düşünmektir. Tecessüs ise başkalarının gizli hâllerini araştırmaktır."
     },
     {
-      "id": 18,
-      "difficulty": "hard",
-      "category": "Bilgi ve İnanç",
-      "question": "Taklit, bir görüşü delilini araştırmadan benimsemektir. Bu açıklamada sözü edilen kavram/kişi/kurum aşağıdakilerden hangisidir?",
+      "id": 14,
+      "question": "Bir çiftçi tarlasını sürmüş, tohumunu ekmiş, sulamasını yapmış ve \"Gerisi Allah'ın takdiridir.\" demiştir.\nBu davranış aşağıdaki kavramlardan hangisine örnektir?",
       "options": [
         "Taklit",
-        "Tahkik",
-        "Tefekkür",
-        "Tedebbür",
-        "İstişare"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Taklit, bir görüşü delilini araştırmadan benimsemektir."
-    },
-    {
-      "id": 19,
-      "difficulty": "hard",
-      "category": "Bilgi ve İnanç",
-      "question": "Tefekkür, insanın varlıklar ve olaylar üzerinde bilinçli biçimde düşünmesidir. Bu açıklamada sözü edilen kavram/kişi/kurum aşağıdakilerden hangisidir?",
-      "options": [
-        "Haset",
         "Riya",
-        "Tefekkür",
-        "Gıybet",
-        "İsraf"
+        "Tevekkül",
+        "Tekebbür",
+        "Gaflet"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Tefekkür, insanın varlıklar ve olaylar üzerinde bilinçli biçimde düşünmesidir."
+      "solution": "Elinden geleni yaptıktan sonra sonucu Allah'a bırakmaya tevekkül denir."
     },
     {
-      "id": 20,
-      "difficulty": "hard",
-      "category": "Bilgi ve İnanç",
-      "question": "Tahkikî iman araştırma, düşünme ve delillere dayalı bilinçli imanı ifade eder. Bu açıklamada sözü edilen kavram/kişi/kurum aşağıdakilerden hangisidir?",
+      "id": 15,
+      "question": "I. Mümin: Allah'ın varlığına ve birliğine kalpten inanır.\nII. Müşrik: Allah'a ortak koşar.\nIII. Münafık: İnanmadığını açıkça söyler.\nYukarıdaki tanımlardan hangileri doğrudur?",
       "options": [
-        "Taklit",
-        "İsraf",
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Münafık inanmadığını gizler, inanıyormuş gibi görünür. III. tanım bu nedenle yanlıştır."
+    },
+    {
+      "id": 16,
+      "question": "\"Allah, hiçbir kimseye gücünün yettiğinden fazlasını yüklemez.\" (Bakara suresi, 286. ayet)\nBu ayet aşağıdaki soruların hangisine doğrudan cevap verir?",
+      "options": [
+        "İnsan bilgiyi nasıl elde eder?",
+        "İnsanın sorumluluğunun sınırı nedir?",
+        "Peygamberler neden insanlardan seçilmiştir?",
+        "Meleklerin görevleri nelerdir?",
+        "İbadetler hangi vakitlerde yapılır?"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Ayet, insanın sorumluluğunun gücüyle sınırlı olduğunu bildirir."
+    },
+    {
+      "id": 17,
+      "question": "Bir kişi namazını insanların övgüsünü kazanmak için, yalnızca başkalarının bulunduğu yerlerde kılmaktadır.\nBu davranış aşağıdakilerden hangisiyle nitelenir?",
+      "options": [
         "Riya",
-        "Gıybet",
-        "Tahkik"
+        "İhlas",
+        "İhsan",
+        "Takva",
+        "Tasdik"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "İbadeti gösteriş için yapmaya riya denir. Karşıtı, yalnızca Allah rızasını gözetmek olan ihlastır."
+    },
+    {
+      "id": 18,
+      "question": "\"Allah'ı görüyormuşçasına O'na kulluk etmendir. Sen O'nu görmesen de O seni görmektedir.\" (Cibril hadisi)\nBu hadiste tanımlanan kavram aşağıdakilerden hangisidir?",
+      "options": [
+        "İman",
+        "İslam",
+        "İnfak",
+        "İcma",
+        "İhsan"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Tahkikî iman araştırma, düşünme ve delillere dayalı bilinçli imanı ifade eder."
+      "solution": "Cibril hadisinde ihsan, Allah'ı görüyormuş gibi kulluk etmek olarak açıklanmıştır."
+    },
+    {
+      "id": 19,
+      "question": "Tahkikî iman sahibi bir kişiyle ilgili,\nI. İnancının dayanaklarını bilir.\nII. Karşılaştığı sorular karşısında inancı kolayca sarsılmaz.\nIII. Akıl yürütmeyi inanca aykırı görür.\nyargılarından hangilerine ulaşılabilir?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Tahkikî iman araştırma ve delile dayanır. Böyle bir kişi akıl yürütmeyi inancına aykırı görmez, ondan yararlanır."
+    },
+    {
+      "id": 20,
+      "question": "Vahiy, akla ve duyulara kapalı olan konularda insana bilgi verir; akıl ise vahyi anlamaya ve yorumlamaya yarar.\nBu parçadan aşağıdaki sonuçların hangisine ulaşılabilir?",
+      "options": [
+        "Akıl, vahyin yerini tutabilir.",
+        "Vahiy, aklı kullanmayı gereksiz kılar.",
+        "Duyular aklın önünde engeldir.",
+        "Akıl ile vahiy birbirini tamamlar.",
+        "Akıl yalnızca dinî konularda işe yarar."
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Parçada vahyin aklın ulaşamadığı alanı aydınlattığı, aklın da vahyi anlamada gerekli olduğu belirtilir."
     }
   ]
 }

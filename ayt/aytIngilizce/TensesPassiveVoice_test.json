@@ -6,25 +6,285 @@
   "questionCount": 20,
   "version": 1,
   "questions": [
-    {"id":1,"difficulty":"orta","category":"Simple present","question":"She usually ___ to work by bus.","options":["goes","is going","went","has gone","will go"],"answer":0,"answerLetter":"A","solution":"Usually, simple present zamanını gösterir; she ile fiil ‘goes’ olur."},
-    {"id":2,"difficulty":"orta","category":"Present continuous","question":"Look! The baby ___.","options":["is sleeping","sleeps","slept","has slept","will sleep"],"answer":0,"answerLetter":"A","solution":"Look! şu anda gerçekleşen eylemi gösterir; present continuous kullanılır."},
-    {"id":3,"difficulty":"orta","category":"Present perfect","question":"I ___ this film three times.","options":["have seen","see","am seeing","saw","will see"],"answer":0,"answerLetter":"A","solution":"Deneyim ve tamamlanmış sayı bildiren cümlede present perfect ‘have seen’ kullanılır."},
-    {"id":4,"difficulty":"orta","category":"Past simple","question":"They ___ to London last summer.","options":["went","have gone","go","are going","will go"],"answer":0,"answerLetter":"A","solution":"Last summer belirli geçmiş zaman olduğu için past simple ‘went’ kullanılır."},
-    {"id":5,"difficulty":"orta","category":"Past continuous","question":"When I called her, she ___.","options":["was studying","studies","has studied","will study","studied"],"answer":0,"answerLetter":"A","solution":"Geçmişte başka bir olay gerçekleşirken devam eden eylem past continuous ile verilir."},
-    {"id":6,"difficulty":"orta","category":"Past perfect","question":"When we arrived, the film ___.","options":["had already started","starts","is starting","will start","has started"],"answer":0,"answerLetter":"A","solution":"Geçmişteki başka bir olaydan daha önce gerçekleşen eylem past perfect ile verilir."},
-    {"id":7,"difficulty":"orta","category":"Future","question":"I think it ___ rain tomorrow.","options":["will","is","has","was","would"],"answer":0,"answerLetter":"A","solution":"Gelecekle ilgili tahminlerde ‘will’ kullanılır."},
-    {"id":8,"difficulty":"orta","category":"Be going to","question":"Look at those clouds! It ___.","options":["is going to rain","rains","rained","has rained","was raining"],"answer":0,"answerLetter":"A","solution":"Kanıta dayalı gelecek tahmininde ‘be going to’ kullanılır."},
-    {"id":9,"difficulty":"orta","category":"Passive voice","question":"The letters ___ every morning.","options":["are delivered","deliver","delivered","are delivering","have deliver"],"answer":0,"answerLetter":"A","solution":"Simple present passive, çoğul özneyle ‘are delivered’ şeklindedir."},
-    {"id":10,"difficulty":"orta","category":"Passive voice","question":"The new bridge ___ last year.","options":["was built","built","is building","has built","will build"],"answer":0,"answerLetter":"A","solution":"Last year geçmiş zamandır; singular bridge için past passive ‘was built’ kullanılır."},
-    {"id":11,"difficulty":"orta","category":"Passive voice","question":"The report ___ by the manager tomorrow.","options":["will be checked","checks","was checking","has checked","is check"],"answer":0,"answerLetter":"A","solution":"Gelecek zaman edilgen yapı ‘will be + V3’tür: will be checked."},
-    {"id":12,"difficulty":"orta","category":"Passive voice","question":"The room ___ at the moment.","options":["is being cleaned","cleans","was cleaned","has cleaned","will clean"],"answer":0,"answerLetter":"A","solution":"Şu anda devam eden edilgen eylem present continuous passive ile ‘is being cleaned’ olur."},
-    {"id":13,"difficulty":"orta","category":"Passive voice","question":"The documents ___ before the meeting started.","options":["had been prepared","are preparing","will prepare","prepared","have preparing"],"answer":0,"answerLetter":"A","solution":"Geçmişteki başka bir olaydan önce tamamlanan edilgen eylem past perfect passive’tir."},
-    {"id":14,"difficulty":"orta","category":"Present perfect","question":"The project ___ yet.","options":["has not been completed","was not complete","does not completed","is not completing","will not completed"],"answer":0,"answerLetter":"A","solution":"Yet ile present perfect passive kullanılır: has not been completed."},
-    {"id":15,"difficulty":"orta","category":"Tense contrast","question":"While I ___ dinner, my brother was watching TV.","options":["was cooking","cook","have cooked","will cook","cooked"],"answer":0,"answerLetter":"A","solution":"While ile aynı anda devam eden iki geçmiş eylem için past continuous kullanılır."},
-    {"id":16,"difficulty":"orta","category":"Tense contrast","question":"She ___ her homework before she went out.","options":["had finished","finishes","is finishing","will finish","has finish"],"answer":0,"answerLetter":"A","solution":"Dışarı çıkmadan önce tamamlanan eylem past perfect ile verilir."},
-    {"id":17,"difficulty":"orta","category":"Passive voice","question":"English ___ in many countries.","options":["is spoken","speaks","is speaking","has speak","spoke"],"answer":0,"answerLetter":"A","solution":"Genel bir gerçek ve edilgen yapı vardır: English is spoken."},
-    {"id":18,"difficulty":"orta","category":"Causative passive","question":"I had my car ___ yesterday.","options":["repaired","repairing","repair","to repair","was repaired"],"answer":0,"answerLetter":"A","solution":"Have something done yapısında have + nesne + V3 kullanılır: had my car repaired."},
-    {"id":19,"difficulty":"orta","category":"Reported time","question":"By next month, they ___ the building.","options":["will have completed","complete","completed","are completing yesterday","had complete"],"answer":0,"answerLetter":"A","solution":"Gelecekte belirli bir zamana kadar tamamlanacak eylem future perfect ile verilir."},
-    {"id":20,"difficulty":"zor","category":"Tenses and passive","question":"Choose the correct sentence.","options":["The results have been announced.","The results has announced.","The results have announce.","The results are announce.","The results announcing."],"answer":0,"answerLetter":"A","solution":"Çoğul özneyle present perfect passive ‘have been + V3’ yapısı doğrudur."}
+    {
+      "id": 1,
+      "question": "The number of people working from home ---- sharply since the early 2020s, and many companies ---- their office space as a result.",
+      "options": [
+        "increased / will have reduced",
+        "had increased / reduce",
+        "is increasing / had reduced",
+        "increases / were reducing",
+        "has increased / have reduced"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "\"Since the early 2020s\" present perfect ister: has increased. Etkisi bugün süren sonuç için de have reduced kullanılır."
+    },
+    {
+      "id": 2,
+      "question": "By the time the rescue team ---- the climbers, they ---- on the mountain for almost two days.",
+      "options": [
+        "reaches / were waiting",
+        "had reached / waited",
+        "reached / had been waiting",
+        "was reaching / have waited",
+        "has reached / had waited"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "\"By the time + V2\" yapısında ana cümle past perfect olur. \"For almost two days\" sürenin vurgulandığını gösterdiği için had been waiting uygundur."
+    },
+    {
+      "id": 3,
+      "question": "While archaeologists ---- the ruins of a Roman villa last summer, they ---- upon a remarkably well-preserved mosaic floor.",
+      "options": [
+        "excavated / were stumbling",
+        "have excavated / stumbled",
+        "are excavating / had stumbled",
+        "had excavated / stumble",
+        "were excavating / stumbled"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Geçmişte sürmekte olan iş past continuous (were excavating), onun sırasında gerçekleşen kısa olay simple past (stumbled) ile anlatılır."
+    },
+    {
+      "id": 4,
+      "question": "Experts predict that by the middle of this century, sea levels ---- enough to threaten many coastal cities.",
+      "options": [
+        "had risen",
+        "have been rising",
+        "were rising",
+        "will have risen",
+        "rose"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "\"By + gelecekteki bir zaman\" ifadesi, o zamana kadar tamamlanmış olacak işi anlatan future perfect ile kullanılır."
+    },
+    {
+      "id": 5,
+      "question": "The ancient manuscript ---- by a team of specialists at the moment, so visitors ---- to see it until next month.",
+      "options": [
+        "is being restored / will not be able",
+        "is restoring / were not able",
+        "was restored / are not able",
+        "has restored / will not be able",
+        "had been restored / could not be able"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "\"At the moment\" present continuous gerektirir; el yazması işi yapan değil, etkilenen olduğu için edilgendir: is being restored. \"Until next month\" gelecek zaman ister."
+    },
+    {
+      "id": 6,
+      "question": "The bridge ---- in 1937, and since then millions of vehicles ---- across it.",
+      "options": [
+        "completed / travelled",
+        "has been completed / travel",
+        "was completing / had travelled",
+        "was completed / have travelled",
+        "is completed / are travelling"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "\"In 1937\" kesin geçmiş zamandır ve köprü tamamlanandır: was completed. \"Since then\" present perfect gerektirir: have travelled."
+    },
+    {
+      "id": 7,
+      "question": "Water ---- at 100 °C at sea level, but it ---- at a lower temperature on the top of a high mountain.",
+      "options": [
+        "is boiling / boiled",
+        "boils / boils",
+        "boiled / has boiled",
+        "has boiled / will have boiled",
+        "boils / was boiling"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Her zaman geçerli bilimsel gerçekler simple present ile anlatılır. Her iki boşluk da genel gerçek bildirir."
+    },
+    {
+      "id": 8,
+      "question": "As soon as the committee ---- all the applications, the successful candidates ---- by e-mail.",
+      "options": [
+        "will review / are informed",
+        "has reviewed / will be informed",
+        "reviewed / will be informing",
+        "had reviewed / inform",
+        "is reviewed / will inform"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Zaman bağlacından sonra gelecek anlamı için will kullanılmaz; present perfect uygundur. Adaylar bilgilendirilecek kişiler olduğu için ana cümle edilgendir: will be informed."
+    },
+    {
+      "id": 9,
+      "question": "Coffee ---- to have been discovered in Ethiopia, where a goatherd ---- that his goats became more energetic after eating certain berries.",
+      "options": [
+        "believes / was noticed",
+        "is believing / notices",
+        "has believed / had been noticed",
+        "is believed / noticed",
+        "was believing / has noticed"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "\"It is believed that...\" yapısının özneli biçimi \"Coffee is believed to have been...\" olur. Geçmişteki olay simple past ile anlatılır: noticed."
+    },
+    {
+      "id": 10,
+      "question": "She was exhausted when she got home because she ---- patients since six o'clock in the morning.",
+      "options": [
+        "has been treating",
+        "is treating",
+        "had been treating",
+        "treats",
+        "will have treated"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Eve geldiği andan (geçmiş) önce başlayıp o ana kadar süren etkinlik past perfect continuous ile anlatılır."
+    },
+    {
+      "id": 11,
+      "question": "I can't give you a lift tomorrow, as my car ---- at the garage.",
+      "options": [
+        "is being repaired",
+        "has repaired",
+        "is repairing",
+        "repaired",
+        "had been repaired"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Araba onarılan şeydir, bu yüzden edilgen gerekir. Planlanmış gelecek için present continuous kullanılabilir: is being repaired."
+    },
+    {
+      "id": 12,
+      "question": "The new regulations, which ---- to reduce air pollution, ---- into force next January.",
+      "options": [
+        "designed / will come",
+        "were designed / have come",
+        "were designed / will come",
+        "are designing / came",
+        "had designed / come"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Düzenlemeler tasarlanan şeydir: were designed (edilgen). \"Next January\" geleceği gösterir: will come into force."
+    },
+    {
+      "id": 13,
+      "question": "Before antibiotics ---- widely available in the 1940s, even minor infections ---- fatal.",
+      "options": [
+        "have become / can be",
+        "became / could be",
+        "will become / could be",
+        "become / had been able to be",
+        "were becoming / must be"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Geçmişteki bir dönemden söz edilir: became. Geçmişteki genel olasılık \"could be\" ile verilir."
+    },
+    {
+      "id": 14,
+      "question": "This is the first time the museum ---- its underground storage rooms to the public.",
+      "options": [
+        "opened",
+        "has opened",
+        "had opened",
+        "was opening",
+        "will open"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "\"This is the first time\" kalıbından sonra present perfect kullanılır."
+    },
+    {
+      "id": 15,
+      "question": "We had the old wooden floors ---- before we moved into the house.",
+      "options": [
+        "replaced",
+        "replace",
+        "replacing",
+        "to replace",
+        "to be replaced"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "\"Have + nesne + V3\" ettirgen yapısı, işin başkasına yaptırıldığını anlatır: We had the floors replaced."
+    },
+    {
+      "id": 16,
+      "question": "Many of the buildings that ---- by the earthquake ---- yet.",
+      "options": [
+        "damaged / did not rebuild",
+        "have damaged / are not rebuilt",
+        "were damaged / have not been rebuilt",
+        "were damaged / have not rebuilt",
+        "had damaged / were not rebuilding"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Binalar zarar gören ve yeniden yapılacak olan şeydir; ikisi de edilgendir. \"Yet\" olumsuz present perfect ile kullanılır: have not been rebuilt."
+    },
+    {
+      "id": 17,
+      "question": "Young athletes should learn ---- criticism from their coaches without feeling discouraged, and they should not mind ---- of their mistakes.",
+      "options": [
+        "accepting / to be reminded",
+        "accept / reminding",
+        "to accept / to remind",
+        "to be accepted / reminded",
+        "to accept / being reminded"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "\"Learn\" fiilinden sonra to + V1, \"mind\" fiilinden sonra -ing gelir. Sporcular hatırlatılan kişiler olduğu için being reminded edilgendir."
+    },
+    {
+      "id": 18,
+      "question": "This time next week, we ---- on a beach in Antalya instead of studying for exams.",
+      "options": [
+        "will have lain",
+        "lie",
+        "have been lying",
+        "will be lying",
+        "are lied"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "\"This time next week\" gelecekte belirli bir anda sürüyor olacak işi anlatır: future continuous."
+    },
+    {
+      "id": 19,
+      "question": "Until the printing press ---- in the fifteenth century, most books in Europe ---- by hand.",
+      "options": [
+        "was invented / had been copied",
+        "invented / had copied",
+        "is invented / were copied",
+        "has been invented / copied",
+        "was inventing / have been copied"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Matbaa icat edilen, kitaplar kopyalanan şeydir; ikisi de edilgendir. İcattan önceki dönem past perfect ile anlatılır."
+    },
+    {
+      "id": 20,
+      "question": "Scientists ---- yet whether the drug is safe, so it ---- until further tests are carried out.",
+      "options": [
+        "did not determine / should not prescribe",
+        "have not determined / should not prescribe",
+        "are not determined / must not prescribe",
+        "had not determined / should not have prescribed",
+        "have not determined / should not be prescribed"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "\"Yet\" present perfect ister; belirleyenler bilim insanları olduğu için etkendir. İlaç reçete edilen şeydir: should not be prescribed (edilgen)."
+    }
   ]
 }

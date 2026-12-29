@@ -1,22 +1,296 @@
-{"id":"ayt-kimya-gazlar-test-1","title":"Gazlar Testi","lesson":"AYT Kimya","description":"Gazlar konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Gaz yasaları","question":"İdeal gaz denkleminde basınç, hacim, mol sayısı ve sıcaklık arasındaki ilişki hangisidir?","options":["PV=nRT","P+V=nRT","P/V=nRT","PV=R/nT","P=nV/RT"],"answer":0,"answerLetter":"A","solution":"İdeal gaz denklemi PV=nRT biçimindedir."},
-{"id":2,"difficulty":"medium","category":"Boyle yasası","question":"Sıcaklığı ve mol sayısı sabit bir gazın hacmi yarıya indirilirse basıncı nasıl değişir?","options":["İki katına çıkar","Yarıya iner","Değişmez","Dörtte birine iner","Sıfır olur"],"answer":0,"answerLetter":"A","solution":"Sıcaklık ve mol sabitken basınç hacimle ters orantılıdır."},
-{"id":3,"difficulty":"medium","category":"Charles yasası","question":"Basınç ve mol sayısı sabitken bir gazın mutlak sıcaklığı artırılırsa hacmi ne olur?","options":["Artar","Azalır","Değişmez","Önce azalır sonra artar","Sıfırlanır"],"answer":0,"answerLetter":"A","solution":"Charles yasasına göre hacim mutlak sıcaklıkla doğru orantılıdır."},
-{"id":4,"difficulty":"hard","category":"Gay-Lussac yasası","question":"Hacmi sabit kapalı bir gazın mutlak sıcaklığı iki katına çıkarılırsa basıncı nasıl değişir?","options":["İki katına çıkar","Yarıya iner","Değişmez","Dört katına çıkar","Sıfır olur"],"answer":0,"answerLetter":"A","solution":"Sabit hacimde basınç mutlak sıcaklıkla doğru orantılıdır."},
-{"id":5,"difficulty":"medium","category":"Kelvin sıcaklığı","question":"27 °C kaç Kelvin’dir?","options":["300 K","246 K","273 K","327 K","27 K"],"answer":0,"answerLetter":"A","solution":"Kelvin sıcaklığı Celsius değerine 273 eklenerek bulunur."},
-{"id":6,"difficulty":"medium","category":"Gaz karışımları","question":"Dalton yasasına göre gaz karışımının toplam basıncı nasıl bulunur?","options":["Gazların kısmi basınçları toplanır","Kısmi basınçlar çarpılır","En büyük basınca eşittir","Basınçların ortalaması alınır","Mol sayısından bağımsızdır"],"answer":0,"answerLetter":"A","solution":"Toplam basınç tüm gazların kısmi basınçlarının toplamıdır."},
-{"id":7,"difficulty":"hard","category":"Kısmi basınç","question":"Bir karışımda bir gazın mol kesri artarsa diğer koşullar sabitken kısmi basıncı nasıl değişir?","options":["Artar","Azalır","Değişmez","Sıfır olur","Toplam basınca eşit olmak zorundadır"],"answer":0,"answerLetter":"A","solution":"Kısmi basınç mol kesri ile toplam basıncın çarpımına eşittir."},
-{"id":8,"difficulty":"medium","category":"Gazların kinetik teorisi","question":"Aynı sıcaklıktaki gaz molekülleri için aşağıdakilerden hangisi doğrudur?","options":["Ortalama kinetik enerjileri aynıdır","Hızları kesinlikle aynıdır","Kütleleri aynıdır","Hacimleri yoktur","Çarpışma yapmazlar"],"answer":0,"answerLetter":"A","solution":"Ortalama kinetik enerji yalnızca mutlak sıcaklığa bağlıdır."},
-{"id":9,"difficulty":"hard","category":"Graham yasası","question":"Aynı koşullarda mol kütlesi küçük olan gazın yayılma hızı nasıldır?","options":["Daha büyüktür","Daha küçüktür","Aynıdır","Sıfırdır","Basınca bağlı değildir"],"answer":0,"answerLetter":"A","solution":"Graham yasasına göre yayılma hızı mol kütlesinin kareköküyle ters orantılıdır."},
-{"id":10,"difficulty":"medium","category":"Gazların çözünürlüğü","question":"Gazların sıvılardaki çözünürlüğü genellikle sıcaklık artırıldığında nasıl değişir?","options":["Azalır","Artar","Değişmez","Önce artar sonra sabitlenir","Sıfır olur"],"answer":0,"answerLetter":"A","solution":"Gaz çözünürlüğü çoğunlukla sıcaklık artışıyla azalır."},
-{"id":11,"difficulty":"medium","category":"Henry yasası","question":"Bir gazın sıvıdaki çözünürlüğünü artırmak için aşağıdakilerden hangisi yapılabilir?","options":["Gaz basıncını artırmak","Sıcaklığı artırmak","Basıncı azaltmak","Gazı vakumlamak","Sıvıyı kaynatmak"],"answer":0,"answerLetter":"A","solution":"Henry yasasına göre gaz çözünürlüğü basınçla doğru orantılıdır."},
-{"id":12,"difficulty":"hard","category":"İdeal gaz","question":"Gerçek gazlar hangi koşullarda ideale daha yakın davranır?","options":["Düşük basınç ve yüksek sıcaklıkta","Yüksek basınç ve düşük sıcaklıkta","Yoğunlaşma noktasında","Sıvı hâlde","Sıfır Kelvin’de"],"answer":0,"answerLetter":"A","solution":"Moleküller arası etkileşimlerin azaldığı düşük basınç-yüksek sıcaklık koşullarında ideal davranış artar."},
-{"id":13,"difficulty":"medium","category":"Basınç ölçümü","question":"Atmosfer basıncını ölçen araç aşağıdakilerden hangisidir?","options":["Barometre","Manometre","Kalorimetre","Higrometre","Termometre"],"answer":0,"answerLetter":"A","solution":"Barometre atmosfer basıncını, manometre ise kapalı sistem basıncını ölçer."},
-{"id":14,"difficulty":"medium","category":"Manometre","question":"Kapalı kaptaki gaz basıncını ölçmek için hangi araç kullanılır?","options":["Manometre","Barometre","Anemometre","Termometre","Dinamometre"],"answer":0,"answerLetter":"A","solution":"Manometre kapalı gazların basıncını ölçmek için kullanılır."},
-{"id":15,"difficulty":"hard","category":"Gaz yoğunluğu","question":"Aynı sıcaklık ve basınçta mol kütlesi büyük olan gazın yoğunluğu nasıldır?","options":["Daha büyüktür","Daha küçüktür","Aynıdır","Sıfırdır","Basınçtan bağımsız olarak değişmez"],"answer":0,"answerLetter":"A","solution":"Gaz yoğunluğu aynı koşullarda mol kütlesiyle doğru orantılıdır."},
-{"id":16,"difficulty":"medium","category":"Gazların toplanması","question":"Suda çözünmeyen bir gazın laboratuvarda toplanması için hangi yöntem kullanılabilir?","options":["Su üzerinde toplama","Damıtma","Süzme","Dekantasyon","Kristallendirme"],"answer":0,"answerLetter":"A","solution":"Suda çözünmeyen gazlar su üzerinde biriktirilebilir."},
-{"id":17,"difficulty":"hard","category":"Kinetik teori","question":"Gaz basıncının oluşmasının temel nedeni nedir?","options":["Moleküllerin kap yüzeyine çarpması","Moleküllerin hareketsiz olması","Gazların kütlesiz olması","Çekirdeğin titreşmesi","Sıvı yüzey gerilimi"],"answer":0,"answerLetter":"A","solution":"Gaz moleküllerinin kap çeperine çarpması basınç oluşturur."},
-{"id":18,"difficulty":"medium","category":"Mol hacmi","question":"Normal koşullarda 1 mol ideal gaz yaklaşık kaç litre hacim kaplar?","options":["22,4 L","11,2 L","44,8 L","1 L","273 L"],"answer":0,"answerLetter":"A","solution":"Normal koşullarda 1 mol ideal gazın molar hacmi yaklaşık 22,4 litredir."},
-{"id":19,"difficulty":"hard","category":"Gaz dönüşümleri","question":"Bir gaz sıkıştırılırken sıcaklığı da artırılırsa basınç için ne söylenebilir?","options":["Her iki etki de basıncı artırma yönündedir","Basınç kesin azalır","Basınç değişmez","Yalnızca sıcaklık etkisizdir","Gaz kesin sıvılaşır"],"answer":0,"answerLetter":"A","solution":"Hacmin azalması ve sıcaklığın artması ideal gaz denklemine göre basıncı yükseltir."},
-{"id":20,"difficulty":"hard","category":"Gaz yasaları","question":"İdeal gaz denklemine göre gaz miktarı artırılırken sıcaklık ve hacim sabit tutulursa ne olur?","options":["Basınç artar","Basınç azalır","Basınç değişmez","Gazın kütlesi sıfırlanır","Hacim zorunlu olarak artar"],"answer":0,"answerLetter":"A","solution":"PV=nRT bağıntısında V ve T sabitse basınç mol sayısıyla doğru orantılıdır."}
-]}
+{
+  "id": "ayt-kimya-gazlar-test-1",
+  "title": "Gazlar Testi",
+  "lesson": "AYT Kimya",
+  "description": "Gazlar konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "0,5 mol ideal gaz, 273 °C sıcaklıkta 11,2 L hacim kaplıyor.\nGazın basıncı kaç atm'dir? (R = 22,4/273 L·atm/mol·K)",
+      "options": [
+        "0,5",
+        "1",
+        "2",
+        "4",
+        "8"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "T = 546 K'dir. P = nRT/V = 0,5·(22,4/273)·546/11,2 = 2 atm olur."
+    },
+    {
+      "id": 2,
+      "question": "Sabit sıcaklıkta 2 atm basınç yapan 6 L ideal gaz 4 L hacme sıkıştırılıyor.\nSon basınç kaç atm olur?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "P₁V₁ = P₂V₂ eşitliğinden 12 = 4·P, P = 3 atm bulunur."
+    },
+    {
+      "id": 3,
+      "question": "Sabit basınçta 27 °C'deki 3 L ideal gaz 127 °C'ye ısıtılıyor.\nGazın son hacmi kaç L olur?",
+      "options": [
+        "2",
+        "4",
+        "5",
+        "6",
+        "14"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "V/T sabittir: 3/300 = V/400 ise V = 4 L'dir."
+    },
+    {
+      "id": 4,
+      "question": "Sabit hacimli kapta 27 °C'de 1,5 atm basınç yapan ideal gazın basıncının 3 atm olması için sıcaklık kaç °C olmalıdır?",
+      "options": [
+        "54",
+        "127",
+        "273",
+        "327",
+        "600"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Basınç 2 katına çıktığından mutlak sıcaklık 600 K, yani 600 − 273 = 327 °C olmalıdır."
+    },
+    {
+      "id": 5,
+      "question": "Normal koşullarda 5,6 L hacim kaplayan CH₄ gazı kaç gramdır? (CH₄: 16 g/mol)",
+      "options": [
+        "4",
+        "8",
+        "12",
+        "16",
+        "20"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "5,6/22,4 = 0,25 mol'dür. Kütle 0,25·16 = 4 g olur."
+    },
+    {
+      "id": 6,
+      "question": "N₂ gazının normal koşullardaki yoğunluğu kaç g/L'dir? (N₂: 28 g/mol)",
+      "options": [
+        "0,8",
+        "1,12",
+        "1,25",
+        "1,5",
+        "2,8"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "d = 28/22,4 = 1,25 g/L'dir."
+    },
+    {
+      "id": 7,
+      "question": "Normal koşullarda 1,12 L hacim kaplayan bir gazın kütlesi 2 g'dır.\nGazın mol kütlesi kaç g/mol'dür?",
+      "options": [
+        "10",
+        "15",
+        "20",
+        "32",
+        "40"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "1,12/22,4 = 0,05 mol'dür. Mol kütlesi 2/0,05 = 40 g/mol olur."
+    },
+    {
+      "id": 8,
+      "question": "Aynı sıcaklıkta H₂ gazının yayılma hızı, O₂ gazının yayılma hızının kaç katıdır? (H₂: 2, O₂: 32 g/mol)",
+      "options": [
+        "2",
+        "4",
+        "8",
+        "12",
+        "16"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Yayılma hızı mol kütlesinin kareköküyle ters orantılıdır: √(32/2) = 4."
+    },
+    {
+      "id": 9,
+      "question": "90 cm uzunluğundaki cam borunun bir ucundan He, diğer ucundan CH₄ gazı aynı anda ve aynı sıcaklıkta gönderiliyor.\nGazlar, He'nin gönderildiği uçtan kaç cm uzakta karşılaşır? (He: 4, CH₄: 16 g/mol)",
+      "options": [
+        "30",
+        "45",
+        "50",
+        "60",
+        "72"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Hızların oranı √(16/4) = 2'dir. He 60 cm, CH₄ 30 cm yol alır."
+    },
+    {
+      "id": 10,
+      "question": "Kapalı bir kapta 2 mol He ve 3 mol Ne gazlarının toplam basıncı 10 atm'dir.\nHe gazının kısmi basıncı kaç atm'dir?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "8",
+        "10"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Kısmi basınç mol kesriyle bulunur: 10·2/5 = 4 atm."
+    },
+    {
+      "id": 11,
+      "question": "Sabit sıcaklıkta, 5 atm basınçta ideal gaz bulunan 2 L'lik kap ile boş olan 3 L'lik kap arasındaki musluk açılıyor.\nSon basınç kaç atm olur?",
+      "options": [
+        "1",
+        "2",
+        "2,5",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "P₁V₁ = P·(V₁ + V₂) eşitliğinden 10 = 5·P, P = 2 atm bulunur.",
+      "image": "gorseller/ayt/aytKimya/gaz-11.png",
+      "imageQuestion": "Sabit sıcaklıkta musluk açıldığında son basınç kaç atm olur?"
+    },
+    {
+      "id": 12,
+      "question": "Su üzerinde toplanan oksijen gazının bulunduğu kapta toplam basınç 760 mmHg'dir. Bu sıcaklıkta suyun buhar basıncı 24 mmHg'dir.\nOksijenin kısmi basıncı kaç mmHg'dir?",
+      "options": [
+        "712",
+        "736",
+        "748",
+        "760",
+        "784"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Toplam basınç, oksijen ile su buharının kısmi basınçları toplamıdır: 760 − 24 = 736 mmHg."
+    },
+    {
+      "id": 13,
+      "question": "Gerçek bir gaz hangi koşullarda ideal gaz davranışına en çok yaklaşır?",
+      "options": [
+        "Düşük sıcaklık ve yüksek basınçta",
+        "Yüksek sıcaklık ve yüksek basınçta",
+        "Düşük sıcaklık ve düşük basınçta",
+        "Yoğuşma noktasına yakın sıcaklıkta",
+        "Yüksek sıcaklık ve düşük basınçta"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Tanecikler birbirinden uzak ve hızlı olduğunda aralarındaki çekim ve öz hacimleri önemsizleşir."
+    },
+    {
+      "id": 14,
+      "question": "Aynı koşullarda bulunan aşağıdaki gazlardan hangisi ideale en yakın davranır?",
+      "options": [
+        "He",
+        "NH₃",
+        "CO₂",
+        "H₂O",
+        "SO₂"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Tanecikler arası çekimi en zayıf olan gaz ideale en yakındır. Helyum küçük ve apolardır."
+    },
+    {
+      "id": 15,
+      "question": "Aynı sıcaklıktaki He ve O₂ gazlarıyla ilgili,\nI. Taneciklerinin ortalama kinetik enerjileri eşittir.\nII. Taneciklerinin ortalama hızları eşittir.\nIII. He taneciklerinin ortalama hızı daha büyüktür.\nyargılarından hangileri doğrudur? (He: 4, O₂: 32 g/mol)",
+      "options": [
+        "Yalnız I",
+        "Yalnız III",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Ortalama kinetik enerji yalnızca mutlak sıcaklığa bağlıdır. Eşit enerjide kütlesi küçük olan daha hızlıdır."
+    },
+    {
+      "id": 16,
+      "question": "Eşit mol sayılı ideal gaz örneklerinin sabit P₁ ve P₂ basınçlarındaki hacim-mutlak sıcaklık grafikleri orijinden geçen doğrulardır. P₁ doğrusunun eğimi daha büyüktür.\nBuna göre aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "P₁ < P₂",
+        "P₁ > P₂",
+        "P₁ = P₂",
+        "P₁ = 2P₂",
+        "P₁·P₂ = 1"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "V = (nR/P)·T olduğundan eğim nR/P'dir. Eğimi büyük olan örneğin basıncı küçüktür.",
+      "image": "gorseller/ayt/aytKimya/gaz-16.png",
+      "imageQuestion": "Eşit mol sayılı ideal gaz örneklerinin sabit P₁ ve P₂ basınçlarındaki V-T grafikleri verilmiştir. Hangisi doğrudur?"
+    },
+    {
+      "id": 17,
+      "question": "Açık uçlu bir manometreye bağlı gaz, cıva düzeyini açık kolda 14 cm yukarıda tutuyor. Açık hava basıncı 76 cmHg'dir.\nGazın basıncı kaç cmHg'dir?",
+      "options": [
+        "14",
+        "62",
+        "76",
+        "90",
+        "104"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Cıva açık kolda daha yüksekte olduğundan gaz basıncı açık hava basıncından büyüktür: 76 + 14 = 90 cmHg.",
+      "image": "gorseller/ayt/aytKimya/gaz-17.png",
+      "imageQuestion": "Açık hava basıncı 76 cmHg iken şekildeki gazın basıncı kaç cmHg'dir?"
+    },
+    {
+      "id": 18,
+      "question": "Sıkıştırılmış bir gazın aniden genleşirken, tanecikleri arasındaki çekimi yenmek için kinetik enerjisini harcayıp soğuması hangi adla bilinir?",
+      "options": [
+        "Doppler olayı",
+        "Ozmoz",
+        "Efüzyon",
+        "Kırağılaşma",
+        "Joule-Thomson olayı"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Soğutma sistemlerinde ve gazların sıvılaştırılmasında bu olaydan yararlanılır."
+    },
+    {
+      "id": 19,
+      "question": "Sabit hacimli kapta 2 mol H₂ ve 1 mol O₂ gazlarının toplam basıncı 6 atm'dir. Gazlar tam verimle 2H₂(g) + O₂(g) → 2H₂O(g) tepkimesini veriyor.\nBaşlangıç sıcaklığına dönüldüğünde basınç kaç atm olur? (Su, gaz hâlindedir.)",
+      "options": [
+        "1",
+        "1,5",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Gaz mol sayısı 3'ten 2'ye iner. Basınç mol sayısıyla doğru orantılıdır: 6·2/3 = 4 atm."
+    },
+    {
+      "id": 20,
+      "question": "Aynı koşullarda 2 L N₂ ve 6 L H₂ gazı tam verimle N₂(g) + 3H₂(g) → 2NH₃(g) tepkimesini veriyor.\nAynı koşullarda kaç L NH₃ gazı oluşur?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6",
+        "8"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Aynı koşullarda hacimler katsayılarla orantılıdır: 1 hacim N₂'den 2 hacim NH₃ oluşur; 4 L."
+    }
+  ]
+}

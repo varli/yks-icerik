@@ -1,22 +1,292 @@
-{"id":"ayt-fizik-modern-fizigin-teknolojideki-uygulamalari-test-1","title":"Modern Fiziğin Teknolojideki Uygulamaları Testi","lesson":"AYT Fizik","description":"Modern fiziğin teknoloji, tıp ve iletişim alanlarındaki uygulamaları konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Fotoelektrik","question":"Fotoelektrik olayda metal yüzeyden elektron kopması için öncelikle ne gerekir?","options":["Işığın frekansının eşik frekansı aşması","Işığın yalnızca çok parlak olması","Metal sıcaklığının sıfır olması","Dalga boyunun sonsuz olması","Elektronların durması"],"answer":0,"answerLetter":"A","solution":"Foton enerjisi iş fonksiyonunu aşmalıdır; bu da eşik frekansın aşılması demektir."},
-{"id":2,"difficulty":"medium","category":"Fotoelektrik","question":"Fotoelektrik olayda ışığın şiddeti artırılır, frekans eşik frekansın üzerinde tutulursa ne artar?","options":["Kopan elektronların sayısı","Elektronların maksimum kinetik enerjisi kesinlikle","İş fonksiyonu","Eşik frekansı","Planck sabiti"],"answer":0,"answerLetter":"A","solution":"Şiddet artışı foton sayısını artırır; bu nedenle kopan elektron sayısı artar."},
-{"id":3,"difficulty":"medium","category":"Fotoelektrik enerji","question":"Fotoelektronların maksimum kinetik enerjisi hangi bağıntıyla verilir?","options":["K_maks=hf-W0","K_maks=hf+W0","K_maks=W0-hf","K_maks=h/f","K_maks=hfW0"],"answer":0,"answerLetter":"A","solution":"Einstein fotoelektrik denklemi K_maks=hf−W0’dır."},
-{"id":4,"difficulty":"easy","category":"Lazer","question":"Lazer ışığının önemli özelliklerinden biri hangisidir?","options":["Tek renkli ve uyumlu olması","Her yöne dağınık yayılması","Düşük yönlülük","Yalnızca ses üretmesi","Maddesel dalga olması"],"answer":0,"answerLetter":"A","solution":"Lazer ışığı yüksek uyumluluk, yönlülük ve yaklaşık tek renklilik gösterir."},
-{"id":5,"difficulty":"medium","category":"Lazer uygulaması","question":"Lazer teknolojisi aşağıdaki alanlardan hangisinde kullanılır?","options":["Göz ameliyatları ve iletişim","Yalnızca mekanik saatlerde","Kütle ölçümünde tek başına","Ses dalgası üretiminde zorunlu","Yer çekimi ölçümünde yalnızca"],"answer":0,"answerLetter":"A","solution":"Lazerler tıp, fiber optik iletişim, sanayi ve ölçüm teknolojilerinde kullanılır."},
-{"id":6,"difficulty":"easy","category":"Fiber optik","question":"Fiber optik kablolarda ışığın iletilmesinin temel fiziksel olayı nedir?","options":["Tam yansıma","Kırınımın yok olması","Fotoelektrik olay","Doppler olayı","Manyetik indüklenme"],"answer":0,"answerLetter":"A","solution":"Fiber optikte ışık, çekirdek ile kılıf arasındaki tam yansımalarla ilerler."},
-{"id":7,"difficulty":"medium","category":"Fiber optik","question":"Tam yansımanın gerçekleşmesi için hangi koşul gereklidir?","options":["Işık yoğun ortamdan az yoğun ortama gitmeli ve gelme açısı kritik açıdan büyük olmalı","Işık az yoğun ortamdan yoğun ortama gitmeli","Gelme açısı sıfır olmalı","İki ortamın indisleri eşit olmalı","Işık mutlaka soğurulmalı"],"answer":0,"answerLetter":"A","solution":"Tam yansıma yoğun ortamdan az yoğun ortama geçişte kritik açıdan büyük açılarda oluşur."},
-{"id":8,"difficulty":"medium","category":"Görüntüleme","question":"Ultrason görüntüleme hangi dalga türünü kullanır?","options":["Yüksek frekanslı ses dalgalarını","Gama ışınlarını","Radyo dalgalarını","Morötesi ışığı","Elektron demetini"],"answer":0,"answerLetter":"A","solution":"Ultrason, insan kulağının duyamadığı yüksek frekanslı mekanik ses dalgalarıdır."},
-{"id":9,"difficulty":"medium","category":"Tıbbi görüntüleme","question":"MR cihazlarının görüntüleme temelinde hangi fiziksel olay bulunur?","options":["Manyetik rezonans","Fotoelektrik olay","Tam yansıma","Doppler etkisi yalnızca","Termiyonik yayılma"],"answer":0,"answerLetter":"A","solution":"MR, güçlü manyetik alan ve radyo frekanslarıyla atom çekirdeklerinin manyetik rezonansını kullanır."},
-{"id":10,"difficulty":"easy","category":"Röntgen","question":"Röntgen görüntülemede kullanılan ışınım türü hangisidir?","options":["X ışınları","Radyo dalgaları","Kızılötesi","Mikrodalga","Ses dalgası"],"answer":0,"answerLetter":"A","solution":"Röntgen cihazları yüksek enerjili X ışınlarını kullanır."},
-{"id":11,"difficulty":"hard","category":"CT","question":"Bilgisayarlı tomografide görüntü oluşturmak için temel olarak ne yapılır?","options":["Farklı açılardan alınan X ışını soğurmaları bilgisayarla birleştirilir","Yalnızca ses yankısı ölçülür","Manyetik alan tamamen yok edilir","Sadece görünür ışık kullanılır","Atomlar hızlandırılır"],"answer":0,"answerLetter":"A","solution":"CT, farklı yönlerden alınan X ışını verilerini kesitsel görüntüye dönüştürür."},
-{"id":12,"difficulty":"medium","category":"Güneş pilleri","question":"Güneş pillerinin elektrik üretmesinin temelinde hangi olay bulunur?","options":["Fotoelektrik/ fotovoltaik etki","Manyetik kuvvet","Tam yansıma","Doppler olayı","Sürtünme"],"answer":0,"answerLetter":"A","solution":"Güneş hücreleri ışık enerjisini fotovoltaik etkiyle elektrik enerjisine çevirir."},
-{"id":13,"difficulty":"hard","category":"Yarı iletken","question":"LED’in ışık üretmesi temel olarak hangi olayla ilişkilidir?","options":["Elektron-boşluk birleşmesinde enerji yayılması","İletken telin ısınması zorunlu olarak","Nükleer füzyon","Tam yansıma","Kütle çekimi"],"answer":0,"answerLetter":"A","solution":"LED’de elektron ve boşlukların birleşmesi sırasında enerji foton olarak yayılır."},
-{"id":14,"difficulty":"medium","category":"Transistör","question":"Transistörlerin elektronik devrelerdeki temel kullanım alanlarından biri hangisidir?","options":["Anahtarlama ve yükseltme","Yalnızca ısıtma","Işık hızını değiştirme","Kütle ölçme","Sesin boşlukta yayılması"],"answer":0,"answerLetter":"A","solution":"Transistörler sinyal yükseltici ve elektronik anahtar olarak kullanılır."},
-{"id":15,"difficulty":"hard","category":"Nanoteknoloji","question":"Nanoteknolojide maddelerin özelliklerinin değişmesinin önemli nedenlerinden biri hangisidir?","options":["Yüzey alanı/hacim oranının çok büyümesi","Maddenin tamamen yok olması","Yer çekiminin ortadan kalkması","Fotonların durması","Kütlenin her zaman sıfır olması"],"answer":0,"answerLetter":"A","solution":"Nano ölçekte yüzey etkileri ve kuantum etkileri belirginleşir."},
-{"id":16,"difficulty":"medium","category":"Güvenlik","question":"X ve gama ışınlarının tıbbi kullanımında neden korunma önlemleri gerekir?","options":["İyonlaştırıcı ve hücrelere zarar verebilecek enerjiye sahip oldukları için","Yalnızca ses ürettikleri için","Boşlukta yayılamadıkları için","Kütleleri çok büyük olduğu için","Her zaman soğuk oldukları için"],"answer":0,"answerLetter":"A","solution":"Yüksek enerjili iyonlaştırıcı ışınımlar biyolojik dokuda hasar oluşturabilir."},
-{"id":17,"difficulty":"easy","category":"Kızılötesi uygulama","question":"Termal kameralar temel olarak hangi ışınımı algılar?","options":["Kızılötesi ışınımı","Gama ışınını","X ışınını","Morötesini yalnızca","Radyo dalgasını"],"answer":0,"answerLetter":"A","solution":"Cisimlerin yaydığı kızılötesi ışınım termal kameralarla görüntülenir."},
-{"id":18,"difficulty":"hard","category":"CCD sensör","question":"Dijital kameralardaki görüntü sensörlerinin görevi nedir?","options":["Işık enerjisini elektrik sinyallerine dönüştürmek","Sesi ışığa çevirmek zorunlu olarak","Manyetik alanı yok etmek","Kütleyi ölçmek","Dalga boyunu sıfırlamak"],"answer":0,"answerLetter":"A","solution":"CCD/CMOS sensörler gelen ışığı elektriksel sinyallere çevirir."},
-{"id":19,"difficulty":"medium","category":"GPS","question":"GPS sistemlerinde konum belirlemede temel olarak ne kullanılır?","options":["Uydulardan gelen sinyallerin varış zamanları","Yalnızca ses şiddeti","Manyetik pusula tek başına","Güneşin sıcaklığı","Yer çekimi kuvveti yalnızca"],"answer":0,"answerLetter":"A","solution":"GPS, birden çok uydudan gelen sinyallerin zaman farklarını kullanarak konum hesaplar."},
-{"id":20,"difficulty":"hard","category":"Modern teknoloji","question":"Modern fiziğin teknolojik uygulamalarının ortak özelliği için hangisi söylenebilir?","options":["Mikro ve nano ölçekteki fizik ilkelerini günlük teknolojilere taşırlar","Yalnızca klasik mekanik kullanırlar","Enerji dönüşümü içermezler","Deneysel veriye dayanmazlar","Sadece astronomide kullanılırlar"],"answer":0,"answerLetter":"A","solution":"Modern fizik; kuantum, atom, çekirdek ve elektromanyetik ilkelerle birçok teknolojinin temelini oluşturur."
-}]}
+{
+  "id": "ayt-fizik-modern-fizigin-teknolojideki-uygulamalari-test-1",
+  "title": "Modern Fiziğin Teknolojideki Uygulamaları Testi",
+  "lesson": "AYT Fizik",
+  "description": "Modern fiziğin teknoloji, tıp ve iletişim alanlarındaki uygulamaları konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Manyetik rezonans (MR) görüntülemede aşağıdakilerden hangilerinden yararlanılır?",
+      "options": [
+        "Yüksek gerilimli elektrik alan ve ses dalgaları",
+        "Gama ışınları ve pozitronlar",
+        "Yüksek frekanslı ses dalgaları",
+        "Güçlü manyetik alan ve radyo dalgaları",
+        "Kızılötesi ışınlar ve lazer"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Hidrojen çekirdekleri manyetik alanda yönelir, radyo dalgalarıyla uyarılır ve yaydıkları sinyaller görüntüye çevrilir."
+    },
+    {
+      "id": 2,
+      "question": "Vücudun çevresinde dönen bir kaynaktan gönderilen X-ışınlarıyla kesit görüntüleri elde eden cihaz aşağıdakilerden hangisidir?",
+      "options": [
+        "Ultrason",
+        "Manyetik rezonans",
+        "Termal kamera",
+        "Sonar",
+        "Bilgisayarlı tomografi"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Bilgisayarlı tomografi, farklı açılardan alınan X-ışını ölçümlerini bilgisayarla birleştirir."
+    },
+    {
+      "id": 3,
+      "question": "PET cihazında görüntünün oluşmasını sağlayan ışınlar hangi olayla ortaya çıkar?",
+      "options": [
+        "Elektronların metal hedefte yavaşlamasıyla",
+        "Pozitron ile elektronun birbirini yok etmesiyle",
+        "Protonların radyo dalgası soğurmasıyla",
+        "Ses dalgalarının dokudan yansımasıyla",
+        "Lazer ışığının dokuda kırılmasıyla"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Verilen radyoaktif madde pozitron yayar. Pozitron elektronla karşılaşınca zıt yönlü iki gama fotonu oluşur."
+    },
+    {
+      "id": 4,
+      "question": "Ultrason cihazında görüntü oluşturmak için kullanılan dalga aşağıdakilerden hangisidir?",
+      "options": [
+        "Yüksek frekanslı ses dalgası",
+        "Yüksek enerjili X-ışını",
+        "Radyo dalgası",
+        "Gama ışını",
+        "Mikrodalga"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Ultrasonda dokulardan yansıyan ses dalgaları algılanır. İyonlaştırıcı ışın kullanılmaz."
+    },
+    {
+      "id": 5,
+      "question": "Karanlıkta insanların sıcaklık farkından yararlanılarak görüntülenmesini sağlayan termal kameralar hangi ışınları algılar?",
+      "options": [
+        "Morötesi",
+        "X",
+        "Gama",
+        "Kızılötesi",
+        "Beta"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Cisimler sıcaklıklarına bağlı olarak ışıma yapar. Vücut sıcaklığındaki cisimlerin ışıması ağırlıkla kızılötesidir."
+    },
+    {
+      "id": 6,
+      "question": "Devrede akımı yalnızca bir yönde ileten, p ve n tipi yarı iletkenlerin birleşmesiyle oluşan eleman aşağıdakilerden hangisidir?",
+      "options": [
+        "Diyot",
+        "Direnç",
+        "Sığaç",
+        "Bobin",
+        "Transformatör"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Diyot doğru yönde bağlandığında akımı iletir, ters yönde bağlandığında iletmez."
+    },
+    {
+      "id": 7,
+      "question": "Üç katmanlı (npn veya pnp) yapıdaki transistörün devredeki temel görevleri aşağıdakilerden hangisidir?",
+      "options": [
+        "Akımı ölçmek ve ısı üretmek",
+        "Sinyali yükseltmek ve anahtarlama yapmak",
+        "Işığı elektrik enerjisine çevirmek",
+        "Yükü uzun süre depolamak",
+        "Alternatif gerilimi düşürmek"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Transistörde küçük bir taban akımı daha büyük bir akımı denetler. İşlemciler çok sayıda transistör içerir."
+    },
+    {
+      "id": 8,
+      "question": "Güneş pillerinde gerçekleşen enerji dönüşümü aşağıdakilerden hangisidir?",
+      "options": [
+        "Isı enerjisinden kimyasal enerjiye",
+        "Elektrik enerjisinden ışık enerjisine",
+        "Kimyasal enerjiden elektrik enerjisine",
+        "Işık enerjisinden elektrik enerjisine",
+        "Mekanik enerjiden elektrik enerjisine"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "p-n eklemine gelen fotonlar elektron-boşluk çiftleri oluşturur ve devrede akım elde edilir."
+    },
+    {
+      "id": 9,
+      "question": "Kritik sıcaklığının altına soğutulan bir süper iletkenin elektriksel direnci kaç Ω olur?",
+      "options": [
+        "0",
+        "1",
+        "10",
+        "100",
+        "273"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Süper iletkenlerde direnç kritik sıcaklığın altında sıfıra düşer.",
+      "image": "gorseller/ayt/aytFizik/modern-09.png",
+      "imageQuestion": "Bir maddenin direncinin sıcaklığa bağlı grafiği verilmiştir. Bu maddenin kritik sıcaklığın (Tc) altındaki direnci kaç Ω'dur?"
+    },
+    {
+      "id": 10,
+      "question": "Süper iletken hâle geçen bir maddenin içindeki manyetik alanı dışlaması ve bir mıknatısın üzerinde havada asılı kalabilmesi hangi adla bilinir?",
+      "options": [
+        "Compton olayı",
+        "Doppler olayı",
+        "Fotoelektrik olay",
+        "Kırınım",
+        "Meissner etkisi"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Süper iletkenin manyetik alan çizgilerini dışarı itmesine Meissner etkisi denir."
+    },
+    {
+      "id": 11,
+      "question": "Lazer ışığıyla ilgili,\nI. Tek renklidir.\nII. Fotonları aynı fazdadır.\nIII. Lambadan çıkan ışık gibi her yöne dağılır.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Lazer demeti belirli bir doğrultuda, çok az dağılarak ilerler."
+    },
+    {
+      "id": 12,
+      "question": "Lazerin çalışması aşağıdaki olaylardan hangisine dayanır?",
+      "options": [
+        "Radyoaktif bozunmaya",
+        "Çekirdek birleşmesine",
+        "Uyarılmış emisyona",
+        "Elektromanyetik indüksiyona",
+        "Compton saçılmasına"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Uyarılmış atoma gelen foton, kendisiyle aynı frekans, faz ve doğrultuda ikinci bir fotonun yayılmasını sağlar."
+    },
+    {
+      "id": 13,
+      "question": "Silisyum kristaline üç değerlik elektronlu bor atomları katılıyor.\nElde edilen yarı iletkenin türü ve çoğunluk yük taşıyıcısı aşağıdakilerden hangisidir?",
+      "options": [
+        "n tipi, elektronlar",
+        "p tipi, elektronlar",
+        "n tipi, boşluklar",
+        "p tipi, boşluklar",
+        "p tipi, protonlar"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Bor, silisyumdan bir eksik değerlik elektronuna sahiptir. Bu nedenle elektron boşlukları oluşur."
+    },
+    {
+      "id": 14,
+      "question": "n tipi yarı iletken elde etmek için silisyuma aşağıdaki elementlerden hangisi katılmalıdır? (Değerlik elektron sayıları: bor, alüminyum, galyum, indiyum 3; fosfor 5)",
+      "options": [
+        "Bor",
+        "Fosfor",
+        "Alüminyum",
+        "Galyum",
+        "İndiyum"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Beş değerlik elektronlu atomun bir elektronu bağa katılmaz ve serbest yük taşıyıcısı olur."
+    },
+    {
+      "id": 15,
+      "question": "Üzerinden doğru yönde akım geçtiğinde ışık yayan yarı iletken devre elemanı aşağıdakilerden hangisidir?",
+      "options": [
+        "LED",
+        "Fotosel",
+        "Transformatör",
+        "Sığaç",
+        "Reosta"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "LED'de n bölgesindeki elektronlar p bölgesindeki boşluklarla birleşirken foton yayılır."
+    },
+    {
+      "id": 16,
+      "question": "MR çekimine girecek hastaların üzerindeki metal eşyaları çıkarması istenir.\nBunun temel nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Cihazın X-ışını yayması",
+        "Metallerin radyoaktif hâle gelmesi",
+        "Cihazın çok güçlü manyetik alan oluşturması",
+        "Metallerin ses dalgalarını soğurması",
+        "Cihazın hastaya elektrik akımı vermesi"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Güçlü manyetik alan, demir gibi metalleri çekerek kazaya yol açabilir ve görüntüyü bozar."
+    },
+    {
+      "id": 17,
+      "question": "Gebelikte bebeğin gelişimini izlemek için öncelikle ultrason tercih edilir.\nBunun nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Gama ışınlarının daha net görüntü vermesi",
+        "X-ışınlarının ses hızında yayılması",
+        "Manyetik alanın bebeği büyütmesi",
+        "Radyoaktif maddenin hızla bozunması",
+        "İyonlaştırıcı ışın kullanılmaması"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Ultrason ses dalgalarıyla çalışır; X ve gama ışınlarının iyonlaştırıcı etkisi yoktur."
+    },
+    {
+      "id": 18,
+      "question": "Görüntüleme cihazlarından,\nI. röntgen,\nII. bilgisayarlı tomografi,\nIII. manyetik rezonans\nhangilerinde iyonlaştırıcı ışın kullanılır?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Röntgen ve tomografide X-ışını kullanılır. MR'de iyonlaştırıcı olmayan radyo dalgalarından yararlanılır."
+    },
+    {
+      "id": 19,
+      "question": "Bir geminin sonar cihazından deniz tabanına gönderilen ses dalgası 0,4 s sonra geri dönüyor.\nDenizin derinliği kaç m'dir? (Sesin sudaki hızı 1500 m/s'dir.)",
+      "options": [
+        "150",
+        "300",
+        "450",
+        "600",
+        "750"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Ses gidiş dönüş 600 m yol alır. Derinlik 300 m'dir."
+    },
+    {
+      "id": 20,
+      "question": "Alternatif akımı doğru akıma çeviren doğrultucu devrelerde kullanılan temel eleman aşağıdakilerden hangisidir?",
+      "options": [
+        "Bobin",
+        "Direnç",
+        "Transformatör",
+        "Ampermetre",
+        "Diyot"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Diyot akımı tek yönde ilettiği için alternatif akımın bir yöndeki bölümünü geçirir."
+    }
+  ]
+}

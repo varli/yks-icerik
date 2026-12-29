@@ -1,22 +1,292 @@
-{"id":"ayt-fizik-elektriksel-potansiyel-enerji-test-1","title":"Elektriksel Potansiyel ve Enerji Testi","lesson":"AYT Fizik","description":"Elektriksel potansiyel, potansiyel enerji ve potansiyel fark konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Potansiyel tanımı","question":"Elektriksel potansiyelin bir noktadaki tanımı hangi bağıntıdır?","options":["Birim pozitif yük başına düşen elektriksel enerji","Birim zamanda geçen yük","Birim uzunluk başına kuvvet","Yük başına momentum","Kuvvetin karesi"],"answer":0,"answerLetter":"A","solution":"Elektriksel potansiyel V=U/q olarak tanımlanır."},
-{"id":2,"difficulty":"easy","category":"Potansiyel birimi","question":"Elektriksel potansiyelin SI birimi aşağıdakilerden hangisidir?","options":["Volt","Coulomb","Newton","Ohm","Watt"],"answer":0,"answerLetter":"A","solution":"Elektriksel potansiyelin birimi volt (V) olur."},
-{"id":3,"difficulty":"medium","category":"Noktasal yük potansiyeli","question":"Noktasal q yükünün r uzaklığında oluşturduğu potansiyel hangi bağıntıdır?","options":["kq/r","kq/r²","kr/q","q/r²","kqr"],"answer":0,"answerLetter":"A","solution":"Noktasal yük potansiyeli V=kq/r bağıntısıyla bulunur."},
-{"id":4,"difficulty":"medium","category":"Potansiyel ve uzaklık","question":"Noktasal yükten uzaklık iki katına çıkarılırsa potansiyel nasıl değişir?","options":["Yarıya iner","Dörtte birine iner","2 katına çıkar","Değişmez","Sıfır olur"],"answer":0,"answerLetter":"A","solution":"Potansiyel uzaklıkla ters orantılıdır; uzaklık iki katına çıkarsa potansiyel yarıya iner."},
-{"id":5,"difficulty":"easy","category":"Skaler nicelik","question":"Elektriksel potansiyel için hangisi doğrudur?","options":["Skaler bir niceliktir","Vektörel bir niceliktir","Yalnızca yönü vardır","Her zaman pozitiftir","Birim taşımaz"],"answer":0,"answerLetter":"A","solution":"Potansiyelin yalnızca büyüklüğü olduğundan skaler niceliktir."},
-{"id":6,"difficulty":"medium","category":"Potansiyel süperpozisyonu","question":"Bir noktadaki toplam elektriksel potansiyel nasıl bulunur?","options":["Potansiyeller cebirsel olarak toplanır","Potansiyeller vektörel çarpılır","Yalnızca en büyük potansiyel alınır","Potansiyeller toplanamaz","Yükler bölünür"],"answer":0,"answerLetter":"A","solution":"Potansiyel skaler olduğundan kaynakların potansiyelleri işaretleriyle cebirsel toplanır."},
-{"id":7,"difficulty":"medium","category":"Potansiyel enerji","question":"q yükünün V potansiyelindeki elektriksel potansiyel enerjisi nedir?","options":["qV","q/V","V/q","q+V","qV²"],"answer":0,"answerLetter":"A","solution":"Elektriksel potansiyel enerji U=qV bağıntısıyla hesaplanır."},
-{"id":8,"difficulty":"hard","category":"Potansiyel enerji işareti","question":"Zıt işaretli iki yükün elektriksel potansiyel enerjisi için hangisi doğrudur?","options":["Negatiftir","Pozitiftir","Her zaman sıfırdır","Sonsuzdur","Kütleye eşittir"],"answer":0,"answerLetter":"A","solution":"U=kq1q2/r olduğundan zıt işaretli yüklerde potansiyel enerji negatiftir."},
-{"id":9,"difficulty":"medium","category":"Potansiyel fark","question":"Elektrik alan içinde pozitif yük doğal olarak hangi yönde hareket eder?","options":["Yüksek potansiyelden düşük potansiyele","Düşük potansiyelden yüksek potansiyele","Her zaman yatay","Alan çizgilerine dik","Rastgele"],"answer":0,"answerLetter":"A","solution":"Pozitif yükler elektriksel kuvvet etkisiyle yüksek potansiyelden düşük potansiyele doğru hareket eder."},
-{"id":10,"difficulty":"hard","category":"Elektrik alan-potansiyel","question":"Düzgün elektrik alanda potansiyel fark ile alan arasındaki ilişki hangi durumda E=ΔV/d biçimindedir?","options":["Alan doğrultusundaki iki nokta için","Her iki nokta aynı yerdeyken","Yalnızca manyetik alanda","Yük yokken her zaman","Sadece dairesel yörüngede"],"answer":0,"answerLetter":"A","solution":"Düzgün alanda alan doğrultusunda ΔV=Ed bağıntısı geçerlidir."},
-{"id":11,"difficulty":"easy","category":"Eşpotansiyel yüzey","question":"Eşpotansiyel yüzey üzerinde hareket eden yük için elektriksel iş nasıldır?","options":["Sıfırdır","Maksimumdur","Sonsuzdur","Her zaman negatiftir","Yüke eşittir"],"answer":0,"answerLetter":"A","solution":"Eşpotansiyel yüzeyde potansiyel fark sıfır olduğundan yapılan iş sıfırdır."},
-{"id":12,"difficulty":"medium","category":"Eşpotansiyel yüzey","question":"Elektrik alan çizgileri eşpotansiyel yüzeylere nasıl yönelir?","options":["Dik olarak","Paralel olarak","Çakışarak","Rastgele","Sıfır açıyla her zaman"],"answer":0,"answerLetter":"A","solution":"Elektrik alan, potansiyelin en hızlı değiştiği yönde olduğundan eşpotansiyel yüzeye diktir."},
-{"id":13,"difficulty":"hard","category":"İş ve potansiyel","question":"Bir q yükünü A’dan B’ye taşırken elektriksel kuvvetin yaptığı iş hangi bağıntıyla verilir?","options":["W=q(V_A-V_B)","W=q(V_A+V_B)","W=V_A/V_B","W=qV_AV_B","W=F/d"],"answer":0,"answerLetter":"A","solution":"Elektriksel kuvvetin işi W=-ΔU=q(V_A−V_B) olur."},
-{"id":14,"difficulty":"medium","category":"Referans potansiyel","question":"Noktasal yükün sonsuzdaki potansiyeli genellikle kaç kabul edilir?","options":["0","1 V","Sonsuz","-1 V","Yükün değerine eşit"],"answer":0,"answerLetter":"A","solution":"Standart referans olarak sonsuzdaki potansiyel sıfır alınır."},
-{"id":15,"difficulty":"hard","category":"Potansiyel enerji değişimi","question":"Pozitif yük düşük potansiyelden yüksek potansiyele dış kuvvetle taşınırsa potansiyel enerjisi nasıl değişir?","options":["Artar","Azalır","Değişmez","Sıfır olur","İşareti kesin tersine döner"],"answer":0,"answerLetter":"A","solution":"U=qV olduğundan pozitif yük yüksek potansiyele taşınırken potansiyel enerjisi artar."},
-{"id":16,"difficulty":"medium","category":"Elektron hareketi","question":"Elektron elektrik alan içinde doğal olarak hangi yöne hareket etme eğilimindedir?","options":["Düşük potansiyelden yüksek potansiyele","Yüksek potansiyelden düşük potansiyele","Elektrik alan yönünde her zaman","Eşpotansiyel boyunca","Hareketsiz kalır"],"answer":0,"answerLetter":"A","solution":"Elektron negatif yüklü olduğundan elektriksel kuvvet alan yönüne zıttır ve yüksek potansiyele doğru hareket eder."},
-{"id":17,"difficulty":"hard","category":"Potansiyel sıfır noktası","question":"İki eşit ve zıt yükün tam orta noktasındaki elektriksel potansiyel için hangisi doğrudur?","options":["Sıfırdır","Maksimumdur","Sonsuzdur","Yalnızca pozitif olur","Yalnızca negatiftir"],"answer":0,"answerLetter":"A","solution":"Skaler potansiyeller eşit büyüklükte zıt işaretli olduğundan toplam potansiyel sıfırdır."},
-{"id":18,"difficulty":"medium","category":"Potansiyel enerji ve uzaklık","question":"Aynı işaretli iki yük birbirinden uzaklaştırılırsa sistemin elektriksel potansiyel enerjisi nasıl değişir?","options":["Azalır","Artar","Değişmez","Sıfırdan sonsuza çıkar","İşareti kesin değişir"],"answer":0,"answerLetter":"A","solution":"Aynı işaretli yüklerde U pozitif ve U=kq1q2/r olduğundan uzaklık artınca U azalır."},
-{"id":19,"difficulty":"hard","category":"Elektrik alan işi","question":"Kapalı bir yol boyunca elektrostatik kuvvetin yaptığı toplam iş için hangisi doğrudur?","options":["Sıfırdır","Her zaman pozitiftir","Her zaman negatiftir","Yüke eşittir","Potansiyel enerjiye eşittir"],"answer":0,"answerLetter":"A","solution":"Elektrostatik kuvvet konservatif olduğundan kapalı yolda yaptığı iş sıfırdır."},
-{"id":20,"difficulty":"hard","category":"Alan-potansiyel yorumu","question":"Elektrik alanın sıfır olduğu bir bölgede potansiyel için hangisi söylenebilir?","options":["Bölgede sabittir","Kesinlikle sıfırdır","Sonsuzdur","Her zaman artar","Her zaman azalır"],"answer":0,"answerLetter":"A","solution":"E=-dV/dx olduğundan elektrik alan sıfırsa potansiyel uzayda sabittir; değeri sıfır olmak zorunda değildir."
-}]}
+{
+  "id": "ayt-fizik-elektriksel-potansiyel-enerji-test-1",
+  "title": "Elektriksel Potansiyel ve Enerji Testi",
+  "lesson": "AYT Fizik",
+  "description": "Elektriksel potansiyel, potansiyel enerji ve potansiyel fark konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "2 μC'luk noktasal yükün 0,3 m uzağında oluşturduğu elektriksel potansiyel kaç kV'tur? (k = 9·10⁹ N·m²/C²)",
+      "options": [
+        "6",
+        "20",
+        "30",
+        "60",
+        "200"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "V = kQ/d = 9·10⁹·2·10⁻⁶/0,3 = 60000 V = 60 kV'tur."
+    },
+    {
+      "id": 2,
+      "question": "Aralarında 0,6 m uzaklık bulunan 2 μC ve 3 μC'luk noktasal yüklerin elektriksel potansiyel enerjisi kaç J'dür? (k = 9·10⁹ N·m²/C²)",
+      "options": [
+        "0,03",
+        "0,05",
+        "0,09",
+        "0,15",
+        "0,9"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "E = kq₁q₂/d = 9·10⁹·6·10⁻¹²/0,6 = 0,09 J'dür."
+    },
+    {
+      "id": 3,
+      "question": "Bir P noktasının +4q ve −2q yüklerine uzaklıkları d'dir.\nP noktasındaki toplam elektriksel potansiyel kaç kq/d'dir?",
+      "options": [
+        "2",
+        "−2",
+        "4",
+        "6",
+        "√20"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Potansiyel skalerdir ve işaretiyle toplanır: 4 − 2 = 2."
+    },
+    {
+      "id": 4,
+      "question": "2 μC'luk yük, potansiyeli 100 V olan noktadan potansiyeli 600 V olan noktaya sabit hızla taşınıyor.\nElektriksel kuvvetlere karşı yapılan iş kaç mJ'dür?",
+      "options": [
+        "0,2",
+        "1",
+        "1,2",
+        "1,4",
+        "2,5"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "W = q·ΔV = 2·10⁻⁶·500 = 10⁻³ J = 1 mJ'dür."
+    },
+    {
+      "id": 5,
+      "question": "Noktasal bir +Q yükünün çevresinde, bir deneme yükü Q'ya hep aynı uzaklıkta kalacak biçimde bir noktadan başka bir noktaya taşınıyor.\nElektriksel kuvvetin bu taşımada yaptığı net iş için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Sıfırdır.",
+        "Pozitiftir.",
+        "Negatiftir.",
+        "Alınan yolla doğru orantılıdır.",
+        "İzlenen yola bağlıdır."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Q'ya eşit uzaklıktaki noktaların potansiyelleri eşittir. Potansiyel farkı sıfır olduğundan iş de sıfırdır."
+    },
+    {
+      "id": 6,
+      "question": "Elektriksel potansiyel enerji ve potansiyelle ilgili,\nI. Zıt işaretli iki yük birbirinden uzaklaştırılırsa potansiyel enerjileri artar.\nII. Aynı işaretli iki yük birbirine yaklaştırılırsa potansiyel enerjileri artar.\nIII. Elektriksel potansiyel vektörel bir büyüklüktür.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Her iki durumda da elektriksel kuvvete karşı iş yapılır ve enerji artar. Potansiyel skalerdir."
+    },
+    {
+      "id": 7,
+      "question": "Bir karenin köşelerine sırasıyla +q, +q, −q ve −q yükleri konmuştur.\nKarenin merkezindeki toplam elektriksel potansiyel için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Pozitiftir.",
+        "Negatiftir.",
+        "Bir yükün potansiyelinin 4 katıdır.",
+        "Sıfırdır.",
+        "Karenin kenarıyla doğru orantılıdır."
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Merkez bütün köşelere eşit uzaklıktadır. Yüklerin toplamı sıfır olduğundan potansiyel de sıfırdır."
+    },
+    {
+      "id": 8,
+      "question": "Kenar uzunluğu d olan eşkenar üçgenin köşelerine +q yüklü üç cisim konmuştur.\nSistemin toplam elektriksel potansiyel enerjisi kaç kq²/d'dir?",
+      "options": [
+        "3",
+        "6",
+        "9",
+        "11",
+        "13"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Üç yük çifti vardır ve her birinin enerjisi kq²/d'dir. Toplam 3kq²/d olur."
+    },
+    {
+      "id": 9,
+      "question": "Yüklü iletken kürenin merkezindeki elektriksel potansiyel, yüzeyindeki potansiyelin kaç katıdır?",
+      "options": [
+        "0",
+        "1/2",
+        "2",
+        "4",
+        "1"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Küre içinde elektrik alan sıfırdır; bu nedenle iç noktaların potansiyeli yüzeydekine eşittir."
+    },
+    {
+      "id": 10,
+      "question": "Yarıçapı R olan yüklü iletken kürenin yüzey potansiyeli 90 V'tur.\nKürenin merkezinden 3R uzaktaki noktanın potansiyeli kaç V'tur?",
+      "options": [
+        "10",
+        "30",
+        "45",
+        "60",
+        "90"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Küre dışında potansiyel merkeze uzaklıkla ters orantılıdır: 90/3 = 30 V."
+    },
+    {
+      "id": 11,
+      "question": "Durgun bir elektron 100 V'luk potansiyel farkıyla hızlandırılıyor.\nElektronun kazandığı kinetik enerji kaç eV'tur?",
+      "options": [
+        "100",
+        "200",
+        "1000",
+        "1200",
+        "1400"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "E = e·V olduğundan 100 V ile hızlanan elektron 100 eV enerji kazanır."
+    },
+    {
+      "id": 12,
+      "question": "Durgun bir proton, potansiyeli 200 V olan K noktasından potansiyeli 50 V olan L noktasına yalnızca elektriksel kuvvet etkisinde gidiyor.\nProtonun L'deki kinetik enerjisi kaç eV'tur?",
+      "options": [
+        "40",
+        "50",
+        "125",
+        "150",
+        "200"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Kazanılan enerji q·(Vₖ − Vₗ) = 150 eV'tur."
+    },
+    {
+      "id": 13,
+      "question": "Yarıçapları farklı, yüklü iki iletken küre uzun ve ince bir iletken telle birbirine bağlanıyor. Yük geçişi tamamlandığında,\nI. Kürelerin potansiyelleri eşittir.\nII. Yarıçapı büyük olan kürenin yükü daha fazladır.\nIII. Kürelerin yüzeylerindeki elektrik alanlar eşittir.\nyargılarından hangileri doğrudur? (Toplam yük sıfırdan farklıdır.)",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Yükler, potansiyeller eşitlenene kadar akar ve yarıçaplarla orantılı paylaşılır. E = V/r olduğundan küçük kürenin yüzey alanı daha büyüktür."
+    },
+    {
+      "id": 14,
+      "question": "Bir elektrik alanda durgun hâlden serbest bırakılan pozitif yüklü parçacığın hareketi için aşağıdakilerden hangisi doğrudur? (Yalnızca elektriksel kuvvet etki etmektedir.)",
+      "options": [
+        "Alçak potansiyelden yüksek potansiyele gider.",
+        "Eş potansiyel yüzey üzerinde hareket eder.",
+        "Potansiyel enerjisi artarak ilerler.",
+        "Kinetik enerjisi değişmeden ilerler.",
+        "Yüksek potansiyelden alçak potansiyele gider."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Pozitif yük, elektrik alan yönünde yani potansiyelin azaldığı yönde hızlanır; potansiyel enerjisi kinetik enerjiye dönüşür."
+    },
+    {
+      "id": 15,
+      "question": "Elektrik alan çizgileri ile eş potansiyel yüzeyler arasındaki açı kaç derecedir?",
+      "options": [
+        "0",
+        "30",
+        "45",
+        "60",
+        "90"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Eş potansiyel yüzey boyunca iş yapılmadığından elektrik alan bu yüzeye diktir."
+    },
+    {
+      "id": 16,
+      "question": "Düzgün elektrik alanda, alan doğrultusunda aralarında 4 cm uzaklık bulunan iki nokta arasındaki potansiyel farkı 200 V'tur.\nElektrik alanın büyüklüğü kaç V/m'dir?",
+      "options": [
+        "50",
+        "800",
+        "2000",
+        "5000",
+        "8000"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "E = V/d = 200/0,04 = 5000 V/m'dir."
+    },
+    {
+      "id": 17,
+      "question": "Doğrusal olarak yerleştirilen +6q yüklü K cismi ile −q yüklü L cismi arasındaki uzaklık 3d'dir. P noktası, K'den 2d ve L'den d uzakta, yüklerin arasındadır.\nP noktasındaki elektriksel potansiyel kaç kq/d'dir?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "7"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "V = k·6q/2d − k·q/d = 3kq/d − kq/d = 2kq/d olur.",
+      "image": "gorseller/ayt/aytFizik/potansiyel-17.png",
+      "imageQuestion": "K ve L yüklerinin P noktasında oluşturduğu toplam potansiyel kaç kq/d'dir?"
+    },
+    {
+      "id": 18,
+      "question": "2 mC'luk yük, sonsuzdan potansiyeli 300 V olan bir noktaya sabit hızla getiriliyor.\nElektriksel kuvvetlere karşı yapılan iş kaç J'dür?",
+      "options": [
+        "0,15",
+        "0,3",
+        "0,6",
+        "1,5",
+        "6"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Sonsuzda potansiyel sıfırdır: W = q·V = 2·10⁻³·300 = 0,6 J."
+    },
+    {
+      "id": 19,
+      "question": "Sürtünmesiz yatay düzlemde birbirine yakın tutulan aynı işaretli yüklere sahip iki cisim serbest bırakılıyor.\nCisimler birbirinden uzaklaşırken,\nI. Sistemin elektriksel potansiyel enerjisi azalır.\nII. Cisimlerin toplam kinetik enerjisi artar.\nIII. Cisimlerin toplam çizgisel momentumu sıfır kalır.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Potansiyel enerji kinetik enerjiye dönüşür. Net dış kuvvet sıfır olduğundan momentum korunur."
+    },
+    {
+      "id": 20,
+      "question": "Eşit +q yüklerinin tam ortasındaki nokta için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Elektrik alan ve potansiyel sıfırdır.",
+        "Elektrik alan sıfır, potansiyel sıfırdan farklıdır.",
+        "Elektrik alan sıfırdan farklı, potansiyel sıfırdır.",
+        "Elektrik alan ve potansiyel sıfırdan farklıdır.",
+        "Elektrik alan sıfır, potansiyel negatiftir."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Eşit ve zıt yönlü alan vektörleri birbirini yok eder. Potansiyeller skaler olarak toplanır ve pozitif olur."
+    }
+  ]
+}
