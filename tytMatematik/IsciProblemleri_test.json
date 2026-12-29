@@ -11,321 +11,321 @@
       "id": 1,
       "difficulty": "easy",
       "category": "İşçi Problemleri",
-      "question": "Bir işçi bir işi 6 günde bitiriyorsa bir günde işin kaçta kaçını yapar?",
+      "question": "Bir işi tek başına Arda 10, Beren 15 günde bitirebilmektedir.\nİkisi birlikte bu işi kaç günde bitirir?",
       "options": [
-        "1/5",
-        "1/7",
+        "5",
         "6",
-        "1/6",
-        "1/3"
+        "7",
+        "8",
+        "12,5"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Günlük iş hızı işin 1/6'sıdır."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "1/10 + 1/15 = 1/6. İş 6 günde biter."
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "İşçi Problemleri",
-      "question": "A bir işi 4, B 12 günde bitiriyor. Birlikte kaç günde bitirirler?",
+      "question": "Bir işi usta 6, çırak 12 günde tek başına bitirmektedir. İkisi birlikte 2 gün çalıştıktan sonra usta işten ayrılmıştır.\nÇırak kalan işi kaç günde bitirir?",
       "options": [
+        "6",
         "8",
-        "3",
-        "2",
-        "4",
-        "6"
+        "10",
+        "12",
+        "14"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "1/4+1/12=1/3 iş/gün; süre 3 gün."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "2 günde 2(1/6+1/12) = 1/2'si biter. Kalan yarısını çırak 6 günde yapar."
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "İşçi Problemleri",
-      "question": "A bir işi 10, B 15 günde yapıyor. Birlikte günlük iş miktarı nedir?",
+      "question": "İki işçi birlikte bir işi 8 günde bitirmektedir. Bunlardan biri aynı işi tek başına 12 günde yapabildiğine göre diğeri tek başına kaç günde yapar?",
       "options": [
-        "1/5",
-        "1/10",
-        "1/15",
-        "1/25",
-        "1/6"
+        "24",
+        "30",
+        "32",
+        "34",
+        "36"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "1/10+1/15=3/30+2/30=1/6."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "1/8 − 1/12 = 1/24. Diğer işçi 24 günde yapar."
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "İşçi Problemleri",
-      "question": "3 eş hızdaki işçi bir işi 8 günde yapıyorsa 6 işçi kaç günde yapar?",
+      "question": "12 işçinin 10 günde bitirebileceği bir işte 4 gün çalışıldıktan sonra 3 işçi işten ayrılmıştır.\nKalan işçiler işi kaç gün daha çalışarak bitirir? (İşçilerin çalışma hızları eşittir.)",
       "options": [
-        "6",
-        "16",
         "4",
-        "2",
-        "3"
+        "5",
+        "6",
+        "7",
+        "8"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "İşçi sayısı iki katına çıkarsa süre yarıya iner: 4 gün."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "İş 120 birimdir. 4 günde 48 birimi biter, 72 birim kalır. 9 işçi 72/9 = 8 günde bitirir."
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "İşçi Problemleri",
-      "question": "Bir işin 1/4'ü tamamlandıysa geriye ne kadarı kalır?",
+      "question": "Günde 6 saat çalışan 10 işçi bir işi 8 günde bitirmektedir.\nAynı işi günde 8 saat çalışan eş hızda 5 işçi kaç günde bitirir?",
       "options": [
-        "3/4",
-        "1/4",
-        "1/2",
-        "2/3",
-        "4/3"
+        "2",
+        "4",
+        "6",
+        "10",
+        "12"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "1-1/4=3/4."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "İş 6·10·8 = 480 işçi-saattir. 480/(8·5) = 12 gün."
     },
     {
       "id": 6,
       "difficulty": "easy",
       "category": "İşçi Problemleri",
-      "question": "Konu tekrarı: Bir işçi bir işi 6 günde bitiriyorsa bir günde işin kaçta kaçını yapar?",
+      "question": "A işçisinin çalışma hızı B işçisinin hızının 2 katıdır. İkisi birlikte bir işi 6 günde bitirmektedir.\nBuna göre A işçisi aynı işi tek başına kaç günde bitirir?",
       "options": [
-        "1/7",
+        "5",
         "6",
-        "1/6",
-        "1/3",
-        "1/5"
+        "7",
+        "8",
+        "9"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Günlük iş hızı işin 1/6'sıdır."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "B günde 1, A 2 birim yapsın. İş 3·6 = 18 birimdir; A tek başına 9 günde bitirir."
     },
     {
       "id": 7,
       "difficulty": "medium",
       "category": "İşçi Problemleri",
-      "question": "Konu tekrarı: A bir işi 4, B 12 günde bitiriyor. Birlikte kaç günde bitirirler?",
+      "question": "Boş bir havuzu A musluğu 4, B musluğu 6 saatte doldurmakta; dipteki C musluğu ise dolu havuzu 12 saatte boşaltmaktadır.\nHavuz boşken üç musluk birlikte açılırsa havuz kaç saatte dolar?",
       "options": [
-        "3",
         "2",
+        "2,4",
+        "3",
         "4",
-        "6",
-        "8"
+        "6"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "1/4+1/12=1/3 iş/gün; süre 3 gün."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "1/4 + 1/6 − 1/12 = 1/3. Havuz 3 saatte dolar."
     },
     {
       "id": 8,
       "difficulty": "medium",
       "category": "İşçi Problemleri",
-      "question": "Konu tekrarı: A bir işi 10, B 15 günde yapıyor. Birlikte günlük iş miktarı nedir?",
+      "question": "Bir musluk boş bir depoyu 5 saatte doldurmakta, dipteki bir delik ise dolu depoyu 10 saatte boşaltmaktadır.\nDelik fark edilmeden musluk açılırsa depo beklenenden kaç saat geç dolar?",
       "options": [
-        "1/10",
-        "1/15",
-        "1/25",
-        "1/6",
-        "1/5"
+        "2,5",
+        "4",
+        "5",
+        "7,5",
+        "10"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "1/10+1/15=3/30+2/30=1/6."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "1/5 − 1/10 = 1/10 olduğundan depo 10 saatte dolar. 5 saatlik beklentiden 5 saat geç dolar."
     },
     {
       "id": 9,
       "difficulty": "medium",
       "category": "İşçi Problemleri",
-      "question": "Konu tekrarı: 3 eş hızdaki işçi bir işi 8 günde yapıyorsa 6 işçi kaç günde yapar?",
+      "question": "3 özdeş makine 4 saatte 180 parça üretmektedir.\nAynı makinelerden 5 tanesi 6 saatte kaç parça üretir?",
       "options": [
-        "16",
-        "4",
-        "2",
-        "3",
-        "6"
+        "450",
+        "540",
+        "600",
+        "660",
+        "720"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "İşçi sayısı iki katına çıkarsa süre yarıya iner: 4 gün."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Bir makine saatte 180/12 = 15 parça üretir. 5·6·15 = 450."
     },
     {
       "id": 10,
       "difficulty": "medium",
       "category": "İşçi Problemleri",
-      "question": "Konu tekrarı: Bir işin 1/4'ü tamamlandıysa geriye ne kadarı kalır?",
+      "question": "Bir işi Ali ile Banu birlikte 12, Banu ile Can birlikte 15, Ali ile Can birlikte 20 günde bitirmektedir.\nÜçü birlikte bu işi kaç günde bitirir?",
       "options": [
-        "1/4",
-        "1/2",
-        "2/3",
-        "4/3",
-        "3/4"
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "1-1/4=3/4."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Toplanırsa 2(a+b+c) = 1/12+1/15+1/20 = 1/5, a+b+c = 1/10. Üçü 10 günde bitirir."
     },
     {
       "id": 11,
       "difficulty": "medium",
       "category": "İşçi Problemleri",
-      "question": "Hızlı kontrol: Bir işçi bir işi 6 günde bitiriyorsa bir günde işin kaçta kaçını yapar?",
+      "question": "Eş hızda 4 işçi bir işin 2/5'ini 6 günde yapmıştır.\nKalan işin 3 günde bitmesi için aynı hızda en az kaç işçi daha işe alınmalıdır?",
       "options": [
+        "4",
         "6",
-        "1/6",
-        "1/3",
-        "1/5",
-        "1/7"
+        "8",
+        "10",
+        "12"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Günlük iş hızı işin 1/6'sıdır."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "2/5'i 24 birimse işin tamamı 60, kalanı 36 birimdir. 3 günde 12 işçi gerekir; 12−4 = 8 işçi alınır."
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "İşçi Problemleri",
-      "question": "Hızlı kontrol: A bir işi 4, B 12 günde bitiriyor. Birlikte kaç günde bitirirler?",
+      "question": "Bir paketleme işinde Ayşe 40 dakikada, Buse 60 dakikada bir koli hazırlamaktadır.\nAynı anda işe başlayan Ayşe ile Buse 4 saatte toplam kaç koli hazırlar?",
       "options": [
-        "2",
-        "4",
-        "6",
-        "8",
-        "3"
+        "10",
+        "12",
+        "14",
+        "15",
+        "16"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "1/4+1/12=1/3 iş/gün; süre 3 gün."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "240/40 = 6 ve 240/60 = 4; toplam 10 koli."
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "İşçi Problemleri",
-      "question": "Hızlı kontrol: A bir işi 10, B 15 günde yapıyor. Birlikte günlük iş miktarı nedir?",
+      "question": "Bir işi tek başına A işçisi 6, B işçisi 12 günde bitirmektedir. İşe A başlamak üzere ikisi birer gün arayla dönüşümlü çalışmaktadır.\nBuna göre iş kaçıncı günün sonunda biter?",
       "options": [
-        "1/15",
-        "1/25",
-        "1/6",
-        "1/5",
-        "1/10"
+        "3",
+        "4",
+        "6",
+        "8",
+        "9"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "1/10+1/15=3/30+2/30=1/6."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "İki günde 1/6+1/12 = 1/4'ü yapılır. İşin tamamı 4·2 = 8 günde biter."
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "İşçi Problemleri",
-      "question": "Hızlı kontrol: 3 eş hızdaki işçi bir işi 8 günde yapıyorsa 6 işçi kaç günde yapar?",
+      "question": "Bir işi tek başına 6 ve 12 günde yapabilen iki işçi işi birlikte bitirmiş ve 9000 TL kazanmıştır. Para, yapılan iş miktarına göre paylaşılacaktır.\nDaha yavaş çalışan işçi kaç TL alır?",
       "options": [
-        "4",
-        "2",
-        "3",
-        "6",
-        "16"
+        "750",
+        "1500",
+        "2250",
+        "3000",
+        "3600"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "İşçi sayısı iki katına çıkarsa süre yarıya iner: 4 gün."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Hızların oranı 2/1'dir. Yavaş işçi paranın 1/3'ünü, yani 3000 TL alır."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "İşçi Problemleri",
-      "question": "Hızlı kontrol: Bir işin 1/4'ü tamamlandıysa geriye ne kadarı kalır?",
+      "question": "Bir atölye, her gün aynı miktarda üretim yaparak bir siparişi 20 günde tamamlayabilmektedir.\nGünlük üretim %25 artırılırsa sipariş kaç günde tamamlanır?",
       "options": [
-        "1/2",
-        "2/3",
-        "4/3",
-        "3/4",
-        "1/4"
+        "15",
+        "16",
+        "18",
+        "19",
+        "20"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "1-1/4=3/4."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Günlük üretim 5/4 katına çıkınca süre 4/5'ine iner: 20·4/5 = 16."
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "İşçi Problemleri",
-      "question": "TYT alıştırması: Bir işçi bir işi 6 günde bitiriyorsa bir günde işin kaçta kaçını yapar?",
+      "question": "Bir işi tek başına 10 günde bitiren Aylin 4 gün çalışıp ayrılmış, kalan işi Burcu 9 günde bitirmiştir.\nBurcu işin tamamını tek başına kaç günde bitirir?",
       "options": [
-        "1/6",
-        "1/3",
-        "1/5",
-        "1/7",
-        "6"
+        "10",
+        "12",
+        "13",
+        "15",
+        "18"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Günlük iş hızı işin 1/6'sıdır."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Aylin 4/10'unu yapmıştır. Kalan 3/5'i 9 günde yapan Burcu, tamamını 15 günde yapar."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "İşçi Problemleri",
-      "question": "TYT alıştırması: A bir işi 4, B 12 günde bitiriyor. Birlikte kaç günde bitirirler?",
+      "question": "Özdeş 5 robot, 5 dakikada toplam 5 parça monte etmektedir.\nBuna göre 20 robot 20 dakikada kaç parça monte eder?",
       "options": [
-        "4",
-        "6",
-        "8",
-        "3",
-        "2"
+        "40",
+        "80",
+        "100",
+        "400",
+        "420"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "1/4+1/12=1/3 iş/gün; süre 3 gün."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Bir robot bir parçayı 5 dakikada monte eder. 20 dakikada 4 parça, 20 robot 80 parça yapar."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "İşçi Problemleri",
-      "question": "TYT alıştırması: A bir işi 10, B 15 günde yapıyor. Birlikte günlük iş miktarı nedir?",
+      "question": "Bir boyacı, kenar uzunluğu 2 metre olan kare biçimindeki bir duvarı 20 dakikada boyamaktadır.\nAynı hızla, kenar uzunluğu 6 metre olan kare biçimindeki bir duvarı kaç dakikada boyar?",
       "options": [
-        "1/25",
-        "1/6",
-        "1/5",
-        "1/10",
-        "1/15"
+        "60",
+        "90",
+        "120",
+        "180",
+        "210"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "1/10+1/15=3/30+2/30=1/6."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Kenar 3 katına çıkınca alan 9 katına çıkar: 9·20 = 180 dakika."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "İşçi Problemleri",
-      "question": "TYT alıştırması: 3 eş hızdaki işçi bir işi 8 günde yapıyorsa 6 işçi kaç günde yapar?",
+      "question": "Bir işin yarısını Emre 6 günde, kalan yarısını Funda 9 günde yapmıştır.\nİkisi işin tamamını baştan birlikte yapsaydı iş kaç günde biterdi?",
       "options": [
-        "2",
-        "3",
         "6",
-        "16",
-        "4"
+        "7,2",
+        "7,5",
+        "8",
+        "15"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "İşçi sayısı iki katına çıkarsa süre yarıya iner: 4 gün."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Emre tamamını 12, Funda 18 günde yapar. 1/12+1/18 = 5/36; süre 36/5 = 7,2 gündür."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "İşçi Problemleri",
-      "question": "TYT alıştırması: Bir işin 1/4'ü tamamlandıysa geriye ne kadarı kalır?",
+      "question": "Bir işi tek başına Kaan 10, Lale 15 günde bitirmektedir.\nBuna göre\nI. İkisi birlikte işi 6 günde bitirir.\nII. Kaan 2 günde işin 1/5'ini yapar.\nIII. İkisi birlikte 5 gün çalışırsa işin 1/6'sı kalır.\nifadelerinden hangileri doğrudur?",
       "options": [
-        "2/3",
-        "4/3",
-        "3/4",
-        "1/4",
-        "1/2"
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "1-1/4=3/4."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Birlikte günde 1/6'sını yaparlar: 6 günde biter, 5 günde 5/6'sı yapılıp 1/6'sı kalır. Kaan 2 günde 2/10 = 1/5'ini yapar. Üçü de doğrudur."
     }
   ]
 }

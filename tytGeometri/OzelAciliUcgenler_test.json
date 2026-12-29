@@ -11,321 +11,353 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Özel Açılı Üçgenler",
-      "question": "45°-45°-90° üçgeninde dik kenarlar a ise hipotenüs nedir?",
+      "question": "8 metre uzunluğundaki bir merdiven, dik bir duvara zeminle 60°lik açı yapacak şekilde yaslanmıştır.\nMerdivenin üst ucu yerden kaç metre yüksektedir?",
       "options": [
-        "a√2",
-        "a",
-        "2a",
-        "a√3",
-        "a/2"
+        "4",
+        "4√3",
+        "4√2",
+        "6",
+        "8√3"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "İkizkenar dik üçgende hipotenüs a√2'dir."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "30-60-90 üçgeninde 60°'nin karşısı hipotenüsün √3/2 katıdır: 8·√3/2 = 4√3.",
+      "image": "gorseller/tytGeometri/ozel-01.png",
+      "imageQuestion": "Şekilde 8 m'lik [AB] merdiveni duvara yaslanmıştır. |BC| kaç metredir?"
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Özel Açılı Üçgenler",
-      "question": "30°-60°-90° üçgeninde 30° karşısındaki kenar a ise hipotenüs nedir?",
+      "question": "A açısı 90° olan ABC dik üçgeninde m(ABC) = 60° ve |AC| = 6√3 cm'dir.\nBuna göre |BC| kaç cm'dir?",
       "options": [
-        "3a",
-        "a/2",
-        "2a",
-        "a√2",
-        "a√3"
+        "9",
+        "10",
+        "12",
+        "18",
+        "20"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "30-60-90 üçgeninde kenar oranları a:a√3:2a'dır."
+      "solution": "60°'nin karşısı 6√3 ise 30°'nin karşısı 6, hipotenüs 12'dir.",
+      "image": "gorseller/tytGeometri/ozel-02.png",
+      "imageQuestion": "Şekilde verilenlere göre |BC| kaç cm'dir?"
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Özel Açılı Üçgenler",
-      "question": "30°-60°-90° üçgeninde 30° karşısı 5 ise 60° karşısı kaçtır?",
+      "question": "Hipotenüsünün uzunluğu 8√2 cm olan ikizkenar dik üçgenin alanı kaç cm²'dir?",
       "options": [
-        "5√2",
-        "10",
-        "10√3",
-        "15",
-        "5√3"
+        "24",
+        "32",
+        "48",
+        "64",
+        "72"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Kenar oranına göre 60° karşısı a√3=5√3'tür."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Dik kenarlar 8√2/√2 = 8'er cm'dir: 8·8/2 = 32.",
+      "image": "gorseller/tytGeometri/ozel-03.png",
+      "imageQuestion": "Şekildeki ABC dik üçgeninin alanı kaç cm²'dir?"
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "Özel Açılı Üçgenler",
-      "question": "45°-45°-90° üçgeninde hipotenüs 10√2 ise bir dik kenar kaçtır?",
+      "question": "Yüksekliği 6√3 cm olan eşkenar üçgenin çevresi kaç cm'dir?",
       "options": [
-        "20√2",
-        "10",
-        "5",
-        "5√2",
-        "20"
+        "30",
+        "36",
+        "54",
+        "60",
+        "66"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Hipotenüs a√2 olduğundan a=10."
+      "solution": "Yükseklik a√3/2 = 6√3 ise a = 12. Çevre 36."
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "Özel Açılı Üçgenler",
-      "question": "30°-60°-90° üçgeninde hipotenüs 12 ise kısa dik kenar kaçtır?",
+      "question": "ABC üçgeninde m(ABC) = 45°, m(ACB) = 30° ve |AB| = 4√2 cm'dir.\nBuna göre |AC| kaç cm'dir?",
       "options": [
-        "6√2",
-        "6√3",
-        "8",
+        "4√3",
         "6",
-        "4"
+        "4√6",
+        "8",
+        "10"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Kısa dik kenar hipotenüsün yarısıdır."
+      "solution": "A'dan yükseklik indirilir: 45°'den |AH| = 4, 30°'den |AC| = 2·4 = 8.",
+      "image": "gorseller/tytGeometri/ozel-05.png",
+      "imageQuestion": "Şekilde verilenlere göre |AC| kaç cm'dir?"
     },
     {
       "id": 6,
       "difficulty": "easy",
       "category": "Özel Açılı Üçgenler",
-      "question": "30°-60°-90° üçgeninde kısa dik kenar 4 ise uzun dik kenar kaçtır?",
+      "question": "ABC üçgeninde m(ABC) = 60°, |AB| = 6 cm ve |BC| = 10 cm'dir.\nBuna göre |AC| kaç cm'dir?",
       "options": [
-        "4√3",
-        "4√2",
         "8",
-        "8√3",
-        "12"
+        "2√15",
+        "2√21",
+        "9",
+        "2√19"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Uzun dik kenar kısa kenarın √3 katıdır."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "A'dan inen yükseklik 3√3, ayırdığı parça 3'tür. |AC| = √(27+49) = √76 = 2√19.",
+      "image": "gorseller/tytGeometri/ozel-06.png",
+      "imageQuestion": "Şekilde verilenlere göre |AC| kaç cm'dir?"
     },
     {
       "id": 7,
       "difficulty": "medium",
       "category": "Özel Açılı Üçgenler",
-      "question": "Bir eşkenar üçgenin yüksekliği, kenarı a ise kaçtır?",
+      "question": "|AB| = |AC| = 6 cm olan ABC ikizkenar üçgeninde m(BAC) = 120°'dir.\nBuna göre |BC| kaç cm'dir?",
       "options": [
-        "a√3",
-        "2a",
-        "a√3/2",
-        "a/2",
-        "a√2/2"
+        "6",
+        "6√2",
+        "9",
+        "12",
+        "6√3"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Eşkenar üçgen iki 30-60-90 üçgenine ayrılır; yükseklik a√3/2 olur."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Yükseklik tabanı ortalar ve 30-60-90 üçgeni oluşur: yarı taban 3√3, |BC| = 6√3.",
+      "image": "gorseller/tytGeometri/ozel-07.png",
+      "imageQuestion": "Şekilde |AB| = |AC| = 6 cm olduğuna göre |BC| kaç cm'dir?"
     },
     {
       "id": 8,
       "difficulty": "medium",
       "category": "Özel Açılı Üçgenler",
-      "question": "Kenar uzunluğu 6 olan eşkenar üçgenin yüksekliği kaçtır?",
+      "question": "A açısı 90° olan ABC dik üçgeninde m(ABC) = 15° ve |BC| = 12 cm'dir.\nBuna göre hipotenüse ait yükseklik kaç cm'dir?",
       "options": [
         "3",
-        "6√2",
-        "6√3",
-        "9",
-        "3√3"
+        "2",
+        "4",
+        "6",
+        "2√3"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "h=6√3/2=3√3."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "15-75-90 üçgeninde hipotenüs, yüksekliğin 4 katıdır: 12/4 = 3.",
+      "image": "gorseller/tytGeometri/ozel-08.png",
+      "imageQuestion": "Şekilde |BC| = 12 cm olduğuna göre |AH| kaç cm'dir?"
     },
     {
       "id": 9,
       "difficulty": "medium",
       "category": "Özel Açılı Üçgenler",
-      "question": "Kenar uzunluğu 4 olan eşkenar üçgenin alanı kaçtır?",
+      "question": "Güneş ışınlarının yerle 60°lik açı yaptığı bir anda, dik duran bir direğin gölgesi 5 metredir.\nDireğin boyu kaç metredir?",
       "options": [
-        "16",
-        "4√3",
-        "2√3",
-        "8",
-        "8√3"
+        "5√3",
+        "5",
+        "5√2",
+        "10",
+        "10√3"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Alan=a²√3/4=16√3/4=4√3."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "30°'nin karşısı gölge (5 m), 60°'nin karşısı direktir: 5√3."
     },
     {
       "id": 10,
       "difficulty": "medium",
       "category": "Özel Açılı Üçgenler",
-      "question": "45°-45°-90° üçgeninde bir dik kenar 7 ise diğer dik kenar kaçtır?",
+      "question": "Bir kulenin tepesi, yerdeki A noktasından 30°, kuleye doğru 20 metre yaklaşılınca B noktasından 60°lik açıyla görülmektedir.\nKulenin yüksekliği kaç metredir?",
       "options": [
-        "14",
-        "3.5",
-        "14√2",
-        "7",
-        "7√2"
+        "10",
+        "10√2",
+        "20",
+        "10√3",
+        "20√3"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "45-45-90 üçgeninde dik kenarlar eşittir."
+      "solution": "m(ADB) = 30° olduğundan |BD| = |AB| = 20 m. Yükseklik 20·√3/2 = 10√3.",
+      "image": "gorseller/tytGeometri/ozel-10.png",
+      "imageQuestion": "Şekilde [DC] kuledir. |AB| = 20 m olduğuna göre |DC| kaç metredir?"
     },
     {
       "id": 11,
       "difficulty": "medium",
       "category": "Özel Açılı Üçgenler",
-      "question": "İkizkenar dik üçgende hipotenüs a√2'dir. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Bir kenarı 6 cm olan ABCD karesinin içine ABE eşkenar üçgeni çizilmiştir.\nE noktasının [DC] kenarına uzaklığı kaç cm'dir?",
       "options": [
-        "a√2",
-        "a",
-        "2a",
-        "a√3",
-        "a/2"
+        "3",
+        "3√3",
+        "6 − 3√3",
+        "6√3 − 6",
+        "3√3 − 3"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "İkizkenar dik üçgende hipotenüs a√2'dir."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Eşkenar üçgenin yüksekliği 3√3 cm'dir. Uzaklık 6 − 3√3.",
+      "image": "gorseller/tytGeometri/ozel-11.png",
+      "imageQuestion": "Şekilde ABCD karesinin bir kenarı 6 cm, ABE eşkenar üçgendir. E'nin [DC]'ye uzaklığı kaç cm'dir?"
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Özel Açılı Üçgenler",
-      "question": "30-60-90 üçgeninde kenar oranları a:a√3:2a'dır. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "ABCD ikizkenar yamuğunda [AB] // [DC], |AB| = 10 cm, |DC| = 4 cm ve m(DAB) = 60°'dir.\nBuna göre |AD| kaç cm'dir?",
       "options": [
-        "3a",
-        "a/2",
-        "2a",
-        "a√2",
-        "a√3"
+        "6",
+        "5",
+        "7",
+        "8",
+        "3√3"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "30-60-90 üçgeninde kenar oranları a:a√3:2a'dır."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "D'den inen dikme tabandan (10−4)/2 = 3 cm ayırır. 30°'nin karşısı 3 ise |AD| = 6.",
+      "image": "gorseller/tytGeometri/ozel-12.png",
+      "imageQuestion": "Şekildeki ABCD ikizkenar yamuğunda |AD| kaç cm'dir?"
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Özel Açılı Üçgenler",
-      "question": "Kenar oranına göre 60° karşısı a√3=5√3'tür. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "A açısı 90° olan ABC dik üçgeninde m(ABC) = 60°'dir ve [BD], B açısının açıortayıdır (D, [AC] üzerinde). |AB| = 6 cm'dir.\nBuna göre |BD| kaç cm'dir?",
       "options": [
-        "5√2",
-        "10",
-        "10√3",
-        "15",
-        "5√3"
+        "2√3",
+        "6",
+        "3√3",
+        "4√3",
+        "6√3"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Kenar oranına göre 60° karşısı a√3=5√3'tür."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "ABD üçgeni 30-60-90'dır: |AD| = 6/√3 = 2√3, |BD| = 4√3.",
+      "image": "gorseller/tytGeometri/ozel-13.png",
+      "imageQuestion": "Şekilde |AB| = 6 cm olduğuna göre |BD| kaç cm'dir?"
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Özel Açılı Üçgenler",
-      "question": "Hipotenüs a√2 olduğundan a=10. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Eğim açısı 30° olan bir rampada 14 metre yürüyen kişi başlangıca göre kaç metre yükselmiştir?",
       "options": [
-        "20√2",
+        "6",
+        "7",
+        "8",
         "10",
-        "5",
-        "5√2",
-        "20"
+        "12"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Hipotenüs a√2 olduğundan a=10."
+      "solution": "30°'nin karşısındaki kenar hipotenüsün yarısıdır: 14/2 = 7."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Özel Açılı Üçgenler",
-      "question": "Kısa dik kenar hipotenüsün yarısıdır. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Bir kenarı 4 cm olan ABCDEF düzgün altıgeninde |AC| kaç cm'dir?",
       "options": [
-        "6√2",
-        "6√3",
-        "8",
+        "4√2",
         "6",
-        "4"
+        "8",
+        "4√3",
+        "6√3"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Kısa dik kenar hipotenüsün yarısıdır."
+      "solution": "m(ABC) = 120° ve |AB| = |BC| = 4 olduğundan |AC| = 4√3.",
+      "image": "gorseller/tytGeometri/ozel-15.png",
+      "imageQuestion": "Şekildeki düzgün altıgenin bir kenarı 4 cm'dir. |AC| kaç cm'dir?"
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Özel Açılı Üçgenler",
-      "question": "Uzun dik kenar kısa kenarın √3 katıdır. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Bir üçgenin iç açıları 1, 2 ve 3 ile orantılı, en uzun kenarı 20 cm'dir.\nBu üçgenin en kısa kenarı kaç cm'dir?",
       "options": [
-        "4√3",
-        "4√2",
-        "8",
-        "8√3",
-        "12"
+        "10",
+        "12",
+        "15",
+        "17",
+        "19"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Uzun dik kenar kısa kenarın √3 katıdır."
+      "solution": "Açılar 30°, 60°, 90°'dir. En kısa kenar hipotenüsün yarısıdır: 10."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Özel Açılı Üçgenler",
-      "question": "Eşkenar üçgen iki 30-60-90 üçgenine ayrılır; yükseklik a√3/2 olur. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "ABC üçgeninde m(ABC) = 135°, |AB| = 3√2 cm ve |BC| = 1 cm'dir.\nBuna göre |AC| kaç cm'dir?",
       "options": [
-        "a√3",
-        "2a",
-        "a√3/2",
-        "a/2",
-        "a√2/2"
+        "4",
+        "√10",
+        "2√5",
+        "6",
+        "5"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Eşkenar üçgen iki 30-60-90 üçgenine ayrılır; yükseklik a√3/2 olur."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "[CB] uzatılıp A'dan dikme inilirse 45°'den dik kenarlar 3'er olur: √(3²+4²) = 5.",
+      "image": "gorseller/tytGeometri/ozel-17.png",
+      "imageQuestion": "Şekilde m(ABC) = 135°, |AB| = 3√2 cm ve |BC| = 1 cm olduğuna göre |AC| kaç cm'dir?"
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Özel Açılı Üçgenler",
-      "question": "h=6√3/2=3√3. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Bir kenarı 8 cm ve bir iç açısı 60° olan eşkenar dörtgenin uzun köşegeni kaç cm'dir?",
       "options": [
-        "3",
-        "6√2",
-        "6√3",
-        "9",
-        "3√3"
+        "8",
+        "8√2",
+        "8√3",
+        "12",
+        "16"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "h=6√3/2=3√3."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Kısa köşegen eşkenar üçgen oluşturur; uzun köşegen bu üçgenin yüksekliğinin 2 katıdır: 2·4√3 = 8√3.",
+      "image": "gorseller/tytGeometri/ozel-18.png",
+      "imageQuestion": "Şekildeki ABCD eşkenar dörtgeninde m(BAD) = 60° ve |AB| = 8 cm'dir. |AC| kaç cm'dir?"
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Özel Açılı Üçgenler",
-      "question": "Alan=a²√3/4=16√3/4=4√3. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Bir kenarı 6 cm olan ABC eşkenar üçgeninde D noktası [BC] üzerindedir ve |BD| = 2 cm'dir.\nBuna göre |AD| kaç cm'dir?",
       "options": [
-        "16",
-        "4√3",
-        "2√3",
-        "8",
-        "8√3"
+        "5",
+        "4√2",
+        "2√7",
+        "3√3",
+        "2√6"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Alan=a²√3/4=16√3/4=4√3."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Yükseklik 3√3 tabanı 3-3 böler; D'nin yükseklik ayağına uzaklığı 1'dir: √(27+1) = 2√7.",
+      "image": "gorseller/tytGeometri/ozel-19.png",
+      "imageQuestion": "Şekilde ABC eşkenar üçgendir. |AD| kaç cm'dir?"
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Özel Açılı Üçgenler",
-      "question": "45-45-90 üçgeninde dik kenarlar eşittir. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Bir dikdörtgenin köşegeni 16 cm'dir ve uzun kenarla 30°lik açı yapmaktadır.\nDikdörtgenin alanı kaç cm²'dir?",
       "options": [
-        "14",
-        "3.5",
-        "14√2",
-        "7",
-        "7√2"
+        "32√3",
+        "64",
+        "96",
+        "128√3",
+        "64√3"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "45-45-90 üçgeninde dik kenarlar eşittir."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Kısa kenar 8, uzun kenar 8√3 cm'dir: 8·8√3 = 64√3.",
+      "image": "gorseller/tytGeometri/ozel-20.png",
+      "imageQuestion": "Şekilde |AC| = 16 cm olduğuna göre ABCD dikdörtgeninin alanı kaç cm²'dir?"
     }
   ]
 }

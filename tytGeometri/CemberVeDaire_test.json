@@ -11,321 +11,353 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Çember ve Daire",
-      "question": "Çemberin merkezinden geçen kirişe ne ad verilir?",
+      "question": "O merkezli çemberde A, B, C çember üzerindedir. BC yayını gören BAC çevre açısı 35°'dir.\nBuna göre aynı yayı gören BOC merkez açısı kaç derecedir?",
       "options": [
-        "Çap",
-        "Yarıçap",
-        "Teğet",
-        "Yay",
-        "Kesen"
+        "60",
+        "70",
+        "105",
+        "115",
+        "125"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Merkezden geçen en uzun kiriş çaptır."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Aynı yayı gören merkez açı, çevre açının 2 katıdır: 70.",
+      "image": "gorseller/tytGeometri/cember-01.png",
+      "imageQuestion": "Şekildeki O merkezli çemberde m(BAC) = 35° olduğuna göre m(BOC) kaç derecedir?"
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Çember ve Daire",
-      "question": "Yarıçapı 5 cm olan çemberin çapı kaç cm'dir?",
+      "question": "[AB], O merkezli çemberin çapıdır. C noktası çember üzerindedir ve m(CAB) = 25°'dir.\nBuna göre m(ABC) kaç derecedir?",
       "options": [
-        "15",
-        "25",
-        "10",
-        "2.5",
-        "5"
+        "30",
+        "40",
+        "50",
+        "55",
+        "65"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Çap yarıçapın iki katıdır: 2×5=10."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Çapı gören çevre açı 90°'dir: 90−25 = 65.",
+      "image": "gorseller/tytGeometri/cember-02.png",
+      "imageQuestion": "Şekilde [AB] çap ve m(CAB) = 25° olduğuna göre m(ABC) kaç derecedir?"
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Çember ve Daire",
-      "question": "Yarıçapı 4 cm olan dairenin alanı kaçtır?",
+      "question": "P noktasından O merkezli çembere çizilen teğetler çembere A ve B noktalarında değmektedir. m(APB) = 50°'dir.\nBuna göre m(AOB) kaç derecedir?",
       "options": [
-        "4π",
-        "8π",
-        "12π",
-        "32π",
-        "16π"
+        "90",
+        "100",
+        "115",
+        "120",
+        "130"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Daire alanı πr²=16π'dir."
+      "solution": "Yarıçaplar teğetlere diktir. PAOB dörtgeninde 360−90−90−50 = 130.",
+      "image": "gorseller/tytGeometri/cember-03.png",
+      "imageQuestion": "Şekilde [PA ve [PB çembere teğettir. m(APB) = 50° olduğuna göre m(AOB) kaç derecedir?"
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "Çember ve Daire",
-      "question": "Yarıçapı 6 cm olan çemberin çevresi kaçtır?",
+      "question": "Bir P noktasından O merkezli çembere çizilen [PA] teğet parçasının uzunluğu 12 cm, çemberin yarıçapı 5 cm'dir.\nBuna göre |PO| kaç cm'dir?",
       "options": [
-        "36π",
-        "12π",
-        "6π",
-        "18π",
-        "24π"
+        "3",
+        "5",
+        "7",
+        "10",
+        "13"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Çember çevresi 2πr=12π'dir."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "[OA] ⊥ [PA] olduğundan |PO| = √(144+25) = 13.",
+      "image": "gorseller/tytGeometri/cember-04.png",
+      "imageQuestion": "Şekilde [PA], A noktasında çembere teğettir. |PO| kaç cm'dir?"
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "Çember ve Daire",
-      "question": "Çemberi yalnız bir noktada kesen doğruya ne denir?",
+      "question": "Yarıçapı 10 cm olan bir çemberde merkeze uzaklığı 6 cm olan kirişin uzunluğu kaç cm'dir?",
       "options": [
-        "Çap",
-        "Kesen",
-        "Yay",
-        "Teğet",
-        "Kiriş"
+        "6",
+        "8",
+        "12",
+        "14",
+        "16"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Teğet çembere yalnız bir noktada dokunur."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Merkezden kirişe inen dikme kirişi ortalar: √(100−36) = 8, kiriş 16.",
+      "image": "gorseller/tytGeometri/cember-05.png",
+      "imageQuestion": "Şekildeki O merkezli çemberde |OB| = 10 cm ve |OH| = 6 cm'dir. |AB| kaç cm'dir?"
     },
     {
       "id": 6,
       "difficulty": "easy",
       "category": "Çember ve Daire",
-      "question": "Teğet, değme noktasına çizilen yarıçapla kaç derecelik açı yapar?",
+      "question": "ABCD dörtgeninin köşeleri bir çember üzerindedir. m(BAD) = 75°'dir.\nBuna göre m(BCD) kaç derecedir?",
       "options": [
-        "90°",
-        "30°",
-        "45°",
-        "60°",
-        "180°"
+        "75",
+        "95",
+        "105",
+        "115",
+        "150"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Yarıçap teğete değme noktasında diktir."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Kirişler dörtgeninde karşılıklı açıların toplamı 180°'dir: 180−75 = 105.",
+      "image": "gorseller/tytGeometri/cember-06.png",
+      "imageQuestion": "Şekilde A, B, C ve D çember üzerindedir. m(BCD) kaç derecedir?"
     },
     {
       "id": 7,
       "difficulty": "medium",
       "category": "Çember ve Daire",
-      "question": "Merkez açının ölçüsü gördüğü yayın ölçüsüyle nasıl ilişkilidir?",
+      "question": "Bir çemberde [AB] ve [CD] kirişleri P noktasında kesişmektedir. |PA| = 3 cm, |PB| = 8 cm ve |PC| = 4 cm'dir.\nBuna göre |PD| kaç cm'dir?",
       "options": [
-        "Üç katıdır",
-        "İlişkisizdir",
-        "Eşittir",
-        "Yarısıdır",
-        "İki katıdır"
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Merkez açı ölçüsü gördüğü yayın derece ölçüsüne eşittir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Kesişen kirişlerde |PA|·|PB| = |PC|·|PD|: 24 = 4·|PD|, |PD| = 6.",
+      "image": "gorseller/tytGeometri/cember-07.png",
+      "imageQuestion": "Şekilde [AB] ve [CD] kirişleri P noktasında kesişiyor. |PD| kaç cm'dir?"
     },
     {
       "id": 8,
       "difficulty": "medium",
       "category": "Çember ve Daire",
-      "question": "Çevre açı, gördüğü yayın ölçüsünün kaç katıdır?",
+      "question": "Bir çembere dışındaki P noktasından [PT] teğeti ve çemberi A ile B'de kesen bir doğru çizilmiştir. |PT| = 6 cm ve |PA| = 4 cm'dir (A, P'ye daha yakındır).\nBuna göre |AB| kaç cm'dir?",
       "options": [
-        "1/4",
-        "1",
         "2",
         "3",
-        "1/2"
+        "4",
+        "5",
+        "6"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Çevre açının ölçüsü gördüğü yayın yarısıdır."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "|PT|² = |PA|·|PB|: 36 = 4·|PB|, |PB| = 9. |AB| = 9−4 = 5.",
+      "image": "gorseller/tytGeometri/cember-08.png",
+      "imageQuestion": "Şekilde [PT] çembere T'de teğettir. |AB| kaç cm'dir?"
     },
     {
       "id": 9,
       "difficulty": "medium",
       "category": "Çember ve Daire",
-      "question": "Çapı gören çevre açının ölçüsü kaç derecedir?",
+      "question": "Yarıçapı 6 cm, merkez açısı 60° olan daire diliminin alanı kaç π cm²'dir?",
       "options": [
-        "180°",
-        "90°",
-        "45°",
-        "60°",
-        "120°"
+        "4",
+        "6",
+        "9",
+        "12",
+        "14"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Thales teoremine göre çapı gören çevre açı 90°'dir."
+      "solution": "Dairenin 60/360 = 1/6'sıdır: 36π/6 = 6π.",
+      "image": "gorseller/tytGeometri/cember-09.png",
+      "imageQuestion": "Şekildeki O merkezli çemberde boyalı daire diliminin alanı kaç π cm²'dir?"
     },
     {
       "id": 10,
       "difficulty": "medium",
       "category": "Çember ve Daire",
-      "question": "Yarıçapı 3 cm olan dairenin alanı kaçtır?",
+      "question": "Yarıçapı 9 cm olan bir çemberde 80°lik merkez açının gördüğü yayın uzunluğu kaç π cm'dir?",
       "options": [
-        "6π",
-        "12π",
-        "18π",
-        "9π",
-        "3π"
+        "4",
+        "6",
+        "8",
+        "9",
+        "10"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "πr²=π×9=9π."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "2π·9·80/360 = 4π."
     },
     {
       "id": 11,
       "difficulty": "medium",
       "category": "Çember ve Daire",
-      "question": "Merkezden geçen en uzun kiriş çaptır. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Aynı merkezli iki dairenin yarıçapları 5 cm ve 3 cm'dir.\nBu daireler arasında kalan halkanın alanı kaç π cm²'dir?",
       "options": [
-        "Çap",
-        "Yarıçap",
-        "Teğet",
-        "Yay",
-        "Kesen"
+        "9",
+        "16",
+        "25",
+        "29",
+        "33"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Merkezden geçen en uzun kiriş çaptır."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "25π − 9π = 16π. Yarıçap farkının karesi alınmaz.",
+      "image": "gorseller/tytGeometri/cember-11.png",
+      "imageQuestion": "Şekilde O merkezli iki daire vardır. Boyalı halkanın alanı kaç π cm²'dir?"
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Çember ve Daire",
-      "question": "Çap yarıçapın iki katıdır: 2×5=10. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Yarıçapı 35 cm olan bir bisiklet tekerleği kaymadan 100 tam tur dönmüştür.\nBisiklet kaç metre yol almıştır? (π = 22/7 alınız.)",
       "options": [
-        "15",
-        "25",
-        "10",
-        "2.5",
-        "5"
+        "90",
+        "110",
+        "200",
+        "220",
+        "240"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Çap yarıçapın iki katıdır: 2×5=10."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Çevre 2·22/7·35 = 220 cm. 100 turda 22 000 cm = 220 m."
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Çember ve Daire",
-      "question": "Daire alanı πr²=16π'dir. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Bir kenarı 8 cm olan karenin içine, dört kenarına teğet bir çember çizilmiştir.\nKarenin içinde, çemberin dışında kalan bölgenin alanı kaç cm²'dir?",
       "options": [
-        "4π",
-        "8π",
-        "12π",
-        "32π",
+        "64 − 16π",
+        "64 − 8π",
+        "32 − 16π",
+        "64 − 4π",
         "16π"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Daire alanı πr²=16π'dir."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Yarıçap 4 cm'dir: 64 − 16π.",
+      "image": "gorseller/tytGeometri/cember-13.png",
+      "imageQuestion": "Şekilde çember, bir kenarı 8 cm olan karenin kenarlarına teğettir. Boyalı bölgenin alanı kaç cm²'dir?"
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Çember ve Daire",
-      "question": "Çember çevresi 2πr=12π'dir. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Çapı 12 cm olan bir yarım dairenin içine, çapları bu çap üzerinde ve birbirine değen 6'şar cm çaplı iki yarım daire çizilmiştir.\nBüyük yarım dairenin içinde, küçüklerin dışında kalan bölgenin alanı kaç π cm²'dir?",
       "options": [
-        "36π",
-        "12π",
-        "6π",
-        "18π",
-        "24π"
+        "9",
+        "12",
+        "15",
+        "18",
+        "21"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Çember çevresi 2πr=12π'dir."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Büyük 36π/2 = 18π, küçükler toplamı 2·9π/2 = 9π. Fark 9π.",
+      "image": "gorseller/tytGeometri/cember-14.png",
+      "imageQuestion": "Şekilde |AO| = |OB| = 6 cm'dir ve üç yay da yarım çemberdir. Boyalı bölgenin alanı kaç π cm²'dir?"
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Çember ve Daire",
-      "question": "Teğet çembere yalnız bir noktada dokunur. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Bir çemberde [AB] ve [CD] kirişleri çemberin içindeki E noktasında kesişmektedir. AC yayının ölçüsü 70°, BD yayının ölçüsü 50°'dir.\nBuna göre m(AEC) kaç derecedir?",
       "options": [
-        "Çap",
-        "Kesen",
-        "Yay",
-        "Teğet",
-        "Kiriş"
+        "35",
+        "50",
+        "60",
+        "120",
+        "135"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Teğet çembere yalnız bir noktada dokunur."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "İç açı, gördüğü yayların toplamının yarısıdır: (70+50)/2 = 60.",
+      "image": "gorseller/tytGeometri/cember-15.png",
+      "imageQuestion": "Şekilde AC yayı 70°, BD yayı 50°'dir. m(AEC) kaç derecedir?"
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Çember ve Daire",
-      "question": "Yarıçap teğete değme noktasında diktir. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Bir çemberin dışındaki P noktasından çizilen iki doğru, çember üzerinde aralarında 40° ve 110°lik iki yay ayırmaktadır.\nBuna göre bu doğruların P'de oluşturduğu açı kaç derecedir?",
       "options": [
-        "90°",
-        "30°",
-        "45°",
-        "60°",
-        "180°"
+        "5",
+        "20",
+        "35",
+        "55",
+        "70"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Yarıçap teğete değme noktasında diktir."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Dış açı, gördüğü yayların farkının yarısıdır: (110−40)/2 = 35.",
+      "image": "gorseller/tytGeometri/cember-16.png",
+      "imageQuestion": "Şekilde AB yayı 40°, DC yayı 110°'dir. m(APB) kaç derecedir?"
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Çember ve Daire",
-      "question": "Merkez açı ölçüsü gördüğü yayın derece ölçüsüne eşittir. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Aynı merkezli iki çemberden büyüğünün 16 cm uzunluğundaki bir kirişi, küçük çembere teğettir.\nBuna göre iki çember arasındaki halkanın alanı kaç π cm²'dir?",
       "options": [
-        "Üç katıdır",
-        "İlişkisizdir",
-        "Eşittir",
-        "Yarısıdır",
-        "İki katıdır"
+        "16",
+        "32",
+        "48",
+        "64",
+        "128"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Merkez açı ölçüsü gördüğü yayın derece ölçüsüne eşittir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Teğet noktası kirişi ortalar: R²−r² = 8² = 64. Halka alanı 64π.",
+      "image": "gorseller/tytGeometri/cember-17.png",
+      "imageQuestion": "Şekilde O merkezli çemberlerden büyüğünün [AB] kirişi, küçüğe T'de teğettir. |AB| = 16 cm olduğuna göre halkanın alanı kaç π cm²'dir?"
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Çember ve Daire",
-      "question": "Çevre açının ölçüsü gördüğü yayın yarısıdır. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "ABCD dörtgeninin kenarları bir çembere teğettir. |AB| = 7 cm, |BC| = 10 cm ve |CD| = 9 cm'dir.\nBuna göre |AD| kaç cm'dir?",
       "options": [
-        "1/4",
-        "1",
-        "2",
-        "3",
-        "1/2"
+        "4",
+        "5",
+        "6",
+        "8",
+        "12"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Çevre açının ölçüsü gördüğü yayın yarısıdır."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Teğetler dörtgeninde karşılıklı kenarların toplamı eşittir: 7+9 = 10+|AD|, |AD| = 6."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Çember ve Daire",
-      "question": "Thales teoremine göre çapı gören çevre açı 90°'dir. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "O merkezli çembere A noktasında teğet olan doğru ile [AB] kirişi arasındaki açı 55°'dir.\nBuna göre m(OAB) kaç derecedir?",
       "options": [
-        "180°",
-        "90°",
-        "45°",
-        "60°",
-        "120°"
+        "25",
+        "35",
+        "45",
+        "55",
+        "70"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Thales teoremine göre çapı gören çevre açı 90°'dir."
+      "solution": "Yarıçap teğete diktir: m(OAB) = 90−55 = 35.",
+      "image": "gorseller/tytGeometri/cember-19.png",
+      "imageQuestion": "Şekilde AT doğrusu çembere A'da teğettir. m(BAT) = 55° olduğuna göre m(OAB) kaç derecedir?"
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Çember ve Daire",
-      "question": "πr²=π×9=9π. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Çapı 40 cm olan daire biçimindeki bir pizza 8 eş dilime ayrılmıştır.\nBir dilimin üst yüzeyinin alanı kaç π cm²'dir?",
       "options": [
-        "6π",
-        "12π",
-        "18π",
-        "9π",
-        "3π"
+        "50",
+        "80",
+        "100",
+        "115",
+        "130"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "πr²=π×9=9π."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Yarıçap 20 cm; alan 400π, bir dilim 400π/8 = 50π."
     }
   ]
 }

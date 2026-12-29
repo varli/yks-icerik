@@ -11,321 +11,347 @@
       "id": 1,
       "difficulty": "easy",
       "category": "İkizkenar ve Eşkenar Üçgen Bağıntıları",
-      "question": "İkizkenar üçgende eşit kenarların karşısındaki açılar nasıldır?",
+      "question": "|AB| = |AC| olan ABC üçgeninde m(BAC) = (2x + 10)° ve m(ABC) = (3x + 5)°'dir.\nBuna göre x kaçtır?",
       "options": [
-        "Eşittir",
-        "Bütünlerdir",
-        "Tümlerdir",
-        "Biri diğerinin iki katıdır",
-        "Her zaman 90°'dir"
+        "11",
+        "13",
+        "15",
+        "18",
+        "20"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "İkizkenar üçgende taban açıları eşittir."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Taban açıları eşittir: 2x+10+2(3x+5) = 180, 8x = 160, x = 20.",
+      "image": "gorseller/tytGeometri/ikizkenar-01.png",
+      "imageQuestion": "Şekilde |AB| = |AC| olduğuna göre x kaçtır?"
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "İkizkenar ve Eşkenar Üçgen Bağıntıları",
-      "question": "İkizkenar üçgende tepe açısından tabana çizilen açıortay için hangisi doğrudur?",
+      "question": "|AB| = |AC| olan ABC üçgeninde [BC] üzerindeki P noktasının [AB]'ye uzaklığı 3 cm, [AC]'ye uzaklığı 5 cm'dir.\nBuna göre B köşesinin [AC]'ye uzaklığı kaç cm'dir?",
       "options": [
-        "Tabanı bölmez",
-        "Her zaman kenar uzunluğuna eşittir",
-        "Aynı zamanda kenarortay ve yüksekliktir",
-        "Sadece açıortaydır",
-        "Tabana paraleldir"
+        "4",
+        "6",
+        "7",
+        "8",
+        "15"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "İkizkenar üçgende tepe noktasından tabana çizilen açıortay aynı zamanda kenarortay ve yüksekliktir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "İkizkenar üçgende tabandaki bir noktanın eşit kenarlara uzaklıkları toplamı, eşit kenara ait yüksekliğe eşittir: 3+5 = 8.",
+      "image": "gorseller/tytGeometri/ikizkenar-02.png",
+      "imageQuestion": "Şekilde |AB| = |AC|, |PD| = 3 cm ve |PE| = 5 cm'dir. B'nin [AC]'ye uzaklığı kaç cm'dir?"
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "İkizkenar ve Eşkenar Üçgen Bağıntıları",
-      "question": "Bir eşkenar üçgenin her iç açısı kaç derecedir?",
+      "question": "Bir kenarı 10 cm olan eşkenar üçgenin içindeki bir P noktasının üç kenara uzaklıkları toplamı kaç cm'dir?",
       "options": [
-        "30°",
-        "45°",
-        "90°",
-        "120°",
-        "60°"
+        "5√3",
+        "5",
+        "10",
+        "15",
+        "10√3"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "180° üç eşit açıya bölünür: 60°."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Bu toplam eşkenar üçgenin yüksekliğine eşittir: 10√3/2 = 5√3.",
+      "image": "gorseller/tytGeometri/ikizkenar-03.png",
+      "imageQuestion": "Şekilde ABC, bir kenarı 10 cm olan eşkenar üçgendir. |PD| + |PE| + |PF| toplamı kaç cm'dir?"
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "İkizkenar ve Eşkenar Üçgen Bağıntıları",
-      "question": "Eşkenar üçgende tüm kenarlar için hangisi doğrudur?",
+      "question": "|AB| = |AC| = 10 cm ve |BC| = 12 cm olan ABC üçgeninin alanı kaç cm²'dir?",
       "options": [
-        "Oranları 1:2:3'tür",
-        "Eşittir",
-        "İkişer farklıdır",
-        "Birbirine diktir",
-        "Toplamları 180'dir"
+        "24",
+        "36",
+        "48",
+        "60",
+        "96"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Eşkenar üçgenin üç kenarı da eşit uzunluktadır."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Yükseklik tabanı ortalar: √(100−36) = 8. Alan 12·8/2 = 48.",
+      "image": "gorseller/tytGeometri/ikizkenar-04.png",
+      "imageQuestion": "Şekildeki ABC üçgeninin alanı kaç cm²'dir?"
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "İkizkenar ve Eşkenar Üçgen Bağıntıları",
-      "question": "Kenar uzunluğu 8 olan eşkenar üçgenin çevresi kaçtır?",
+      "question": "|AB| = |AC| = 9 cm olan ABC üçgeninde [BC] üzerindeki P noktasından eşit kenarlara paraleller çiziliyor ve bir ADPE paralelkenarı oluşuyor.\nBu paralelkenarın çevresi kaç cm'dir?",
       "options": [
-        "20",
-        "32",
-        "64",
-        "24",
-        "16"
+        "9",
+        "12",
+        "18",
+        "27",
+        "36"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Çevre=3×8=24."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "DBP ve EPC ikizkenardır: |PD| = |DB|, |PE| = |EC|. Çevre |AB|+|AC| = 18 olur.",
+      "image": "gorseller/tytGeometri/ikizkenar-05.png",
+      "imageQuestion": "Şekilde |AB| = |AC| = 9 cm, [PD] // [AC] ve [PE] // [AB]'dir. ADPE paralelkenarının çevresi kaç cm'dir?"
     },
     {
       "id": 6,
       "difficulty": "easy",
       "category": "İkizkenar ve Eşkenar Üçgen Bağıntıları",
-      "question": "Kenar uzunluğu a olan eşkenar üçgenin alanı nedir?",
+      "question": "ABC eşkenar üçgeninde D noktası [BC], E noktası [CA] üzerindedir ve |BD| = |CE|'dir. [AD] ile [BE] F noktasında kesişiyor.\nBuna göre m(AFE) kaç derecedir?",
       "options": [
-        "a²√3/4",
-        "a²/2",
-        "a√3/2",
-        "a²√2/4",
-        "3a²"
+        "15",
+        "30",
+        "45",
+        "60",
+        "75"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Eşkenar üçgen alanı a²√3/4'tür."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "ABD ve BCE üçgenleri eştir; m(BAD) = m(CBE). m(AFE) = m(BAD)+m(ABE) = m(ABC) = 60.",
+      "image": "gorseller/tytGeometri/ikizkenar-06.png",
+      "imageQuestion": "Şekilde ABC eşkenar üçgen ve |BD| = |CE| olduğuna göre m(AFE) kaç derecedir?"
     },
     {
       "id": 7,
       "difficulty": "medium",
       "category": "İkizkenar ve Eşkenar Üçgen Bağıntıları",
-      "question": "Kenar uzunluğu 10 olan eşkenar üçgenin yüksekliği kaçtır?",
+      "question": "Bir ikizkenar üçgenin tepe açısı, taban açılarından birinin dörtte birine eşittir.\nBu üçgenin tepe açısı kaç derecedir?",
       "options": [
-        "10√3",
+        "15",
         "20",
-        "5√3",
-        "5",
-        "10√2"
+        "30",
+        "36",
+        "40"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "h=a√3/2=5√3."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "x+4x+4x = 180 ise x = 20."
     },
     {
       "id": 8,
       "difficulty": "medium",
       "category": "İkizkenar ve Eşkenar Üçgen Bağıntıları",
-      "question": "İkizkenar üçgende tepe açısı 40° ise bir taban açısı kaç derecedir?",
+      "question": "|AB| = |AC| olan ABC üçgeninde m(BAC) = 36°'dir. [BD], B açısının açıortayıdır (D, [AC] üzerinde) ve |BC| = 6 cm'dir.\nBuna göre |AD| kaç cm'dir?",
       "options": [
-        "40°",
-        "50°",
-        "60°",
-        "80°",
-        "70°"
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Taban açıları eşit: (180−40)/2=70°."
+      "solution": "m(DBC) = 36°, m(BDC) = 72° olduğundan |BD| = |BC| = 6. m(ABD) = 36° = m(BAD) olduğundan |AD| = |BD| = 6.",
+      "image": "gorseller/tytGeometri/ikizkenar-08.png",
+      "imageQuestion": "Şekilde |AB| = |AC|, [BD] açıortay ve |BC| = 6 cm'dir. |AD| kaç cm'dir?"
     },
     {
       "id": 9,
       "difficulty": "medium",
       "category": "İkizkenar ve Eşkenar Üçgen Bağıntıları",
-      "question": "İkizkenar üçgende bir taban açısı 55° ise tepe açısı kaç derecedir?",
+      "question": "Çevresi 36 cm olan eşkenar üçgenin alanı kaç cm²'dir?",
       "options": [
-        "125°",
-        "70°",
-        "55°",
-        "60°",
-        "110°"
+        "18√3",
+        "36√3",
+        "24√3",
+        "72",
+        "144√3"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Tepe açısı 180−55−55=70°."
+      "solution": "Bir kenar 12 cm'dir: 12²·√3/4 = 36√3."
     },
     {
       "id": 10,
       "difficulty": "medium",
       "category": "İkizkenar ve Eşkenar Üçgen Bağıntıları",
-      "question": "Eşkenar üçgen aynı zamanda aşağıdakilerden hangisidir?",
+      "question": "|AB| = |AC| olan ABC üçgeninde D noktası [BC] üzerindedir. |BD| = 4 cm, |DC| = 10 cm ve |AD| = 9 cm'dir.\nBuna göre |AB| kaç cm'dir?",
       "options": [
-        "Geniş açılı üçgen",
-        "Çeşitkenar üçgen",
-        "Dörtgen",
-        "İkizkenar üçgen",
-        "Dik üçgen"
+        "9",
+        "10",
+        "11",
+        "12",
+        "13"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "En az iki kenarı eşit olma tanımına göre eşkenar üçgen aynı zamanda özel bir ikizkenar üçgendir."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "İkizkenar üçgende |AB|² − |AD|² = |BD|·|DC|: |AB|² = 81+40 = 121, |AB| = 11.",
+      "image": "gorseller/tytGeometri/ikizkenar-10.png",
+      "imageQuestion": "Şekilde |AB| = |AC| olduğuna göre |AB| kaç cm'dir?"
     },
     {
       "id": 11,
       "difficulty": "medium",
       "category": "İkizkenar ve Eşkenar Üçgen Bağıntıları",
-      "question": "İkizkenar üçgende taban açıları eşittir. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "ABC üçgeninde D noktası [BC] üzerindedir. |AB| = |BD|, |AD| = |DC| ve m(BAC) = 96°'dir.\nBuna göre m(ACB) kaç derecedir?",
       "options": [
-        "Eşittir",
-        "Bütünlerdir",
-        "Tümlerdir",
-        "Biri diğerinin iki katıdır",
-        "Her zaman 90°'dir"
+        "24",
+        "28",
+        "32",
+        "36",
+        "48"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "İkizkenar üçgende taban açıları eşittir."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "m(ACB) = x ise m(DAC) = x, m(ADB) = 2x ve m(BAD) = 2x. 3x = 96, x = 32.",
+      "image": "gorseller/tytGeometri/ikizkenar-11.png",
+      "imageQuestion": "Şekilde |AB| = |BD|, |AD| = |DC| ve m(BAC) = 96° olduğuna göre m(ACB) kaç derecedir?"
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "İkizkenar ve Eşkenar Üçgen Bağıntıları",
-      "question": "İkizkenar üçgende tepe noktasından tabana çizilen açıortay aynı zamanda kenarortay ve yüksekliktir. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Bir evin çatısı, eğimli iki kenarı 5'er metre ve tabanı 8 metre olan ikizkenar üçgen biçimindedir.\nÇatının tepe noktası tabandan kaç metre yüksektedir?",
       "options": [
-        "Tabanı bölmez",
-        "Her zaman kenar uzunluğuna eşittir",
-        "Aynı zamanda kenarortay ve yüksekliktir",
-        "Sadece açıortaydır",
-        "Tabana paraleldir"
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "İkizkenar üçgende tepe noktasından tabana çizilen açıortay aynı zamanda kenarortay ve yüksekliktir."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Yükseklik tabanı ortalar: √(25−16) = 3."
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "İkizkenar ve Eşkenar Üçgen Bağıntıları",
-      "question": "180° üç eşit açıya bölünür: 60°. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "ABC eşkenar üçgeninin [BC] kenarı, C yönünde |CD| = |CA| olacak şekilde D noktasına kadar uzatılmıştır.\nBuna göre m(ADB) kaç derecedir?",
       "options": [
-        "30°",
-        "45°",
-        "90°",
-        "120°",
-        "60°"
+        "30",
+        "45",
+        "60",
+        "70",
+        "80"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "180° üç eşit açıya bölünür: 60°."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "m(ACD) = 120° ve ACD ikizkenardır: (180−120)/2 = 30.",
+      "image": "gorseller/tytGeometri/ikizkenar-13.png",
+      "imageQuestion": "Şekilde ABC eşkenar üçgen ve |CD| = |CA| olduğuna göre m(ADB) kaç derecedir?"
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "İkizkenar ve Eşkenar Üçgen Bağıntıları",
-      "question": "Eşkenar üçgenin üç kenarı da eşit uzunluktadır. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Yüksekliği 9 cm olan eşkenar üçgenin bir kenarı kaç cm'dir?",
       "options": [
-        "Oranları 1:2:3'tür",
-        "Eşittir",
-        "İkişer farklıdır",
-        "Birbirine diktir",
-        "Toplamları 180'dir"
+        "3√3",
+        "9√3",
+        "12",
+        "18",
+        "6√3"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Eşkenar üçgenin üç kenarı da eşit uzunluktadır."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "a√3/2 = 9 ise a = 18/√3 = 6√3."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "İkizkenar ve Eşkenar Üçgen Bağıntıları",
-      "question": "Çevre=3×8=24. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "|AB| = |AC| olan ABC üçgeninde A köşesindeki dış açı 130°'dir.\nBuna göre m(ABC) kaç derecedir?",
       "options": [
-        "20",
-        "32",
-        "64",
-        "24",
-        "16"
+        "60",
+        "65",
+        "70",
+        "75",
+        "80"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Çevre=3×8=24."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Dış açı, komşu olmayan iki iç açının toplamıdır ve bunlar eşittir: 130/2 = 65."
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "İkizkenar ve Eşkenar Üçgen Bağıntıları",
-      "question": "Eşkenar üçgen alanı a²√3/4'tür. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "|AB| = |AC| olan ABC üçgeninde m(BAC) = 40°'dir ve [BH] ⊥ [AC]'dir.\nBuna göre m(HBC) kaç derecedir?",
       "options": [
-        "a²√3/4",
-        "a²/2",
-        "a√3/2",
-        "a²√2/4",
-        "3a²"
+        "5",
+        "10",
+        "15",
+        "20",
+        "25"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Eşkenar üçgen alanı a²√3/4'tür."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "m(ACB) = 70° ve BHC dik üçgendir: 90−70 = 20.",
+      "image": "gorseller/tytGeometri/ikizkenar-16.png",
+      "imageQuestion": "Şekilde |AB| = |AC| ve [BH] ⊥ [AC] olduğuna göre m(HBC) kaç derecedir?"
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "İkizkenar ve Eşkenar Üçgen Bağıntıları",
-      "question": "h=a√3/2=5√3. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "|AB| = |AC| olan ABC üçgeninde M, [BC]'nin orta noktasıdır. |AM| = 12 cm ve |BC| = 10 cm'dir.\nÜçgenin çevresi kaç cm'dir?",
       "options": [
-        "10√3",
-        "20",
-        "5√3",
-        "5",
-        "10√2"
+        "22",
+        "26",
+        "30",
+        "34",
+        "36"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "h=a√3/2=5√3."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "[AM] aynı zamanda yüksekliktir: |AB| = √(144+25) = 13. Çevre 13+13+10 = 36."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "İkizkenar ve Eşkenar Üçgen Bağıntıları",
-      "question": "Taban açıları eşit: (180−40)/2=70°. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Alanı 48 cm² olan eşkenar üçgenin kenarlarının orta noktaları birleştirilerek yeni bir üçgen oluşturuluyor.\nYeni üçgenin alanı kaç cm²'dir?",
       "options": [
-        "40°",
-        "50°",
-        "60°",
-        "80°",
-        "70°"
+        "12",
+        "16",
+        "24",
+        "36",
+        "42"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Taban açıları eşit: (180−40)/2=70°."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Orta noktalar üçgeni dört eş parçaya ayırır: 48/4 = 12.",
+      "image": "gorseller/tytGeometri/ikizkenar-18.png",
+      "imageQuestion": "Şekilde D, E, F kenarların orta noktalarıdır. ABC'nin alanı 48 cm² olduğuna göre boyalı alan kaç cm²'dir?"
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "İkizkenar ve Eşkenar Üçgen Bağıntıları",
-      "question": "Tepe açısı 180−55−55=70°. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "|AB| = |AC| olan ABC üçgeninde D noktası [BC], E noktası [AC] üzerindedir ve |AD| = |AE|'dir. m(BAD) = 30°'dir.\nBuna göre m(EDC) kaç derecedir?",
       "options": [
-        "125°",
-        "70°",
-        "55°",
-        "60°",
-        "110°"
+        "10",
+        "15",
+        "20",
+        "25",
+        "30"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Tepe açısı 180−55−55=70°."
+      "solution": "m(EDC) = x ise m(AED) = C+x = m(ADE). m(ADC) = C+2x = B+30 ve B = C olduğundan x = 15.",
+      "image": "gorseller/tytGeometri/ikizkenar-19.png",
+      "imageQuestion": "Şekilde |AB| = |AC|, |AD| = |AE| ve m(BAD) = 30° olduğuna göre m(EDC) kaç derecedir?"
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "İkizkenar ve Eşkenar Üçgen Bağıntıları",
-      "question": "En az iki kenarı eşit olma tanımına göre eşkenar üçgen aynı zamanda özel bir ikizkenar üçgendir. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Bir kenarı 12 metre olan eşkenar üçgen biçimindeki bahçenin çevresine, köşelere de gelmek üzere 2'şer metre aralıklarla direk dikilecektir.\nKaç direk gerekir?",
       "options": [
-        "Geniş açılı üçgen",
-        "Çeşitkenar üçgen",
-        "Dörtgen",
-        "İkizkenar üçgen",
-        "Dik üçgen"
+        "13",
+        "15",
+        "16",
+        "18",
+        "21"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "En az iki kenarı eşit olma tanımına göre eşkenar üçgen aynı zamanda özel bir ikizkenar üçgendir."
+      "solution": "Çevre 36 m'dir. Kapalı şekilde direk sayısı aralık sayısına eşittir: 36/2 = 18."
     }
   ]
 }

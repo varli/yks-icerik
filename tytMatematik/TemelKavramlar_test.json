@@ -11,321 +11,321 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Temel Kavramlar",
-      "question": "Aşağıdakilerden hangisi doğal sayıdır?",
+      "question": "a, b ve c birbirinden farklı pozitif tam sayılardır.\na + b + c = 12 olduğuna göre a en çok kaç olabilir?",
       "options": [
-        "1/2",
-        "√2",
-        "-1/4",
-        "0",
-        "-3"
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "0 doğal sayılar kümesindedir."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "a'nın en büyük olması için b ve c en küçük farklı değerleri almalıdır: 1 ve 2. a = 12−3 = 9."
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Temel Kavramlar",
-      "question": "En küçük pozitif tam sayı kaçtır?",
+      "question": "a ve b pozitif tam sayılardır.\na · b = 36 olduğuna göre a + b toplamı en az kaç olabilir?",
       "options": [
-        "Yoktur",
-        "1",
-        "0",
-        "-1",
-        "2"
+        "10",
+        "12",
+        "13",
+        "15",
+        "20"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Pozitif tam sayılar 1,2,3,... şeklindedir."
+      "solution": "Çarpımı sabit olan iki sayının toplamı, sayılar birbirine yaklaştıkça azalır: 6+6 = 12."
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Temel Kavramlar",
-      "question": "İki tek sayının toplamı her zaman nasıldır?",
+      "question": "a ve b pozitif tam sayılardır.\na + b = 15 olduğuna göre a · b çarpımı en çok kaç olabilir?",
       "options": [
-        "Tektir",
-        "Negatiftir",
-        "Asaldır",
-        "Sıfırdır",
-        "Çifttir"
+        "44",
+        "50",
+        "54",
+        "56",
+        "60"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Tek+tek=çift."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Toplamı sabit olan sayıların çarpımı, sayılar birbirine yakınken en büyüktür: 7·8 = 56."
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "Temel Kavramlar",
-      "question": "Bir çift sayı ile bir tek sayının çarpımı nasıldır?",
+      "question": "n bir tam sayı olduğuna göre aşağıdakilerden hangisi her zaman tek sayıdır?",
       "options": [
-        "Her zaman negatiftir",
-        "Belirsizdir",
-        "Çifttir",
-        "Tektir",
-        "Asaldır"
+        "n + 1",
+        "3n",
+        "2n + 5",
+        "n² + 1",
+        "5n + 2"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Çarpanlardan biri çiftse çarpım çifttir."
+      "solution": "2n her zaman çifttir; çift ile 5'in toplamı tektir. Diğerleri n'nin tek veya çift olmasına göre değişir."
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "Temel Kavramlar",
-      "question": "Aşağıdakilerden hangisi asal sayıdır?",
+      "question": "x tek, y çift tam sayı olduğuna göre\nI. x + y\nII. x · y + 1\nIII. x² + y\nifadelerinden hangileri her zaman tek sayıdır?",
       "options": [
-        "13",
-        "1",
-        "9",
-        "15",
-        "21"
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "13 yalnızca 1 ve 13'e bölünür."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Tek+çift tektir. x·y çift olduğundan 1 fazlası tektir. x² tek, y çift olduğundan toplam tektir."
     },
     {
       "id": 6,
       "difficulty": "easy",
       "category": "Temel Kavramlar",
-      "question": "Konu tekrarı: Aşağıdakilerden hangisi doğal sayıdır?",
+      "question": "a < 0 < b olduğuna göre aşağıdakilerden hangisi her zaman pozitiftir?",
       "options": [
-        "√2",
-        "-1/4",
-        "0",
-        "-3",
-        "1/2"
+        "b − a",
+        "a + b",
+        "a · b",
+        "a − b",
+        "a/b"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "0 doğal sayılar kümesindedir."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "−a pozitiftir; b − a = b + (−a) iki pozitif sayının toplamıdır. a+b'nin işareti sayılara bağlıdır."
     },
     {
       "id": 7,
       "difficulty": "medium",
       "category": "Temel Kavramlar",
-      "question": "Konu tekrarı: En küçük pozitif tam sayı kaçtır?",
+      "question": "Ardışık beş tek doğal sayının toplamı 85'tir.\nBuna göre bu sayıların en büyüğü kaçtır?",
       "options": [
-        "1",
-        "0",
-        "-1",
-        "2",
-        "Yoktur"
+        "17",
+        "19",
+        "21",
+        "23",
+        "25"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Pozitif tam sayılar 1,2,3,... şeklindedir."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Ortadaki sayı 85/5 = 17'dir. Sayılar 13, 15, 17, 19, 21'dir."
     },
     {
       "id": 8,
       "difficulty": "medium",
       "category": "Temel Kavramlar",
-      "question": "Konu tekrarı: İki tek sayının toplamı her zaman nasıldır?",
+      "question": "Üç basamaklı en küçük tek doğal sayı ile iki basamaklı en büyük çift doğal sayının farkı kaçtır?",
       "options": [
-        "Negatiftir",
-        "Asaldır",
-        "Sıfırdır",
-        "Çifttir",
-        "Tektir"
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Tek+tek=çift."
+      "solution": "101 − 98 = 3."
     },
     {
       "id": 9,
       "difficulty": "medium",
       "category": "Temel Kavramlar",
-      "question": "Konu tekrarı: Bir çift sayı ile bir tek sayının çarpımı nasıldır?",
+      "question": "x ve y asal sayılardır.\nx + y = 25 olduğuna göre x · y çarpımı kaçtır?",
       "options": [
-        "Belirsizdir",
-        "Çifttir",
-        "Tektir",
-        "Asaldır",
-        "Her zaman negatiftir"
+        "14",
+        "30",
+        "46",
+        "66",
+        "84"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Çarpanlardan biri çiftse çarpım çifttir."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Toplam tek olduğundan sayılardan biri çift asal olan 2'dir. Diğeri 23, çarpım 46'dır."
     },
     {
       "id": 10,
       "difficulty": "medium",
       "category": "Temel Kavramlar",
-      "question": "Konu tekrarı: Aşağıdakilerden hangisi asal sayıdır?",
+      "question": "a, b, c pozitif tam sayılar olmak üzere a · b = 12 ve b · c = 18'dir.\nBuna göre a + b + c toplamı en az kaçtır?",
       "options": [
-        "1",
-        "9",
-        "15",
-        "21",
-        "13"
+        "4",
+        "6",
+        "8",
+        "10",
+        "11"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "13 yalnızca 1 ve 13'e bölünür."
+      "solution": "b, 12 ve 18'in ortak bölenidir: 1, 2, 3, 6. b = 6 için a = 2, c = 3 ve toplam 11 olur."
     },
     {
       "id": 11,
       "difficulty": "medium",
       "category": "Temel Kavramlar",
-      "question": "Hızlı kontrol: Aşağıdakilerden hangisi doğal sayıdır?",
+      "question": "12 − 8 : 4 · (3 − 5) işleminin sonucu kaçtır?",
       "options": [
-        "-1/4",
-        "0",
-        "-3",
-        "1/2",
-        "√2"
+        "−2",
+        "2",
+        "8",
+        "13",
+        "16"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "0 doğal sayılar kümesindedir."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Önce parantez: 3−5 = −2. Sonra 8:4 = 2 ve 2·(−2) = −4. 12−(−4) = 16."
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Temel Kavramlar",
-      "question": "Hızlı kontrol: En küçük pozitif tam sayı kaçtır?",
+      "question": "Bir yarışmada her turda yarışmacıların yarısı elenmekte, en sonunda tek yarışmacı kalmaktadır.\nYarışmaya 64 kişi katıldığına göre yarışma kaç tur sürmüştür?",
       "options": [
-        "0",
-        "-1",
-        "2",
-        "Yoktur",
-        "1"
+        "6",
+        "7",
+        "8",
+        "32",
+        "33"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Pozitif tam sayılar 1,2,3,... şeklindedir."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "64 → 32 → 16 → 8 → 4 → 2 → 1: 6 tur."
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Temel Kavramlar",
-      "question": "Hızlı kontrol: İki tek sayının toplamı her zaman nasıldır?",
+      "question": "1 + 2 + 3 + … + n = 210 olduğuna göre n kaçtır?",
       "options": [
-        "Asaldır",
-        "Sıfırdır",
-        "Çifttir",
-        "Tektir",
-        "Negatiftir"
+        "17",
+        "18",
+        "19",
+        "20",
+        "21"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Tek+tek=çift."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "n(n+1)/2 = 210 ise n(n+1) = 420 = 20·21, n = 20."
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Temel Kavramlar",
-      "question": "Hızlı kontrol: Bir çift sayı ile bir tek sayının çarpımı nasıldır?",
+      "question": "4'ten 40'a kadar olan (4 ve 40 dâhil) çift sayıların toplamı kaçtır?",
       "options": [
-        "Çifttir",
-        "Tektir",
-        "Asaldır",
-        "Her zaman negatiftir",
-        "Belirsizdir"
+        "396",
+        "418",
+        "420",
+        "440",
+        "456"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Çarpanlardan biri çiftse çarpım çifttir."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Terim sayısı (40−4)/2+1 = 19, ortalama 22'dir: 19·22 = 418."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Temel Kavramlar",
-      "question": "Hızlı kontrol: Aşağıdakilerden hangisi asal sayıdır?",
+      "question": "x, y ve z gerçel sayılar olmak üzere x · y < 0, y · z > 0 ve z < 0'dır.\nBuna göre x, y ve z'nin işaretleri sırasıyla hangisidir?",
       "options": [
-        "9",
-        "15",
-        "21",
-        "13",
-        "1"
+        "−, −, −",
+        "+, −, −",
+        "−, +, −",
+        "+, +, −",
+        "−, +, +"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "13 yalnızca 1 ve 13'e bölünür."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "z negatif ve y·z pozitif olduğundan y negatiftir. x·y negatif olduğundan x pozitiftir."
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Temel Kavramlar",
-      "question": "TYT alıştırması: Aşağıdakilerden hangisi doğal sayıdır?",
+      "question": "Bir sayının 3 katının 5 eksiği, aynı sayının 7 fazlasına eşittir.\nBu sayının karesi kaçtır?",
       "options": [
-        "0",
-        "-3",
-        "1/2",
-        "√2",
-        "-1/4"
+        "36",
+        "49",
+        "64",
+        "75",
+        "86"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "0 doğal sayılar kümesindedir."
+      "solution": "3x−5 = x+7 ise x = 6, karesi 36'dır."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Temel Kavramlar",
-      "question": "TYT alıştırması: En küçük pozitif tam sayı kaçtır?",
+      "question": "(n + 3)/(n − 1) ifadesini tam sayı yapan kaç farklı n tam sayısı vardır?",
       "options": [
-        "-1",
-        "2",
-        "Yoktur",
-        "1",
-        "0"
+        "6",
+        "8",
+        "9",
+        "10",
+        "11"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Pozitif tam sayılar 1,2,3,... şeklindedir."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "(n+3)/(n−1) = 1 + 4/(n−1). n−1, 4'ün böleni olmalıdır: ±1, ±2, ±4; toplam 6 değer."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Temel Kavramlar",
-      "question": "TYT alıştırması: İki tek sayının toplamı her zaman nasıldır?",
+      "question": "a, b ve c ardışık çift tam sayılardır ve a < b < c'dir.\nBuna göre (c − a) · (b − a) · (c − b) çarpımı kaçtır?",
       "options": [
-        "Sıfırdır",
-        "Çifttir",
-        "Tektir",
-        "Negatiftir",
-        "Asaldır"
+        "4",
+        "8",
+        "12",
+        "16",
+        "32"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Tek+tek=çift."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "c−a = 4, b−a = 2, c−b = 2 olduğundan çarpım 16'dır."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Temel Kavramlar",
-      "question": "TYT alıştırması: Bir çift sayı ile bir tek sayının çarpımı nasıldır?",
+      "question": "5! + 6! toplamı aşağıdakilerden hangisine eşittir?",
       "options": [
-        "Tektir",
-        "Asaldır",
-        "Her zaman negatiftir",
-        "Belirsizdir",
-        "Çifttir"
+        "11!",
+        "6 · 5!",
+        "2 · 6!",
+        "30 · 5!",
+        "7 · 5!"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Çarpanlardan biri çiftse çarpım çifttir."
+      "solution": "6! = 6·5! olduğundan toplam 5!(1+6) = 7·5! olur."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Temel Kavramlar",
-      "question": "TYT alıştırması: Aşağıdakilerden hangisi asal sayıdır?",
+      "question": "Aslı aklından bir sayı tutmuş; sayıyı 4 ile çarpıp 8 eklemiş, sonucu 2'ye bölüp aklındaki sayının 2 katını çıkarmıştır.\nAslı'nın bulduğu sonuç kaçtır?",
       "options": [
-        "15",
-        "21",
-        "13",
-        "1",
-        "9"
+        "2",
+        "4",
+        "6",
+        "8",
+        "10"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "13 yalnızca 1 ve 13'e bölünür."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "(4x+8)/2 − 2x = 2x+4−2x = 4. Sonuç tutulan sayıya bağlı değildir."
     }
   ]
 }

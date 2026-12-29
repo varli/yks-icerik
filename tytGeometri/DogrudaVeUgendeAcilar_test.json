@@ -11,321 +11,351 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Doğruda ve Üçgende Açılar",
-      "question": "Bir doğru açı kaç derecedir?",
+      "question": "Paralel d₁ ve d₂ doğruları bir k doğrusuyla kesilmektedir. Yöndeş iki açının ölçüleri (3x + 10)° ve (5x − 30)°'dir.\nBuna göre x kaçtır?",
       "options": [
-        "180°",
-        "90°",
-        "120°",
-        "270°",
-        "360°"
+        "20",
+        "25",
+        "30",
+        "35",
+        "40"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Doğru açı 180°'dir."
+      "solution": "Yöndeş açılar eşittir: 3x+10 = 5x−30 ise 2x = 40, x = 20.",
+      "image": "gorseller/tytGeometri/acilar-01.png",
+      "imageQuestion": "Şekilde d₁ // d₂ olduğuna göre x kaçtır?"
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Doğruda ve Üçgende Açılar",
-      "question": "Tümler iki açının toplamı kaç derecedir?",
+      "question": "Paralel iki doğrudan birinin üzerinde B, diğerinin üzerinde D noktası vardır. Doğruların arasındaki bir C noktası B ve D ile birleştirilmiştir. BC ve DC, doğrularla aynı yöne bakan 35° ve 45°lik dar açılar yapmaktadır.\nBuna göre m(BCD) kaç derecedir?",
       "options": [
-        "180°",
-        "360°",
-        "90°",
-        "45°",
-        "120°"
+        "60",
+        "70",
+        "80",
+        "90",
+        "100"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Tümler açıların toplamı 90°'dir."
+      "solution": "C'den doğrulara bir paralel çizilir; ters açılardan m(BCD) = 35+45 = 80 olur.",
+      "image": "gorseller/tytGeometri/acilar-02.png",
+      "imageQuestion": "Şekilde [BA // [DE olduğuna göre m(BCD) kaç derecedir?"
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Doğruda ve Üçgende Açılar",
-      "question": "Bütünler iki açının toplamı kaç derecedir?",
+      "question": "ABC üçgeninde |AB| = |AC| ve m(BAC) = 40°'dir. [AC] üzerinde |BD| = |BC| olacak biçimde bir D noktası alınıyor.\nBuna göre m(ABD) kaç derecedir?",
       "options": [
-        "90°",
-        "100°",
-        "270°",
-        "360°",
-        "180°"
+        "15",
+        "20",
+        "30",
+        "35",
+        "40"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Bütünler açıların toplamı 180°'dir."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Taban açıları 70°'dir. |BD| = |BC| ise m(BDC) = 70° ve m(DBC) = 40°. m(ABD) = 70−40 = 30.",
+      "image": "gorseller/tytGeometri/acilar-03.png",
+      "imageQuestion": "Şekilde |AB| = |AC|, |BD| = |BC| ve m(BAC) = 40° olduğuna göre m(ABD) kaç derecedir?"
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "Doğruda ve Üçgende Açılar",
-      "question": "Bir üçgenin iç açılar toplamı kaç derecedir?",
+      "question": "ABC üçgeninin [BC] kenarı C yönünde D noktasına kadar uzatılmıştır. m(ACD) = 125°, m(BAC) = (2x + 5)° ve m(ABC) = (3x)°'dir.\nBuna göre x kaçtır?",
       "options": [
-        "540°",
-        "180°",
-        "90°",
-        "270°",
-        "360°"
+        "16",
+        "18",
+        "20",
+        "22",
+        "24"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Her üçgenin iç açılar toplamı 180°'dir."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Dış açı, kendisine komşu olmayan iki iç açının toplamıdır: 5x+5 = 125, x = 24.",
+      "image": "gorseller/tytGeometri/acilar-04.png",
+      "imageQuestion": "Şekilde B, C ve D doğrusaldır. Verilenlere göre x kaçtır?"
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "Doğruda ve Üçgende Açılar",
-      "question": "Bir üçgende iki iç açı 50° ve 60° ise üçüncü açı kaç derecedir?",
+      "question": "ABC üçgeninde B ve C açılarının iç açıortayları I noktasında kesişmektedir. m(BAC) = 50°'dir.\nBuna göre m(BIC) kaç derecedir?",
       "options": [
-        "80°",
-        "90°",
-        "110°",
-        "70°",
-        "60°"
+        "115",
+        "120",
+        "130",
+        "135",
+        "140"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "180−50−60=70°."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "B+C = 130° ise yarıları toplamı 65°'dir: m(BIC) = 180−65 = 115.",
+      "image": "gorseller/tytGeometri/acilar-05.png",
+      "imageQuestion": "Şekilde [BI] ve [CI] açıortaydır. m(BAC) = 50° olduğuna göre m(BIC) kaç derecedir?"
     },
     {
       "id": 6,
       "difficulty": "easy",
       "category": "Doğruda ve Üçgende Açılar",
-      "question": "Bir üçgenin bir dış açısı, kendisine komşu olmayan iki iç açının hangi değerine eşittir?",
+      "question": "ABC üçgeninin [BC] kenarı C yönünde D'ye kadar uzatılmıştır. ABC açısının açıortayı ile ACD açısının açıortayı E noktasında kesişmektedir. m(BAC) = 64°'dir.\nBuna göre m(BEC) kaç derecedir?",
       "options": [
-        "Toplamına",
-        "Farkına",
-        "Çarpımına",
-        "Yarısına",
-        "Ortalamasına"
+        "18",
+        "22",
+        "26",
+        "30",
+        "32"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Üçgende dış açı teoremine göre dış açı iki uzak iç açının toplamıdır."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "m(ACD)−m(ABC) = 64°'dir. Yarıları farkı E açısını verir: 32.",
+      "image": "gorseller/tytGeometri/acilar-06.png",
+      "imageQuestion": "Şekilde [BE, ABC açısının; [CE, ACD açısının açıortayıdır. m(BAC) = 64° olduğuna göre m(BEC) kaç derecedir?"
     },
     {
       "id": 7,
       "difficulty": "medium",
       "category": "Doğruda ve Üçgende Açılar",
-      "question": "Bir üçgende iki iç açı 35° ve 75° ise üçüncü iç açı kaçtır?",
+      "question": "Akrep ve yelkovanı düzenli hareket eden bir saat 15.20'yi gösterirken akrep ile yelkovan arasındaki küçük açı kaç derecedir?",
       "options": [
-        "80°",
-        "110°",
-        "70°",
-        "60°",
-        "65°"
+        "5",
+        "10",
+        "15",
+        "20",
+        "30"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "180−35−75=70°."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Akrep 3·30+20·0,5 = 100°'de, yelkovan 20·6 = 120°'dedir. Fark 20."
     },
     {
       "id": 8,
       "difficulty": "medium",
       "category": "Doğruda ve Üçgende Açılar",
-      "question": "Ters açıların ölçüleri için hangisi doğrudur?",
+      "question": "Bir açının bütünleri, tümlerinin 4 katıdır.\nBu açı kaç derecedir?",
       "options": [
-        "Toplamı 90°'dir",
-        "Toplamı 180°'dir",
-        "Biri diğerinin iki katıdır",
-        "Her zaman 45°'dir",
-        "Eşittir"
+        "30",
+        "45",
+        "50",
+        "60",
+        "75"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Kesişen iki doğrunun oluşturduğu ters açılar eşittir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "180−x = 4(90−x) ise 3x = 180, x = 60."
     },
     {
       "id": 9,
       "difficulty": "medium",
       "category": "Doğruda ve Üçgende Açılar",
-      "question": "Paralel iki doğruyu kesen bir kesenin oluşturduğu yöndeş açılar nasıldır?",
+      "question": "ABC üçgeninin iç bölgesinde D noktası alınıyor. m(BAC) = 50°, m(ABD) = 20° ve m(ACD) = 30°'dir.\nBuna göre m(BDC) kaç derecedir?",
       "options": [
-        "İlişki yoktur",
-        "Eşittir",
-        "Bütünlerdir",
-        "Tümlerdir",
-        "Her zaman 90°'dir"
+        "70",
+        "80",
+        "90",
+        "100",
+        "110"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Paralel doğrularda yöndeş açılar eşittir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "[AD] uzatılırsa dış açılardan m(BDC) = 50+20+30 = 100 olur.",
+      "image": "gorseller/tytGeometri/acilar-09.png",
+      "imageQuestion": "Şekilde verilenlere göre m(BDC) kaç derecedir?"
     },
     {
       "id": 10,
       "difficulty": "medium",
       "category": "Doğruda ve Üçgende Açılar",
-      "question": "Bir üçgende bir dış açı 120°, uzak iç açılardan biri 50° ise diğer uzak iç açı kaçtır?",
+      "question": "Bir üçgenin iç açılarının ölçüleri 2, 3 ve 4 ile orantılıdır.\nBu üçgenin en büyük dış açısı kaç derecedir?",
       "options": [
-        "60°",
-        "80°",
-        "170°",
-        "70°",
-        "50°"
+        "120",
+        "130",
+        "140",
+        "150",
+        "160"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "120=50+x olduğundan x=70°."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "9k = 180 ise k = 20. En küçük iç açı 40° olduğundan en büyük dış açı 140°'dir."
     },
     {
       "id": 11,
       "difficulty": "medium",
       "category": "Doğruda ve Üçgende Açılar",
-      "question": "Doğru açı 180°'dir. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Düz bir zemine dik duran duvara bir merdiven yaslanmıştır. Merdiven zeminle 65°lik açı yapmaktadır.\nMerdivenin duvarla yaptığı açı kaç derecedir?",
       "options": [
-        "180°",
-        "90°",
-        "120°",
-        "270°",
-        "360°"
+        "25",
+        "35",
+        "45",
+        "115",
+        "125"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Doğru açı 180°'dir."
+      "solution": "Zemin, duvar ve merdiven bir dik üçgen oluşturur: 90−65 = 25.",
+      "image": "gorseller/tytGeometri/acilar-11.png",
+      "imageQuestion": "Şekilde [AB] merdiveni, dik duvara yaslanmıştır. Merdivenin duvarla yaptığı açı kaç derecedir?"
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Doğruda ve Üçgende Açılar",
-      "question": "Tümler açıların toplamı 90°'dir. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Bir ışın düz bir aynaya, aynayla 35°lik açı yapacak şekilde gelmekte ve aynı açıyla yansımaktadır.\nGelen ve yansıyan ışınlar arasındaki açı kaç derecedir?",
       "options": [
-        "180°",
-        "360°",
-        "90°",
-        "45°",
-        "120°"
+        "60",
+        "70",
+        "100",
+        "110",
+        "120"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Tümler açıların toplamı 90°'dir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Ayna üzerinde 180°lik açı oluşur: 180−35−35 = 110.",
+      "image": "gorseller/tytGeometri/acilar-12.png",
+      "imageQuestion": "Şekilde A noktasından gelen ışın, O noktasında aynadan eşit açıyla yansıyıp B'ye ulaşıyor. m(AOB) kaç derecedir?"
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Doğruda ve Üçgende Açılar",
-      "question": "Bütünler açıların toplamı 180°'dir. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "A, B, C noktaları doğrusaldır. m(ABD) = (3x)° ve m(DBC) = (x + 20)°'dir.\nBuna göre m(DBC) kaç derecedir?",
       "options": [
-        "90°",
-        "100°",
-        "270°",
-        "360°",
-        "180°"
+        "50",
+        "60",
+        "70",
+        "80",
+        "90"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Bütünler açıların toplamı 180°'dir."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "3x+x+20 = 180 ise x = 40; m(DBC) = 60. İstenenin x değil açı olduğuna dikkat edilmelidir.",
+      "image": "gorseller/tytGeometri/acilar-13.png",
+      "imageQuestion": "Şekilde A, B ve C doğrusaldır. Verilenlere göre m(DBC) kaç derecedir?"
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Doğruda ve Üçgende Açılar",
-      "question": "Her üçgenin iç açılar toplamı 180°'dir. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Üç doğru bir noktada kesişmektedir. Bu noktada oluşan ardışık altı açıdan yan yana ikisi 50° ve 60°'dir.\nBu iki açının hemen yanındaki açı kaç derecedir?",
       "options": [
-        "540°",
-        "180°",
-        "90°",
-        "270°",
-        "360°"
+        "30",
+        "40",
+        "50",
+        "60",
+        "70"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Her üçgenin iç açılar toplamı 180°'dir."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Bir doğru üzerindeki üç açının toplamı 180°'dir: 180−50−60 = 70.",
+      "image": "gorseller/tytGeometri/acilar-14.png",
+      "imageQuestion": "Şekilde üç doğru O noktasında kesişmektedir. x kaç derecedir?"
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Doğruda ve Üçgende Açılar",
-      "question": "180−50−60=70°. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "ABC üçgeninde D noktası [AB], E noktası [AC] üzerindedir ve [DE] // [BC]'dir. m(ADE) = 55° ve m(BAC) = 65°'dir.\nBuna göre m(ACB) kaç derecedir?",
       "options": [
-        "80°",
-        "90°",
-        "110°",
-        "70°",
-        "60°"
+        "55",
+        "60",
+        "65",
+        "70",
+        "75"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "180−50−60=70°."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Yöndeş açılardan m(ABC) = 55°. m(ACB) = 180−65−55 = 60.",
+      "image": "gorseller/tytGeometri/acilar-15.png",
+      "imageQuestion": "Şekilde [DE] // [BC] olduğuna göre m(ACB) kaç derecedir?"
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Doğruda ve Üçgende Açılar",
-      "question": "Üçgende dış açı teoremine göre dış açı iki uzak iç açının toplamıdır. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "ABC eşkenar üçgeni ile BCDE karesi, ortak [BC] kenarının farklı taraflarındadır.\nBuna göre m(BAE) kaç derecedir?",
       "options": [
-        "Toplamına",
-        "Farkına",
-        "Çarpımına",
-        "Yarısına",
-        "Ortalamasına"
+        "15",
+        "20",
+        "25",
+        "30",
+        "35"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Üçgende dış açı teoremine göre dış açı iki uzak iç açının toplamıdır."
+      "solution": "|AB| = |BE| ve m(ABE) = 60+90 = 150°'dir. Taban açıları (180−150)/2 = 15.",
+      "image": "gorseller/tytGeometri/acilar-16.png",
+      "imageQuestion": "Şekilde ABC eşkenar üçgen, BCDE karedir. m(BAE) kaç derecedir?"
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Doğruda ve Üçgende Açılar",
-      "question": "180−35−75=70°. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Bir üçgenin iç açılarının ölçüleri derece cinsinden ardışık çift tam sayılardır.\nBu üçgenin en büyük iç açısı kaç derecedir?",
       "options": [
-        "80°",
-        "110°",
-        "70°",
-        "60°",
-        "65°"
+        "58",
+        "60",
+        "62",
+        "64",
+        "66"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "180−35−75=70°."
+      "solution": "Ortadaki açı 180/3 = 60°'dir. Açılar 58, 60, 62."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Doğruda ve Üçgende Açılar",
-      "question": "Kesişen iki doğrunun oluşturduğu ters açılar eşittir. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "ABC üçgeninde [AH] yükseklik, [AN] açıortaydır. m(ABC) = 70° ve m(ACB) = 40°'dir.\nBuna göre m(HAN) kaç derecedir?",
       "options": [
-        "Toplamı 90°'dir",
-        "Toplamı 180°'dir",
-        "Biri diğerinin iki katıdır",
-        "Her zaman 45°'dir",
-        "Eşittir"
+        "10",
+        "15",
+        "20",
+        "25",
+        "30"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Kesişen iki doğrunun oluşturduğu ters açılar eşittir."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "m(BAC) = 70°, yarısı 35°. m(BAH) = 20° olduğundan m(HAN) = 35−20 = 15.",
+      "image": "gorseller/tytGeometri/acilar-18.png",
+      "imageQuestion": "Şekilde [AH] ⊥ [BC] ve [AN] açıortaydır. m(HAN) kaç derecedir?"
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Doğruda ve Üçgende Açılar",
-      "question": "Paralel doğrularda yöndeş açılar eşittir. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "ABC üçgeninde D, [BC] kenarının orta noktasıdır ve |AD| = |BD|'dir. m(ABC) = 35°'dir.\nBuna göre m(ACB) kaç derecedir?",
       "options": [
-        "İlişki yoktur",
-        "Eşittir",
-        "Bütünlerdir",
-        "Tümlerdir",
-        "Her zaman 90°'dir"
+        "45",
+        "55",
+        "65",
+        "70",
+        "80"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Paralel doğrularda yöndeş açılar eşittir."
+      "solution": "|AD| = |BD| = |DC| olduğundan A açısı 90°'dir: 90−35 = 55.",
+      "image": "gorseller/tytGeometri/acilar-19.png",
+      "imageQuestion": "Şekilde |AD| = |BD| = |DC| ve m(ABC) = 35° olduğuna göre m(ACB) kaç derecedir?"
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Doğruda ve Üçgende Açılar",
-      "question": "120=50+x olduğundan x=70°. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Bir robot 1 metre düz ilerleyip 40° sola dönmekte ve bu hareketi sürekli tekrarlamaktadır.\nRobot başladığı noktaya ilk kez ulaştığında toplam kaç metre yol almıştır?",
       "options": [
-        "60°",
-        "80°",
-        "170°",
-        "70°",
-        "50°"
+        "4",
+        "5",
+        "6",
+        "8",
+        "9"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "120=50+x olduğundan x=70°."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Dış açılar toplamı 360°'dir: 360/40 = 9 kenarlı düzgün çokgen çizer, 9 metre yol alır."
     }
   ]
 }

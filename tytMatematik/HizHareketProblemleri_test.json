@@ -11,321 +11,321 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Hız (Hareket) Problemleri",
-      "question": "60 km/sa hızla 3 saat giden araç kaç km yol alır?",
+      "question": "Bir araç A kentinden B kentine 60 km/sa, B'den A'ya aynı yoldan 90 km/sa sabit hızla gitmiştir.\nAracın gidiş ve dönüşteki ortalama hızı kaç km/sa'tir?",
       "options": [
-        "150",
-        "200",
-        "240",
-        "180",
-        "120"
+        "70",
+        "72",
+        "74",
+        "75",
+        "80"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Yol=hız·zaman=60·3=180 km."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Yol 180 km alınsın: gidiş 3, dönüş 2 saat. 360/5 = 72. Hızların ortalaması alınmaz."
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Hız (Hareket) Problemleri",
-      "question": "240 km yolu 4 saatte alan aracın ortalama hızı kaç km/saattir?",
+      "question": "Aralarında 420 km bulunan iki kentten saat 10.15'te birbirine doğru 80 km/sa ve 60 km/sa hızlarla iki araç yola çıkıyor.\nAraçlar saat kaçta karşılaşır?",
       "options": [
-        "120",
-        "60",
-        "40",
-        "50",
-        "80"
+        "12.45",
+        "13.00",
+        "13.15",
+        "13.30",
+        "13.45"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Hız=yol/zaman=240/4=60."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Aradaki uzaklık saatte 140 km azalır: 420/140 = 3 saat. 10.15 + 3 saat = 13.15."
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Hız (Hareket) Problemleri",
-      "question": "90 km/sa hızla 180 km yol kaç saatte alınır?",
+      "question": "Bir minibüs 60 km/sa hızla yola çıkmış, 1 saat sonra aynı yerden aynı yöne bir otomobil 90 km/sa hızla hareket etmiştir.\nOtomobil, minibüse yola çıktıktan kaç saat sonra yetişir?",
       "options": [
         "1",
         "1,5",
+        "2",
         "2,5",
-        "3",
-        "2"
+        "3"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Zaman=180/90=2 saat."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Arada 60 km vardır ve saatte 30 km kapanır: 60/30 = 2 saat."
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "Hız (Hareket) Problemleri",
-      "question": "Zıt yönlerde 50 ve 70 km/sa hızla uzaklaşan iki aracın bağıl hızı kaçtır?",
+      "question": "Uzunluğu 200 metre olan bir tren saniyede 20 metre hızla ilerlemektedir.\nBu tren 400 metre uzunluğundaki bir köprüyü tamamen kaç saniyede geçer?",
       "options": [
-        "70",
-        "3500",
-        "120",
+        "10",
         "20",
-        "50"
+        "25",
+        "30",
+        "40"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Zıt yönlerde hızlar toplanır: 50+70=120."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Trenin tamamının geçmesi için 200+400 = 600 metre yol almalıdır: 600/20 = 30 saniye."
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "Hız (Hareket) Problemleri",
-      "question": "Aynı yönde 80 ve 60 km/sa hızla giden araçların bağıl hızı kaçtır?",
+      "question": "Bir sürücü 240 km'lik yolu sabit hızla gitmektedir. Hızını 20 km/sa artırsaydı yolu 1 saat daha kısa sürede alacaktı.\nBuna göre sürücünün hızı kaç km/sa'tir?",
       "options": [
         "20",
+        "30",
         "40",
-        "60",
-        "80",
-        "140"
+        "50",
+        "60"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Aynı yönde hız farkı alınır: 80-60=20."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "240/v − 240/(v+20) = 1 denklemini v = 60 sağlar: 4 saat ve 3 saat."
     },
     {
       "id": 6,
       "difficulty": "easy",
       "category": "Hız (Hareket) Problemleri",
-      "question": "Konu tekrarı: 60 km/sa hızla 3 saat giden araç kaç km yol alır?",
+      "question": "Durgun suda hızı 12 km/sa olan bir kayık, akıntı hızı 3 km/sa olan bir nehirde 45 km uzaktaki iskeleye gidip geri dönmüştür.\nKayığın gidiş dönüşü toplam kaç saat sürmüştür?",
       "options": [
-        "200",
-        "240",
-        "180",
-        "120",
-        "150"
+        "6",
+        "7,5",
+        "8",
+        "9",
+        "10"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Yol=hız·zaman=60·3=180 km."
+      "solution": "Akıntı yönünde 15, akıntıya karşı 9 km/sa gider: 45/15 + 45/9 = 3+5 = 8 saat."
     },
     {
       "id": 7,
       "difficulty": "medium",
       "category": "Hız (Hareket) Problemleri",
-      "question": "Konu tekrarı: 240 km yolu 4 saatte alan aracın ortalama hızı kaç km/saattir?",
+      "question": "Çevresi 600 metre olan dairesel bir pistte iki koşucu, aynı noktadan aynı yönde saniyede 5 ve 3 metre hızlarla koşmaya başlıyor.\nHızlı koşucu diğerine ilk kez kaç saniye sonra yetişir?",
       "options": [
-        "60",
-        "40",
-        "50",
-        "80",
-        "120"
+        "300",
+        "600",
+        "680",
+        "760",
+        "840"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Hız=yol/zaman=240/4=60."
+      "solution": "Hızlı olanın bir tur (600 m) fark atması gerekir: 600/(5−3) = 300 saniye."
     },
     {
       "id": 8,
       "difficulty": "medium",
       "category": "Hız (Hareket) Problemleri",
-      "question": "Konu tekrarı: 90 km/sa hızla 180 km yol kaç saatte alınır?",
+      "question": "Zeynep duran bir yürüyen merdiveni yürüyerek 60 saniyede çıkmaktadır. Çalışan merdivende hiç yürümeden durduğunda ise 30 saniyede yukarı ulaşmaktadır.\nÇalışan merdivende aynı hızla yürürse kaç saniyede çıkar?",
       "options": [
-        "1,5",
-        "2,5",
-        "3",
-        "2",
-        "1"
+        "5",
+        "10",
+        "15",
+        "20",
+        "25"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Zaman=180/90=2 saat."
+      "solution": "Hızlar toplanır: 1/60+1/30 = 1/20. 20 saniyede çıkar."
     },
     {
       "id": 9,
       "difficulty": "medium",
       "category": "Hız (Hareket) Problemleri",
-      "question": "Konu tekrarı: Zıt yönlerde 50 ve 70 km/sa hızla uzaklaşan iki aracın bağıl hızı kaçtır?",
+      "question": "Bir araç bir yolun yarısını 40 km/sa, kalan yarısını 60 km/sa hızla giderek yolu 5 saatte tamamlamıştır.\nBuna göre yolun tamamı kaç km'dir?",
       "options": [
-        "3500",
+        "80",
         "120",
-        "20",
-        "50",
-        "70"
+        "200",
+        "240",
+        "250"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Zıt yönlerde hızlar toplanır: 50+70=120."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Yarısı x ise x/40+x/60 = 5, 5x/120 = 5, x = 120. Yol 240 km'dir."
     },
     {
       "id": 10,
       "difficulty": "medium",
       "category": "Hız (Hareket) Problemleri",
-      "question": "Konu tekrarı: Aynı yönde 80 ve 60 km/sa hızla giden araçların bağıl hızı kaçtır?",
+      "question": "A ve B kentlerinden birbirine doğru aynı anda 70 km/sa ve 50 km/sa hızlarla hareket eden iki araç arasında, 2 saat sonra 60 km uzaklık kalmıştır.\nAraçlar henüz karşılaşmadığına göre A ile B arası kaç km'dir?",
       "options": [
-        "40",
-        "60",
-        "80",
-        "140",
-        "20"
+        "280",
+        "300",
+        "360",
+        "400",
+        "440"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Aynı yönde hız farkı alınır: 80-60=20."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "2 saatte 2(70+50) = 240 km yol alınır. Kalan 60 km ile yol 300 km'dir."
     },
     {
       "id": 11,
       "difficulty": "medium",
       "category": "Hız (Hareket) Problemleri",
-      "question": "Hızlı kontrol: 60 km/sa hızla 3 saat giden araç kaç km yol alır?",
+      "question": "100 metrelik bir yarışta Ali bitişe ulaştığında Berk 80 metre koşmuştur.\nİkisi aynı hızlarla koşmak üzere Ali başlangıç çizgisinin 20 metre gerisinden başlarsa Ali bitişe geldiğinde Berk'in bitişe kaç metresi kalır?",
       "options": [
-        "240",
-        "180",
-        "120",
-        "150",
-        "200"
+        "0",
+        "2",
+        "4",
+        "5",
+        "20"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Yol=hız·zaman=60·3=180 km."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Hızların oranı 100/80 = 5/4'tür. Ali 120 metre koşarken Berk 96 metre koşar; 4 metresi kalır."
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Hız (Hareket) Problemleri",
-      "question": "Hızlı kontrol: 240 km yolu 4 saatte alan aracın ortalama hızı kaç km/saattir?",
+      "question": "Bir metro hattında ardışık istasyonlar arasındaki yolculuk 2 dakika sürmekte, tren her ara istasyonda 30 saniye beklemektedir.\nHatta ilk ve son dâhil 10 istasyon olduğuna göre ilk istasyondan hareket eden tren son istasyona kaç dakikada varır?",
       "options": [
-        "40",
-        "50",
-        "80",
-        "120",
-        "60"
+        "22",
+        "23",
+        "25",
+        "27",
+        "29"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Hız=yol/zaman=240/4=60."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "9 aralık 18 dakika sürer. 8 ara istasyonda 8·0,5 = 4 dakika beklenir. Toplam 22 dakikadır."
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Hız (Hareket) Problemleri",
-      "question": "Hızlı kontrol: 90 km/sa hızla 180 km yol kaç saatte alınır?",
+      "question": "Evden okula 4 km/sa hızla yürüyen Mina okula 10 dakika geç, 6 km/sa hızla yürüdüğünde ise 5 dakika erken varmaktadır.\nBuna göre ev ile okul arası kaç km'dir?",
       "options": [
+        "2",
         "2,5",
         "3",
-        "2",
-        "1",
-        "1,5"
+        "4",
+        "5"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Zaman=180/90=2 saat."
+      "solution": "Süre farkı 15 dakika = 1/4 saattir. d/4 − d/6 = d/12 = 1/4 ise d = 3 km."
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Hız (Hareket) Problemleri",
-      "question": "Hızlı kontrol: Zıt yönlerde 50 ve 70 km/sa hızla uzaklaşan iki aracın bağıl hızı kaçtır?",
+      "question": "72 km/sa hızla giden bir sürücü 3 saniye boyunca telefonuna bakmıştır.\nBu sürede araç yola bakılmadan kaç metre ilerlemiştir?",
       "options": [
-        "120",
+        "8",
         "20",
-        "50",
-        "70",
-        "3500"
+        "36",
+        "54",
+        "60"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Zıt yönlerde hızlar toplanır: 50+70=120."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "72 km/sa = 72000/3600 = 20 m/s'dir. 3 saniyede 60 metre gider."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Hız (Hareket) Problemleri",
-      "question": "Hızlı kontrol: Aynı yönde 80 ve 60 km/sa hızla giden araçların bağıl hızı kaçtır?",
+      "question": "Uzunlukları 150 ve 250 metre olan iki tren paralel raylarda zıt yönde saniyede 15 ve 25 metre hızlarla ilerliyor.\nÖn uçları karşılaştıktan kaç saniye sonra trenler birbirini tamamen geçer?",
       "options": [
-        "60",
-        "80",
-        "140",
+        "10",
+        "16",
         "20",
-        "40"
+        "24",
+        "28"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Aynı yönde hız farkı alınır: 80-60=20."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Trenler birbirine göre saniyede 40 metre ilerler; toplam 400 metre geçilir: 400/40 = 10 saniye."
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Hız (Hareket) Problemleri",
-      "question": "TYT alıştırması: 60 km/sa hızla 3 saat giden araç kaç km yol alır?",
+      "question": "Bir sürücünün yolculuk bilgileri şöyledir:\n08.00–10.00: 90 km/sa hızla yol\n10.00–11.00: mola\n11.00–13.00: 70 km/sa hızla yol\nMola da hesaba katıldığında yolculuğun ortalama hızı kaç km/sa'tir?",
       "options": [
-        "180",
-        "120",
-        "150",
-        "200",
-        "240"
+        "50",
+        "55",
+        "60",
+        "64",
+        "70"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Yol=hız·zaman=60·3=180 km."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Toplam yol 180+140 = 320 km, toplam süre 5 saattir: 320/5 = 64."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Hız (Hareket) Problemleri",
-      "question": "TYT alıştırması: 240 km yolu 4 saatte alan aracın ortalama hızı kaç km/saattir?",
+      "question": "Aralarında 12 km bulunan iki arkadaş 4 km/sa ve 2 km/sa hızla birbirine doğru yürürken, köpekleri 10 km/sa hızla ikisi arasında durmadan gidip gelmektedir.\nArkadaşlar karşılaşana kadar köpek toplam kaç km koşar?",
       "options": [
-        "50",
-        "80",
-        "120",
-        "60",
-        "40"
+        "16",
+        "20",
+        "24",
+        "30",
+        "34"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Hız=yol/zaman=240/4=60."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Arkadaşlar 12/6 = 2 saatte karşılaşır. Köpek bu sürede 2·10 = 20 km koşar."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Hız (Hareket) Problemleri",
-      "question": "TYT alıştırması: 90 km/sa hızla 180 km yol kaç saatte alınır?",
+      "question": "100 km'de 6 litre yakıt tüketen bir aracın deposunda 40 litre yakıt vardır.\nBu araç 450 km yol gittikten sonra deposunda kaç litre yakıt kalır?",
       "options": [
-        "3",
-        "2",
-        "1",
-        "1,5",
-        "2,5"
+        "13",
+        "14",
+        "27",
+        "28",
+        "29"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Zaman=180/90=2 saat."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "450 km'de 4,5·6 = 27 litre harcar. 40−27 = 13 litre kalır."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Hız (Hareket) Problemleri",
-      "question": "TYT alıştırması: Zıt yönlerde 50 ve 70 km/sa hızla uzaklaşan iki aracın bağıl hızı kaçtır?",
+      "question": "Hızlarının oranı 3/4 olan iki araç aynı yolu 2 saat farkla tamamlamaktadır.\nYavaş olan araç bu yolu kaç saatte tamamlar?",
       "options": [
-        "20",
-        "50",
-        "70",
-        "3500",
-        "120"
+        "3",
+        "4",
+        "6",
+        "7",
+        "8"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Zıt yönlerde hızlar toplanır: 50+70=120."
+      "solution": "Aynı yolda süreler hızlarla ters orantılıdır: 4k ve 3k. k = 2, yavaş araç 8 saatte alır."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Hız (Hareket) Problemleri",
-      "question": "TYT alıştırması: Aynı yönde 80 ve 60 km/sa hızla giden araçların bağıl hızı kaçtır?",
+      "question": "Bir navigasyon uygulaması 150 km uzaktaki hedefe bugünkü sabit hızla 2 saatte varılacağını göstermektedir.\nSürücü hızını %20 artırırsa yol kaç dakika kısalır?",
       "options": [
-        "80",
-        "140",
+        "15",
         "20",
-        "40",
-        "60"
+        "24",
+        "30",
+        "35"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Aynı yönde hız farkı alınır: 80-60=20."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Hız 75'ten 90 km/sa'e çıkar. 150/90 saat = 100 dakika sürer; 120−100 = 20 dakika kısalır."
     }
   ]
 }

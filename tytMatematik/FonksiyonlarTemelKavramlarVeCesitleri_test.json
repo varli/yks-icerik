@@ -11,321 +11,321 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
-      "question": "f(x)=2x+3 ise f(4) kaçtır?",
+      "question": "f(x) = 3x − 4 olduğuna göre f(5) − f(2) kaçtır?",
       "options": [
+        "1",
+        "3",
+        "7",
         "9",
-        "10",
-        "12",
-        "11",
-        "8"
+        "11"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "f(4)=2·4+3=11."
+      "solution": "f(5) = 11, f(2) = 2. Fark 9."
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
-      "question": "f(x)=x²-1 ise f(-3) kaçtır?",
+      "question": "f(2x + 1) = 4x + 5 olduğuna göre f(7) kaçtır?",
       "options": [
-        "10",
-        "8",
-        "-10",
-        "-8",
-        "2"
+        "15",
+        "17",
+        "19",
+        "33",
+        "35"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "f(-3)=9-1=8."
+      "solution": "2x+1 = 7 ise x = 3; f(7) = 12+5 = 17."
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
-      "question": "f(x)=x+5 ve f(a)=12 ise a kaçtır?",
+      "question": "f doğrusal bir fonksiyondur.\nf(1) = 5 ve f(3) = 11 olduğuna göre f(6) kaçtır?",
       "options": [
-        "5",
-        "6",
-        "8",
+        "15",
+        "16",
         "17",
-        "7"
+        "20",
+        "22"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "a+5=12 ⇒ a=7."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Eğim (11−5)/2 = 3; f(x) = 3x+2, f(6) = 20."
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
-      "question": "A={1,2,3}, B={a,b} için A'dan B'ye tanımlanabilecek fonksiyon sayısı kaçtır?",
+      "question": "f(x) = (a − 2)x + 7 fonksiyonu sabit fonksiyon olduğuna göre a + f(10) kaçtır?",
       "options": [
+        "7",
         "9",
         "12",
-        "8",
-        "5",
-        "6"
+        "17",
+        "20"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "|B|^|A|=2³=8."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "x'in katsayısı 0 olmalıdır: a = 2. f(10) = 7, toplam 9."
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
-      "question": "f(x)=3x-2 fonksiyonu için f(0) kaçtır?",
+      "question": "f(x) = (m − 1)x + n + 3 fonksiyonu birim fonksiyon olduğuna göre m + n kaçtır?",
       "options": [
-        "-2",
-        "0",
-        "1",
-        "2",
-        "3"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "f(0)=3·0-2=-2."
-    },
-    {
-      "id": 6,
-      "difficulty": "easy",
-      "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
-      "question": "Konu tekrarı: f(x)=2x+3 ise f(4) kaçtır?",
-      "options": [
-        "10",
-        "12",
-        "11",
-        "8",
-        "9"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "f(4)=2·4+3=11."
-    },
-    {
-      "id": 7,
-      "difficulty": "medium",
-      "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
-      "question": "Konu tekrarı: f(x)=x²-1 ise f(-3) kaçtır?",
-      "options": [
-        "8",
-        "-10",
-        "-8",
-        "2",
-        "10"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "f(-3)=9-1=8."
-    },
-    {
-      "id": 8,
-      "difficulty": "medium",
-      "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
-      "question": "Konu tekrarı: f(x)=x+5 ve f(a)=12 ise a kaçtır?",
-      "options": [
-        "6",
-        "8",
-        "17",
-        "7",
-        "5"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "a+5=12 ⇒ a=7."
-    },
-    {
-      "id": 9,
-      "difficulty": "medium",
-      "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
-      "question": "Konu tekrarı: A={1,2,3}, B={a,b} için A'dan B'ye tanımlanabilecek fonksiyon sayısı kaçtır?",
-      "options": [
-        "12",
-        "8",
-        "5",
-        "6",
-        "9"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "|B|^|A|=2³=8."
-    },
-    {
-      "id": 10,
-      "difficulty": "medium",
-      "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
-      "question": "Konu tekrarı: f(x)=3x-2 fonksiyonu için f(0) kaçtır?",
-      "options": [
-        "0",
-        "1",
-        "2",
-        "3",
-        "-2"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "f(0)=3·0-2=-2."
-    },
-    {
-      "id": 11,
-      "difficulty": "medium",
-      "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
-      "question": "Hızlı kontrol: f(x)=2x+3 ise f(4) kaçtır?",
-      "options": [
-        "12",
-        "11",
-        "8",
-        "9",
-        "10"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "f(4)=2·4+3=11."
-    },
-    {
-      "id": 12,
-      "difficulty": "medium",
-      "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
-      "question": "Hızlı kontrol: f(x)=x²-1 ise f(-3) kaçtır?",
-      "options": [
-        "-10",
-        "-8",
-        "2",
-        "10",
-        "8"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "f(-3)=9-1=8."
-    },
-    {
-      "id": 13,
-      "difficulty": "medium",
-      "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
-      "question": "Hızlı kontrol: f(x)=x+5 ve f(a)=12 ise a kaçtır?",
-      "options": [
-        "8",
-        "17",
-        "7",
-        "5",
-        "6"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "a+5=12 ⇒ a=7."
-    },
-    {
-      "id": 14,
-      "difficulty": "medium",
-      "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
-      "question": "Hızlı kontrol: A={1,2,3}, B={a,b} için A'dan B'ye tanımlanabilecek fonksiyon sayısı kaçtır?",
-      "options": [
-        "8",
-        "5",
-        "6",
-        "9",
-        "12"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "|B|^|A|=2³=8."
-    },
-    {
-      "id": 15,
-      "difficulty": "hard",
-      "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
-      "question": "Hızlı kontrol: f(x)=3x-2 fonksiyonu için f(0) kaçtır?",
-      "options": [
-        "1",
-        "2",
-        "3",
-        "-2",
-        "0"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "f(0)=3·0-2=-2."
-    },
-    {
-      "id": 16,
-      "difficulty": "hard",
-      "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
-      "question": "TYT alıştırması: f(x)=2x+3 ise f(4) kaçtır?",
-      "options": [
-        "11",
-        "8",
-        "9",
-        "10",
-        "12"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "f(4)=2·4+3=11."
-    },
-    {
-      "id": 17,
-      "difficulty": "hard",
-      "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
-      "question": "TYT alıştırması: f(x)=x²-1 ise f(-3) kaçtır?",
-      "options": [
-        "-8",
-        "2",
-        "10",
-        "8",
-        "-10"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "f(-3)=9-1=8."
-    },
-    {
-      "id": 18,
-      "difficulty": "hard",
-      "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
-      "question": "TYT alıştırması: f(x)=x+5 ve f(a)=12 ise a kaçtır?",
-      "options": [
-        "17",
-        "7",
-        "5",
-        "6",
-        "8"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "a+5=12 ⇒ a=7."
-    },
-    {
-      "id": 19,
-      "difficulty": "hard",
-      "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
-      "question": "TYT alıştırması: A={1,2,3}, B={a,b} için A'dan B'ye tanımlanabilecek fonksiyon sayısı kaçtır?",
-      "options": [
-        "5",
-        "6",
-        "9",
-        "12",
-        "8"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "|B|^|A|=2³=8."
-    },
-    {
-      "id": 20,
-      "difficulty": "hard",
-      "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
-      "question": "TYT alıştırması: f(x)=3x-2 fonksiyonu için f(0) kaçtır?",
-      "options": [
-        "2",
-        "3",
-        "-2",
+        "−3",
+        "−2",
+        "−1",
         "0",
         "1"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "f(0)=3·0-2=-2."
+      "solution": "Birim fonksiyon f(x) = x'tir: m = 2, n = −3. Toplam −1."
+    },
+    {
+      "id": 6,
+      "difficulty": "easy",
+      "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
+      "question": "A = {1, 2, 3} kümesinden B = {a, b} kümesine kaç farklı fonksiyon tanımlanabilir?",
+      "options": [
+        "8",
+        "9",
+        "12",
+        "13",
+        "14"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Her elemanın 2 görüntü seçeneği vardır: 2³ = 8."
+    },
+    {
+      "id": 7,
+      "difficulty": "medium",
+      "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
+      "question": "A = {1, 2, 3} kümesinden B = {a, b, c, d} kümesine kaç farklı bire bir fonksiyon tanımlanabilir?",
+      "options": [
+        "12",
+        "18",
+        "24",
+        "64",
+        "81"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "4·3·2 = 24."
+    },
+    {
+      "id": 8,
+      "difficulty": "medium",
+      "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
+      "question": "Bir su deposunda 200 litre su vardır ve musluk dakikada 15 litre su boşaltmaktadır.\nDepodaki su miktarını gösteren fonksiyonda f(8) kaç litredir?",
+      "options": [
+        "70",
+        "80",
+        "95",
+        "120",
+        "130"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "f(t) = 200−15t ise f(8) = 80."
+    },
+    {
+      "id": 9,
+      "difficulty": "medium",
+      "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
+      "question": "f(x) çift fonksiyondur.\nf(3) = 4 olduğuna göre 2·f(−3) + f(3) kaçtır?",
+      "options": [
+        "−4",
+        "4",
+        "8",
+        "12",
+        "16"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Çift fonksiyonda f(−3) = f(3) = 4: 8+4 = 12."
+    },
+    {
+      "id": 10,
+      "difficulty": "medium",
+      "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
+      "question": "f(x) tek fonksiyondur.\nf(2) = 5 olduğuna göre f(−2) + 3·f(2) kaçtır?",
+      "options": [
+        "10",
+        "15",
+        "20",
+        "25",
+        "30"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Tek fonksiyonda f(−2) = −5: −5+15 = 10."
+    },
+    {
+      "id": 11,
+      "difficulty": "medium",
+      "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
+      "question": "f(x + 1) = f(x) + 3 ve f(1) = 2 olduğuna göre f(10) kaçtır?",
+      "options": [
+        "25",
+        "26",
+        "27",
+        "29",
+        "30"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "1'den 10'a 9 adım vardır: 2+9·3 = 29."
+    },
+    {
+      "id": 12,
+      "difficulty": "medium",
+      "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
+      "question": "x < 2 iken f(x) = x + 5, x ≥ 2 iken f(x) = 3x − 1'dir.\nBuna göre f(0) + f(2) kaçtır?",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "f(0) = 5, f(2) = 5. Toplam 10."
+    },
+    {
+      "id": 13,
+      "difficulty": "medium",
+      "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
+      "question": "f : A → B, f(x) = 2x + 1 fonksiyonu veriliyor.\nA = {0, 1, 2, 3} olduğuna göre görüntü kümesinin elemanları toplamı kaçtır?",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Görüntüler 1, 3, 5, 7: toplam 16."
+    },
+    {
+      "id": 14,
+      "difficulty": "medium",
+      "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
+      "question": "f(x) = x² − 6x + 1 olduğuna göre f(a) = f(1) eşitliğini sağlayan 1'den farklı a değeri kaçtır?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "f(1) = −4. a²−6a+5 = 0 ise a = 1 veya a = 5."
+    },
+    {
+      "id": 15,
+      "difficulty": "hard",
+      "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
+      "question": "f(x) = 1/(x − 3) fonksiyonunun gerçel sayılardaki en geniş tanım kümesinde hangi sayı yoktur?",
+      "options": [
+        "−4",
+        "−3",
+        "0",
+        "1",
+        "3"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Paydayı 0 yapan x = 3 tanım kümesinden çıkarılır."
+    },
+    {
+      "id": 16,
+      "difficulty": "hard",
+      "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
+      "question": "Bir kargo firması ilk 2 kg için 90 TL, sonraki her kg için 25 TL ücret almaktadır.\n7 kg'lık bir kargonun ücreti kaç TL'dir?",
+      "options": [
+        "125",
+        "150",
+        "175",
+        "190",
+        "215"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "f(x) = 90+25(x−2): f(7) = 90+125 = 215."
+    },
+    {
+      "id": 17,
+      "difficulty": "hard",
+      "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
+      "question": "f(x) + f(x + 1) = 4x + 6 ve f(2) = 5 olduğuna göre f(4) kaçtır?",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "13"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "x = 2: 5+f(3) = 14, f(3) = 9. x = 3: 9+f(4) = 18, f(4) = 9."
+    },
+    {
+      "id": 18,
+      "difficulty": "hard",
+      "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
+      "question": "f(x) = 2x + a fonksiyonunda f(a) = 12 olduğuna göre a kaçtır?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "2a+a = 12 ise a = 4."
+    },
+    {
+      "id": 19,
+      "difficulty": "hard",
+      "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
+      "question": "A = {1, 2, 3, 4} olmak üzere f : A → A fonksiyonu bire bir ve örtendir.\nf(1) + f(2) + f(3) = 8 olduğuna göre f(4) kaçtır?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Görüntülerin toplamı 1+2+3+4 = 10'dur: f(4) = 2."
+    },
+    {
+      "id": 20,
+      "difficulty": "hard",
+      "category": "Fonksiyonlar - Temel Kavramlar ve Çeşitleri",
+      "question": "f(x · y) = f(x) + f(y) ve f(2) = 3 olduğuna göre f(8) kaçtır?",
+      "options": [
+        "9",
+        "12",
+        "18",
+        "27",
+        "30"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "f(8) = f(2)+f(2)+f(2) = 9."
     }
   ]
 }

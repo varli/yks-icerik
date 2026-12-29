@@ -11,321 +11,349 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Üçgende Açıortay ve Kenarortay Bağıntıları",
-      "question": "Üçgende bir köşe açısını iki eşit parçaya bölen doğru parçasına ne denir?",
+      "question": "ABC üçgeninde [AN] iç açıortaydır (N, [BC] üzerinde). |AB| = 6 cm, |AC| = 9 cm ve |BC| = 10 cm'dir.\nBuna göre |BN| kaç cm'dir?",
       "options": [
-        "Açıortay",
-        "Kenarortay",
-        "Yükseklik",
-        "Orta taban",
-        "Kiriş"
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Açıortay bir köşe açısını iki eşit açıya ayırır."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Açıortay teoremi: |BN|/|NC| = 6/9 = 2/3. 5k = 10, k = 2, |BN| = 4.",
+      "image": "gorseller/tytGeometri/aciortay-01.png",
+      "imageQuestion": "Şekilde [AN] açıortay ve |BC| = 10 cm olduğuna göre |BN| kaç cm'dir?"
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Üçgende Açıortay ve Kenarortay Bağıntıları",
-      "question": "Bir köşeyi karşı kenarın orta noktasıyla birleştiren doğru parçasına ne denir?",
+      "question": "ABC üçgeninde A köşesindeki dış açının açıortayı, [BC]'nin C yönündeki uzantısını D noktasında kesiyor. |AB| = 6 cm, |AC| = 4 cm ve |BC| = 3 cm'dir.\nBuna göre |CD| kaç cm'dir?",
       "options": [
-        "Teğet",
-        "Kesen",
-        "Kenarortay",
-        "Açıortay",
-        "Yükseklik"
+        "5",
+        "6",
+        "8",
+        "9",
+        "10"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Kenarortay köşe ile karşı kenarın orta noktasını birleştirir."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Dış açıortay teoremi: |DB|/|DC| = 6/4. (x+3)/x = 3/2 ise x = 6.",
+      "image": "gorseller/tytGeometri/aciortay-02.png",
+      "imageQuestion": "Şekilde [AD], A köşesindeki dış açının açıortayıdır. |CD| kaç cm'dir?"
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Üçgende Açıortay ve Kenarortay Bağıntıları",
-      "question": "Üçgenin kenarortaylarının kesişim noktasına ne denir?",
+      "question": "G noktası ABC üçgeninin ağırlık merkezi, [AD] kenarortaydır. |AG| = 8 cm'dir.\nBuna göre |AD| kaç cm'dir?",
       "options": [
-        "Diklik merkezi",
-        "İçteğet merkezi",
-        "Çevrel çember merkezi",
-        "Odak",
-        "Ağırlık merkezi"
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Üç kenarortay ağırlık merkezinde kesişir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Ağırlık merkezi kenarortayı köşeden 2'ye 1 oranında böler: |GD| = 4, |AD| = 12.",
+      "image": "gorseller/tytGeometri/aciortay-03.png",
+      "imageQuestion": "Şekilde G ağırlık merkezi ve |AG| = 8 cm olduğuna göre |AD| kaç cm'dir?"
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "Üçgende Açıortay ve Kenarortay Bağıntıları",
-      "question": "Ağırlık merkezi bir kenarortayı köşeden itibaren hangi oranda böler?",
+      "question": "A açısı 90° olan ABC dik üçgeninde [BN], B açısının açıortayıdır (N, [AC] üzerinde). |AN| = 3 cm ve |BC| = 10 cm'dir.\nBNC üçgeninin alanı kaç cm²'dir?",
       "options": [
-        "3:2",
-        "2:1",
-        "1:1",
-        "3:1",
-        "1:2"
+        "15",
+        "18",
+        "24",
+        "30",
+        "33"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Ağırlık merkezi kenarortayı köşeye yakın parça:diğer parça=2:1 oranında böler."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Açıortay üzerindeki N, açının kollarına eşit uzaklıktadır: N'nin [BC]'ye uzaklığı 3. Alan 10·3/2 = 15.",
+      "image": "gorseller/tytGeometri/aciortay-04.png",
+      "imageQuestion": "Şekilde |AN| = 3 cm ve |BC| = 10 cm olduğuna göre boyalı üçgenin alanı kaç cm²'dir?"
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "Üçgende Açıortay ve Kenarortay Bağıntıları",
-      "question": "Bir üçgende açıortay karşı kenarı hangi oranda böler?",
+      "question": "ABC üçgeninde [AN] iç açıortaydır. |AB| = 6 cm, |AC| = 8 cm, |BN| = 3 cm ve |NC| = 4 cm'dir.\nBuna göre |AN| kaç cm'dir?",
       "options": [
-        "Açıların toplamı oranında",
-        "Alanların karesi oranında",
-        "Rastgele",
-        "Komşu kenarların uzunlukları oranında",
-        "Her zaman eşit"
+        "5",
+        "7",
+        "4√3",
+        "3√5",
+        "6"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "İç açıortay teoremine göre karşı kenar komşu kenarlar oranında bölünür."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Açıortay uzunluğu: |AN|² = |AB|·|AC| − |BN|·|NC| = 48−12 = 36, |AN| = 6.",
+      "image": "gorseller/tytGeometri/aciortay-05.png",
+      "imageQuestion": "Şekilde [AN] açıortaydır. |AN| kaç cm'dir?"
     },
     {
       "id": 6,
       "difficulty": "easy",
       "category": "Üçgende Açıortay ve Kenarortay Bağıntıları",
-      "question": "AB=6, AC=9 ve A açıortayı BC'yi BD ve DC olarak bölüyorsa BD/DC kaçtır?",
+      "question": "ABC üçgeninde |AB| = 7 cm, |AC| = 9 cm ve |BC| = 8 cm'dir.\n[BC]'ye ait kenarortayın uzunluğu kaç cm'dir?",
       "options": [
-        "2/3",
-        "1/2",
-        "3/2",
-        "2",
-        "3"
+        "6",
+        "8",
+        "5√2",
+        "7",
+        "3√5"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Açıortay teoremine göre BD/DC=AB/AC=6/9=2/3."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Kenarortay teoremi: 2V² = 7²+9²−8²/2 = 98, V = 7.",
+      "image": "gorseller/tytGeometri/aciortay-06.png",
+      "imageQuestion": "Şekilde |BD| = |DC| = 4 cm olduğuna göre |AD| kaç cm'dir?"
     },
     {
       "id": 7,
       "difficulty": "medium",
       "category": "Üçgende Açıortay ve Kenarortay Bağıntıları",
-      "question": "Bir üçgende üç iç açıortayın kesiştiği nokta neyin merkezidir?",
+      "question": "ABC üçgeninde [BD] ve [CE] kenarortayları birbirine diktir. |BD| = 9 cm ve |CE| = 12 cm'dir.\nBuna göre |BC| kaç cm'dir?",
       "options": [
-        "Diklik merkezinin",
-        "Kenarortay çemberinin",
-        "İçteğet çemberinin",
-        "Çevrel çemberin",
-        "Ağırlık merkezinin"
+        "10",
+        "12",
+        "15",
+        "16",
+        "17"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "İç açıortayların kesişimi içteğet çemberinin merkezidir."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Kesişim noktası G ağırlık merkezidir: |BG| = 6, |CG| = 8. |BC| = √(36+64) = 10.",
+      "image": "gorseller/tytGeometri/aciortay-07.png",
+      "imageQuestion": "Şekilde [BD] ve [CE] kenarortaydır, |BD| = 9 cm ve |CE| = 12 cm'dir. |BC| kaç cm'dir?"
     },
     {
       "id": 8,
       "difficulty": "medium",
       "category": "Üçgende Açıortay ve Kenarortay Bağıntıları",
-      "question": "Bir kenarortay üçgeni alan bakımından nasıl böler?",
+      "question": "G noktası, alanı 36 cm² olan ABC üçgeninin ağırlık merkezidir.\nBuna göre GBC üçgeninin alanı kaç cm²'dir?",
       "options": [
-        "1:2 oranında",
-        "1:3 oranında",
-        "Üçe eşit parçaya",
-        "Alanı bölmez",
-        "İki eşit alanlı üçgene"
+        "9",
+        "12",
+        "18",
+        "24",
+        "27"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Ortak yükseklik ve eşit tabanlar nedeniyle iki alan eşittir."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Ağırlık merkezi köşelere birleştirilince üçgen üç eşit alana ayrılır: 36/3 = 12.",
+      "image": "gorseller/tytGeometri/aciortay-08.png",
+      "imageQuestion": "Şekilde G, ağırlık merkezidir ve ABC'nin alanı 36 cm²'dir. Boyalı alan kaç cm²'dir?"
     },
     {
       "id": 9,
       "difficulty": "medium",
       "category": "Üçgende Açıortay ve Kenarortay Bağıntıları",
-      "question": "Kenarortay uzunluğunu hesaplamada kullanılan bağıntı hangi isimle de bilinir?",
+      "question": "A açısı 90° olan ABC dik üçgeninde G ağırlık merkezidir ve |BC| = 18 cm'dir.\nBuna göre |AG| kaç cm'dir?",
       "options": [
-        "Sinüs teoremi",
-        "Apollonius bağıntısı",
-        "Pisagor bağıntısı",
-        "Thales bağıntısı",
-        "Öklid yükseklik bağıntısı"
+        "1",
+        "3",
+        "4",
+        "6",
+        "9"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Kenarortay bağıntısı Apollonius teoremiyle ilişkilidir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Hipotenüse ait kenarortay hipotenüsün yarısıdır: |AD| = 9. |AG| = 9·2/3 = 6.",
+      "image": "gorseller/tytGeometri/aciortay-09.png",
+      "imageQuestion": "Şekilde G ağırlık merkezi ve |BC| = 18 cm olduğuna göre |AG| kaç cm'dir?"
     },
     {
       "id": 10,
       "difficulty": "medium",
       "category": "Üçgende Açıortay ve Kenarortay Bağıntıları",
-      "question": "Eşkenar üçgende bir köşeden karşı kenara çizilen doğru parçası için hangisi doğrudur?",
+      "question": "ABC üçgeninde [AN] iç açıortaydır. |AB| = 8 cm, |AC| = 12 cm ve ABC üçgeninin alanı 40 cm²'dir.\nBuna göre ABN üçgeninin alanı kaç cm²'dir?",
       "options": [
-        "Sadece açıortaydır",
-        "Hiçbiri değildir",
-        "Kenarla paraleldir",
-        "Hem açıortay hem kenarortaydır",
-        "Sadece kenarortaydır"
+        "13",
+        "15",
+        "16",
+        "18",
+        "20"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Eşkenar üçgende açıortay, kenarortay ve yükseklik aynı doğru parçasıdır."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Alanlar |BN|/|NC| = 8/12 = 2/3 oranındadır: 40·2/5 = 16.",
+      "image": "gorseller/tytGeometri/aciortay-10.png",
+      "imageQuestion": "Şekilde [AN] açıortay ve ABC'nin alanı 40 cm²'dir. Boyalı alan kaç cm²'dir?"
     },
     {
       "id": 11,
       "difficulty": "medium",
       "category": "Üçgende Açıortay ve Kenarortay Bağıntıları",
-      "question": "Açıortay bir köşe açısını iki eşit açıya ayırır. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Çevresi 24 cm olan bir üçgende iç açıortayların kesişim noktasının kenarlara uzaklığı 2 cm'dir.\nBu üçgenin alanı kaç cm²'dir?",
       "options": [
-        "Açıortay",
-        "Kenarortay",
-        "Yükseklik",
-        "Orta taban",
-        "Kiriş"
+        "24",
+        "36",
+        "48",
+        "54",
+        "60"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Açıortay bir köşe açısını iki eşit açıya ayırır."
+      "solution": "Alan = (çevre/2)·r = 12·2 = 24."
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Üçgende Açıortay ve Kenarortay Bağıntıları",
-      "question": "Kenarortay köşe ile karşı kenarın orta noktasını birleştirir. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Üçgen biçimindeki ince bir levha, ağırlık merkezinden tek bir çiviyle dengede tutulmaktadır. Çivinin A köşesine uzaklığı 10 cm'dir.\nÇivinin [BC] kenarının orta noktasına uzaklığı kaç cm'dir?",
       "options": [
-        "Teğet",
-        "Kesen",
-        "Kenarortay",
-        "Açıortay",
-        "Yükseklik"
+        "5",
+        "6",
+        "10",
+        "20",
+        "21"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Kenarortay köşe ile karşı kenarın orta noktasını birleştirir."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Ağırlık merkezinin köşeye uzaklığı, karşı kenarın orta noktasına uzaklığının 2 katıdır: 10/2 = 5."
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Üçgende Açıortay ve Kenarortay Bağıntıları",
-      "question": "Üç kenarortay ağırlık merkezinde kesişir. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "|AB| = |AC| = 15 cm ve |BC| = 18 cm olan ABC üçgeninin ağırlık merkezi G'dir.\nBuna göre |AG| kaç cm'dir?",
       "options": [
-        "Diklik merkezi",
-        "İçteğet merkezi",
-        "Çevrel çember merkezi",
-        "Odak",
-        "Ağırlık merkezi"
+        "2",
+        "4",
+        "6",
+        "8",
+        "10"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Üç kenarortay ağırlık merkezinde kesişir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "A'dan inen kenarortay aynı zamanda yüksekliktir: √(225−81) = 12. |AG| = 12·2/3 = 8."
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Üçgende Açıortay ve Kenarortay Bağıntıları",
-      "question": "Ağırlık merkezi kenarortayı köşeye yakın parça:diğer parça=2:1 oranında böler. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "ABC üçgeninin G ağırlık merkezinden [BC]'ye çizilen paralel, [AB]'yi E'de, [AC]'yi F'de kesiyor. |BC| = 15 cm'dir.\nBuna göre |EF| kaç cm'dir?",
       "options": [
-        "3:2",
-        "2:1",
-        "1:1",
-        "3:1",
-        "1:2"
+        "3,5",
+        "5",
+        "7,5",
+        "9",
+        "10"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Ağırlık merkezi kenarortayı köşeye yakın parça:diğer parça=2:1 oranında böler."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "AEF ile ABC benzerdir ve benzerlik oranı |AG|/|AD| = 2/3'tür: 15·2/3 = 10.",
+      "image": "gorseller/tytGeometri/aciortay-14.png",
+      "imageQuestion": "Şekilde G ağırlık merkezi, [EF] // [BC] ve |BC| = 15 cm'dir. |EF| kaç cm'dir?"
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Üçgende Açıortay ve Kenarortay Bağıntıları",
-      "question": "İç açıortay teoremine göre karşı kenar komşu kenarlar oranında bölünür. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "ABC üçgeninde A açısının açıortayına B'den dikme inilmiş, dikme ayağı D olmuştur. E noktası [BC]'nin orta noktasıdır. |AB| = 7 cm ve |AC| = 11 cm'dir.\nBuna göre |DE| kaç cm'dir?",
       "options": [
-        "Açıların toplamı oranında",
-        "Alanların karesi oranında",
-        "Rastgele",
-        "Komşu kenarların uzunlukları oranında",
-        "Her zaman eşit"
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "İç açıortay teoremine göre karşı kenar komşu kenarlar oranında bölünür."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "[BD] uzatılıp [AC]'yi F'de kessin: |AF| = 7, |FC| = 4. D ile E orta nokta olduğundan |DE| = 4/2 = 2.",
+      "image": "gorseller/tytGeometri/aciortay-15.png",
+      "imageQuestion": "Şekilde [AD] açıortay, [BD] ⊥ [AD] ve |BE| = |EC| olduğuna göre |DE| kaç cm'dir?"
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Üçgende Açıortay ve Kenarortay Bağıntıları",
-      "question": "Açıortay teoremine göre BD/DC=AB/AC=6/9=2/3. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "ABC üçgeninde [AN] iç açıortaydır (N, [BC] üzerinde). |AB| = 10 cm, |AC| = 15 cm, |BN| = (x + 1) cm ve |NC| = (x + 4) cm'dir.\nBuna göre |BC| kaç cm'dir?",
       "options": [
-        "2/3",
-        "1/2",
-        "3/2",
-        "2",
-        "3"
+        "12",
+        "15",
+        "20",
+        "23",
+        "26"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Açıortay teoremine göre BD/DC=AB/AC=6/9=2/3."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "(x+1)/(x+4) = 10/15 ise 3x+3 = 2x+8, x = 5. |BC| = 6+9 = 15."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Üçgende Açıortay ve Kenarortay Bağıntıları",
-      "question": "İç açıortayların kesişimi içteğet çemberinin merkezidir. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Kenar uzunlukları 4 cm, 6 cm ve 8 cm olan bir üçgenin kenarortaylarının uzunluklarının kareleri toplamı kaçtır?",
       "options": [
-        "Diklik merkezinin",
-        "Kenarortay çemberinin",
-        "İçteğet çemberinin",
-        "Çevrel çemberin",
-        "Ağırlık merkezinin"
+        "58",
+        "77",
+        "87",
+        "96",
+        "116"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "İç açıortayların kesişimi içteğet çemberinin merkezidir."
+      "solution": "Kenarortayların kareleri toplamı, kenarların kareleri toplamının 3/4'üdür: 116·3/4 = 87."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Üçgende Açıortay ve Kenarortay Bağıntıları",
-      "question": "Ortak yükseklik ve eşit tabanlar nedeniyle iki alan eşittir. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "ABC üçgeninde [AD] iç açıortaydır ve I, iç açıortayların kesişim noktasıdır. |AB| = 5 cm, |AC| = 7 cm ve |BC| = 6 cm'dir.\nBuna göre |AI|/|ID| oranı kaçtır?",
       "options": [
-        "1:2 oranında",
-        "1:3 oranında",
-        "Üçe eşit parçaya",
-        "Alanı bölmez",
-        "İki eşit alanlı üçgene"
+        "1",
+        "3",
+        "2",
+        "3/2",
+        "4/3"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Ortak yükseklik ve eşit tabanlar nedeniyle iki alan eşittir."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "|AI|/|ID| = (|AB|+|AC|)/|BC| = 12/6 = 2.",
+      "image": "gorseller/tytGeometri/aciortay-18.png",
+      "imageQuestion": "Şekilde [AD] ve [BI] açıortaydır. |AI|/|ID| oranı kaçtır?"
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Üçgende Açıortay ve Kenarortay Bağıntıları",
-      "question": "Kenarortay bağıntısı Apollonius teoremiyle ilişkilidir. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Dik kenarları |AB| = 6 cm ve |AC| = 8 cm olan ABC dik üçgeninde B açısının açıortayı [AC]'yi N noktasında kesiyor.\nBuna göre |AN| kaç cm'dir?",
       "options": [
-        "Sinüs teoremi",
-        "Apollonius bağıntısı",
-        "Pisagor bağıntısı",
-        "Thales bağıntısı",
-        "Öklid yükseklik bağıntısı"
+        "0,5",
+        "1",
+        "1,5",
+        "2",
+        "3"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Kenarortay bağıntısı Apollonius teoremiyle ilişkilidir."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "|BC| = 10. |AN|/|NC| = 6/10 = 3/5 ve toplam 8 olduğundan |AN| = 3.",
+      "image": "gorseller/tytGeometri/aciortay-19.png",
+      "imageQuestion": "Şekilde [BN] açıortay ve |AC| = 8 cm olduğuna göre |AN| kaç cm'dir?"
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Üçgende Açıortay ve Kenarortay Bağıntıları",
-      "question": "Eşkenar üçgende açıortay, kenarortay ve yükseklik aynı doğru parçasıdır. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Üç düz yolun oluşturduğu üçgen biçimindeki parka, üç yola da eşit uzaklıkta bir çeşme yapılacaktır.\nÇeşme üçgenin hangi doğrularının kesiştiği noktaya yapılmalıdır?",
       "options": [
-        "Sadece açıortaydır",
-        "Hiçbiri değildir",
-        "Kenarla paraleldir",
-        "Hem açıortay hem kenarortaydır",
-        "Sadece kenarortaydır"
+        "Kenarortaylarının",
+        "İç açıortaylarının",
+        "Yüksekliklerinin",
+        "Kenar orta dikmelerinin",
+        "Orta tabanlarının"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Eşkenar üçgende açıortay, kenarortay ve yükseklik aynı doğru parçasıdır."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Açıortay üzerindeki her nokta açının kollarına eşit uzaklıktadır. Kenar orta dikmelerin kesişimi ise köşelere eşit uzaklıktadır."
     }
   ]
 }

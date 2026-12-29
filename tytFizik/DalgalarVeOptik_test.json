@@ -171,161 +171,161 @@
       "id": 11,
       "difficulty": "medium",
       "category": "Dalgalar ve Optik",
-      "question": "Birim zamandaki titreşim sayısı frekanstır. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Periyodu 0,2 s olan bir dalganın frekansı kaç Hz'dir?",
       "options": [
-        "Hız",
-        "Frekans",
-        "Periyot",
-        "Genlik",
-        "Dalga boyu"
+        "0,2",
+        "5",
+        "2",
+        "20",
+        "0,5"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Birim zamandaki titreşim sayısı frekanstır."
+      "solution": "f = 1/T = 1/0,2 = 5 Hz."
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Dalgalar ve Optik",
-      "question": "Frekansın birimi hertz (Hz)'dir. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Aşağıdakilerden hangisi enine dalgadır?",
       "options": [
-        "Saniye",
-        "Newton",
-        "Joule",
-        "Hertz",
-        "Metre"
+        "Havadaki ses",
+        "Sıkıştırılan yaydaki boyuna atma",
+        "Depremin P dalgası",
+        "Işık",
+        "Su içindeki ses"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Frekansın birimi hertz (Hz)'dir."
+      "solution": "Işık, titreşimi yayılma doğrultusuna dik olan elektromanyetik bir dalgadır."
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Dalgalar ve Optik",
-      "question": "Temel dalga bağıntısı v=fλ'dır. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Bir dalga derin sudan sığ suya geçince frekansı ve dalga boyu nasıl değişir?",
       "options": [
-        "v=fλ",
-        "v=f/λ",
-        "v=λ/f",
-        "v=f+λ",
-        "v=f−λ"
+        "Frekans değişmez, dalga boyu azalır",
+        "Frekans azalır, dalga boyu değişmez",
+        "İkisi de artar",
+        "İkisi de azalır",
+        "Frekans artar, dalga boyu azalır"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Temel dalga bağıntısı v=fλ'dır."
+      "solution": "Frekansı kaynak belirler. Sığ suda hız azaldığından λ = v/f de azalır."
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Dalgalar ve Optik",
-      "question": "v=fλ=5×2=10 m/s. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Dalga boyu 4 m, frekansı 3 Hz olan dalganın yayılma hızı kaç m/s'dir?",
       "options": [
         "7",
-        "20",
-        "10",
-        "2.5",
-        "3"
+        "0,75",
+        "12",
+        "1,33",
+        "1"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "v=fλ=5×2=10 m/s."
+      "solution": "v = f·λ = 3×4 = 12 m/s."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Dalgalar ve Optik",
-      "question": "Yansıma kanununa göre gelme açısı yansıma açısına eşittir. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Işın düzlem ayna ile 30°'lik açı yapacak şekilde geliyor. Yansıma açısı kaç derecedir?",
       "options": [
-        "Toplamları 90°'dir",
-        "Biri diğerinin iki katıdır",
-        "Toplamları 180°'dir",
-        "İlişkisizdir",
-        "Eşittir"
+        "30",
+        "90",
+        "120",
+        "45",
+        "60"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Yansıma kanununa göre gelme açısı yansıma açısına eşittir."
+      "solution": "Gelme açısı yüzeyle değil normalle ölçülür: 90−30 = 60°; yansıma açısı buna eşittir."
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Dalgalar ve Optik",
-      "question": "Düzlem aynada görüntü ve cisim boyları eşittir. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Düzlem aynanın 2 m önünde duran kişi, aynadaki görüntüsünden kaç metre uzaktadır?",
       "options": [
-        "Uzaklığa göre değişir",
-        "Eşittir",
-        "Yarısıdır",
-        "İki katıdır",
-        "Her zaman küçüktür"
+        "2",
+        "4",
+        "1",
+        "6",
+        "0"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Düzlem aynada görüntü ve cisim boyları eşittir."
+      "solution": "Görüntü aynanın 2 m arkasında oluşur; aradaki uzaklık 2+2 = 4 m'dir."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Dalgalar ve Optik",
-      "question": "Düzlem aynanın görüntüsü sanaldır. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Araçların yan aynalarında görüş alanını genişletmek için hangi ayna kullanılır?",
       "options": [
-        "Ters gerçek",
-        "Noktasal",
-        "Daima küçültülmüş",
-        "Sanal",
-        "Gerçek"
+        "Çukur ayna",
+        "Düzlem ayna",
+        "Yarı saydam cam",
+        "Tümsek ayna",
+        "İnce kenarlı mercek"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Düzlem aynanın görüntüsü sanaldır."
+      "solution": "Tümsek ayna cisimleri küçük gösterir, daha geniş bir alanı görmeyi sağlar."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Dalgalar ve Optik",
-      "question": "Işığın ortam değiştirirken hız ve doğrultu değiştirmesi kırılmadır. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Su dolu bardaktaki kaşığın kırık gibi görünmesinin nedeni hangisidir?",
       "options": [
-        "Kırılma",
-        "Yansıma",
-        "Girişim",
-        "Kırınım",
-        "Rezonans"
+        "Işığın kırılması",
+        "Işığın suda soğurulması",
+        "Kaşığın genleşmesi",
+        "Suyun buharlaşması",
+        "Işığın camdan yansıması"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Işığın ortam değiştirirken hız ve doğrultu değiştirmesi kırılmadır."
+      "solution": "Işık sudan havaya geçerken doğrultu değiştirir; bu nedenle kaşığın suyun içindeki kısmı farklı yerde görünür."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Dalgalar ve Optik",
-      "question": "Sesin yayılması için maddesel ortam gerekir; bu nedenle mekanik dalgadır. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Yarasaların karanlıkta yönlerini bulmasında sesin hangi özelliğinden yararlanılır?",
       "options": [
-        "Işık",
-        "Boşlukta yayılan",
-        "Mekanik",
-        "Elektromanyetik",
-        "Yalnız enine"
+        "Boşlukta yayılmasından",
+        "Işığa dönüşmesinden",
+        "Engelden yansımasından",
+        "Renginin olmasından",
+        "Hızının sınırsız olmasından"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Sesin yayılması için maddesel ortam gerekir; bu nedenle mekanik dalgadır."
+      "solution": "Yarasa ultrasonik ses gönderir ve engelden dönen yankıyı değerlendirir; sonar da böyle çalışır."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Dalgalar ve Optik",
-      "question": "Ses mekanik dalga olduğu için boşlukta yayılamaz. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Sesin katı, sıvı ve gazlardaki hızı genel olarak nasıl sıralanır?",
       "options": [
-        "Evet, her zaman",
-        "Yalnız düşük frekansta",
-        "Yalnız yüksek frekansta",
-        "Sadece ışıkla birlikte",
-        "Hayır"
+        "Gaz > sıvı > katı",
+        "Sıvı > katı > gaz",
+        "Katı = sıvı = gaz",
+        "Gaz > katı > sıvı",
+        "Katı > sıvı > gaz"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Ses mekanik dalga olduğu için boşlukta yayılamaz."
+      "solution": "Titreşim, birbirine yakın ve sıkı bağlı taneciklerde daha hızlı iletilir."
     }
   ]
 }

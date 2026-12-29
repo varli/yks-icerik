@@ -11,321 +11,321 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Çarpanlara Ayırma",
-      "question": "x²-9 ifadesinin çarpanlara ayrılmış hâli nedir?",
+      "question": "x − y = 4 ve x + y = 9 olduğuna göre x² − y² kaçtır?",
       "options": [
-        "(x-3)²",
-        "(x+3)²",
-        "x(x-9)",
-        "(x-3)(x+3)",
-        "(x-9)(x+1)"
+        "18",
+        "36",
+        "45",
+        "65",
+        "74"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "İki kare farkı: x²-3²=(x-3)(x+3)."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "x²−y² = (x−y)(x+y) = 4·9 = 36."
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Çarpanlara Ayırma",
-      "question": "x²+5x ifadesinin çarpanlara ayrılmış hâli nedir?",
+      "question": "101² − 99² işleminin sonucu kaçtır?",
       "options": [
-        "(x+5)²",
-        "x(x+5)",
-        "x(x-5)",
-        "(x+1)(x+5)",
-        "x²(1+5)"
+        "200",
+        "300",
+        "400",
+        "404",
+        "800"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Ortak çarpan x parantezine alınır: x(x+5)."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "(101−99)(101+99) = 2·200 = 400."
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Çarpanlara Ayırma",
-      "question": "x²+6x+9 ifadesi hangisine eşittir?",
+      "question": "a + b = 7 ve a · b = 10 olduğuna göre a² + b² kaçtır?",
       "options": [
-        "(x-3)²",
-        "(x+9)(x+1)",
-        "x(x+6)+9",
-        "(x+6)²",
-        "(x+3)²"
+        "29",
+        "39",
+        "49",
+        "69",
+        "79"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Tam kare özdeşliği: x²+2·3x+3²=(x+3)²."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "a²+b² = (a+b)²−2ab = 49−20 = 29."
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "Çarpanlara Ayırma",
-      "question": "4x²-25 ifadesinin çarpanlarından biri hangisidir?",
+      "question": "x + 1/x = 5 olduğuna göre x² + 1/x² kaçtır?",
       "options": [
-        "2x-25",
-        "x+25",
-        "2x-5",
-        "4x-5",
-        "x-5"
+        "8",
+        "10",
+        "21",
+        "23",
+        "25"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "4x²-25=(2x-5)(2x+5)."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Karesi alınır: x²+2+1/x² = 25 ise sonuç 23."
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "Çarpanlara Ayırma",
-      "question": "x²-7x+12 ifadesinin çarpanlara ayrılmış hâli nedir?",
+      "question": "(x² − 9)/(x² + 3x) ifadesinin en sade hâli hangisidir?",
       "options": [
-        "(x-3)(x-4)",
-        "(x+3)(x+4)",
-        "(x-2)(x-6)",
-        "(x-1)(x-12)",
-        "(x+3)(x-4)"
+        "(x + 3)/x",
+        "−3/x",
+        "x − 3",
+        "(x − 3)/(x + 3)",
+        "(x − 3)/x"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Çarpımları 12, toplamları -7 olan sayılar -3 ve -4'tür."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "(x−3)(x+3)/(x(x+3)) = (x−3)/x."
     },
     {
       "id": 6,
       "difficulty": "easy",
       "category": "Çarpanlara Ayırma",
-      "question": "Konu tekrarı: x²-9 ifadesinin çarpanlara ayrılmış hâli nedir?",
+      "question": "Kenar uzunluğu a olan kare biçimindeki bir kartonun köşesinden kenar uzunluğu b olan bir kare kesilip atılmıştır.\nKalan alan 45 cm² ve a − b = 5 olduğuna göre a + b kaçtır?",
       "options": [
-        "(x+3)²",
-        "x(x-9)",
-        "(x-3)(x+3)",
-        "(x-9)(x+1)",
-        "(x-3)²"
+        "5",
+        "8",
+        "9",
+        "10",
+        "14"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "İki kare farkı: x²-3²=(x-3)(x+3)."
+      "solution": "a²−b² = (a−b)(a+b) = 45 ise a+b = 9."
     },
     {
       "id": 7,
       "difficulty": "medium",
       "category": "Çarpanlara Ayırma",
-      "question": "Konu tekrarı: x²+5x ifadesinin çarpanlara ayrılmış hâli nedir?",
+      "question": "x² + kx + 16 ifadesi bir tam kare olduğuna göre k'nin pozitif değeri kaçtır?",
       "options": [
-        "x(x+5)",
-        "x(x-5)",
-        "(x+1)(x+5)",
-        "x²(1+5)",
-        "(x+5)²"
+        "4",
+        "6",
+        "8",
+        "12",
+        "16"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Ortak çarpan x parantezine alınır: x(x+5)."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "(x+4)² = x²+8x+16 olduğundan k = 8."
     },
     {
       "id": 8,
       "difficulty": "medium",
       "category": "Çarpanlara Ayırma",
-      "question": "Konu tekrarı: x²+6x+9 ifadesi hangisine eşittir?",
+      "question": "x² − 5x − 14 ifadesinin çarpanlarından biri aşağıdakilerden hangisidir?",
       "options": [
-        "(x+9)(x+1)",
-        "x(x+6)+9",
-        "(x+6)²",
-        "(x+3)²",
-        "(x-3)²"
+        "x − 2",
+        "x + 7",
+        "x − 14",
+        "x + 1",
+        "x − 7"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Tam kare özdeşliği: x²+2·3x+3²=(x+3)²."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Çarpımı −14, toplamı −5 olan sayılar −7 ve 2'dir: (x−7)(x+2)."
     },
     {
       "id": 9,
       "difficulty": "medium",
       "category": "Çarpanlara Ayırma",
-      "question": "Konu tekrarı: 4x²-25 ifadesinin çarpanlarından biri hangisidir?",
+      "question": "ab + 3a + 2b + 6 ifadesinin çarpanlara ayrılmış biçimi hangisidir?",
       "options": [
-        "x+25",
-        "2x-5",
-        "4x-5",
-        "x-5",
-        "2x-25"
+        "(a + 3)(b + 2)",
+        "(a + 6)(b + 1)",
+        "(a + 2)(b + 3)",
+        "(a + 1)(b + 6)",
+        "(a − 2)(b − 3)"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "4x²-25=(2x-5)(2x+5)."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "a(b+3)+2(b+3) = (a+2)(b+3)."
     },
     {
       "id": 10,
       "difficulty": "medium",
       "category": "Çarpanlara Ayırma",
-      "question": "Konu tekrarı: x²-7x+12 ifadesinin çarpanlara ayrılmış hâli nedir?",
+      "question": "a ve b pozitif tam sayılardır.\na² − b² = 13 olduğuna göre a kaçtır?",
       "options": [
-        "(x+3)(x+4)",
-        "(x-2)(x-6)",
-        "(x-1)(x-12)",
-        "(x+3)(x-4)",
-        "(x-3)(x-4)"
+        "7",
+        "8",
+        "13",
+        "14",
+        "15"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Çarpımları 12, toplamları -7 olan sayılar -3 ve -4'tür."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "(a−b)(a+b) = 13 ve 13 asal olduğundan a−b = 1, a+b = 13, a = 7."
     },
     {
       "id": 11,
       "difficulty": "medium",
       "category": "Çarpanlara Ayırma",
-      "question": "Hızlı kontrol: x²-9 ifadesinin çarpanlara ayrılmış hâli nedir?",
+      "question": "(x + 3)² − (x − 3)² ifadesinin eşiti hangisidir?",
       "options": [
-        "x(x-9)",
-        "(x-3)(x+3)",
-        "(x-9)(x+1)",
-        "(x-3)²",
-        "(x+3)²"
+        "6x",
+        "18",
+        "2x² + 18",
+        "12x",
+        "12x + 18"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "İki kare farkı: x²-3²=(x-3)(x+3)."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "İki kare farkı: (2x)(6) = 12x."
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Çarpanlara Ayırma",
-      "question": "Hızlı kontrol: x²+5x ifadesinin çarpanlara ayrılmış hâli nedir?",
+      "question": "x² + y² − 6x + 4y + 13 = 0 olduğuna göre x + y kaçtır?",
       "options": [
-        "x(x-5)",
-        "(x+1)(x+5)",
-        "x²(1+5)",
-        "(x+5)²",
-        "x(x+5)"
+        "−9",
+        "−7",
+        "−5",
+        "−1",
+        "1"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Ortak çarpan x parantezine alınır: x(x+5)."
+      "solution": "(x−3)²+(y+2)² = 0 ise x = 3, y = −2. Toplam 1."
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Çarpanlara Ayırma",
-      "question": "Hızlı kontrol: x²+6x+9 ifadesi hangisine eşittir?",
+      "question": "Dikdörtgen biçimindeki bir bahçenin alanı x² + 8x + 15, kısa kenarı x + 3 birimdir.\nBuna göre bahçenin çevresi x türünden hangisidir?",
       "options": [
-        "x(x+6)+9",
-        "(x+6)²",
-        "(x+3)²",
-        "(x-3)²",
-        "(x+9)(x+1)"
+        "2x + 8",
+        "4x + 8",
+        "2x + 16",
+        "4x + 16",
+        "4x + 30"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Tam kare özdeşliği: x²+2·3x+3²=(x+3)²."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "x²+8x+15 = (x+3)(x+5). Çevre 2(2x+8) = 4x+16."
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Çarpanlara Ayırma",
-      "question": "Hızlı kontrol: 4x²-25 ifadesinin çarpanlarından biri hangisidir?",
+      "question": "(x² − 4)/(x − 2) · 1/(x + 2) ifadesinin sadeleşmiş biçimi hangisidir?",
       "options": [
-        "2x-5",
-        "4x-5",
-        "x-5",
-        "2x-25",
-        "x+25"
+        "1",
+        "x",
+        "x + 2",
+        "x − 2",
+        "0"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "4x²-25=(2x-5)(2x+5)."
+      "solution": "(x−2)(x+2)/((x−2)(x+2)) = 1."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Çarpanlara Ayırma",
-      "question": "Hızlı kontrol: x²-7x+12 ifadesinin çarpanlara ayrılmış hâli nedir?",
+      "question": "a − b = 3 ve a · b = 10 olduğuna göre (a + b)² kaçtır?",
       "options": [
-        "(x-2)(x-6)",
-        "(x-1)(x-12)",
-        "(x+3)(x-4)",
-        "(x-3)(x-4)",
-        "(x+3)(x+4)"
+        "39",
+        "49",
+        "59",
+        "69",
+        "79"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Çarpımları 12, toplamları -7 olan sayılar -3 ve -4'tür."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "(a+b)² = (a−b)²+4ab = 9+40 = 49."
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Çarpanlara Ayırma",
-      "question": "TYT alıştırması: x²-9 ifadesinin çarpanlara ayrılmış hâli nedir?",
+      "question": "x³ − 8 ifadesinin çarpanlara ayrılmış biçimi hangisidir?",
       "options": [
-        "(x-3)(x+3)",
-        "(x-9)(x+1)",
-        "(x-3)²",
-        "(x+3)²",
-        "x(x-9)"
+        "(x − 2)(x² − 2x + 4)",
+        "(x + 2)(x² − 2x + 4)",
+        "(x − 2)³",
+        "(x − 2)(x² + 2x + 4)",
+        "(x − 2)(x² + 4)"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "İki kare farkı: x²-3²=(x-3)(x+3)."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "a³−b³ = (a−b)(a²+ab+b²) özdeşliğinde a = x, b = 2'dir."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Çarpanlara Ayırma",
-      "question": "TYT alıştırması: x²+5x ifadesinin çarpanlara ayrılmış hâli nedir?",
+      "question": "53² − 2 · 53 · 43 + 43² işleminin sonucu kaçtır?",
       "options": [
-        "(x+1)(x+5)",
-        "x²(1+5)",
-        "(x+5)²",
-        "x(x+5)",
-        "x(x-5)"
+        "96",
+        "100",
+        "1000",
+        "1043",
+        "1086"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Ortak çarpan x parantezine alınır: x(x+5)."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Tam kare özdeşliği: (53−43)² = 100."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Çarpanlara Ayırma",
-      "question": "TYT alıştırması: x²+6x+9 ifadesi hangisine eşittir?",
+      "question": "x² − x = 5 olduğuna göre (x − 2)(x + 1) ifadesinin değeri kaçtır?",
       "options": [
-        "(x+6)²",
-        "(x+3)²",
-        "(x-3)²",
-        "(x+9)(x+1)",
-        "x(x+6)+9"
+        "3",
+        "5",
+        "7",
+        "9",
+        "11"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Tam kare özdeşliği: x²+2·3x+3²=(x+3)²."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "(x−2)(x+1) = x²−x−2 = 5−2 = 3."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Çarpanlara Ayırma",
-      "question": "TYT alıştırması: 4x²-25 ifadesinin çarpanlarından biri hangisidir?",
+      "question": "2x² + 7x + 3 ifadesi aşağıdakilerden hangisine tam bölünür?",
       "options": [
-        "4x-5",
-        "x-5",
-        "2x-25",
-        "x+25",
-        "2x-5"
+        "2x + 3",
+        "2x + 1",
+        "x + 1",
+        "x − 3",
+        "2x − 1"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "4x²-25=(2x-5)(2x+5)."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "2x²+7x+3 = (2x+1)(x+3)."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Çarpanlara Ayırma",
-      "question": "TYT alıştırması: x²-7x+12 ifadesinin çarpanlara ayrılmış hâli nedir?",
+      "question": "x ve y pozitif sayılar olmak üzere x² + 2xy + y² = 64 ve x − y = 2'dir.\nBuna göre x · y kaçtır?",
       "options": [
-        "(x-1)(x-12)",
-        "(x+3)(x-4)",
-        "(x-3)(x-4)",
-        "(x+3)(x+4)",
-        "(x-2)(x-6)"
+        "6",
+        "8",
+        "10",
+        "12",
+        "15"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Çarpımları 12, toplamları -7 olan sayılar -3 ve -4'tür."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "(x+y)² = 64 ise x+y = 8. x = 5, y = 3 ve çarpım 15."
     }
   ]
 }

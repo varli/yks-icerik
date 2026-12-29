@@ -11,321 +11,347 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Dik Üçgen ve Pisagor - Öklid Bağıntıları",
-      "question": "Dik kenarları 3 cm ve 4 cm olan dik üçgenin hipotenüsü kaç cm'dir?",
+      "question": "10 metre uzunluğundaki bir merdivenin ayağı duvardan 6 metre uzaktadır. Merdivenin ayağı 2 metre daha uzağa çekilmiştir.\nMerdivenin üst ucu kaç metre aşağı inmiştir?",
       "options": [
-        "5",
-        "6",
-        "7",
-        "8",
-        "9"
+        "1",
+        "2",
+        "3",
+        "4",
+        "6"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Pisagor'a göre c²=3²+4²=25, dolayısıyla c=5."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Önce √(100−36) = 8 m, sonra √(100−64) = 6 m yüksekliktedir. Fark 2 m.",
+      "image": "gorseller/tytGeometri/dikucgen-01.png",
+      "imageQuestion": "Şekilde 10 m'lik merdiven [AB] konumundan [CD] konumuna kaymıştır. Üst uç kaç metre aşağı inmiştir?"
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Dik Üçgen ve Pisagor - Öklid Bağıntıları",
-      "question": "Hipotenüsü 13 cm, bir dik kenarı 5 cm olan dik üçgende diğer dik kenar kaç cm'dir?",
+      "question": "A açısı 90° olan ABC dik üçgeninde hipotenüse ait yükseklik [AH]'dir. |BH| = 4 cm ve |HC| = 9 cm'dir.\nBuna göre |AH| kaç cm'dir?",
       "options": [
-        "14",
-        "18",
-        "12",
-        "8",
-        "10"
+        "4,5",
+        "5",
+        "6",
+        "6,5",
+        "7"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "x²+5²=13² ⇒ x²=144 ⇒ x=12."
+      "solution": "Öklid bağıntısı: |AH|² = 4·9 = 36, |AH| = 6.",
+      "image": "gorseller/tytGeometri/dikucgen-02.png",
+      "imageQuestion": "Şekilde verilenlere göre |AH| kaç cm'dir?"
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Dik Üçgen ve Pisagor - Öklid Bağıntıları",
-      "question": "Dik kenarları 6 cm ve 8 cm olan üçgenin alanı kaç cm²'dir?",
+      "question": "A açısı 90° olan ABC dik üçgeninde [AH] ⊥ [BC]'dir. |BH| = 3 cm ve |BC| = 12 cm'dir.\nBuna göre |AB| kaç cm'dir?",
       "options": [
-        "14",
-        "28",
-        "40",
-        "48",
-        "24"
+        "6",
+        "8",
+        "9",
+        "10",
+        "11"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Dik üçgen alanı 6×8/2=24'tür."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Öklid bağıntısı: |AB|² = |BH|·|BC| = 3·12 = 36, |AB| = 6.",
+      "image": "gorseller/tytGeometri/dikucgen-03.png",
+      "imageQuestion": "Şekilde |BH| = 3 cm ve |BC| = 12 cm olduğuna göre |AB| kaç cm'dir?"
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "Dik Üçgen ve Pisagor - Öklid Bağıntıları",
-      "question": "Hipotenüse indirilen yükseklik hipotenüsü 4 ve 9 olarak ayırıyorsa yüksekliğin uzunluğu kaçtır?",
+      "question": "Düz bir zeminde, aralarında 8 metre bulunan 5 metre ve 11 metre yüksekliğinde iki direk vardır.\nDireklerin tepeleri arasına gergin çekilecek tel kaç metredir?",
       "options": [
-        "13",
-        "6",
-        "5",
         "7",
-        "8"
+        "8",
+        "9",
+        "10",
+        "12"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Öklid bağıntısına göre h²=4×9=36, h=6."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Yükseklik farkı 6, yatay uzaklık 8 m'dir: √(36+64) = 10.",
+      "image": "gorseller/tytGeometri/dikucgen-04.png",
+      "imageQuestion": "Şekildeki iki direğin tepeleri arasına çekilen tel [BC] kaç metredir?"
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "Dik Üçgen ve Pisagor - Öklid Bağıntıları",
-      "question": "Bir dik üçgende hipotenüs 10, bir dik kenar 8 ise diğer dik kenar kaçtır?",
+      "question": "Dikdörtgen biçimindeki bir parkın kenarları 80 m ve 150 m'dir. Bir köşeden karşı köşeye gidecek kişi, kenarlardan yürümek yerine köşegen boyunca yürüyor.\nKaç metre daha az yürümüş olur?",
       "options": [
-        "4",
-        "12",
-        "18",
-        "6",
-        "2"
+        "20",
+        "30",
+        "40",
+        "50",
+        "60"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "x²=10²−8²=36 olduğundan x=6."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Köşegen √(80²+150²) = 170 m. 230−170 = 60."
     },
     {
       "id": 6,
       "difficulty": "easy",
       "category": "Dik Üçgen ve Pisagor - Öklid Bağıntıları",
-      "question": "Kenarları 5, 12 ve 13 olan üçgen için hangisi doğrudur?",
+      "question": "Dik kenarları 9 cm ve 12 cm olan bir dik üçgende hipotenüse ait yükseklik kaç cm'dir?",
       "options": [
-        "Dik üçgendir",
-        "Eşkenardır",
-        "İkizkenardır",
-        "Geniş açılıdır",
-        "Üçgen oluşturmaz"
+        "6",
+        "6,8",
+        "7,2",
+        "7,5",
+        "8"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "5²+12²=13² olduğundan üçgen diktir."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Hipotenüs 15'tir. Alan eşitliğinden 9·12 = 15·h, h = 7,2.",
+      "image": "gorseller/tytGeometri/dikucgen-06.png",
+      "imageQuestion": "Şekilde |AB| = 9 cm ve |AC| = 12 cm olduğuna göre |AH| kaç cm'dir?"
     },
     {
       "id": 7,
       "difficulty": "medium",
       "category": "Dik Üçgen ve Pisagor - Öklid Bağıntıları",
-      "question": "Dik üçgende hipotenüse ait kenarortayın uzunluğu hipotenüsün kaç katıdır?",
+      "question": "|AB| = |AC| = 13 cm ve |BC| = 10 cm olan ABC ikizkenar üçgeninin alanı kaç cm²'dir?",
       "options": [
-        "2",
-        "3",
-        "1/2",
-        "1/3",
-        "1"
+        "17",
+        "30",
+        "60",
+        "65",
+        "78"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Dik üçgende hipotenüse çizilen kenarortay hipotenüsün yarısına eşittir."
+      "solution": "Tepeden inen yükseklik tabanı ortalar: √(169−25) = 12. Alan 10·12/2 = 60.",
+      "image": "gorseller/tytGeometri/dikucgen-07.png",
+      "imageQuestion": "Şekildeki ABC üçgeninin alanı kaç cm²'dir?"
     },
     {
       "id": 8,
       "difficulty": "medium",
       "category": "Dik Üçgen ve Pisagor - Öklid Bağıntıları",
-      "question": "Dik kenarları eşit ve hipotenüsü 8√2 olan dik üçgende bir dik kenar kaçtır?",
+      "question": "Bir gemi önce 3 km doğuya, sonra 8 km kuzeye, sonra 3 km daha doğuya gitmiştir.\nGemi başlangıç noktasından kuş uçuşu kaç km uzaktadır?",
       "options": [
-        "4",
-        "4√2",
-        "16",
-        "16√2",
-        "8"
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "45-45-90 üçgeninde hipotenüs a√2'dir. a=8."
+      "solution": "Toplam doğu 6, kuzey 8 km'dir: √(36+64) = 10.",
+      "image": "gorseller/tytGeometri/dikucgen-08.png",
+      "imageQuestion": "Bir gemi şekildeki yolu izleyerek A'dan B'ye gitmiştir. A ile B arası kuş uçuşu kaç km'dir?"
     },
     {
       "id": 9,
       "difficulty": "medium",
       "category": "Dik Üçgen ve Pisagor - Öklid Bağıntıları",
-      "question": "Bir dik üçgende dik kenarlar 9 ve 12 ise çevre kaçtır?",
+      "question": "A açısı 90° olan ABC dik üçgeninde |AB| = 6 cm ve |AC| = 8 cm'dir. [AC] üzerinde |BD| = |DC| olacak biçimde bir D noktası alınıyor.\nBuna göre |BD| kaç cm'dir?",
       "options": [
-        "42",
-        "36",
-        "30",
-        "33",
-        "39"
+        "5,5",
+        "5,75",
+        "6,25",
+        "6,5",
+        "7"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Hipotenüs 15'tir; çevre 9+12+15=36."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "|BD| = x ise |AD| = 8−x: 36+(8−x)² = x², 100 = 16x, x = 6,25.",
+      "image": "gorseller/tytGeometri/dikucgen-09.png",
+      "imageQuestion": "Şekilde |BD| = |DC| olduğuna göre |BD| kaç cm'dir?"
     },
     {
       "id": 10,
       "difficulty": "medium",
       "category": "Dik Üçgen ve Pisagor - Öklid Bağıntıları",
-      "question": "Hipotenüsü 25, bir dik kenarı 7 olan dik üçgende diğer dik kenar kaçtır?",
+      "question": "ABCD dörtgeninde B ve D açıları 90°'dir. |AB| = 7 cm, |BC| = 24 cm ve |CD| = 15 cm'dir.\nBuna göre |AD| kaç cm'dir?",
       "options": [
         "20",
-        "26",
-        "32",
+        "22",
         "24",
-        "18"
+        "26",
+        "28"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "x²=25²−7²=576, x=24."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "[AC] çizilir: |AC| = √(49+576) = 25. |AD| = √(625−225) = 20.",
+      "image": "gorseller/tytGeometri/dikucgen-10.png",
+      "imageQuestion": "Şekilde verilenlere göre |AD| kaç cm'dir?"
     },
     {
       "id": 11,
       "difficulty": "medium",
       "category": "Dik Üçgen ve Pisagor - Öklid Bağıntıları",
-      "question": "Pisagor'a göre c²=3²+4²=25, dolayısıyla c=5. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "ABCD dörtgeninde köşegenler birbirine diktir. |AB| = 9 cm, |BC| = 7 cm ve |CD| = 2 cm'dir.\nBuna göre |AD| kaç cm'dir?",
       "options": [
+        "3",
+        "4",
         "5",
         "6",
-        "7",
-        "8",
-        "9"
+        "8"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Pisagor'a göre c²=3²+4²=25, dolayısıyla c=5."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Köşegenler dikse karşılıklı kenarların kareleri toplamı eşittir: 81+4 = 49+|AD|², |AD| = 6.",
+      "image": "gorseller/tytGeometri/dikucgen-11.png",
+      "imageQuestion": "Şekilde [AC] ⊥ [BD] olduğuna göre |AD| kaç cm'dir?"
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Dik Üçgen ve Pisagor - Öklid Bağıntıları",
-      "question": "x²+5²=13² ⇒ x²=144 ⇒ x=12. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Bir dik üçgende hipotenüse ait kenarortayın uzunluğu 13 cm, dik kenarlardan biri 10 cm'dir.\nDiğer dik kenar kaç cm'dir?",
       "options": [
-        "14",
-        "18",
+        "10",
         "12",
-        "8",
-        "10"
+        "18",
+        "22",
+        "24"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "x²+5²=13² ⇒ x²=144 ⇒ x=12."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Hipotenüs kenarortayın 2 katıdır: 26. √(676−100) = 24."
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Dik Üçgen ve Pisagor - Öklid Bağıntıları",
-      "question": "Dik üçgen alanı 6×8/2=24'tür. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Köşegeninin uzunluğu 10 cm olan karenin alanı kaç cm²'dir?",
       "options": [
-        "14",
-        "28",
+        "10",
+        "25",
         "40",
-        "48",
-        "24"
+        "50",
+        "75"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Dik üçgen alanı 6×8/2=24'tür."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "a²+a² = 100 ise a² = 50."
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Dik Üçgen ve Pisagor - Öklid Bağıntıları",
-      "question": "Öklid bağıntısına göre h²=4×9=36, h=6. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Bir televizyon ekranının eninin boyuna oranı 4/3, köşegeni 100 cm'dir.\nBu ekranın eni kaç cm'dir?",
       "options": [
-        "13",
-        "6",
-        "5",
-        "7",
-        "8"
+        "80",
+        "90",
+        "95",
+        "100",
+        "105"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Öklid bağıntısına göre h²=4×9=36, h=6."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Kenarlar 4k, 3k; köşegen 5k = 100, k = 20. En 80 cm."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Dik Üçgen ve Pisagor - Öklid Bağıntıları",
-      "question": "x²=10²−8²=36 olduğundan x=6. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Ayrıtları 3 cm, 4 cm ve 12 cm olan dikdörtgenler prizması biçimindeki bir kutuya sığabilecek en uzun ince çubuk kaç cm'dir?",
       "options": [
-        "4",
         "12",
-        "18",
-        "6",
-        "2"
+        "13",
+        "14",
+        "15",
+        "19"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "x²=10²−8²=36 olduğundan x=6."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Cisim köşegeni: √(9+16+144) = 13."
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Dik Üçgen ve Pisagor - Öklid Bağıntıları",
-      "question": "5²+12²=13² olduğundan üçgen diktir. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "ABCD dik yamuğunda [AB] // [DC], m(BAD) = 90°'dir. |AB| = 13 cm, |DC| = 7 cm ve |AD| = 8 cm'dir.\nBuna göre |BC| kaç cm'dir?",
       "options": [
-        "Dik üçgendir",
-        "Eşkenardır",
-        "İkizkenardır",
-        "Geniş açılıdır",
-        "Üçgen oluşturmaz"
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "5²+12²=13² olduğundan üçgen diktir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "C'den inen dikme tabandan 13−7 = 6 cm ayırır: √(36+64) = 10.",
+      "image": "gorseller/tytGeometri/dikucgen-16.png",
+      "imageQuestion": "Şekildeki ABCD dik yamuğunda |BC| kaç cm'dir?"
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Dik Üçgen ve Pisagor - Öklid Bağıntıları",
-      "question": "Dik üçgende hipotenüse çizilen kenarortay hipotenüsün yarısına eşittir. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Aşağıdaki uzunluklardan hangisi bir dik üçgenin kenar uzunlukları olabilir?",
       "options": [
-        "2",
-        "3",
-        "1/2",
-        "1/3",
-        "1"
+        "5, 6, 8",
+        "8, 15, 17",
+        "6, 9, 12",
+        "7, 10, 13",
+        "9, 12, 16"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Dik üçgende hipotenüse çizilen kenarortay hipotenüsün yarısına eşittir."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "8²+15² = 64+225 = 289 = 17². Diğerlerinde Pisagor bağıntısı sağlanmaz."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Dik Üçgen ve Pisagor - Öklid Bağıntıları",
-      "question": "45-45-90 üçgeninde hipotenüs a√2'dir. a=8. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "A açısı 90° olan ABC dik üçgeninde [AH] ⊥ [BC]'dir. |BH| = 9 cm ve |HC| = 16 cm'dir.\nBuna göre ABC üçgeninin alanı kaç cm²'dir?",
       "options": [
-        "4",
-        "4√2",
-        "16",
-        "16√2",
-        "8"
+        "150",
+        "175",
+        "300",
+        "324",
+        "348"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "45-45-90 üçgeninde hipotenüs a√2'dir. a=8."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "|AH|² = 9·16, |AH| = 12. Alan 25·12/2 = 150.",
+      "image": "gorseller/tytGeometri/dikucgen-18.png",
+      "imageQuestion": "Şekilde verilenlere göre ABC üçgeninin alanı kaç cm²'dir?"
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Dik Üçgen ve Pisagor - Öklid Bağıntıları",
-      "question": "Hipotenüs 15'tir; çevre 9+12+15=36. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "18 metre boyundaki dik bir ağaç, fırtınada bir noktasından kırılmış ve kopmayan üst parçanın ucu ağacın dibinden 12 metre uzakta yere değmiştir.\nAğaç yerden kaç metre yükseklikte kırılmıştır?",
       "options": [
-        "42",
-        "36",
-        "30",
-        "33",
-        "39"
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Hipotenüs 15'tir; çevre 9+12+15=36."
+      "solution": "Kırılma yüksekliği x ise x²+144 = (18−x)², 36x = 180, x = 5.",
+      "image": "gorseller/tytGeometri/dikucgen-19.png",
+      "imageQuestion": "18 metrelik ağaç şekildeki gibi K noktasından kırılmış, ucu U noktasında yere değmiştir. |DK| kaç metredir?"
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Dik Üçgen ve Pisagor - Öklid Bağıntıları",
-      "question": "x²=25²−7²=576, x=24. Buna göre doğru sonuç/kavram aşağıdakilerden hangisidir?",
+      "question": "Yüksekliği 2 metre, genişliği 1,5 metre olan dikdörtgen biçimindeki bir kapı boşluğundan ince ve düz bir levha geçirilecektir.\nLevhanın kısa kenarı en çok kaç metre olabilir?",
       "options": [
-        "20",
-        "26",
-        "32",
-        "24",
-        "18"
+        "1,5",
+        "1,75",
+        "2",
+        "2,25",
+        "2,5"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "x²=25²−7²=576, x=24."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Levha eğik tutulduğunda sınır, kapının köşegenidir: √(4+2,25) = 2,5."
     }
   ]
 }

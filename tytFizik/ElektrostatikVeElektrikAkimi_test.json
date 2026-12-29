@@ -171,161 +171,161 @@
       "id": 11,
       "difficulty": "medium",
       "category": "Elektrostatik ve Elektrik Akımı",
-      "question": "Elektrik yükünün SI birimi coulombdur. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Yünlü kumaşa sürtülen plastik tarak negatif yüklendiğine göre aşağıdakilerden hangisi gerçekleşmiştir?",
       "options": [
-        "Watt",
-        "Coulomb",
-        "Amper",
-        "Volt",
-        "Ohm"
+        "Taraktan kumaşa elektron geçmiştir",
+        "Kumaştan tarağa elektron geçmiştir",
+        "Kumaştan tarağa proton geçmiştir",
+        "Tarakta yeni elektronlar oluşmuştur",
+        "Taraktan kumaşa proton geçmiştir"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Elektrik yükünün SI birimi coulombdur."
+      "solution": "Sürtünmeyle yalnızca elektron aktarılır; elektron alan negatif, veren pozitif yüklenir."
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Elektrostatik ve Elektrik Akımı",
-      "question": "Aynı işaretli yükler birbirini iter. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Yükleri +6q ve −2q olan özdeş iki iletken küre dokundurulup ayrılıyor. Her birinin son yükü ne olur?",
       "options": [
-        "Kuvvet uygulamaz",
-        "Önce çeker sonra iter",
-        "Yalnız nötrler",
-        "İter",
-        "Çeker"
+        "+4q",
+        "−2q",
+        "+3q",
+        "+2q",
+        "0"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Aynı işaretli yükler birbirini iter."
+      "solution": "Toplam yük +4q'dur; özdeş küreler bunu eşit paylaşır: +2q."
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Elektrostatik ve Elektrik Akımı",
-      "question": "Zıt işaretli yükler birbirini çeker. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Yüklü bir cisim nötr ve iletken bir küreye dokundurulmadan yaklaştırıldığında küre için hangisi doğrudur?",
       "options": [
-        "Çeker",
-        "İter",
-        "Kuvvet uygulamaz",
-        "Döndürür",
-        "Yalnız temas ederse iter"
+        "Yükleri ayrışır, net yükü sıfır kalır",
+        "Yaklaşan cisimle aynı cins yüklenir",
+        "Bütün elektronlarını kaybeder",
+        "Net yükü pozitif olur",
+        "Hiçbir değişiklik olmaz"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Zıt işaretli yükler birbirini çeker."
+      "solution": "Etkiyle yükler kürenin iki ucunda toplanır; dokunma veya topraklama olmadığı için net yük değişmez."
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Elektrostatik ve Elektrik Akımı",
-      "question": "Akım şiddetinin birimi amperdir. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Bir iletkenden 4 saniyede 12 C yük geçiyor. Akım şiddeti kaç A'dır?",
       "options": [
-        "Coulomb",
-        "Joule",
-        "Amper",
-        "Volt",
-        "Ohm"
+        "48",
+        "16",
+        "3",
+        "8",
+        "0,33"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Akım şiddetinin birimi amperdir."
+      "solution": "I = Q/t = 12/4 = 3 A."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Elektrostatik ve Elektrik Akımı",
-      "question": "I=Q/t bağıntısıyla akım şiddeti bulunur. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Bir devrede ampermetre ve voltmetre nasıl bağlanmalıdır?",
       "options": [
-        "Direnç",
-        "Gerilim",
-        "Güç",
-        "Enerji",
-        "Akım şiddeti"
+        "Ampermetre paralel, voltmetre seri",
+        "İkisi de seri",
+        "İkisi de paralel",
+        "Nasıl bağlandıkları önemsizdir",
+        "Ampermetre seri, voltmetre paralel"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "I=Q/t bağıntısıyla akım şiddeti bulunur."
+      "solution": "Ampermetrenin iç direnci çok küçük olduğundan seri, voltmetreninki çok büyük olduğundan paralel bağlanır."
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Elektrostatik ve Elektrik Akımı",
-      "question": "Ohm yasası V=IR şeklindedir. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "10 Ω'luk dirençten 0,5 A akım geçiyor. Direncin uçları arasındaki gerilim kaç V'tur?",
       "options": [
-        "V=R/I",
-        "V=IR",
-        "V=I/R",
-        "R=VI",
-        "I=VR"
+        "20",
+        "5",
+        "10,5",
+        "0,05",
+        "50"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Ohm yasası V=IR şeklindedir."
+      "solution": "V = I·R = 0,5×10 = 5 V."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Elektrostatik ve Elektrik Akımı",
-      "question": "I=V/R=12/4=3 A. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "6 Ω ve 3 Ω'luk iki direnç paralel bağlanıyor. Eşdeğer direnç kaç Ω'dur?",
       "options": [
-        "4",
-        "8",
-        "48",
-        "3",
-        "2"
+        "9",
+        "4,5",
+        "18",
+        "2",
+        "3"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "I=V/R=12/4=3 A."
+      "solution": "R = (6×3)/(6+3) = 18/9 = 2 Ω."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Elektrostatik ve Elektrik Akımı",
-      "question": "Seri devrede R eşdeğer dirençlerin toplamıdır. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Paralel bağlı özdeş üç lambadan biri patlarsa diğerlerine ne olur?",
       "options": [
-        "Dirençler toplanır",
-        "Tersleri toplanır",
-        "En küçüğü alınır",
-        "En büyüğü alınır",
-        "Çarpımları alınır"
+        "Yanmaya devam ederler",
+        "İkisi de söner",
+        "Yalnızca biri söner",
+        "Üçü de patlar",
+        "Akımları sıfır olur"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Seri devrede R eşdeğer dirençlerin toplamıdır."
+      "solution": "Paralel kollar birbirinden bağımsızdır; evlerdeki tesisat da bu yüzden paraleldir."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Elektrostatik ve Elektrik Akımı",
-      "question": "Direncin birimi ohm (Ω)'dur. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Bir iletken telin boyu 2 katına çıkarılıp kesiti aynı tutulursa direnci nasıl değişir?",
       "options": [
-        "Watt",
-        "Coulomb",
-        "Ohm",
-        "Amper",
-        "Volt"
+        "Yarıya iner",
+        "4 katına çıkar",
+        "2 katına çıkar",
+        "Değişmez",
+        "Dörtte birine iner"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Direncin birimi ohm (Ω)'dur."
+      "solution": "R = ρ·L/A olduğundan direnç, telin uzunluğuyla doğru orantılıdır."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Elektrostatik ve Elektrik Akımı",
-      "question": "Gücün SI birimi watt'tır. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Gücü 2000 W olan bir ısıtıcı 3 saat çalışırsa kaç kWh enerji harcar?",
       "options": [
-        "Joule",
-        "Newton",
-        "Amper",
-        "Ohm",
-        "Watt"
+        "6000",
+        "1,5",
+        "0,66",
+        "60",
+        "6"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Gücün SI birimi watt'tır."
+      "solution": "2000 W = 2 kW; enerji = 2×3 = 6 kWh."
     }
   ]
 }
