@@ -11,321 +11,321 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Yüzde, Faiz, Kâr-Zarar Problemleri",
-      "question": "200 TL'nin %15'i kaç TL'dir?",
+      "question": "Etiket fiyatı 500 TL olan bir ayakkabıya önce %20 zam, sonra yeni fiyat üzerinden %20 indirim yapılmıştır.\nAyakkabının son fiyatı kaç TL'dir?",
       "options": [
-        "20",
-        "25",
-        "40",
-        "30",
-        "15"
+        "480",
+        "490",
+        "500",
+        "520",
+        "530"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "200·15/100=30."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "500·1,2 = 600; 600·0,8 = 480 TL. Eşit oranda zam ve indirim fiyatı eski hâline getirmez."
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Yüzde, Faiz, Kâr-Zarar Problemleri",
-      "question": "80 TL'lik ürün %25 zamlanırsa yeni fiyatı kaç TL olur?",
+      "question": "Bir satıcı ürüne %40 kârla etiket koymuş, sonra etiket fiyatı üzerinden %10 indirim yapmıştır.\nSatıcının bu satıştan kârı yüzde kaçtır?",
       "options": [
-        "120",
-        "100",
-        "90",
-        "95",
-        "105"
+        "26",
+        "28",
+        "30",
+        "36",
+        "38"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "80'in %25'i 20'dir; yeni fiyat 100 TL."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Maliyet 100 ise etiket 140, satış 140·0,9 = 126 olur. Kâr %26'dır."
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Yüzde, Faiz, Kâr-Zarar Problemleri",
-      "question": "120 TL'ye alınan ürün 150 TL'ye satılırsa kâr yüzdesi kaçtır?",
+      "question": "%20 KDV dâhil fiyatı 360 TL olan bir ürünün KDV hariç fiyatı kaç TL'dir?",
       "options": [
-        "%20",
-        "%30",
-        "%35",
-        "%40",
-        "%25"
+        "290",
+        "300",
+        "310",
+        "320",
+        "330"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Kâr 30 TL; 30/120·100=%25."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "x·1,2 = 360 ise x = 300. 360'ın %20'sini çıkarmak yanlış olur."
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "Yüzde, Faiz, Kâr-Zarar Problemleri",
-      "question": "500 TL %10 indirimle kaç TL olur?",
+      "question": "Bir market, özdeş ürünlerde \"4 al 3 öde\" kampanyası yapmaktadır.\nKampanyadan yararlanıp 4 ürün alan bir müşteri, ürün başına yüzde kaç indirim almış olur?",
       "options": [
-        "475",
-        "490",
-        "450",
-        "400",
-        "425"
+        "5",
+        "10",
+        "15",
+        "20",
+        "25"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "İndirim 50 TL; fiyat 450 TL."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "4 ürünün 1'i ücretsizdir: 1/4 = %25."
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "Yüzde, Faiz, Kâr-Zarar Problemleri",
-      "question": "1000 TL anapara yıllık basit %20 faizle 1 yılda kaç TL faiz getirir?",
+      "question": "Kilogramı 20 TL'den alınan domateslerin %10'u çürümüştür.\nKalan domatesler satıldığında tüm alışverişten %35 kâr edilmesi için kilogramı kaç TL'den satılmalıdır?",
       "options": [
-        "200",
-        "100",
-        "150",
-        "250",
-        "1200"
+        "27",
+        "28",
+        "30",
+        "32",
+        "36"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "1000·20/100=200 TL."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "100 kg'a 2000 TL ödenir, 90 kg kalır. İstenen gelir 2700 TL'dir: 2700/90 = 30 TL."
     },
     {
       "id": 6,
       "difficulty": "easy",
       "category": "Yüzde, Faiz, Kâr-Zarar Problemleri",
-      "question": "Konu tekrarı: 200 TL'nin %15'i kaç TL'dir?",
+      "question": "20 000 TL, yıllık %30 basit faizle bankaya yatırılmıştır.\n8 ayın sonunda kaç TL faiz elde edilir?",
       "options": [
-        "25",
-        "40",
-        "30",
-        "15",
-        "20"
+        "4000",
+        "4800",
+        "6000",
+        "6600",
+        "7200"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "200·15/100=30."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Yıllık faiz 6000 TL'dir. 8 ay için 6000·8/12 = 4000 TL."
     },
     {
       "id": 7,
       "difficulty": "medium",
       "category": "Yüzde, Faiz, Kâr-Zarar Problemleri",
-      "question": "Konu tekrarı: 80 TL'lik ürün %25 zamlanırsa yeni fiyatı kaç TL olur?",
+      "question": "10 000 TL, yıllık %10 bileşik faizle 2 yıl için bankaya yatırılmıştır.\n2 yılın sonunda toplam para kaç TL olur?",
       "options": [
-        "100",
-        "90",
-        "95",
-        "105",
-        "120"
+        "12 000",
+        "12 100",
+        "12 200",
+        "12 500",
+        "12 600"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "80'in %25'i 20'dir; yeni fiyat 100 TL."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "1. yıl sonunda 11 000, 2. yıl sonunda 11 000·1,1 = 12 100 TL olur."
     },
     {
       "id": 8,
       "difficulty": "medium",
       "category": "Yüzde, Faiz, Kâr-Zarar Problemleri",
-      "question": "Konu tekrarı: 120 TL'ye alınan ürün 150 TL'ye satılırsa kâr yüzdesi kaçtır?",
+      "question": "Bir satıcı iki ürünün her birini 120 TL'ye satmış; birinden %20 kâr, diğerinden %20 zarar etmiştir.\nBu iki satışın sonucu için aşağıdakilerden hangisi doğrudur?",
       "options": [
-        "%30",
-        "%35",
-        "%40",
-        "%25",
-        "%20"
+        "10 TL kâr",
+        "5 TL zarar",
+        "20 TL kâr",
+        "10 TL zarar",
+        "Ne kâr ne zarar"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Kâr 30 TL; 30/120·100=%25."
+      "solution": "Maliyetler 120/1,2 = 100 ve 120/0,8 = 150, toplam 250 TL'dir. Gelir 240 TL olduğundan 10 TL zarar edilmiştir."
     },
     {
       "id": 9,
       "difficulty": "medium",
       "category": "Yüzde, Faiz, Kâr-Zarar Problemleri",
-      "question": "Konu tekrarı: 500 TL %10 indirimle kaç TL olur?",
+      "question": "Bir kurstaki öğrencilerin %60'ı kızdır. Kurstan 5 erkek ayrılınca kızların oranı %75 olmuştur.\nBuna göre başlangıçta kursta kaç öğrenci vardı?",
       "options": [
-        "490",
-        "450",
-        "400",
-        "425",
-        "475"
+        "20",
+        "25",
+        "30",
+        "35",
+        "40"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "İndirim 50 TL; fiyat 450 TL."
+      "solution": "Kız sayısı değişmez: 0,60n = 0,75(n−5) ise 0,15n = 3,75, n = 25."
     },
     {
       "id": 10,
       "difficulty": "medium",
       "category": "Yüzde, Faiz, Kâr-Zarar Problemleri",
-      "question": "Konu tekrarı: 1000 TL anapara yıllık basit %20 faizle 1 yılda kaç TL faiz getirir?",
+      "question": "1000 TL'lik aynı ürün için A mağazası %30 indirim, B mağazası ise önce %20, ardından kalan fiyata %10 indirim uygulamaktadır.\nİki mağazadaki son fiyatlar arasındaki fark kaç TL'dir?",
       "options": [
-        "100",
-        "150",
-        "250",
-        "1200",
-        "200"
+        "0",
+        "10",
+        "20",
+        "30",
+        "50"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "1000·20/100=200 TL."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "A'da 700 TL, B'de 1000·0,8·0,9 = 720 TL'dir. Fark 20 TL."
     },
     {
       "id": 11,
       "difficulty": "medium",
       "category": "Yüzde, Faiz, Kâr-Zarar Problemleri",
-      "question": "Hızlı kontrol: 200 TL'nin %15'i kaç TL'dir?",
+      "question": "800 seçmenin bulunduğu bir sandıkta katılım %75 olmuş, kullanılan oyların %5'i geçersiz sayılmıştır.\nGeçerli oyların %40'ını alan bir aday kaç oy almıştır?",
       "options": [
-        "40",
-        "30",
-        "15",
-        "20",
-        "25"
+        "228",
+        "240",
+        "285",
+        "320",
+        "332"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "200·15/100=30."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Kullanılan oy 600, geçerli oy 570'tir. 570·0,40 = 228."
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Yüzde, Faiz, Kâr-Zarar Problemleri",
-      "question": "Hızlı kontrol: 80 TL'lik ürün %25 zamlanırsa yeni fiyatı kaç TL olur?",
+      "question": "Bir ilçenin nüfusu önce %25 artmış, sonra %20 azalmıştır.\nBuna göre ilçenin nüfusu ilk duruma göre nasıl değişmiştir?",
       "options": [
-        "90",
-        "95",
-        "105",
-        "120",
-        "100"
+        "%5 artmıştır",
+        "%5 azalmıştır",
+        "%10 artmıştır",
+        "%45 artmıştır",
+        "Değişmemiştir"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "80'in %25'i 20'dir; yeni fiyat 100 TL."
+      "solution": "100 → 125 → 125·0,8 = 100. Nüfus ilk değerine dönmüştür."
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Yüzde, Faiz, Kâr-Zarar Problemleri",
-      "question": "Hızlı kontrol: 120 TL'ye alınan ürün 150 TL'ye satılırsa kâr yüzdesi kaçtır?",
+      "question": "%40 zam alan bir çalışanın yeni maaşı 42 000 TL olmuştur.\nBuna göre çalışanın aldığı zam kaç TL'dir?",
       "options": [
-        "%35",
-        "%40",
-        "%25",
-        "%20",
-        "%30"
+        "4000",
+        "6000",
+        "8000",
+        "10 000",
+        "12 000"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Kâr 30 TL; 30/120·100=%25."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Eski maaş 42 000/1,4 = 30 000 TL'dir. Zam 12 000 TL'dir."
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Yüzde, Faiz, Kâr-Zarar Problemleri",
-      "question": "Hızlı kontrol: 500 TL %10 indirimle kaç TL olur?",
+      "question": "Yaş üzümün %80'i, kuru üzümün %20'si sudur.\n100 kg yaş üzüm kurutulduğunda kaç kg kuru üzüm elde edilir?",
       "options": [
-        "450",
-        "400",
-        "425",
-        "475",
-        "490"
+        "10",
+        "15",
+        "20",
+        "25",
+        "30"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "İndirim 50 TL; fiyat 450 TL."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Kurutmada su dışındaki 20 kg değişmez. Bu, kuru üzümün %80'idir: 20/0,8 = 25 kg."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Yüzde, Faiz, Kâr-Zarar Problemleri",
-      "question": "Hızlı kontrol: 1000 TL anapara yıllık basit %20 faizle 1 yılda kaç TL faiz getirir?",
+      "question": "Kare biçimindeki bir bahçenin her kenarı %10 uzatılmıştır.\nBahçenin alanı yüzde kaç artmıştır?",
       "options": [
-        "150",
-        "250",
-        "1200",
-        "200",
-        "100"
+        "9",
+        "10",
+        "11",
+        "20",
+        "21"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "1000·20/100=200 TL."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Kenar 10 birimse alan 100'den 11² = 121'e çıkar: %21 artar."
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Yüzde, Faiz, Kâr-Zarar Problemleri",
-      "question": "TYT alıştırması: 200 TL'nin %15'i kaç TL'dir?",
+      "question": "Bir mağaza, alışverişlerde her 400 TL için 100 TL indirim yapmaktadır.\nBu mağazadan 1000 TL'lik alışveriş yapan bir müşteri kaç TL öder?",
       "options": [
-        "30",
-        "15",
-        "20",
-        "25",
-        "40"
+        "650",
+        "700",
+        "750",
+        "800",
+        "850"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "200·15/100=30."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "1000 TL'nin içinde 2 tane 400 TL vardır; indirim 200 TL, ödenen 800 TL'dir."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Yüzde, Faiz, Kâr-Zarar Problemleri",
-      "question": "TYT alıştırması: 80 TL'lik ürün %25 zamlanırsa yeni fiyatı kaç TL olur?",
+      "question": "Şarjı saat 12.00'de %80 olan bir telefonun şarjı her saat 8 puan düşmektedir. Telefon, şarjı %16'ya indiğinde uyarı vermektedir.\nTelefon saat kaçta uyarı verir?",
       "options": [
-        "95",
-        "105",
-        "120",
-        "100",
-        "90"
+        "18.00",
+        "19.00",
+        "20.00",
+        "21.00",
+        "22.00"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "80'in %25'i 20'dir; yeni fiyat 100 TL."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "80−16 = 64 puan, 64/8 = 8 saatte düşer. 12.00+8 = 20.00."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Yüzde, Faiz, Kâr-Zarar Problemleri",
-      "question": "TYT alıştırması: 120 TL'ye alınan ürün 150 TL'ye satılırsa kâr yüzdesi kaçtır?",
+      "question": "Bir kitapçı bir kitabı 90 TL'ye satarak %25 zarar etmiştir.\nBu kitaptan %10 kâr etmek için kitabı kaç TL'ye satmalıydı?",
       "options": [
-        "%40",
-        "%25",
-        "%20",
-        "%30",
-        "%35"
+        "120",
+        "132",
+        "135",
+        "145",
+        "155"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Kâr 30 TL; 30/120·100=%25."
+      "solution": "Maliyet 90/0,75 = 120 TL'dir. %10 kârla satış 132 TL olur."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Yüzde, Faiz, Kâr-Zarar Problemleri",
-      "question": "TYT alıştırması: 500 TL %10 indirimle kaç TL olur?",
+      "question": "A sayısının %30'u, B sayısının %45'ine eşittir.\nBuna göre A sayısı B sayısının yüzde kaçıdır?",
       "options": [
-        "400",
-        "425",
-        "475",
-        "490",
-        "450"
+        "75",
+        "120",
+        "135",
+        "150",
+        "165"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "İndirim 50 TL; fiyat 450 TL."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "30A = 45B ise A/B = 3/2 = %150."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Yüzde, Faiz, Kâr-Zarar Problemleri",
-      "question": "TYT alıştırması: 1000 TL anapara yıllık basit %20 faizle 1 yılda kaç TL faiz getirir?",
+      "question": "Peşin fiyatı 6000 TL olan bir telefon, 6 eşit taksitle ayda 1150 TL ödenerek de alınabilmektedir.\nTaksitli fiyat peşin fiyattan yüzde kaç fazladır?",
       "options": [
-        "250",
-        "1200",
-        "200",
-        "100",
-        "150"
+        "10",
+        "12",
+        "15",
+        "18",
+        "20"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "1000·20/100=200 TL."
+      "solution": "6·1150 = 6900 TL. 900/6000 = %15."
     }
   ]
 }

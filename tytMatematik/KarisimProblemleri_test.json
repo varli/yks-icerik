@@ -11,321 +11,321 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Karışım Problemleri",
-      "question": "10 L %20 tuzlu su karışımında kaç litre tuz vardır?",
+      "question": "%30'u şeker olan 40 litrelik bir karışıma 10 litre saf su eklenmiştir.\nYeni karışımın şeker oranı yüzde kaçtır?",
       "options": [
-        "4",
-        "5",
-        "8",
-        "2",
-        "1"
+        "22",
+        "24",
+        "25",
+        "28",
+        "30"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "10·20/100=2 L."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Şeker 12 birimdir ve değişmez. 12/50 = %24."
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Karışım Problemleri",
-      "question": "20 kg %30 şekerli karışımda kaç kg şeker vardır?",
+      "question": "%20'lik 30 kg tuzlu su ile %50'lik 60 kg tuzlu su karıştırılıyor.\nElde edilen karışımın tuz oranı yüzde kaçtır?",
       "options": [
-        "14",
-        "6",
-        "3",
-        "5",
-        "7"
+        "30",
+        "35",
+        "40",
+        "42",
+        "45"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "20·0,30=6 kg."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Tuz 6+30 = 36 kg, toplam 90 kg: 36/90 = %40."
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Karışım Problemleri",
-      "question": "5 L saf suya 5 L %40 tuzlu su eklenirse yeni karışımın tuz yüzdesi kaç olur?",
+      "question": "240 gram suya 60 gram tuz eklenip tamamen çözülüyor.\nOluşan karışımın tuz oranı yüzde kaçtır?",
       "options": [
-        "%10",
-        "%30",
-        "%40",
-        "%80",
-        "%20"
+        "15",
+        "20",
+        "24",
+        "25",
+        "30"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Tuz miktarı 2 L, toplam 10 L: 2/10=%20."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Toplam 300 gramdır: 60/300 = %20. Oran suya göre değil toplam kütleye göre bulunur."
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "Karışım Problemleri",
-      "question": "10 L %30'luk karışıma 5 L saf su eklenirse madde miktarı kaç litre kalır?",
+      "question": "%25'i tuz olan 80 kg tuzlu sudan kaç kg su buharlaştırılırsa tuz oranı %40 olur?",
       "options": [
-        "5",
-        "8",
-        "3",
-        "1,5",
-        "4,5"
+        "20",
+        "30",
+        "40",
+        "50",
+        "60"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Saf su eklemek çözünen madde miktarını değiştirmez; 10·0,30=3 L."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Tuz 20 kg'dır. 20 kg'ın %40 olması için karışım 50 kg olmalıdır; 30 kg su buharlaşır."
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "Karışım Problemleri",
-      "question": "8 kg %25'lik karışımda çözücü miktarı kaç kg'dır?",
+      "question": "%10'luk 90 gram tuzlu suya kaç gram tuz eklenirse karışım %25'lik olur?",
       "options": [
         "6",
-        "2",
-        "4",
-        "5",
-        "7"
+        "9",
+        "12",
+        "15",
+        "18"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Çözünen 2 kg, çözücü 8-2=6 kg."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "(9+x)/(90+x) = 1/4 ise 36+4x = 90+x, x = 18."
     },
     {
       "id": 6,
       "difficulty": "easy",
       "category": "Karışım Problemleri",
-      "question": "Konu tekrarı: 10 L %20 tuzlu su karışımında kaç litre tuz vardır?",
+      "question": "%40'lık ve %70'lik iki alkol karışımından %50'lik 60 litre karışım hazırlanacaktır.\n%40'lık karışımdan kaç litre kullanılmalıdır?",
       "options": [
-        "5",
-        "8",
-        "2",
-        "1",
-        "4"
+        "15",
+        "20",
+        "25",
+        "30",
+        "40"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "10·20/100=2 L."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "40a+70(60−a) = 3000 ise 30a = 1200, a = 40."
     },
     {
       "id": 7,
       "difficulty": "medium",
       "category": "Karışım Problemleri",
-      "question": "Konu tekrarı: 20 kg %30 şekerli karışımda kaç kg şeker vardır?",
+      "question": "%30'luk 200 gram şekerli suyun yarısı dökülüp yerine aynı miktarda saf su konuluyor.\nSon karışımın şeker oranı yüzde kaçtır?",
       "options": [
         "6",
-        "3",
-        "5",
-        "7",
-        "14"
+        "8",
+        "10",
+        "12",
+        "15"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "20·0,30=6 kg."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "60 gram şekerin yarısı dökülür, 30 gram kalır. 30/200 = %15."
     },
     {
       "id": 8,
       "difficulty": "medium",
       "category": "Karışım Problemleri",
-      "question": "Konu tekrarı: 5 L saf suya 5 L %40 tuzlu su eklenirse yeni karışımın tuz yüzdesi kaç olur?",
+      "question": "Bir kuyumcu 14 ayar 30 gram altın ile 22 ayar 10 gram altını eriterek karıştırmıştır.\nElde edilen altın kaç ayardır?",
       "options": [
-        "%30",
-        "%40",
-        "%80",
-        "%20",
-        "%10"
+        "16",
+        "17",
+        "18",
+        "20",
+        "21"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Tuz miktarı 2 L, toplam 10 L: 2/10=%20."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "(14·30+22·10)/40 = 640/40 = 16."
     },
     {
       "id": 9,
       "difficulty": "medium",
       "category": "Karışım Problemleri",
-      "question": "Konu tekrarı: 10 L %30'luk karışıma 5 L saf su eklenirse madde miktarı kaç litre kalır?",
+      "question": "50 litrelik bir sirke-su karışımında sirkenin suya oranı 2/3'tür.\nKarışımdaki sirke ve suyun eşit olması için kaç litre sirke eklenmelidir?",
       "options": [
-        "8",
-        "3",
-        "1,5",
-        "4,5",
-        "5"
+        "10",
+        "15",
+        "20",
+        "23",
+        "26"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Saf su eklemek çözünen madde miktarını değiştirmez; 10·0,30=3 L."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Sirke 20, su 30 litredir. 10 litre sirke eklenirse eşitlenir."
     },
     {
       "id": 10,
       "difficulty": "medium",
       "category": "Karışım Problemleri",
-      "question": "Konu tekrarı: 8 kg %25'lik karışımda çözücü miktarı kaç kg'dır?",
+      "question": "Alkol oranı %80 olan 1000 mL kolonyaya su eklenerek alkol oranı %64'e düşürülecektir.\nKaç mL su eklenmelidir?",
       "options": [
-        "2",
-        "4",
-        "5",
-        "7",
-        "6"
+        "60",
+        "110",
+        "160",
+        "200",
+        "250"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Çözünen 2 kg, çözücü 8-2=6 kg."
+      "solution": "Alkol 800 mL'dir. 800/0,64 = 1250 mL olmalıdır; 250 mL su eklenir."
     },
     {
       "id": 11,
       "difficulty": "medium",
       "category": "Karışım Problemleri",
-      "question": "Hızlı kontrol: 10 L %20 tuzlu su karışımında kaç litre tuz vardır?",
+      "question": "Kilogramı 300 TL ve 500 TL olan iki tür kahveden 10 kg'lık bir harman hazırlanmıştır.\nHarmanın kilogram maliyeti 380 TL olduğuna göre ucuz kahveden kaç kg kullanılmıştır?",
       "options": [
-        "8",
-        "2",
-        "1",
         "4",
-        "5"
+        "5",
+        "6",
+        "7",
+        "8"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "10·20/100=2 L."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "300x+500(10−x) = 3800 ise 200x = 1200, x = 6."
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Karışım Problemleri",
-      "question": "Hızlı kontrol: 20 kg %30 şekerli karışımda kaç kg şeker vardır?",
+      "question": "Yağ oranı %4 olan 30 litre süte yağsız süt eklenerek yağ oranı %2'ye düşürülüyor.\nKaç litre yağsız süt eklenmiştir?",
       "options": [
-        "3",
-        "5",
-        "7",
-        "14",
-        "6"
+        "30",
+        "45",
+        "60",
+        "70",
+        "80"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "20·0,30=6 kg."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Yağ değişmeden oran yarıya indiğine göre toplam 2 katına, 60 litreye çıkar. 30 litre eklenmiştir."
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Karışım Problemleri",
-      "question": "Hızlı kontrol: 5 L saf suya 5 L %40 tuzlu su eklenirse yeni karışımın tuz yüzdesi kaç olur?",
+      "question": "Üç özdeş kap sırasıyla %10, %20 ve %60 oranında tuz içeren karışımlarla eşit miktarda doldurulmuştur.\nKapların tümü büyük bir kapta birleştirilirse tuz oranı yüzde kaç olur?",
       "options": [
-        "%40",
-        "%80",
-        "%20",
-        "%10",
-        "%30"
+        "15",
+        "20",
+        "25",
+        "30",
+        "35"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Tuz miktarı 2 L, toplam 10 L: 2/10=%20."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Miktarlar eşit olduğundan ortalama alınır: (10+20+60)/3 = 30."
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Karışım Problemleri",
-      "question": "Hızlı kontrol: 10 L %30'luk karışıma 5 L saf su eklenirse madde miktarı kaç litre kalır?",
+      "question": "Mavi ve sarı boya 3/5 oranında karıştırılarak 40 kova yeşil boya hazırlanmıştır. Bu karışıma 5 kova daha mavi boya eklenmiştir.\nSon durumda mavi boyanın sarı boyaya oranı kaçtır?",
       "options": [
-        "3",
-        "1,5",
-        "4,5",
-        "5",
-        "8"
+        "3/5",
+        "2/3",
+        "3/4",
+        "4/5",
+        "1"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Saf su eklemek çözünen madde miktarını değiştirmez; 10·0,30=3 L."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Mavi 15, sarı 25 kovadır. Mavi 20 olunca oran 20/25 = 4/5."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Karışım Problemleri",
-      "question": "Hızlı kontrol: 8 kg %25'lik karışımda çözücü miktarı kaç kg'dır?",
+      "question": "%x'lik 20 litre asitli su ile %40'lık 30 litre asitli su karıştırıldığında %32'lik karışım elde ediliyor.\nBuna göre x kaçtır?",
       "options": [
-        "4",
-        "5",
-        "7",
-        "6",
-        "2"
+        "18",
+        "20",
+        "24",
+        "25",
+        "27"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Çözünen 2 kg, çözücü 8-2=6 kg."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "20x+1200 = 32·50 = 1600 ise x = 20."
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Karışım Problemleri",
-      "question": "TYT alıştırması: 10 L %20 tuzlu su karışımında kaç litre tuz vardır?",
+      "question": "%20'lik 200 gram tuzlu sudan 50 gram alınıp yerine 50 gram tuz konuluyor.\nYeni karışımın tuz oranı yüzde kaçtır?",
       "options": [
-        "2",
-        "1",
-        "4",
-        "5",
-        "8"
+        "25",
+        "30",
+        "35",
+        "40",
+        "45"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "10·20/100=2 L."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Alınan 50 gramda 10 gram tuz vardır; 30 gram tuz kalır. 30+50 = 80 gram, 80/200 = %40."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Karışım Problemleri",
-      "question": "TYT alıştırması: 20 kg %30 şekerli karışımda kaç kg şeker vardır?",
+      "question": "Tuzlu su karışımlarıyla ilgili\nI. Tuz oranları eşit iki karışım birleştirilirse oran değişmez.\nII. Karışıma su eklenirse içindeki tuz miktarı azalır.\nIII. Karışımdan su buharlaştırılırsa tuz oranı artar.\nifadelerinden hangileri doğrudur?",
       "options": [
-        "5",
-        "7",
-        "14",
-        "6",
-        "3"
+        "Yalnız I",
+        "Yalnız III",
+        "I ve II",
+        "I ve III",
+        "II ve III"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "20·0,30=6 kg."
+      "solution": "Su eklenince tuz oranı azalır, tuzun miktarı değişmez; II yanlıştır. I ve III doğrudur."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Karışım Problemleri",
-      "question": "TYT alıştırması: 5 L saf suya 5 L %40 tuzlu su eklenirse yeni karışımın tuz yüzdesi kaç olur?",
+      "question": "Bir meyve suyu, 1 ölçek konsantre ile 4 ölçek su karıştırılarak hazırlanmaktadır.\n3 litre meyve suyu için kaç mililitre konsantre gerekir?",
       "options": [
-        "%80",
-        "%20",
-        "%10",
-        "%30",
-        "%40"
+        "600",
+        "750",
+        "800",
+        "1200",
+        "1300"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Tuz miktarı 2 L, toplam 10 L: 2/10=%20."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Konsantre toplamın 1/5'idir: 3000/5 = 600 mL."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Karışım Problemleri",
-      "question": "TYT alıştırması: 10 L %30'luk karışıma 5 L saf su eklenirse madde miktarı kaç litre kalır?",
+      "question": "%50'lik A karışımı ile %20'lik B karışımı birleştirilerek %32'lik bir karışım elde edilmiştir.\nB karışımı A'dan 10 litre fazla kullanıldığına göre A karışımından kaç litre kullanılmıştır?",
       "options": [
-        "1,5",
-        "4,5",
-        "5",
-        "8",
-        "3"
+        "10",
+        "15",
+        "20",
+        "25",
+        "30"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Saf su eklemek çözünen madde miktarını değiştirmez; 10·0,30=3 L."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "50a+20(a+10) = 32(2a+10) ise 70a+200 = 64a+320, a = 20."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Karışım Problemleri",
-      "question": "TYT alıştırması: 8 kg %25'lik karışımda çözücü miktarı kaç kg'dır?",
+      "question": "Çimento ile kumun 1/3 oranında karıştırıldığı 120 kg kuru harç vardır.\nÇimentonun kuma oranının 2/3 olması için harca kaç kg çimento eklenmelidir?",
       "options": [
-        "5",
-        "7",
-        "6",
-        "2",
-        "4"
+        "15",
+        "20",
+        "30",
+        "40",
+        "60"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Çözünen 2 kg, çözücü 8-2=6 kg."
+      "solution": "Çimento 30, kum 90 kg'dır. 90'ın 2/3'ü 60 olduğundan 30 kg çimento eklenir."
     }
   ]
 }

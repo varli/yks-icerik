@@ -11,321 +11,321 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Sayı ve Kesir Problemleri",
-      "question": "Bir sayının 1/3'ü 12 ise sayı kaçtır?",
+      "question": "Bir otobüsteki yolcuların 1/3'ü ilk durakta inmiş, aynı durakta otobüse 8 yolcu binmiştir.\nSon durumda otobüste 32 yolcu olduğuna göre başlangıçta kaç yolcu vardı?",
       "options": [
         "30",
-        "40",
-        "48",
         "36",
-        "24"
+        "42",
+        "48",
+        "54"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "x/3=12 ⇒ x=36."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Başlangıçta x yolcu olsun. x − x/3 + 8 = 32 ise 2x/3 = 24, x = 36."
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Sayı ve Kesir Problemleri",
-      "question": "Bir sayının 2/5'i 18 ise sayının tamamı kaçtır?",
+      "question": "Defne bir kitabın önce 1/4'ünü, ertesi gün kalan sayfaların 1/3'ünü okumuştur.\nGeriye 90 sayfa kaldığına göre kitap kaç sayfadır?",
       "options": [
-        "54",
-        "45",
-        "36",
-        "40",
-        "50"
+        "120",
+        "144",
+        "180",
+        "216",
+        "240"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "2x/5=18 ⇒ 2x=90 ⇒ x=45."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "İlk günden sonra 3/4'ü, ikinci günden sonra bunun 2/3'ü kalır: 3/4·2/3 = 1/2. Kitabın yarısı 90 ise tamamı 180 sayfadır."
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Sayı ve Kesir Problemleri",
-      "question": "Bir sayının yarısının 7 fazlası 22 ise sayı kaçtır?",
+      "question": "2/5'i dolu olan bir su deposuna 30 litre su eklendiğinde deponun yarısı dolmuştur.\nBuna göre depo tam dolduğunda kaç litre su alır?",
       "options": [
-        "15",
-        "22",
-        "29",
-        "44",
-        "30"
+        "300",
+        "360",
+        "410",
+        "460",
+        "510"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "x/2+7=22 ⇒ x/2=15 ⇒ x=30."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "1/2 − 2/5 = 1/10 olduğundan deponun 1/10'u 30 litredir. Tamamı 300 litredir."
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "Sayı ve Kesir Problemleri",
-      "question": "Bir sayının 3/4'ü ile 1/4'ünün farkı 20 ise sayı kaçtır?",
+      "question": "Bir kumaşçı, elindeki kumaşın önce yarısından 2 metre fazlasını, sonra kalan kumaşın yarısından 2 metre fazlasını satmıştır.\nGeriye 5 metre kumaş kaldığına göre başlangıçta kaç metre kumaş vardı?",
       "options": [
-        "60",
-        "80",
-        "40",
         "20",
-        "30"
+        "24",
+        "28",
+        "32",
+        "36"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "(3/4-1/4)x=x/2=20 ⇒ x=40."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Sondan gidilir: (5+2)·2 = 14 metre ikinci satıştan önce, (14+2)·2 = 32 metre başlangıçta vardır."
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "Sayı ve Kesir Problemleri",
-      "question": "Bir sayının 5 fazlasının 3 katı 36 ise sayı kaçtır?",
+      "question": "Toplamları 84 olan iki doğal sayıdan büyüğü küçüğüne bölündüğünde bölüm 4, kalan 4 oluyor.\nBuna göre büyük sayı kaçtır?",
       "options": [
-        "7",
-        "5",
-        "6",
-        "8",
-        "9"
+        "12",
+        "14",
+        "16",
+        "64",
+        "68"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "3(x+5)=36 ⇒ x+5=12 ⇒ x=7."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Küçük sayı x ise büyük sayı 4x+4'tür. 5x+4 = 84 ise x = 16, büyük sayı 68'dir."
     },
     {
       "id": 6,
       "difficulty": "easy",
       "category": "Sayı ve Kesir Problemleri",
-      "question": "Konu tekrarı: Bir sayının 1/3'ü 12 ise sayı kaçtır?",
+      "question": "Sabit hızla eriyen bir mum saat 20.00'de yakılmış ve saat 20.30'da mumun 1/4'ü erimiştir.\nBuna göre mum saat kaçta tamamen erimiş olur?",
       "options": [
-        "40",
-        "48",
-        "36",
-        "24",
-        "30"
+        "21.30",
+        "21.45",
+        "22.00",
+        "22.15",
+        "22.30"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "x/3=12 ⇒ x=36."
+      "solution": "1/4'ü 30 dakikada eridiğine göre tamamı 4·30 = 120 dakikada erir. 20.00 + 2 saat = 22.00."
     },
     {
       "id": 7,
       "difficulty": "medium",
       "category": "Sayı ve Kesir Problemleri",
-      "question": "Konu tekrarı: Bir sayının 2/5'i 18 ise sayının tamamı kaçtır?",
+      "question": "Bir spor kursundaki kızların sayısı erkeklerin sayısının 2/3'üdür. Kursa 4 kız daha katılınca kızların sayısı erkeklerin sayısının 5/6'sı olmuştur.\nBuna göre başlangıçta kursta kaç kişi vardı?",
       "options": [
-        "45",
-        "36",
+        "25",
+        "30",
+        "35",
         "40",
-        "50",
-        "54"
+        "45"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "2x/5=18 ⇒ 2x=90 ⇒ x=45."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Kızlar 2k, erkekler 3k olsun. (2k+4)/(3k) = 5/6 ise 12k+24 = 15k, k = 8. Toplam 5k = 40 kişidir."
     },
     {
       "id": 8,
       "difficulty": "medium",
       "category": "Sayı ve Kesir Problemleri",
-      "question": "Konu tekrarı: Bir sayının yarısının 7 fazlası 22 ise sayı kaçtır?",
+      "question": "Kerem parasının 3/8'i ile kitap, kalan parasının 2/5'i ile kalem almıştır.\nGeriye 90 lirası kaldığına göre başlangıçta kaç lirası vardı?",
       "options": [
-        "22",
-        "29",
-        "44",
-        "30",
-        "15"
+        "180",
+        "200",
+        "240",
+        "280",
+        "320"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "x/2+7=22 ⇒ x/2=15 ⇒ x=30."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Kitaptan sonra 5/8'i, kalemden sonra 5/8·3/5 = 3/8'i kalır. 3/8'i 90 lira ise tamamı 240 liradır."
     },
     {
       "id": 9,
       "difficulty": "medium",
       "category": "Sayı ve Kesir Problemleri",
-      "question": "Konu tekrarı: Bir sayının 3/4'ü ile 1/4'ünün farkı 20 ise sayı kaçtır?",
+      "question": "Bir merdivenin basamaklarını ikişer ikişer çıkıp üçer üçer inen Deniz, çıkış ve inişte toplam 40 adım atmıştır.\nBuna göre merdiven kaç basamaklıdır?",
       "options": [
-        "80",
-        "40",
-        "20",
+        "24",
         "30",
-        "60"
+        "36",
+        "42",
+        "48"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "(3/4-1/4)x=x/2=20 ⇒ x=40."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "x basamak için x/2 + x/3 = 40 ise 5x/6 = 40, x = 48."
     },
     {
       "id": 10,
       "difficulty": "medium",
       "category": "Sayı ve Kesir Problemleri",
-      "question": "Konu tekrarı: Bir sayının 5 fazlasının 3 katı 36 ise sayı kaçtır?",
+      "question": "Bir sınıftaki öğrenciler sıralara ikişer oturduğunda 6 öğrenci ayakta kalıyor, üçer oturduğunda ise 4 sıra boş kalıyor.\nBuna göre bu sınıfta kaç öğrenci vardır?",
       "options": [
-        "5",
-        "6",
-        "8",
-        "9",
-        "7"
+        "30",
+        "36",
+        "42",
+        "45",
+        "48"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "3(x+5)=36 ⇒ x+5=12 ⇒ x=7."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Sıra sayısı s ise 2s+6 = 3(s−4), s = 18. Öğrenci sayısı 2·18+6 = 42'dir."
     },
     {
       "id": 11,
       "difficulty": "medium",
       "category": "Sayı ve Kesir Problemleri",
-      "question": "Hızlı kontrol: Bir sayının 1/3'ü 12 ise sayı kaçtır?",
+      "question": "Bir sepetteki cevizlerin yarısını Ali, kalanın 1/3'ünü Banu, geriye kalan 14 cevizi de Can almıştır.\nBuna göre Banu kaç ceviz almıştır?",
       "options": [
-        "48",
-        "36",
-        "24",
-        "30",
-        "40"
+        "7",
+        "14",
+        "21",
+        "28",
+        "35"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "x/3=12 ⇒ x=36."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Ali'den sonra yarısı, Banu'dan sonra 1/2·2/3 = 1/3'ü kalır; sepette 42 ceviz vardır. Banu 21'in 1/3'ünü, yani 7 ceviz almıştır."
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Sayı ve Kesir Problemleri",
-      "question": "Hızlı kontrol: Bir sayının 2/5'i 18 ise sayının tamamı kaçtır?",
+      "question": "Bir şişe su ile tamamen doluyken 900 gram, yarısına kadar doluyken 550 gram gelmektedir.\nBuna göre boş şişe kaç gramdır?",
       "options": [
-        "36",
-        "40",
         "50",
-        "54",
-        "45"
+        "100",
+        "150",
+        "200",
+        "250"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "2x/5=18 ⇒ 2x=90 ⇒ x=45."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Suyun yarısı 900−550 = 350 gramdır. Boş şişe 550−350 = 200 gramdır."
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Sayı ve Kesir Problemleri",
-      "question": "Hızlı kontrol: Bir sayının yarısının 7 fazlası 22 ise sayı kaçtır?",
+      "question": "Bir top, bırakıldığı yüksekliğin her seferinde 2/3'ü kadar yükselmektedir.\nTop yere üçüncü kez vurduktan sonra 40 cm yükseldiğine göre ilk bırakıldığı yükseklik kaç cm'dir?",
       "options": [
-        "29",
-        "44",
-        "30",
-        "15",
-        "22"
+        "75",
+        "90",
+        "108",
+        "120",
+        "135"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "x/2+7=22 ⇒ x/2=15 ⇒ x=30."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "h·(2/3)³ = 40 ise h = 40·27/8 = 135 cm."
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Sayı ve Kesir Problemleri",
-      "question": "Hızlı kontrol: Bir sayının 3/4'ü ile 1/4'ünün farkı 20 ise sayı kaçtır?",
+      "question": "Bir telin bir ucundan telin 1/6'sı kesildiğinde telin orta noktası 5 cm kaymaktadır.\nBuna göre telin ilk uzunluğu kaç cm'dir?",
       "options": [
-        "40",
-        "20",
-        "30",
         "60",
-        "80"
+        "72",
+        "90",
+        "102",
+        "114"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "(3/4-1/4)x=x/2=20 ⇒ x=40."
+      "solution": "Bir uçtan kesilen parçanın yarısı kadar orta nokta kayar. x/12 = 5 ise x = 60 cm."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Sayı ve Kesir Problemleri",
-      "question": "Hızlı kontrol: Bir sayının 5 fazlasının 3 katı 36 ise sayı kaçtır?",
+      "question": "Bir taksinin açılış ücreti 30 TL'dir ve gidilen her kilometre için sabit bir ücret alınmaktadır.\nBu taksiyle bir yolculuğa 210 TL ödeyen yolcu, bunun iki katı uzunluktaki bir yolculuk için kaç TL öder?",
       "options": [
-        "6",
-        "8",
-        "9",
-        "7",
-        "5"
+        "375",
+        "390",
+        "405",
+        "420",
+        "435"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "3(x+5)=36 ⇒ x+5=12 ⇒ x=7."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Yol ücreti 210−30 = 180 TL'dir. İki kat yol 360 TL tutar; açılışla 390 TL ödenir. Açılış ücreti ikiye katlanmaz."
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Sayı ve Kesir Problemleri",
-      "question": "TYT alıştırması: Bir sayının 1/3'ü 12 ise sayı kaçtır?",
+      "question": "Bir kırtasiyeci kalemlerini 5'erli paketlerse 3 kalem artıyor, 7'şerli paketlerse son paket için 1 kalem eksik kalıyor.\nKalem sayısı 50 ile 100 arasında olduğuna göre kaç kalem vardır?",
       "options": [
-        "36",
-        "24",
-        "30",
-        "40",
-        "48"
+        "48",
+        "58",
+        "68",
+        "78",
+        "83"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "x/3=12 ⇒ x=36."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Sayı 5'e bölününce 3, 7'ye bölününce 6 kalanını verir: 13, 48, 83, … 50 ile 100 arasında yalnız 83 vardır."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Sayı ve Kesir Problemleri",
-      "question": "TYT alıştırması: Bir sayının 2/5'i 18 ise sayının tamamı kaçtır?",
+      "question": "Bir çalışan maaşının 1/4'ünü kiraya, 1/3'ünü mutfak harcamalarına ayırmaktadır.\nBu harcamalardan sonra 15 000 TL'si kaldığına göre maaşı kaç TL'dir?",
       "options": [
-        "40",
-        "50",
-        "54",
-        "45",
-        "36"
+        "32 000",
+        "36 000",
+        "40 000",
+        "43 000",
+        "46 000"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "2x/5=18 ⇒ 2x=90 ⇒ x=45."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "1 − 1/4 − 1/3 = 5/12. Maaşın 5/12'si 15 000 TL ise tamamı 36 000 TL'dir."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Sayı ve Kesir Problemleri",
-      "question": "TYT alıştırması: Bir sayının yarısının 7 fazlası 22 ise sayı kaçtır?",
+      "question": "Bir basketbolcu bir maçta 2 ve 3 sayılık atışlardan toplam 18 isabet bulmuş ve bu atışlardan 41 sayı kazanmıştır.\nBuna göre kaç tane 3 sayılık isabet bulmuştur?",
       "options": [
-        "44",
-        "30",
-        "15",
-        "22",
-        "29"
+        "5",
+        "6",
+        "8",
+        "13",
+        "14"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "x/2+7=22 ⇒ x/2=15 ⇒ x=30."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Hepsi 2 sayılık olsaydı 36 sayı olurdu. Fazladan 5 sayı, 5 tane 3 sayılık atıştan gelir."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Sayı ve Kesir Problemleri",
-      "question": "TYT alıştırması: Bir sayının 3/4'ü ile 1/4'ünün farkı 20 ise sayı kaçtır?",
+      "question": "25 soruluk bir yarışmada her doğru cevap için 4 puan verilmekte, her yanlış cevap için 1 puan silinmektedir.\nTüm soruları cevaplayıp 70 puan alan bir yarışmacı kaç soruyu doğru cevaplamıştır?",
       "options": [
+        "18",
+        "19",
         "20",
-        "30",
-        "60",
-        "80",
-        "40"
+        "21",
+        "22"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "(3/4-1/4)x=x/2=20 ⇒ x=40."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "d doğru varsa 4d − (25−d) = 70, 5d = 95, d = 19."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Sayı ve Kesir Problemleri",
-      "question": "TYT alıştırması: Bir sayının 5 fazlasının 3 katı 36 ise sayı kaçtır?",
+      "question": "Payı paydasından 5 küçük olan bir kesrin payına ve paydasına 3 eklendiğinde kesrin değeri 2/3 olmaktadır.\nBuna göre başlangıçtaki kesir aşağıdakilerden hangisidir?",
       "options": [
-        "8",
-        "9",
-        "7",
-        "5",
-        "6"
+        "2/7",
+        "4/9",
+        "5/10",
+        "7/12",
+        "9/14"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "3(x+5)=36 ⇒ x+5=12 ⇒ x=7."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Pay x ise (x+3)/(x+8) = 2/3; 3x+9 = 2x+16, x = 7. Kesir 7/12'dir."
     }
   ]
 }

@@ -11,321 +11,321 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Rutin Olmayan Problemler (Akıl Yürütme)",
-      "question": "Bir odada 4 köşe vardır. Her köşede bir kedi ve her kedi diğer 3 kediyi görüyorsa odada kaç kedi vardır?",
+      "question": "Bir otoparkta otomobil ve motosikletlerden oluşan 20 araç vardır. Araçların toplam 56 tekerleği olduğuna göre otoparkta kaç otomobil vardır?",
       "options": [
-        "8",
-        "12",
-        "16",
+        "2",
         "4",
-        "3"
+        "6",
+        "8",
+        "10"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Her köşede bir kedi vardır; toplam 4 kedi."
+      "solution": "Hepsi motosiklet olsa 40 tekerlek olurdu. Fazladan 16 tekerlek, 16/2 = 8 otomobilden gelir."
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Rutin Olmayan Problemler (Akıl Yürütme)",
-      "question": "Bir çiftlikte tavuk ve koyunların toplam baş sayısı 10, toplam ayak sayısı 28'dir. Kaç koyun vardır?",
+      "question": "Saat 15.40'ı gösterirken akrep ile yelkovan arasındaki küçük açı kaç derecedir?",
       "options": [
-        "6",
-        "4",
-        "2",
-        "3",
-        "5"
+        "100",
+        "110",
+        "120",
+        "130",
+        "140"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "k+t=10, 4k+2t=28 ⇒ 2k=8 ⇒ k=4."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Yelkovan 240°'dedir. Akrep 90 + 40·0,5 = 110°'dedir. Fark 130°."
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Rutin Olmayan Problemler (Akıl Yürütme)",
-      "question": "Saat 3.00'te akrep ile yelkovan arasındaki küçük açı kaç derecedir?",
+      "question": "Kibrit çöpleriyle yan yana kareler yapılıyor; komşu kareler bir kenarı ortak kullanıyor. 1 kare için 4, 2 kare için 7, 3 kare için 10 çöp kullanılıyor.\n25 kare için kaç çöp gerekir?",
       "options": [
-        "30",
-        "60",
-        "120",
-        "180",
-        "90"
+        "73",
+        "75",
+        "76",
+        "79",
+        "100"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "3 ile 12 arasında 3 saat aralığı vardır: 3·30=90°."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "İlk kareden sonra her kareye 3 çöp eklenir: 4 + 24·3 = 76."
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "Rutin Olmayan Problemler (Akıl Yürütme)",
-      "question": "Bir sayı 2 ile çarpılıp 6 eklenince 20 oluyor. Sayı kaçtır?",
+      "question": "1 Mart'ın çarşamba olduğu bir yılda, 1 Mart'tan 100 gün sonrası hangi güne denk gelir?",
       "options": [
-        "8",
-        "13",
-        "7",
-        "5",
-        "6"
+        "Çarşamba",
+        "Perşembe",
+        "Cuma",
+        "Cumartesi",
+        "Pazar"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "2x+6=20 ⇒ x=7."
+      "solution": "100 = 14·7 + 2 olduğundan çarşambadan 2 gün sonrası, cumadır."
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "Rutin Olmayan Problemler (Akıl Yürütme)",
-      "question": "Bir kutuda kırmızı toplar mavi topların 2 katıdır. Toplam 18 top varsa kaç kırmızı top vardır?",
+      "question": "Gerçel sayılarda a ▲ b = 2a − b + 1 işlemi tanımlanıyor.\n(3 ▲ 2) ▲ x = 7 olduğuna göre x kaçtır?",
       "options": [
-        "12",
+        "3",
+        "4",
+        "5",
         "6",
-        "8",
-        "9",
-        "14"
+        "7"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Mavi x, kırmızı 2x: 3x=18 ⇒ kırmızı 12."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "3▲2 = 6−2+1 = 5. 5▲x = 10−x+1 = 7 ise x = 4."
     },
     {
       "id": 6,
       "difficulty": "easy",
       "category": "Rutin Olmayan Problemler (Akıl Yürütme)",
-      "question": "Konu tekrarı: Bir odada 4 köşe vardır. Her köşede bir kedi ve her kedi diğer 3 kediyi görüyorsa odada kaç kedi vardır?",
+      "question": "10 metre derinliğindeki bir kuyunun dibinde bulunan salyangoz gündüzleri 3 metre tırmanmakta, geceleri 2 metre kaymaktadır.\nSalyangoz kuyudan kaçıncı gün çıkar?",
       "options": [
-        "12",
-        "16",
         "4",
-        "3",
+        "5",
+        "6",
+        "7",
         "8"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Her köşede bir kedi vardır; toplam 4 kedi."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Her tam günde 1 metre yükselir. 7 gün sonunda 7 metrededir; 8. gün 3 metre tırmanıp çıkar."
     },
     {
       "id": 7,
       "difficulty": "medium",
       "category": "Rutin Olmayan Problemler (Akıl Yürütme)",
-      "question": "Konu tekrarı: Bir çiftlikte tavuk ve koyunların toplam baş sayısı 10, toplam ayak sayısı 28'dir. Kaç koyun vardır?",
+      "question": "Ali: \"Berk yalan söylüyor.\"\nBerk: \"Can yalan söylüyor.\"\nCan: \"Ali de Berk de yalan söylüyor.\"\nBu üç kişiden yalnız biri doğru söylediğine göre doğru söyleyen kimdir?",
       "options": [
-        "4",
-        "2",
-        "3",
-        "5",
-        "6"
+        "Berk",
+        "Ali",
+        "Can",
+        "Belirlenemez",
+        "Böyle bir durum olamaz"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "k+t=10, 4k+2t=28 ⇒ 2k=8 ⇒ k=4."
+      "solution": "Berk doğru söylüyorsa Can yalancıdır; Ali'nin \"Berk yalan söylüyor\" sözü de yalandır. Can'ın sözü yanlış olur ve çelişki çıkmaz. Diğer durumlarda çelişki vardır."
     },
     {
       "id": 8,
       "difficulty": "medium",
       "category": "Rutin Olmayan Problemler (Akıl Yürütme)",
-      "question": "Konu tekrarı: Saat 3.00'te akrep ile yelkovan arasındaki küçük açı kaç derecedir?",
+      "question": "8 kişinin katıldığı bir toplantıda herkes diğerleriyle birer kez tokalaşmıştır.\nToplam kaç tokalaşma olmuştur?",
       "options": [
-        "60",
-        "120",
-        "180",
-        "90",
-        "30"
+        "24",
+        "28",
+        "36",
+        "56",
+        "64"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "3 ile 12 arasında 3 saat aralığı vardır: 3·30=90°."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Her kişi 7 kişiyle tokalaşır; her tokalaşma iki kez sayılır: 8·7/2 = 28."
     },
     {
       "id": 9,
       "difficulty": "medium",
       "category": "Rutin Olmayan Problemler (Akıl Yürütme)",
-      "question": "Konu tekrarı: Bir sayı 2 ile çarpılıp 6 eklenince 20 oluyor. Sayı kaçtır?",
+      "question": "Bir marangoz bir kütüğü 5 parçaya 12 dakikada ayırmaktadır.\nAynı hızla, özdeş bir kütüğü 8 parçaya kaç dakikada ayırır?",
       "options": [
-        "13",
-        "7",
-        "5",
-        "6",
-        "8"
+        "18",
+        "19,2",
+        "20",
+        "21",
+        "24"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "2x+6=20 ⇒ x=7."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "5 parça için 4 kesim yapılır; her kesim 3 dakikadır. 8 parça için 7 kesim, 21 dakika gerekir."
     },
     {
       "id": 10,
       "difficulty": "medium",
       "category": "Rutin Olmayan Problemler (Akıl Yürütme)",
-      "question": "Konu tekrarı: Bir kutuda kırmızı toplar mavi topların 2 katıdır. Toplam 18 top varsa kaç kırmızı top vardır?",
+      "question": "Bir bilet kuyruğunda Ece baştan 12., sondan 9. sıradadır.\nKuyrukta kaç kişi vardır?",
       "options": [
-        "6",
-        "8",
-        "9",
-        "14",
-        "12"
+        "16",
+        "17",
+        "18",
+        "19",
+        "20"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Mavi x, kırmızı 2x: 3x=18 ⇒ kırmızı 12."
+      "solution": "12+9 toplamında Ece iki kez sayılır: 21−1 = 20."
     },
     {
       "id": 11,
       "difficulty": "medium",
       "category": "Rutin Olmayan Problemler (Akıl Yürütme)",
-      "question": "Hızlı kontrol: Bir odada 4 köşe vardır. Her köşede bir kedi ve her kedi diğer 3 kediyi görüyorsa odada kaç kedi vardır?",
+      "question": "Bir terazide 3 elma ile 2 armut, 4 armut ile 3 ayva dengede kalmaktadır. Aynı tür meyveler özdeştir.\nBuna göre 5 ayva kaç elma ile dengelenir?",
       "options": [
-        "16",
-        "4",
-        "3",
         "8",
-        "12"
+        "9",
+        "10",
+        "12",
+        "13"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Her köşede bir kedi vardır; toplam 4 kedi."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "4 armut = 6 elma = 3 ayva ise 1 ayva = 2 elma. 5 ayva = 10 elma."
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Rutin Olmayan Problemler (Akıl Yürütme)",
-      "question": "Hızlı kontrol: Bir çiftlikte tavuk ve koyunların toplam baş sayısı 10, toplam ayak sayısı 28'dir. Kaç koyun vardır?",
+      "question": "2, 6, 12, 20, 30, … örüntüsünün 10. terimi kaçtır?",
       "options": [
-        "2",
-        "3",
-        "5",
-        "6",
-        "4"
+        "62",
+        "72",
+        "90",
+        "100",
+        "110"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "k+t=10, 4k+2t=28 ⇒ 2k=8 ⇒ k=4."
+      "solution": "Terimler 1·2, 2·3, 3·4, … biçimindedir. 10. terim 10·11 = 110."
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Rutin Olmayan Problemler (Akıl Yürütme)",
-      "question": "Hızlı kontrol: Saat 3.00'te akrep ile yelkovan arasındaki küçük açı kaç derecedir?",
+      "question": "1'den 9'a kadar rakamların birer kez kullanıldığı 3x3'lük bir karede her satır, sütun ve köşegenin toplamı eşittir.\nBu karenin ilk satırında soldan sağa 8 ve 1 yazılı olduğuna göre ilk satırın son kutusunda hangi sayı vardır?",
       "options": [
-        "120",
-        "180",
-        "90",
-        "30",
-        "60"
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "3 ile 12 arasında 3 saat aralığı vardır: 3·30=90°."
+      "solution": "Tüm rakamların toplamı 45 olduğundan her satır 15'tir. 15−8−1 = 6."
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Rutin Olmayan Problemler (Akıl Yürütme)",
-      "question": "Hızlı kontrol: Bir sayı 2 ile çarpılıp 6 eklenince 20 oluyor. Sayı kaçtır?",
+      "question": "Bir şifrelemede her harf yerine Türk alfabesinde kendisinden hemen sonra gelen harf yazılmaktadır.\nBuna göre \"MASA\" sözcüğü nasıl şifrelenir?",
       "options": [
-        "7",
-        "5",
-        "6",
-        "8",
-        "13"
+        "NBŞB",
+        "LZRZ",
+        "NBSB",
+        "NBTB",
+        "OBŞB"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "2x+6=20 ⇒ x=7."
+      "solution": "M→N, A→B, S→Ş, A→B. Türk alfabesinde S'den sonra Ş gelir."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Rutin Olmayan Problemler (Akıl Yürütme)",
-      "question": "Hızlı kontrol: Bir kutuda kırmızı toplar mavi topların 2 katıdır. Toplam 18 top varsa kaç kırmızı top vardır?",
+      "question": "Görünüşte aynı olan 9 toptan biri diğerlerinden biraz ağırdır.\nEşit kollu bir teraziyle ağır topu kesin olarak bulmak için en az kaç tartım yeterlidir?",
       "options": [
+        "2",
+        "3",
+        "4",
         "8",
-        "9",
-        "14",
-        "12",
-        "6"
+        "9"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Mavi x, kırmızı 2x: 3x=18 ⇒ kırmızı 12."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Toplar 3'erli gruplanır. İlk tartım ağır grubu, ikinci tartım o gruptaki ağır topu bulur."
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Rutin Olmayan Problemler (Akıl Yürütme)",
-      "question": "TYT alıştırması: Bir odada 4 köşe vardır. Her köşede bir kedi ve her kedi diğer 3 kediyi görüyorsa odada kaç kedi vardır?",
+      "question": "Karanlık bir çekmecede 4 farklı renkte, her renkten 10 tane çorap vardır.\nAynı renkten 3 çorap alındığından emin olmak için en az kaç çorap çekilmelidir?",
       "options": [
-        "4",
         "3",
+        "4",
+        "5",
         "8",
-        "12",
-        "16"
+        "9"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Her köşede bir kedi vardır; toplam 4 kedi."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "En kötü durumda her renkten 2'şer, toplam 8 çorap çekilir. 9. çorap bir rengi 3'e tamamlar."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Rutin Olmayan Problemler (Akıl Yürütme)",
-      "question": "TYT alıştırması: Bir çiftlikte tavuk ve koyunların toplam baş sayısı 10, toplam ayak sayısı 28'dir. Kaç koyun vardır?",
+      "question": "Kalınlığı 0,1 mm olan bir kâğıt art arda 5 kez ikiye katlanıyor.\nOluşan katlı kâğıdın kalınlığı kaç mm olur?",
       "options": [
-        "3",
-        "5",
-        "6",
-        "4",
-        "2"
+        "0,5",
+        "1",
+        "1,6",
+        "3,2",
+        "6,4"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "k+t=10, 4k+2t=28 ⇒ 2k=8 ⇒ k=4."
+      "solution": "Her katlamada kalınlık 2 katına çıkar: 0,1·2⁵ = 3,2 mm."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Rutin Olmayan Problemler (Akıl Yürütme)",
-      "question": "TYT alıştırması: Saat 3.00'te akrep ile yelkovan arasındaki küçük açı kaç derecedir?",
+      "question": "Ali, Buse, Cem ve Derya yan yana dört koltuğa oturmuştur. Ali en soldadır, Cem Buse'nin hemen sağındadır ve Derya en sağda değildir.\nSoldan ikinci koltukta kim oturmaktadır?",
       "options": [
-        "180",
-        "90",
-        "30",
-        "60",
-        "120"
+        "Ali",
+        "Derya",
+        "Buse",
+        "Cem",
+        "Belirlenemez"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "3 ile 12 arasında 3 saat aralığı vardır: 3·30=90°."
+      "solution": "Ali'den sonra ya Buse-Cem-Derya ya da Derya-Buse-Cem gelir. Derya en sağda olmadığından sıra Ali-Derya-Buse-Cem'dir."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Rutin Olmayan Problemler (Akıl Yürütme)",
-      "question": "TYT alıştırması: Bir sayı 2 ile çarpılıp 6 eklenince 20 oluyor. Sayı kaçtır?",
+      "question": "Bir kitabın sayfaları 1'den 120'ye kadar numaralandırılmıştır.\nNumaralandırmada toplam kaç rakam kullanılmıştır?",
       "options": [
-        "5",
-        "6",
-        "8",
-        "13",
-        "7"
+        "252",
+        "360",
+        "363",
+        "366",
+        "369"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "2x+6=20 ⇒ x=7."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "9·1 + 90·2 + 21·3 = 9+180+63 = 252."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Rutin Olmayan Problemler (Akıl Yürütme)",
-      "question": "TYT alıştırması: Bir kutuda kırmızı toplar mavi topların 2 katıdır. Toplam 18 top varsa kaç kırmızı top vardır?",
+      "question": "Kapalı durumdaki 10 lamba 1'den 10'a kadar numaralandırılmıştır. 10 kişiden birincisi tüm lambaların, ikincisi 2'nin katı, üçüncüsü 3'ün katı olan lambaların düğmesine basar ve bu böyle devam eder.\nSon durumda kaç lamba açık kalır?",
       "options": [
-        "9",
-        "14",
-        "12",
-        "6",
-        "8"
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Mavi x, kırmızı 2x: 3x=18 ⇒ kırmızı 12."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Bir lamba, numarasının bölen sayısı kadar değişir. Bölen sayısı tek olanlar tam karelerdir: 1, 4 ve 9."
     }
   ]
 }

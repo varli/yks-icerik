@@ -11,321 +11,321 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Problemler - Grafik ve Tablo Yorumlama",
-      "question": "Bir tabloda pazartesi 20, salı 30 ürün satılmıştır. İki günde toplam kaç ürün satılmıştır?",
+      "question": "Bir kafede hafta içi satılan içecek sayıları şöyledir:\nPazartesi: 40\nSalı: 55\nÇarşamba: 35\nPerşembe: 60\nCuma: 90\nBuna göre günlük satış ortalamasının altında kalan kaç gün vardır?",
       "options": [
-        "25",
-        "40",
-        "60",
-        "50",
-        "10"
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "20+30=50."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Ortalama 280/5 = 56'dır. Pazartesi, salı ve çarşamba bu değerin altındadır."
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Problemler - Grafik ve Tablo Yorumlama",
-      "question": "Bir grafikte A=40, B=25 ise A, B'den kaç fazladır?",
+      "question": "Bir kafede hafta içi satılan içecek sayıları şöyledir:\nPazartesi: 40\nSalı: 55\nÇarşamba: 35\nPerşembe: 60\nCuma: 90\nCuma günkü satış, perşembe gününe göre yüzde kaç artmıştır?",
       "options": [
-        "65",
-        "15",
-        "10",
-        "20",
-        "25"
+        "24",
+        "30",
+        "33",
+        "50",
+        "60"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "40-25=15."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Artış 30'dur: 30/60 = %50."
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Problemler - Grafik ve Tablo Yorumlama",
-      "question": "Ocak 100, şubat 120 satış varsa artış yüzdesi kaçtır?",
+      "question": "720 öğrencinin okula ulaşım biçimini gösteren daire grafiğinde merkez açılar şöyledir:\nOtobüs: 150°\nServis: 120°\nYaya: 60°\nBisiklet: 30°\nBuna göre servis kullanan kaç öğrenci vardır?",
       "options": [
-        "%10",
-        "%12",
-        "%25",
-        "%120",
-        "%20"
+        "180",
+        "240",
+        "260",
+        "300",
+        "340"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Artış 20, başlangıç 100: %20."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "120/360 = 1/3 olduğundan 720/3 = 240 öğrenci."
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "Problemler - Grafik ve Tablo Yorumlama",
-      "question": "Bir tabloda dört günün değerleri 10,20,30,40 ise günlük ortalama kaçtır?",
+      "question": "720 öğrencinin okula ulaşım biçimini gösteren daire grafiğinde merkez açılar şöyledir:\nOtobüs: 150°\nServis: 120°\nYaya: 60°\nBisiklet: 30°\nServis kullananların %25'i otobüse geçerse otobüsü gösteren dilimin açısı kaç derece olur?",
       "options": [
-        "40",
-        "100",
-        "25",
-        "20",
-        "30"
+        "155",
+        "160",
+        "165",
+        "175",
+        "180"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Toplam 100/4=25."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "120°'nin %25'i 30°'dir. 150+30 = 180°."
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "Problemler - Grafik ve Tablo Yorumlama",
-      "question": "A kategorisi 60, toplam 200 ise A'nın toplam içindeki yüzdesi kaçtır?",
+      "question": "Bir kentte beş günün en yüksek ve en düşük sıcaklıkları (°C) şöyledir:\nPazartesi: 12 / 4\nSalı: 9 / −1\nÇarşamba: 7 / −3\nPerşembe: 10 / 3\nCuma: 14 / 2\nGün içi sıcaklık farkı en fazla olan gün hangisidir?",
       "options": [
-        "%30",
-        "%20",
-        "%25",
-        "%40",
-        "%60"
+        "Pazartesi",
+        "Salı",
+        "Çarşamba",
+        "Perşembe",
+        "Cuma"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "60/200·100=%30."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Farklar sırasıyla 8, 10, 10, 7 ve 12'dir. En büyük fark cuma günüdür."
     },
     {
       "id": 6,
       "difficulty": "easy",
       "category": "Problemler - Grafik ve Tablo Yorumlama",
-      "question": "Konu tekrarı: Bir tabloda pazartesi 20, salı 30 ürün satılmıştır. İki günde toplam kaç ürün satılmıştır?",
+      "question": "Bir kentte beş günün en yüksek ve en düşük sıcaklıkları (°C) şöyledir:\nPazartesi: 12 / 4\nSalı: 9 / −1\nÇarşamba: 7 / −3\nPerşembe: 10 / 3\nCuma: 14 / 2\nEn düşük sıcaklıkların ortalaması kaç °C'dir?",
       "options": [
-        "40",
-        "60",
-        "50",
-        "10",
-        "25"
+        "−1",
+        "0",
+        "1",
+        "2",
+        "2,6"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "20+30=50."
+      "solution": "(4−1−3+3+2)/5 = 5/5 = 1."
     },
     {
       "id": 7,
       "difficulty": "medium",
       "category": "Problemler - Grafik ve Tablo Yorumlama",
-      "question": "Konu tekrarı: Bir grafikte A=40, B=25 ise A, B'den kaç fazladır?",
+      "question": "Bir belediyenin aylık su tarifesi şöyledir:\nİlk 10 m³ için: m³ başına 20 TL\n10 m³'ün üzerindeki her m³ için: 35 TL\nBir ayda 16 m³ su kullanan ailenin faturası kaç TL'dir?",
       "options": [
-        "15",
-        "10",
-        "20",
-        "25",
-        "65"
+        "290",
+        "320",
+        "380",
+        "410",
+        "440"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "40-25=15."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "10·20 + 6·35 = 200+210 = 410 TL."
     },
     {
       "id": 8,
       "difficulty": "medium",
       "category": "Problemler - Grafik ve Tablo Yorumlama",
-      "question": "Konu tekrarı: Ocak 100, şubat 120 satış varsa artış yüzdesi kaçtır?",
+      "question": "Bir belediyenin aylık su tarifesi şöyledir:\nİlk 10 m³ için: m³ başına 20 TL\n10 m³'ün üzerindeki her m³ için: 35 TL\nFaturası 550 TL gelen bir aile kaç m³ su kullanmıştır?",
       "options": [
-        "%12",
-        "%25",
-        "%120",
-        "%20",
-        "%10"
+        "18",
+        "20",
+        "22",
+        "24",
+        "26"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Artış 20, başlangıç 100: %20."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "İlk 10 m³ 200 TL'dir. Kalan 350 TL, 350/35 = 10 m³'e karşılık gelir. Toplam 20 m³."
     },
     {
       "id": 9,
       "difficulty": "medium",
       "category": "Problemler - Grafik ve Tablo Yorumlama",
-      "question": "Konu tekrarı: Bir tabloda dört günün değerleri 10,20,30,40 ise günlük ortalama kaçtır?",
+      "question": "Deposunda 60 litre yakıtla yola çıkan ve sabit miktarda yakıt tüketen bir aracın deposunda 100 km sonunda 52 litre yakıt kalmıştır.\nDepoda 20 litre yakıt kaldığında araç kaç km yol almış olur?",
       "options": [
-        "100",
-        "25",
-        "20",
-        "30",
-        "40"
+        "500",
+        "650",
+        "750",
+        "850",
+        "950"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Toplam 100/4=25."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "100 km'de 8 litre harcar. 40 litre için 40/8·100 = 500 km gider."
     },
     {
       "id": 10,
       "difficulty": "medium",
       "category": "Problemler - Grafik ve Tablo Yorumlama",
-      "question": "Konu tekrarı: A kategorisi 60, toplam 200 ise A'nın toplam içindeki yüzdesi kaçtır?",
+      "question": "Deposunda 60 litre yakıtla yola çıkan bir araç 100 km'de 8 litre yakıt tüketmektedir.\nx km yol aldıktan sonra depoda kalan yakıtı (y litre) gösteren doğrunun denklemi aşağıdakilerden hangisidir?",
       "options": [
-        "%20",
-        "%25",
-        "%40",
-        "%60",
-        "%30"
+        "y = 60 + 0,08x",
+        "y = 60 − 0,8x",
+        "y = 60 − 8x",
+        "y = 0,08x − 60",
+        "y = 60 − 0,08x"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "60/200·100=%30."
+      "solution": "1 km'de 0,08 litre harcanır; başlangıçtaki 60 litreden 0,08x çıkarılır."
     },
     {
       "id": 11,
       "difficulty": "medium",
       "category": "Problemler - Grafik ve Tablo Yorumlama",
-      "question": "Hızlı kontrol: Bir tabloda pazartesi 20, salı 30 ürün satılmıştır. İki günde toplam kaç ürün satılmıştır?",
+      "question": "Bir öğrencinin günlük çalışma süreleri şöyledir:\nMatematik: 90 dakika\nTürkçe: 60 dakika\nFen Bilimleri: 45 dakika\nSosyal Bilimler: 45 dakika\nBu veriler daire grafiğiyle gösterilirse matematik diliminin merkez açısı kaç derece olur?",
       "options": [
-        "60",
-        "50",
-        "10",
-        "25",
-        "40"
+        "70",
+        "80",
+        "90",
+        "120",
+        "135"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "20+30=50."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Toplam 240 dakikadır: 90/240·360 = 135°."
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Problemler - Grafik ve Tablo Yorumlama",
-      "question": "Hızlı kontrol: Bir grafikte A=40, B=25 ise A, B'den kaç fazladır?",
+      "question": "Bir öğrencinin günlük çalışma süreleri şöyledir:\nMatematik: 90 dakika\nTürkçe: 60 dakika\nFen Bilimleri: 45 dakika\nSosyal Bilimler: 45 dakika\nÖğrenci toplam süreyi değiştirmeden Türkçeye %30 pay ayırmak isterse Türkçe süresini kaç dakika artırmalıdır?",
       "options": [
-        "10",
-        "20",
-        "25",
-        "65",
-        "15"
+        "12",
+        "15",
+        "18",
+        "21",
+        "24"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "40-25=15."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Toplam 240 dakikanın %30'u 72 dakikadır. 72−60 = 12 dakika."
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Problemler - Grafik ve Tablo Yorumlama",
-      "question": "Hızlı kontrol: Ocak 100, şubat 120 satış varsa artış yüzdesi kaçtır?",
+      "question": "İki şirketin aylık kârları (bin TL) şöyledir:\nOcak: A 10, B 30\nŞubat: A 15, B 26\nMart: A 20, B 22\nNisan: A 25, B 18\nA şirketinin kârı ilk kez hangi ay B şirketinin kârını geçmiştir?",
       "options": [
-        "%25",
-        "%120",
-        "%20",
-        "%10",
-        "%12"
+        "Ocak",
+        "Şubat",
+        "Mart",
+        "Nisan",
+        "Hiçbir ay"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Artış 20, başlangıç 100: %20."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Martta 20 < 22, nisanda 25 > 18'dir."
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Problemler - Grafik ve Tablo Yorumlama",
-      "question": "Hızlı kontrol: Bir tabloda dört günün değerleri 10,20,30,40 ise günlük ortalama kaçtır?",
+      "question": "İki şirketin aylık kârları (bin TL) şöyledir:\nOcak: A 10, B 30\nŞubat: A 15, B 26\nMart: A 20, B 22\nNisan: A 25, B 18\nDört aylık toplam kârlar arasındaki fark kaç bin TL'dir?",
       "options": [
-        "25",
+        "7",
+        "16",
         "20",
-        "30",
-        "40",
-        "100"
+        "26",
+        "33"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Toplam 100/4=25."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "A: 70, B: 96. Fark 26 bin TL."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Problemler - Grafik ve Tablo Yorumlama",
-      "question": "Hızlı kontrol: A kategorisi 60, toplam 200 ise A'nın toplam içindeki yüzdesi kaçtır?",
+      "question": "Bir sınıfın sınav notlarının dağılımı şöyledir:\n50 alan: 4 kişi\n60 alan: 6 kişi\n70 alan: 5 kişi\n80 alan: 3 kişi\n90 alan: 2 kişi\nSınıfın not ortalaması kaçtır?",
       "options": [
-        "%25",
-        "%40",
-        "%60",
-        "%30",
-        "%20"
+        "64",
+        "65",
+        "66,5",
+        "68",
+        "70"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "60/200·100=%30."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "(200+360+350+240+180)/20 = 1330/20 = 66,5."
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Problemler - Grafik ve Tablo Yorumlama",
-      "question": "TYT alıştırması: Bir tabloda pazartesi 20, salı 30 ürün satılmıştır. İki günde toplam kaç ürün satılmıştır?",
+      "question": "Bir sınıfın sınav notlarının dağılımı şöyledir:\n50 alan: 4 kişi\n60 alan: 6 kişi\n70 alan: 5 kişi\n80 alan: 3 kişi\n90 alan: 2 kişi\n70 ve üzeri alanlar sınıfın yüzde kaçıdır?",
       "options": [
-        "50",
-        "10",
-        "25",
         "40",
-        "60"
+        "50",
+        "55",
+        "60",
+        "65"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "20+30=50."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "5+3+2 = 10 kişi; 10/20 = %50."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Problemler - Grafik ve Tablo Yorumlama",
-      "question": "TYT alıştırması: Bir grafikte A=40, B=25 ise A, B'den kaç fazladır?",
+      "question": "Bir ilçenin nüfusu 2010'da 40 bin, 2015'te 50 bin, 2020'de 45 bindir.\nBuna göre\nI. 2010–2015 arasında nüfus %25 artmıştır.\nII. 2015–2020 arasında nüfus %10 azalmıştır.\nIII. 2010–2020 arasında nüfus %15 artmıştır.\nifadelerinden hangileri doğrudur?",
       "options": [
-        "20",
-        "25",
-        "65",
-        "15",
-        "10"
+        "Yalnız I",
+        "Yalnız III",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "40-25=15."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "10/40 = %25 ve 5/50 = %10'dur. 2010–2020 artışı 5/40 = %12,5 olduğundan III yanlıştır."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Problemler - Grafik ve Tablo Yorumlama",
-      "question": "TYT alıştırması: Ocak 100, şubat 120 satış varsa artış yüzdesi kaçtır?",
+      "question": "Bir ilçenin nüfusu 2010'da 40 bin, 2015'te 50 bin, 2020'de 45 bindir.\n2020–2025 arasında nüfus %20 arttığına göre 2025 nüfusu, 2015 nüfusundan kaç bin fazladır?",
       "options": [
-        "%120",
-        "%20",
-        "%10",
-        "%12",
-        "%25"
+        "4",
+        "5",
+        "9",
+        "10",
+        "11"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Artış 20, başlangıç 100: %20."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "45·1,2 = 54 bin. 54−50 = 4 bin."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Problemler - Grafik ve Tablo Yorumlama",
-      "question": "TYT alıştırması: Bir tabloda dört günün değerleri 10,20,30,40 ise günlük ortalama kaçtır?",
+      "question": "Sabah boş olan bir müzeye giren ve müzeden çıkan ziyaretçi sayıları şöyledir:\n09.00–10.00: giren 50, çıkan 10\n10.00–11.00: giren 70, çıkan 30\n11.00–12.00: giren 40, çıkan 60\n12.00–13.00: giren 20, çıkan 50\nBu saat başlarından hangisinde müzede en çok ziyaretçi vardır?",
       "options": [
-        "20",
-        "30",
-        "40",
-        "100",
-        "25"
+        "09.00",
+        "10.00",
+        "11.00",
+        "12.00",
+        "13.00"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Toplam 100/4=25."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "İçerideki kişi sayısı 10.00'da 40, 11.00'de 80, 12.00'de 60, 13.00'te 30'dur."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Problemler - Grafik ve Tablo Yorumlama",
-      "question": "TYT alıştırması: A kategorisi 60, toplam 200 ise A'nın toplam içindeki yüzdesi kaçtır?",
+      "question": "Sabah boş olan bir müzeye giren ve müzeden çıkan ziyaretçi sayıları şöyledir:\n09.00–10.00: giren 50, çıkan 10\n10.00–11.00: giren 70, çıkan 30\n11.00–12.00: giren 40, çıkan 60\n12.00–13.00: giren 20, çıkan 50\nSaat 13.00'te müzede kaç ziyaretçi vardır?",
       "options": [
-        "%40",
-        "%60",
-        "%30",
-        "%20",
-        "%25"
+        "20",
+        "30",
+        "40",
+        "50",
+        "60"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "60/200·100=%30."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Giren 180, çıkan 150 kişidir: 180−150 = 30."
     }
   ]
 }
