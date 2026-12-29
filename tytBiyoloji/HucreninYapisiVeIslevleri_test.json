@@ -11,263 +11,71 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Hücrenin Yapısı ve İşlevleri",
-      "question": "Hücre teorisine göre canlıların temel yapı ve görev birimi nedir?",
+      "question": "Hücre zarının \"seçici geçirgen\" olması ne anlama gelir?",
       "options": [
-        "Organel",
-        "Sistem",
-        "Hücre",
-        "Doku",
-        "Organ"
+        "Bütün maddeleri serbestçe geçirmesi",
+        "Hiçbir maddeyi geçirmemesi",
+        "Yalnızca suyu geçirip iyonları yok etmesi",
+        "Bazı maddelerin geçişine izin verip bazılarını sınırlaması",
+        "Yalnızca hücreden dışarıya madde geçirmesi"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Hücre canlıların temel yapı ve işlev birimidir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Zar; maddelerin büyüklüğüne, yüküne ve yağda çözünürlüğüne göre geçişi denetler."
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Hücrenin Yapısı ve İşlevleri",
-      "question": "Prokaryot hücrelerde aşağıdakilerden hangisi bulunmaz?",
+      "question": "Akıcı mozaik zar modeline göre hücre zarında protein, yağ ve karbonhidrat bulunur.\nHücrelerin birbirini tanımasında öncelikle etkili olan yapılar aşağıdakilerden hangisidir?",
       "options": [
-        "Zarla çevrili çekirdek",
-        "Hücre zarı",
-        "Ribozom",
-        "Sitoplazma",
-        "DNA"
+        "Kolesterol molekülleri",
+        "Fosfolipit kuyrukları",
+        "Glikoprotein ve glikolipitler",
+        "Kanal içindeki su molekülleri",
+        "Serbest yağ asitleri"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Prokaryotlarda DNA bulunur ancak zarla çevrili gerçek çekirdek yoktur."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Zarın dış yüzeyindeki karbonhidratlı yapılar hücrelerin tanınmasını ve özgüllüğünü sağlar."
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Hücrenin Yapısı ve İşlevleri",
-      "question": "Hücrenin yönetim ve kalıtım merkezi olan organel hangisidir?",
+      "question": "Kas hücrelerinde aynı büyüklükteki deri hücrelerine göre daha çok bulunması beklenen organel aşağıdakilerden hangisidir?",
       "options": [
-        "Lizozom",
-        "Koful",
-        "Golgi aygıtı",
-        "Çekirdek",
-        "Ribozom"
+        "Mitokondri",
+        "Kloroplast",
+        "Sentrozom",
+        "Lökoplast",
+        "Merkezî koful"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Ökaryot hücrede genetik materyalin büyük bölümü çekirdekte bulunur."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Kas hücreleri çok enerji harcar. ATP'nin büyük bölümü mitokondride üretilir."
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "Hücrenin Yapısı ve İşlevleri",
-      "question": "ATP üretiminde temel görev alan organel hangisidir?",
+      "question": "Pankreasta salgı yapan hücrelerde proteinler önce sentezlenir, sonra paketlenip dışarı salınır.\nBu olaylarda görev alan organeller sırasıyla aşağıdakilerin hangisinde doğru verilmiştir?",
       "options": [
-        "Sentrozom",
-        "Mitokondri",
-        "Golgi aygıtı",
-        "Lizozom",
-        "Ribozom"
+        "Golgi – Ribozom – Endoplazmik retikulum",
+        "Lizozom – Golgi – Ribozom",
+        "Mitokondri – Ribozom – Lizozom",
+        "Endoplazmik retikulum – Golgi – Ribozom",
+        "Ribozom – Endoplazmik retikulum – Golgi"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Mitokondri oksijenli solunumla ATP üretiminde görev alır."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Protein ribozomda yapılır, endoplazmik retikulumda taşınıp işlenir, Golgi'de paketlenerek salgılanır."
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "Hücrenin Yapısı ve İşlevleri",
-      "question": "Protein sentezi hangi organelde gerçekleşir?",
-      "options": [
-        "Mitokondri",
-        "Kloroplast",
-        "Lizozom",
-        "Koful",
-        "Ribozom"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Ribozom protein sentezinin gerçekleştiği yapıdır."
-    },
-    {
-      "id": 6,
-      "difficulty": "easy",
-      "category": "Hücrenin Yapısı ve İşlevleri",
-      "question": "Fotosentezin gerçekleştiği organel hangisidir?",
-      "options": [
-        "Golgi aygıtı",
-        "Sentrozom",
-        "Kloroplast",
-        "Mitokondri",
-        "Lizozom"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Bitki ve bazı protist hücrelerinde fotosentez kloroplastta gerçekleşir."
-    },
-    {
-      "id": 7,
-      "difficulty": "medium",
-      "category": "Hücrenin Yapısı ve İşlevleri",
-      "question": "Hücre içi sindirimde görev alan organel hangisidir?",
-      "options": [
-        "Lizozom",
-        "Ribozom",
-        "Sentrozom",
-        "Çekirdek",
-        "Kloroplast"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Lizozom hidrolitik enzimleriyle hücre içi sindirim yapar."
-    },
-    {
-      "id": 8,
-      "difficulty": "medium",
-      "category": "Hücrenin Yapısı ve İşlevleri",
-      "question": "Salgı maddelerinin işlenmesi, paketlenmesi ve taşınmasında görev alan organel hangisidir?",
-      "options": [
-        "Sentrozom",
-        "Çekirdek",
-        "Kloroplast",
-        "Golgi aygıtı",
-        "Ribozom"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Golgi aygıtı hücresel ürünlerin işlenmesi ve paketlenmesinde görev alır."
-    },
-    {
-      "id": 9,
-      "difficulty": "medium",
-      "category": "Hücrenin Yapısı ve İşlevleri",
-      "question": "Hücre zarının temel özelliği hangisidir?",
-      "options": [
-        "DNA taşıması",
-        "Seçici geçirgen olması",
-        "Tam geçirgen olması",
-        "Yalnız proteinlerden oluşması",
-        "Cansız olması"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Hücre zarı madde giriş çıkışını seçici biçimde düzenler."
-    },
-    {
-      "id": 10,
-      "difficulty": "medium",
-      "category": "Hücrenin Yapısı ve İşlevleri",
-      "question": "Suyun yarı geçirgen bir zardan çok su bulunan ortamdan az su bulunan ortama geçişine ne denir?",
-      "options": [
-        "Difüzyon",
-        "Aktif taşıma",
-        "Endositoz",
-        "Ekzositoz",
-        "Ozmoz"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Ozmoz suyun seçici geçirgen zar üzerinden net geçişidir."
-    },
-    {
-      "id": 11,
-      "difficulty": "medium",
-      "category": "Hücrenin Yapısı ve İşlevleri",
-      "question": "Aşağıdakilerden hangisi hücre teorisinin ilkelerinden biridir?",
-      "options": [
-        "Tüm hücrelerin çekirdeği vardır",
-        "Tüm canlılar çok hücrelidir",
-        "Hücreler var olan hücrelerin bölünmesiyle oluşur",
-        "Hücreler cansız maddelerden sürekli oluşur",
-        "Tüm hücrelerde çeper bulunur"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Hücre teorisine göre yeni hücreler kendinden önceki hücrelerin bölünmesiyle meydana gelir."
-    },
-    {
-      "id": 12,
-      "difficulty": "medium",
-      "category": "Hücrenin Yapısı ve İşlevleri",
-      "question": "Bir hücrenin prokaryot olduğuna karar vermek için aşağıdaki bilgilerden hangisi yeterlidir?",
-      "options": [
-        "DNA'sının sitoplazmada, zarla çevrilmeden bulunması",
-        "Ribozomunun bulunması",
-        "Hücre zarının bulunması",
-        "Hücre çeperinin bulunması",
-        "ATP üretmesi"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Ribozom, zar ve ATP üretimi ortaktır; çeper bitki ve mantarda da vardır. Ayırt edici olan çekirdek zarının olmamasıdır."
-    },
-    {
-      "id": 13,
-      "difficulty": "medium",
-      "category": "Hücrenin Yapısı ve İşlevleri",
-      "question": "Mitokondri ve kloroplast için aşağıdakilerden hangisi ortaktır?",
-      "options": [
-        "Işık enerjisini soğurmaları",
-        "Tüm ökaryotlarda bulunmaları",
-        "Tek zarlı olmaları",
-        "Kendilerine ait DNA taşımaları",
-        "Klorofil içermeleri"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Her iki organel de çift zarlıdır, kendi DNA'sına sahiptir ve ATP üretir."
-    },
-    {
-      "id": 14,
-      "difficulty": "medium",
-      "category": "Hücrenin Yapısı ve İşlevleri",
-      "question": "Aşağıdaki hücrelerden hangisinde mitokondri sayısının en fazla olması beklenir?",
-      "options": [
-        "Olgun alyuvar",
-        "Kalp kası hücresi",
-        "Üst deri hücresi",
-        "Yağ hücresi",
-        "Tırnak hücresi"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Sürekli kasılan kalp kası çok enerji harcadığından mitokondrisi boldur."
-    },
-    {
-      "id": 15,
-      "difficulty": "hard",
-      "category": "Hücrenin Yapısı ve İşlevleri",
-      "question": "Pankreastan salgılanacak bir proteinin üretilip hücreden çıkana kadar izlediği yol hangisidir?",
-      "options": [
-        "Golgi – ribozom – lizozom – hücre zarı",
-        "Çekirdek – lizozom – ribozom – hücre zarı",
-        "Koful – Golgi – ribozom – hücre zarı",
-        "Mitokondri – ribozom – koful – hücre zarı",
-        "Ribozom – endoplazmik retikulum – Golgi – hücre zarı"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Protein ribozomda üretilir, endoplazmik retikulumla taşınır, Golgi'de paketlenir ve zardan salgılanır."
-    },
-    {
-      "id": 16,
-      "difficulty": "hard",
-      "category": "Hücrenin Yapısı ve İşlevleri",
-      "question": "Bitki hücresini hayvan hücresinden ayıran yapı çifti aşağıdakilerden hangisidir?",
-      "options": [
-        "Ribozom ve mitokondri",
-        "Hücre zarı ve çekirdek",
-        "Hücre çeperi ve kloroplast",
-        "Golgi aygıtı ve ribozom",
-        "Mitokondri ve hücre zarı"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Çeper ve kloroplast bitki hücresinde bulunur; hayvan hücresinde bulunmaz."
-    },
-    {
-      "id": 17,
-      "difficulty": "hard",
-      "category": "Hücrenin Yapısı ve İşlevleri",
-      "question": "Kurbağa larvasının (iribaş) kuyruğunun başkalaşım sırasında kaybolmasında hangi organel etkilidir?",
+      "question": "Kurbağa larvasının kuyruğunun başkalaşım sırasında kaybolmasında etkili olan organel aşağıdakilerden hangisidir?",
       "options": [
         "Lizozom",
         "Ribozom",
@@ -277,55 +85,247 @@
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Lizozomdaki sindirim enzimleri kuyruk hücrelerini parçalar; bu olaya otoliz denir."
+      "solution": "Lizozomdaki sindirim enzimleri hücrenin kendisini sindirmesini (otoliz) sağlayabilir."
+    },
+    {
+      "id": 6,
+      "difficulty": "easy",
+      "category": "Hücrenin Yapısı ve İşlevleri",
+      "question": "Aşağıdaki organellerden,\nI. mitokondri,\nII. kloroplast,\nIII. ribozom\nhangileri çift zarla çevrilidir?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Mitokondri ve kloroplast çift zarlıdır, kendilerine ait DNA ve ribozomları vardır. Ribozom zarsızdır."
+    },
+    {
+      "id": 7,
+      "difficulty": "medium",
+      "category": "Hücrenin Yapısı ve İşlevleri",
+      "question": "Bir hücrede hücre duvarı, kloroplast ve büyük bir merkezî koful gözlenmiştir.\nBu hücre aşağıdakilerden hangisine ait olabilir?",
+      "options": [
+        "Karaciğer",
+        "Kas",
+        "Alyuvar",
+        "Sinir",
+        "Yaprak"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Hücre duvarı, kloroplast ve büyük merkezî koful birlikte bitki hücresinde bulunur."
+    },
+    {
+      "id": 8,
+      "difficulty": "medium",
+      "category": "Hücrenin Yapısı ve İşlevleri",
+      "question": "Sentrozom organeliyle ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Bütün bitki hücrelerinde bulunur.",
+        "Protein sentezinden sorumludur.",
+        "Çift zarlı bir organeldir.",
+        "Hayvan hücrelerinde iğ ipliklerinin oluşumunda görevlidir.",
+        "Hücre içi sindirimi gerçekleştirir."
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Sentrozom iki sentriyolden oluşur, zarsızdır. Gelişmiş bitki hücrelerinde bulunmaz."
+    },
+    {
+      "id": 9,
+      "difficulty": "medium",
+      "category": "Hücrenin Yapısı ve İşlevleri",
+      "question": "Çok yoğun tuzlu suya konulan bir bitki hücresinde aşağıdakilerden hangisi gözlenir?",
+      "options": [
+        "Plazmoliz",
+        "Deplazmoliz",
+        "Hemoliz",
+        "Turgor basıncının artması",
+        "Hücrenin patlaması"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Hipertonik ortamda hücre su kaybeder, hücre zarı çeperden ayrılır; bu olaya plazmoliz denir."
+    },
+    {
+      "id": 10,
+      "difficulty": "medium",
+      "category": "Hücrenin Yapısı ve İşlevleri",
+      "question": "Saf suya konulan alyuvar hücresi patlarken aynı ortama konulan bitki hücresi patlamaz.\nBu farkın nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Alyuvarın zarının olmaması",
+        "Bitki hücresinde hücre duvarı bulunması",
+        "Bitki hücresine su girmemesi",
+        "Alyuvarın daha yoğun DNA içermesi",
+        "Bitki hücresinin canlı olmaması"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Hipotonik ortamda iki hücreye de su girer. Hücre duvarı bitki hücresinin patlamasını engeller."
+    },
+    {
+      "id": 11,
+      "difficulty": "medium",
+      "category": "Hücrenin Yapısı ve İşlevleri",
+      "question": "Aşağıdaki madde geçişlerinden hangisinde ATP harcanır?",
+      "options": [
+        "Osmoz",
+        "Basit difüzyon",
+        "Kolaylaştırılmış difüzyon",
+        "Plazmoliz",
+        "Aktif taşıma"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Aktif taşımada madde az yoğun ortamdan çok yoğun ortama ATP harcanarak taşınır. Diğerleri pasif olaylardır."
+    },
+    {
+      "id": 12,
+      "difficulty": "medium",
+      "category": "Hücrenin Yapısı ve İşlevleri",
+      "question": "Kolaylaştırılmış difüzyon ile aktif taşımanın ortak özelliği aşağıdakilerden hangisidir?",
+      "options": [
+        "ATP harcanması",
+        "Maddenin az yoğundan çok yoğuna geçmesi",
+        "Zarda koful oluşması",
+        "Yalnızca cansız hücrelerde görülmesi",
+        "Taşıyıcı proteinlerin kullanılması"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "İkisinde de zar proteinleri görev alır. Kolaylaştırılmış difüzyonda ATP harcanmaz."
+    },
+    {
+      "id": 13,
+      "difficulty": "medium",
+      "category": "Hücrenin Yapısı ve İşlevleri",
+      "question": "Akyuvarın bir bakteriyi yalancı ayaklarla sararak içine almasına ne ad verilir?",
+      "options": [
+        "Ekzositoz",
+        "Fagositoz",
+        "Pinositoz",
+        "Osmoz",
+        "Difüzyon"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Büyük katı taneciklerin yalancı ayakla alınması fagositoz, sıvı maddelerin cep oluşturularak alınması pinositozdur."
+    },
+    {
+      "id": 14,
+      "difficulty": "medium",
+      "category": "Hücrenin Yapısı ve İşlevleri",
+      "question": "Endositoz ve ekzositozla ilgili,\nI. ATP harcanır.\nII. Büyük moleküller taşınır.\nIII. Ekzositozda hücre zarının yüzeyi küçülür.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Ekzositozda salgı kofulunun zarı hücre zarına katıldığı için zar yüzeyi büyür; endositozda küçülür."
+    },
+    {
+      "id": 15,
+      "difficulty": "hard",
+      "category": "Hücrenin Yapısı ve İşlevleri",
+      "question": "Bir hücrede çekirdeğin çıkarılması aşağıdakilerden hangisine yol açar?",
+      "options": [
+        "Hücre zarının hemen yok olmasına",
+        "Hücrenin bölünememesine",
+        "Hücrenin fotosentez yapmaya başlamasına",
+        "Hücrede ribozom sayısının hızla artmasına",
+        "Hücrenin prokaryot bir canlıya dönüşmesine"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Çekirdek kalıtsal bilgiyi taşır, yönetim ve bölünmeden sorumludur; çekirdeği çıkarılan hücre bir süre yaşar ama bölünemez."
+    },
+    {
+      "id": 16,
+      "difficulty": "hard",
+      "category": "Hücrenin Yapısı ve İşlevleri",
+      "question": "Prokaryot ve ökaryot hücrelerde ortak olarak bulunan yapı aşağıdakilerden hangisidir?",
+      "options": [
+        "Mitokondri",
+        "Golgi aygıtı",
+        "Ribozom",
+        "Çekirdek zarı",
+        "Endoplazmik retikulum"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Prokaryotlarda zarlı organel ve çekirdek zarı yoktur; ribozom her ikisinde de vardır."
+    },
+    {
+      "id": 17,
+      "difficulty": "hard",
+      "category": "Hücrenin Yapısı ve İşlevleri",
+      "question": "Kan plazmasındaki glikoz derişimi 90, alyuvar içindeki glikoz derişimi 60 birimdir.\nGlikozun alyuvara ATP harcanmadan, zar proteinleri aracılığıyla geçmesi aşağıdakilerden hangisidir?",
+      "options": [
+        "Aktif taşıma",
+        "Kolaylaştırılmış difüzyon",
+        "Osmoz",
+        "Ekzositoz",
+        "Fagositoz"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Geçiş çok yoğundan az yoğuna, taşıyıcı proteinle ve ATP harcanmadan gerçekleşmektedir."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Hücrenin Yapısı ve İşlevleri",
-      "question": "Hayvan hücrelerinde bölünme sırasında iğ ipliklerinin oluşumunda görev alan organel hangisidir?",
+      "question": "Yeşil domatesin olgunlaşırken kızarması plastitlerdeki hangi değişimle açıklanır?",
       "options": [
-        "Golgi aygıtı",
-        "Lizozom",
-        "Koful",
-        "Sentrozom",
-        "Ribozom"
+        "Kloroplastın kromoplasta dönüşmesiyle",
+        "Kromoplastın lökoplasta dönüşmesiyle",
+        "Lökoplastın mitokondriye dönüşmesiyle",
+        "Kloroplastın ribozoma dönüşmesiyle",
+        "Kromoplastın kloroplasta dönüşmesiyle"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Sentrozomu oluşturan sentriyoller kutuplara çekilir ve iğ iplikleri oluşur."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Plastitler birbirine dönüşebilir. Klorofil azalırken likopen gibi renk maddeleri artar."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Hücrenin Yapısı ve İşlevleri",
-      "question": "Aşağıdaki madde geçişlerinden hangisinde ATP harcanır?",
+      "question": "Hücre içi yoğunluğu %1 olan bir hayvan hücresi, yoğunlukları farklı tuzlu su çözeltilerine konulmuştur. Hücrenin hacmi birinci çözeltide artmış, ikincide değişmemiş, üçüncüde azalmıştır.\nÇözeltilerin yoğunluğu aşağıdakilerin hangisinde doğru sıralanmıştır?",
       "options": [
-        "Basit difüzyon",
-        "Aktif taşıma",
-        "Kolaylaştırılmış difüzyon",
-        "Ozmoz",
-        "Gazların zardan geçişi"
+        "III < II < I",
+        "II < I < III",
+        "I < III < II",
+        "I < II < III",
+        "I = II = III"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Aktif taşıma maddeyi az yoğun ortamdan çok yoğun ortama taşır ve enerji gerektirir; diğerleri pasif geçiştir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Hacim artıyorsa ortam hipotonik (I), değişmiyorsa izotonik (II), azalıyorsa hipertoniktir (III)."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Hücrenin Yapısı ve İşlevleri",
-      "question": "Alyuvar hücresi saf suya konulduğunda ne olması beklenir?",
+      "question": "Turgor basıncının bitkiler için sağladığı yararlardan biri aşağıdakilerden hangisidir?",
       "options": [
-        "Su kaybederek büzülür",
-        "Hacmi hiç değişmez",
-        "Çeper sayesinde bütünlüğünü korur",
-        "Bölünerek çoğalır",
-        "Su alarak şişer ve patlayabilir"
+        "DNA'nın eşlenmesini sağlaması",
+        "Besin üretimini durdurması",
+        "Hücre duvarını eritmesi",
+        "Otsu bitkilerin dik durmasını sağlaması",
+        "Hücrenin su almasını artırması"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Saf su hipotoniktir; hücreye su girer. Hayvan hücresinde çeper olmadığı için hücre patlayabilir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Su alan hücrede sitoplazmanın çepere yaptığı basınç turgordur; genç ve otsu bitkilere diklik verir, stomaların açılmasında etkilidir."
     }
   ]
 }
