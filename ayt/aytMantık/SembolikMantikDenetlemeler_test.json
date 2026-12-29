@@ -6,25 +6,289 @@
   "questionCount": 20,
   "version": 1,
   "questions": [
-    {"id":1,"difficulty":"orta","category":"Sembolik mantık","question":"Sembolik mantığın temel amacı aşağıdakilerden hangisidir?","options":["Önermeleri ve akıl yürütmeleri sembollerle incelemek","Kavramları edebî biçimde açıklamak","Duyguları ölçmek","Tarihsel olayları sıralamak","Sanat eserlerini yorumlamak"],"answer":0,"answerLetter":"A","solution":"Sembolik mantık, önermeleri ve çıkarımları sembollerle göstererek biçimsel olarak incelemeyi amaçlar."},
-    {"id":2,"difficulty":"orta","category":"Önerme sembolleri","question":"Basit önermeleri göstermek için sembolik mantıkta genellikle hangi harfler kullanılır?","options":["p, q, r","a, b, c yalnızca nesneler için","x, y sadece sayılar için","A, B yalnızca kümeler için","1, 2, 3"],"answer":0,"answerLetter":"A","solution":"Basit önermeler çoğunlukla p, q, r gibi küçük harflerle gösterilir."},
-    {"id":3,"difficulty":"orta","category":"Değilleme","question":"‘p değil’ önermesinin sembolik gösterimi hangisidir?","options":["¬p","p ∧ q","p ∨ q","p → q","p ↔ q"],"answer":0,"answerLetter":"A","solution":"Değilleme işlemi ¬ sembolüyle gösterilir: ¬p."},
-    {"id":4,"difficulty":"orta","category":"Birleşme","question":"‘p ve q’ önermesinin sembolik gösterimi hangisidir?","options":["p ∧ q","p ∨ q","¬p","p → q","p ↔ q"],"answer":0,"answerLetter":"A","solution":"Ve bağlacı ∧ sembolüyle gösterilir: p ∧ q."},
-    {"id":5,"difficulty":"orta","category":"Ayrılma","question":"‘p veya q’ önermesinin sembolik gösterimi hangisidir?","options":["p ∨ q","p ∧ q","¬p","p → q","p ↔ q"],"answer":0,"answerLetter":"A","solution":"Veya bağlacı ∨ sembolüyle gösterilir: p ∨ q."},
-    {"id":6,"difficulty":"orta","category":"Koşul","question":"‘p ise q’ önermesinin sembolik gösterimi hangisidir?","options":["p → q","p ∧ q","p ∨ q","¬p","p ↔ q"],"answer":0,"answerLetter":"A","solution":"Koşul bağlacı → ile gösterilir: p → q."},
-    {"id":7,"difficulty":"orta","category":"Karşılıklı koşul","question":"‘p ancak ve ancak q’ önermesinin sembolik gösterimi hangisidir?","options":["p ↔ q","p → q","p ∧ q","p ∨ q","¬p"],"answer":0,"answerLetter":"A","solution":"Karşılıklı koşul veya eşdeğerlik ↔ sembolüyle gösterilir."},
-    {"id":8,"difficulty":"orta","category":"Bağlaç önceliği","question":"Bir formülde parantez yoksa hangi işlem genellikle önce yapılır?","options":["Değilleme","Veya","Koşul","Karşılıklı koşul","Birleşme"],"answer":0,"answerLetter":"A","solution":"Sembolik mantıkta yaygın öncelik sırası değilleme, birleşme, ayrılma, koşul ve karşılıklı koşuldur."},
-    {"id":9,"difficulty":"orta","category":"Doğruluk değeri","question":"p=Doğru ve q=Yanlış ise p ∧ q’nun doğruluk değeri nedir?","options":["Yanlış","Doğru","Belirsiz","Hem doğru hem yanlış","Önerme değildir"],"answer":0,"answerLetter":"A","solution":"Ve bağlacında iki önermenin de doğru olması gerekir; q yanlış olduğu için sonuç yanlıştır."},
-    {"id":10,"difficulty":"orta","category":"Doğruluk değeri","question":"p=Doğru ve q=Yanlış ise p ∨ q’nun doğruluk değeri nedir?","options":["Doğru","Yanlış","Belirsiz","Önerme değildir","Sadece q’ya bağlı"],"answer":0,"answerLetter":"A","solution":"Veya bağlacında en az bir önerme doğruysa sonuç doğrudur."},
-    {"id":11,"difficulty":"orta","category":"Koşullu doğruluk","question":"p=Doğru ve q=Yanlış ise p → q’nun doğruluk değeri nedir?","options":["Yanlış","Doğru","Belirsiz","Totoloji","Çelişki değil"],"answer":0,"answerLetter":"A","solution":"Koşullu önerme yalnızca öncül doğru ve sonuç yanlışken yanlıştır."},
-    {"id":12,"difficulty":"orta","category":"Koşullu doğruluk","question":"p=Yanlış ve q=Doğru ise p → q’nun doğruluk değeri nedir?","options":["Doğru","Yanlış","Belirsiz","Hem doğru hem yanlış","Önerme değildir"],"answer":0,"answerLetter":"A","solution":"Koşullu önermede öncül yanlış olduğunda sonuç doğru kabul edilir."},
-    {"id":13,"difficulty":"orta","category":"Denetleme","question":"Bir formülün bütün doğruluk durumlarında doğru olup olmadığını belirlemek için hangi yöntem kullanılır?","options":["Doğruluk tablosu","Tanım yapma","Analoji","Sınıflama","Gözlem"],"answer":0,"answerLetter":"A","solution":"Doğruluk tablosu, formülün tüm olası doğruluk değerlerini sistematik biçimde denetler."},
-    {"id":14,"difficulty":"orta","category":"Totoloji","question":"p ∨ ¬p formülü aşağıdakilerden hangisidir?","options":["Totoloji","Çelişki","Olanaklı ama zorunlu yanlış","Basit önerme","Kıyas"],"answer":0,"answerLetter":"A","solution":"p doğruysa p, yanlışsa ¬p doğru olur; bu nedenle p ∨ ¬p her durumda doğrudur."},
-    {"id":15,"difficulty":"orta","category":"Çelişki","question":"p ∧ ¬p formülü aşağıdakilerden hangisidir?","options":["Çelişki","Totoloji","Eşdeğerlik","Tümevarım","Tanım"],"answer":0,"answerLetter":"A","solution":"Bir önerme ile değili aynı anda doğru olamayacağından p ∧ ¬p her durumda yanlıştır."},
-    {"id":16,"difficulty":"orta","category":"Geçerlilik","question":"Bir akıl yürütmenin geçerli olması ne anlama gelir?","options":["Öncüller doğru kabul edildiğinde sonucun zorunlu olarak çıkması","Sonucun mutlaka gerçek hayatta doğru olması","Öncüllerin uzun olması","Sembollerin çok kullanılması","Kişilerin aynı fikirde olması"],"answer":0,"answerLetter":"A","solution":"Geçerlilik biçimsel bir özelliktir; öncüller doğru kabul edildiğinde sonuç zorunlu çıkmalıdır."},
-    {"id":17,"difficulty":"orta","category":"Eşdeğerlik","question":"p → q önermesinin eşdeğeri aşağıdakilerden hangisidir?","options":["¬p ∨ q","p ∧ q","p ∨ ¬q","¬p ∧ q","p ↔ q"],"answer":0,"answerLetter":"A","solution":"Koşullu önerme, öncülün değili veya sonuç biçiminde yazılabilir: p → q ≡ ¬p ∨ q."},
-    {"id":18,"difficulty":"orta","category":"De Morgan","question":"¬(p ∧ q) ifadesinin eşdeğeri hangisidir?","options":["¬p ∨ ¬q","¬p ∧ ¬q","p ∨ q","p → q","p ↔ q"],"answer":0,"answerLetter":"A","solution":"De Morgan kuralına göre birleşimin değili, değillerin ayrılmasıdır: ¬p ∨ ¬q."},
-    {"id":19,"difficulty":"orta","category":"De Morgan","question":"¬(p ∨ q) ifadesinin eşdeğeri hangisidir?","options":["¬p ∧ ¬q","¬p ∨ ¬q","p ∧ q","p → q","p ↔ q"],"answer":0,"answerLetter":"A","solution":"De Morgan kuralına göre ayrılmanın değili, değillerin birleşimidir: ¬p ∧ ¬q."},
-    {"id":20,"difficulty":"zor","category":"Sembolik mantık","question":"Aşağıdakilerden hangisi yanlıştır?","options":["p ∧ q, p veya q’dan en az biri doğruysa doğrudur","p ∨ q, ikisi de yanlışsa yanlıştır","p → q yalnızca p doğru q yanlışken yanlıştır","p ∨ ¬p bir totolojidir","p ∧ ¬p bir çelişkidir"],"answer":0,"answerLetter":"A","solution":"Ve bağlacı ancak p ve q birlikte doğruysa doğrudur; en az birinin doğru olması veya bağlacının özelliğidir. Bu nedenle A yanlıştır."}
+    {
+      "id": 1,
+      "question": "p: Hava güneşlidir.\nq: Pikniğe gideriz.\n\nBuna göre \"Hava güneşli değilse pikniğe gitmeyiz.\" önermesinin sembolleştirilmiş biçimi aşağıdakilerden hangisidir?",
+      "options": [
+        "~(p ⇒ q)",
+        "~p ∧ ~q",
+        "~p ⇒ ~q",
+        "p ⇒ ~q",
+        "~q ⇒ ~p"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "\"Hava güneşli değil\" ~p, \"pikniğe gitmeyiz\" ~q'dur. \"-se\" eki koşul eklemini gösterir: ~p ⇒ ~q."
+    },
+    {
+      "id": 2,
+      "question": "p: Ali geldi.\nq: Ayşe geldi.\n\nBuna göre \"Ne Ali ne Ayşe geldi.\" önermesinin sembolleştirilmiş biçimi aşağıdakilerden hangisidir?",
+      "options": [
+        "~p ∧ ~q",
+        "~(p ∧ q)",
+        "~p ∨ ~q",
+        "~p ⇒ q",
+        "p ∨ ~q"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "\"Ne ... ne\" ikisinin de gerçekleşmediğini bildirir: ~p ∧ ~q. ~(p ∧ q) ise yalnızca ikisinin birden gelmediğini söyler, birinin gelmiş olmasına izin verir."
+    },
+    {
+      "id": 3,
+      "question": "p: Ders çalışırım.\nq: Başarılı olurum.\nr: Mutlu olurum.\n\nBuna göre (p ∧ q) ⇒ r önermesinin günlük dildeki karşılığı aşağıdakilerden hangisidir?",
+      "options": [
+        "Ders çalışır ve başarılı olursam mutlu olurum.",
+        "Ders çalışırsam başarılı ve mutlu olurum.",
+        "Mutlu olursam ders çalışır ve başarılı olurum.",
+        "Ders çalışırım ve başarılı olursam mutlu olurum.",
+        "Ders çalışır ya da başarılı olursam mutlu olurum."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Parantez içindeki \"p ve q\" bütünü ön bileşen, r ise art bileşendir. Ana eklem koşuldur."
+    },
+    {
+      "id": 4,
+      "question": "\"Hem sınava hazırlandığı hem de spor yaptığı doğru değildir.\" sözü ~(p ∧ q) biçiminde gösterilmiştir.\n\nBu önermeye eş değer olan aşağıdakilerden hangisidir?",
+      "options": [
+        "~p ∧ ~q",
+        "~p ∨ q",
+        "~p ∨ ~q",
+        "p ⇒ q",
+        "p ∨ q"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "De Morgan kuralına göre ~(p ∧ q) ile ~p ∨ ~q eş değerdir: İkisinden en az birini yapmıyordur."
+    },
+    {
+      "id": 5,
+      "question": "p doğru, q yanlış, r doğru olduğuna göre aşağıdaki önermelerden hangisi yanlıştır?",
+      "options": [
+        "(p ∧ r) ⇒ q",
+        "q ⇒ (p ∧ r)",
+        "(p ∨ q) ∧ r",
+        "~q ⇔ p",
+        "~p ∨ r"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "p ∧ r doğru, q yanlıştır. Ön bileşeni doğru, art bileşeni yanlış olan koşul önermesi yanlıştır. Ötekiler verilen değerlerle doğrudur."
+    },
+    {
+      "id": 6,
+      "question": "~(p ⇒ q) önermesinin doğru olduğu bilinmektedir.\n\nBuna göre p ve q'nun doğruluk değerleri sırasıyla aşağıdakilerden hangisidir?",
+      "options": [
+        "Yanlış - doğru",
+        "Doğru - doğru",
+        "Doğru - yanlış",
+        "Yanlış - yanlış",
+        "Belirlenemez"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Koşulun değili doğruysa koşul yanlıştır. Koşul yalnızca p doğru, q yanlışken yanlış olur."
+    },
+    {
+      "id": 7,
+      "question": "p ∨ q önermesi yanlış, r ⇒ p önermesi doğrudur.\n\nBuna göre p, q ve r'nin doğruluk değerleri sırasıyla aşağıdakilerden hangisidir?",
+      "options": [
+        "Yanlış - yanlış - doğru",
+        "Yanlış - doğru - yanlış",
+        "Yanlış - yanlış - yanlış",
+        "Doğru - yanlış - doğru",
+        "Yanlış - doğru - doğru"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "p ∨ q yanlışsa ikisi de yanlıştır. p yanlışken r ⇒ p'nin doğru olması için r de yanlış olmalıdır."
+    },
+    {
+      "id": 8,
+      "question": "Üç farklı basit önermeden (p, q, r) oluşan bileşik bir önermenin doğruluk tablosu kaç satırlıdır?",
+      "options": [
+        "3",
+        "4",
+        "6",
+        "8",
+        "16"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Satır sayısı 2ⁿ ile bulunur. Üç farklı önerme için 2³ = 8 satır gerekir."
+    },
+    {
+      "id": 9,
+      "question": "p ⇒ (q ∧ ~q) önermesinin doğruluk tablosundaki sonuç sütunuyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Bütün satırlarda doğrudur.",
+        "p doğruyken yanlış, p yanlışken doğrudur.",
+        "Bütün satırlarda yanlıştır.",
+        "q doğruyken doğru, q yanlışken yanlıştır.",
+        "Yalnızca bir satırda doğrudur."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "q ∧ ~q her durumda yanlıştır. Bu nedenle önerme, p doğruysa yanlış, p yanlışsa doğru olur; yani ~p ile eş değerdir."
+    },
+    {
+      "id": 10,
+      "question": "Aşağıdaki önermelerden hangisi geçerlidir (totolojidir)?",
+      "options": [
+        "p ⇒ (p ∧ q)",
+        "(p ∨ q) ⇒ p",
+        "p ∧ ~p",
+        "p ⇒ (p ∨ q)",
+        "p ⇔ q"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "p doğruysa p ∨ q da doğrudur; p yanlışsa koşul zaten doğrudur. Önerme hiçbir satırda yanlış olmaz."
+    },
+    {
+      "id": 11,
+      "question": "Bir önermenin doğruluk tablosunun sonuç sütunu yukarıdan aşağıya \"D, Y, D, D\" biçimindedir.\n\nBu önermeyle ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Hem tutarlı hem geçerlidir.",
+        "Geçerlidir ama tutarlı değildir.",
+        "Ne tutarlı ne geçerlidir.",
+        "Değili tutarsızdır.",
+        "Tutarlıdır ama geçerli değildir."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "En az bir D bulunduğu için tutarlıdır; bir Y bulunduğu için geçerli değildir. Değilinin sütunu Y, D, Y, Y olur; o da tutarlıdır.",
+      "image": "gorseller/ayt/aytMantık/man3-11.png",
+      "imageQuestion": "Doğruluk tablosu verilen önermeyle ilgili aşağıdakilerden hangisi doğrudur?"
+    },
+    {
+      "id": 12,
+      "question": "Doğruluk tablosunun sonuç sütunu, p ve q'nun D-D, D-Y, Y-D, Y-Y değerleri için sırasıyla \"Y, D, D, Y\" olan önerme aşağıdakilerden hangisidir?",
+      "options": [
+        "p ⇔ q",
+        "~(p ⇔ q)",
+        "p ∨ q",
+        "~(p ∧ q)",
+        "~(p ∨ q)"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Sonuç, p ile q'nun değerleri farklıyken doğrudur. Karşılıklı koşul değerler aynıyken doğru olduğuna göre istenen, onun değilidir.",
+      "image": "gorseller/ayt/aytMantık/man3-12.png",
+      "imageQuestion": "Sonuç sütunu tabloda verilen önerme aşağıdakilerden hangisidir?"
+    },
+    {
+      "id": 13,
+      "question": "Bir önermenin geçerli olması onun değiliyle ilgili aşağıdakilerden hangisini gösterir?",
+      "options": [
+        "Değilinin geçerli olduğunu",
+        "Değilinin tutarlı olduğunu",
+        "Değilinin eş değeri olduğunu",
+        "Değilinin bilinemeyeceğini",
+        "Değilinin tutarsız olduğunu"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Geçerli önermenin bütün satırları D'dir. Değilinin bütün satırları Y olur; bu da tutarsızlıktır. Çizelgeyle geçerlilik denetlemesi buna dayanır."
+    },
+    {
+      "id": 14,
+      "question": "p ⇒ q önermesinin eş değeri aşağıdakilerden hangisidir?",
+      "options": [
+        "q ⇒ p",
+        "~p ⇒ ~q",
+        "p ⇒ ~q",
+        "~q ⇒ p",
+        "~q ⇒ ~p"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Bir koşul önermesi, bileşenleri değillenip yerleri değiştirilmiş biçimine (karşıt ters) eş değerdir."
+    },
+    {
+      "id": 15,
+      "question": "Çözümleyici çizelgede aşağıdaki önermelerden hangisi çatal açılmadan, bileşenleri alt alta yazılarak çözülür?",
+      "options": [
+        "~(p ∨ q)",
+        "p ∨ q",
+        "~(p ∧ q)",
+        "p ⇒ q",
+        "~p ∨ q"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "~(p ∨ q), ~p ∧ ~q'ya eş değerdir; ikisi birlikte doğru olmak zorunda olduğundan alt alta yazılır. Ötekiler \"veya\" anlamı taşıdığı için çatal açar."
+    },
+    {
+      "id": 16,
+      "question": "~(p ⇒ q) önermesi çözümleyici çizelgede çözülürken alt alta yazılması gerekenler aşağıdakilerden hangisidir?",
+      "options": [
+        "~p ve q",
+        "p ve ~q",
+        "~p ve ~q",
+        "p ve q",
+        "q ve ~q"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Koşul yalnızca p doğru, q yanlışken yanlış olur. Bu yüzden değili p ile ~q'nun birlikte doğru olması demektir."
+    },
+    {
+      "id": 17,
+      "question": "p ∧ (~p ∨ q) önermesinin çözümleyici çizelgesinde p yazıldıktan sonra ~p ve q kollarıyla çatal açılmaktadır.\n\nBu çizelgeyle ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "İki kol da kapanır.",
+        "~p kolu kapanır, q kolu açık kalır.",
+        "İki kol da açık kalır.",
+        "q kolu kapanır, ~p kolu açık kalır.",
+        "Çatal açmadan bütün yollar kapanır."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "~p, yukarıdaki p ile çeliştiği için kolu kapanır. q kolunda çelişki yoktur; açık kaldığı için önerme tutarlıdır."
+    },
+    {
+      "id": 18,
+      "question": "p ⇒ q, q ⇒ r öncüllerinden p ⇒ r sonucuna varan çıkarımın geçerliliği çözümleyici çizelgeyle denetlenecektir.\n\nBuna göre çizelgenin başına yazılması gerekenler aşağıdakilerden hangisidir?",
+      "options": [
+        "p ⇒ q, q ⇒ r, p ⇒ r",
+        "~(p ⇒ q), ~(q ⇒ r), p ⇒ r",
+        "~(p ⇒ q), ~(q ⇒ r), ~(p ⇒ r)",
+        "p ⇒ q, q ⇒ r, ~(p ⇒ r)",
+        "p ⇒ q, ~(q ⇒ r), ~(p ⇒ r)"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Öncüller aynen, sonucun değili alınarak yazılır. Bütün yollar kapanırsa öncüller doğruyken sonucun yanlış olamayacağı, yani çıkarımın geçerli olduğu anlaşılır."
+    },
+    {
+      "id": 19,
+      "question": "p ∨ q\n~p\nO hâlde ----.\n\nBu çıkarımın geçerli olması için boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "options": [
+        "~q",
+        "p",
+        "p ∧ q",
+        "q",
+        "~p ∧ ~q"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "p veya q'dan en az biri doğrudur. p doğru olmadığına göre q doğru olmak zorundadır."
+    },
+    {
+      "id": 20,
+      "question": "Niceleme mantığında \"Her kuş uçar.\" önermesinin değili aşağıdakilerden hangisidir?",
+      "options": [
+        "Hiçbir kuş uçmaz.",
+        "Uçan her şey kuştur.",
+        "Bazı kuşlar uçar.",
+        "Uçmayan hiçbir şey kuş değildir.",
+        "En az bir kuş uçmaz."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "\"Her\" niceleyicisi değillenince \"en az bir\" niceleyicisine dönüşür ve yüklem değillenir. \"Her kuş uçar\" sözünü çürütmek için uçmayan tek bir kuş yeterlidir."
+    }
   ]
 }
