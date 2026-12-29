@@ -53,10 +53,10 @@
     <p>AC devrelerine bağlanan elemanlar, akımın sürekli yön değiştirmesinden ötürü frekansa (f) bağlı özel direnç etkileri gösterirler:</p>
     <ul>
         <li><b>Saf Direnç (R - Omik Direnç):</b> Normal elektrik ısıtıcısı veya lamba direncidir. Akımın frekansından <u>kesinlikle etkilenmez</u>. Enerjiyi ısı olarak tüketir.</li>
-        <li><b>İndüktans (X<sub>L</sub> - Bobinin Direnci):</b> Bobinin alternatif akımın yön değiştirmesine karşı gösterdiği eylemsizlik direncidir. <b>X<sub>L</sub> = 2&pi; . f . L</b> (L: Özindüksiyon katsayısı) formülüyle bulunur. Akımın **frekansı artarsa bobinin direnci (X<sub>L</sub>) artar**. Enerji tüketmez, manyetik alanda depolar.</li>
-        <li><b>Kapasitans (X<sub>C</sub> - Sığacın Direnci):</b> Sığacın (kondansatörün) AC akımına gösterdiği direnç etkisidir. <b>X<sub>C</sub> = 1 / (2&pi; . f . C)</b> formülüyle modellenir. Akımın **frekansı artarsa sığacın direnci (X<sub>C</sub>) azalır**. Enerji tüketmez, elektrik alanda depolar.</li>
-        <li><b>Empedans (Z):</b> Bir AC devresindeki tüm dirençlerin (R, X<sub>L</sub>, X<sub>C</sub>) vektörel toplamından oluşan **eşdeğer (toplam) dirençtir**.</li>
-        <li><b>Rezonans Hali:</b> Bir AC devresinde bobinin direnci ile sığacın direnci birbirine tam eşit olursa (<b>X<sub>L</sub> = X<sub>C</sub></b>), bu duruma rezonans denir. Rezonans anında empedans en küçük (Z = R) değerini alır ve devreden geçen **etkin akım maksimum sınıra ulaşır**. (Radyo frekansı ayarlama mantığı buna dayanır).</li>
+        <li><b>İndüktans (X<sub>L</sub> - Bobinin Direnci):</b> Bobinin alternatif akımın yön değiştirmesine karşı gösterdiği eylemsizlik direncidir. <b>X<sub>L</sub> = 2&pi; . f . L</b> (L: Özindüksiyon katsayısı) formülüyle bulunur. Akımın <strong>frekansı artarsa bobinin direnci (X<sub>L</sub>) artar</strong>. Enerji tüketmez, manyetik alanda depolar.</li>
+        <li><b>Kapasitans (X<sub>C</sub> - Sığacın Direnci):</b> Sığacın (kondansatörün) AC akımına gösterdiği direnç etkisidir. <b>X<sub>C</sub> = 1 / (2&pi; . f . C)</b> formülüyle modellenir. Akımın <strong>frekansı artarsa sığacın direnci (X<sub>C</sub>) azalır</strong>. Enerji tüketmez, elektrik alanda depolar.</li>
+        <li><b>Empedans (Z):</b> Bir AC devresindeki tüm dirençlerin (R, X<sub>L</sub>, X<sub>C</sub>) vektörel toplamından oluşan <strong>eşdeğer (toplam) dirençtir</strong>.</li>
+        <li><b>Rezonans Hali:</b> Bir AC devresinde bobinin direnci ile sığacın direnci birbirine tam eşit olursa (<b>X<sub>L</sub> = X<sub>C</sub></b>), bu duruma rezonans denir. Rezonans anında empedans en küçük (Z = R) değerini alır ve devreden geçen <strong>etkin akım maksimum sınıra ulaşır</strong>. (Radyo frekansı ayarlama mantığı buna dayanır).</li>
     </ul>
 
     <h2>3. TRANSFORMATÖRLER (GERİLİM DÖNÜŞTÜRÜCÜLER)</h2>
@@ -147,8 +147,8 @@
             <div class="solution-title">✓ Doğru Cevap: A</div>
             <b>Geniş Çözüm Analizi:</b> 
             <br>• ÖSYM'nin en çok sorduğu teorik tuzak sorularından biridir. Sarım sayıları oranına bakarak (300/100 = 3 kat) gerilimi 12 . 3 = 36 Volt olarak hesaplamak büyük bir kavramsal hatadır.
-            <br>• Transformatörlerin çalışabilmesi ve çıkış bobininde emk indükleyebilmesi için çekirdekteki manyetik akının **zamanla sürekli değişmesi (&Delta;&Phi; / &Delta;t)** şarttır.
-            <br>• Giriş bobinine **doğru akım (DC) kaynağı olan bir pil** bağlandığında, telden geçen akım yönü ve büyüklüğü sabit kalacağından oluşan manyetik alan ve akı da sabit kalır, yani akı değişimi sıfır olur (&Delta;&Phi; = 0).
+            <br>• Transformatörlerin çalışabilmesi ve çıkış bobininde emk indükleyebilmesi için çekirdekteki manyetik akının <strong>zamanla sürekli değişmesi (&Delta;&Phi; / &Delta;t)</strong> şarttır.
+            <br>• Giriş bobinine <strong>doğru akım (DC) kaynağı olan bir pil</strong> bağlandığında, telden geçen akım yönü ve büyüklüğü sabit kalacağından oluşan manyetik alan ve akı da sabit kalır, yani akı değişimi sıfır olur (&Delta;&Phi; = 0).
             <br>• Akı değişimi meydana gelmediği için çıkış bobininde hiçbir elektrik akımı indüklenemez. Bu yüzden çıkış gerilimi kesinlikle <b>0 Volt</b> olur.
         </div>
     </div>

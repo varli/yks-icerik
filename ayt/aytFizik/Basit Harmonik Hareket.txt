@@ -53,7 +53,7 @@
     <p>Harmonik harekette hız, ivme ve kuvvet sabit değildir; cismin konumuna (uzanımına) bağlı olarak sinüzoidal bir döngüde sürekli değişir:</p>
     <ul>
         <li><b>Hız (V):</b> Cisim uç noktalarda anlık olarak durduğu için uçlarda <u>hız sıfırdır</u>. Denge noktasından (O) geçerken ise maksimum sürate ulaşır: <b>V<sub>maks</sub> = &omega; . r</b>. Herhangi bir x uzanımındaki hız: <b>V = &omega; . &radic;(r<sup>2</sup> - x<sup>2</sup>)</b></li>
-        <li><b>İvme (a) ve Kuvvet (F):</b> Hooke Kanunundan ($F = -k\cdot x$) bilindiği üzere, kuvvet ve ivme daima **denge noktasına doğrudur** (bu yüzden geri çağırıcı kuvvet denir). Denge noktasında uzanım sıfır olduğundan <u>kuvvet ve ivme sıfırdır</u>. Uç noktalarda (genlikte) ise maksimum değere ulaşır: 
+        <li><b>İvme (a) ve Kuvvet (F):</b> Hooke Kanunundan ($F = -k\cdot x$) bilindiği üzere, kuvvet ve ivme daima <strong>denge noktasına doğrudur</strong> (bu yüzden geri çağırıcı kuvvet denir). Denge noktasında uzanım sıfır olduğundan <u>kuvvet ve ivme sıfırdır</u>. Uç noktalarda (genlikte) ise maksimum değere ulaşır: 
         <br><b>a<sub>maks</sub> = &omega;<sup>2</sup> . r</b> &nbsp; | &nbsp; <b>F<sub>maks</sub> = m . &omega;<sup>2</sup> . r</b> &nbsp; | &nbsp; Herhangi bir x uzanımında: <b>a = &omega;<sup>2</sup> . x</b></li>
     </ul>
 
@@ -110,7 +110,7 @@
         <div class="solution-box">
             <div class="solution-title">✓ Doğru Cevap: B</div>
             <b>Geniş Çözüm Analizi:</b> 
-            <br>• Eşit bölmeli harmonik hareket yörüngesinde, denge noktası (O) ile L noktası arasındaki iç bölgenin geçiş süresi kural gereği **T / 6** kadardır.
+            <br>• Eşit bölmeli harmonik hareket yörüngesinde, denge noktası (O) ile L noktası arasındaki iç bölgenin geçiş süresi kural gereği <strong>T / 6</strong> kadardır.
             <br>• Soruda cismin periyodu T = 24 saniye olarak açıkça verilmiştir.
             <br>• O noktasından L noktasına doğru hareket eden cismin bu aralığı katetme süresi:
             <br>&nbsp;&nbsp;&nbsp;&nbsp; t = T / 6  &rarr;  t = 24 / 6 = <b>4 saniye</b> sürer.
@@ -196,7 +196,7 @@
             <div class="solution-title">✓ Doğru Cevap: A</div>
             <b>Geniş Çözüm Analizi:</b> 
             <br>• ÖSYM'nin her yıl sormayı çok sevdiği kritik bir kavramsal akıl yürütme sorusudur. Maksimum ivme değerini (16) kütleyle çarparak ($F = 0.5 \cdot 16 = 8$ N) şıklardaki 8 cevabına yönelmek hatalıdır.
-            <br>• Soru bizden kuvvetin herhangi bir andaki değil, özel olarak **denge noktasından (O) geçiş anındaki** değerini istemektedir.
+            <br>• Soru bizden kuvvetin herhangi bir andaki değil, özel olarak <strong>denge noktasından (O) geçiş anındaki</strong> değerini istemektedir.
             <br>• Basit harmonik hareketin doğası gereği, denge noktasında uzanım sıfırdır ($x = 0$). Yay ne sıkışmıştır ne de gerilmiştir.
             <br>• Uzanım sıfır olduğundan cisme etki eden net geri çağırıcı kuvvet de kesinlikle <b>0 Newton</b> olur. (Aynı şekilde ivme de sıfırdır, hız ise maksimumdur). Maksimum kuvvet uç noktalarda (genlikte) oluşur.
         </div>

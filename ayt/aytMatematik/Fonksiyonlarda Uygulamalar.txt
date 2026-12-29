@@ -96,7 +96,7 @@
         <div class="solution-box">
             <div class="solution-title">✓ Doğru Cevap: B</div>
             <strong>Geniş Çözüm Analizi:</strong> 
-            <br>• Soruda f(x) fonksiyonunun y-eksenine göre simetrik, yani bir **çift fonksiyon** olduğu belirtilmiştir. Çift fonksiyonların en temel kuralı f(-x) = f(x) olmasıdır (eksiyi yutar).
+            <br>• Soruda f(x) fonksiyonunun y-eksenine göre simetrik, yani bir <strong>çift fonksiyon</strong> olduğu belirtilmiştir. Çift fonksiyonların en temel kuralı f(-x) = f(x) olmasıdır (eksiyi yutar).
             <br>• Verilen denklemde f(-x) yerine f(x) yazarak denklemi düzenleyelim: f(x) + 3 . f(x) = 4x<sup>2</sup> + 8 &rarr; 4 . f(x) = 4x<sup>2</sup> + 8 olur.
             <br>• Her tarafı 4 ile sadeleştirdiğimizde fonksiyonun kuralını buluruz: f(x) = x<sup>2</sup> + 2.
             <br>• Bizden f(2) değeri istendiği için x yerine 2 yazalım: f(2) = 2<sup>2</sup> + 2 = 4 + 2 = 6 olarak hesaplanır. Cevap B şıkkıdır.
@@ -153,7 +153,7 @@
         <div class="solution-box">
             <div class="solution-title">✓ Doğru Cevap: C</div>
             <strong>Geniş Çözüm Analizi:</strong>
-            <br>• f(x) fonksiyonunun grafiği orijine göre simetrik olduğuna göre bu fonksiyon bir **tek fonksiyondur**. Tek fonksiyonların kuralı eksiyi dışarı kusmasıdır, yani f(-x) = -f(x) olur.
+            <br>• f(x) fonksiyonunun grafiği orijine göre simetrik olduğuna göre bu fonksiyon bir <strong>tek fonksiyondur</strong>. Tek fonksiyonların kuralı eksiyi dışarı kusmasıdır, yani f(-x) = -f(x) olur.
             <br>• Denklemde f(-x) yerine -f(x) yazalım: f(x) - f(x) = (m - 3)x<sup>2</sup> + 2x - 4 &rarr; 0 = (m - 3)x<sup>2</sup> + 2x - 4 olur.
             <br>• Ancak sol taraf 0 iken sağ tarafta "2x - 4" kalmaktadır. Bu durum bir çelişki gibi görünse de soru kökündeki f(x) + f(-x) ifadesi aslında fonksiyonun tek tek terimlerini analiz etmemizi ister. Tek bir fonksiyonda çift dereceli terim (x<sup>2</sup> gibi sabit terim gibi) bulunamaz. 
             <br>• f(x) tek fonksiyon olduğundan kuralında x<sup>2</sup>'li terim barındıramaz, bu yüzden x<sup>2</sup>'li terimin katsayısı sıfırlanmalıdır: m - 3 = 0 &rarr; m = 3 olarak bulunur. Cevap C şıkkıdır.

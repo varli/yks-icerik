@@ -62,25 +62,25 @@
                 <td><b>Tümel Evetleme</b></td>
                 <td><b>&and;</b></td>
                 <td>Ve, ile, hem... hem...</td>
-                <td>Sadece ve sadece **iki bileşen de Doğru (D) olduğunda** sonuç Doğru (D) olur. Diğer tüm durumlarda Yanlıştır.</td>
+                <td>Sadece ve sadece <strong>iki bileşen de Doğru (D) olduğunda</strong> sonuç Doğru (D) olur. Diğer tüm durumlarda Yanlıştır.</td>
             </tr>
             <tr>
                 <td><b>Tikel Evetleme</b></td>
                 <td><b>&or;</b></td>
                 <td>Veya, yahut, ya da</td>
-                <td>Sadece ve sadece **iki bileşen de Yanlış (Y) olduğunda** sonuç Yanlış (Y) olur. En az bir tane doğru olması sonucu Doğru yapar.</td>
+                <td>Sadece ve sadece <strong>iki bileşen de Yanlış (Y) olduğunda</strong> sonuç Yanlış (Y) olur. En az bir tane doğru olması sonucu Doğru yapar.</td>
             </tr>
             <tr>
                 <td><b>Koşul Eklemi</b></td>
                 <td><b>&rArr;</b></td>
                 <td>İse, -se, -sa</td>
-                <td>Sadece ve sadece **birinci doğru, ikinci yanlış olduğunda (D &rArr; Y)** sonuç Yanlış (Y) olur. Diğer tüm durumlarda Doğrudur.</td>
+                <td>Sadece ve sadece <strong>birinci doğru, ikinci yanlış olduğunda (D &rArr; Y)</strong> sonuç Yanlış (Y) olur. Diğer tüm durumlarda Doğrudur.</td>
             </tr>
             <tr>
                 <td><b>Karşılıklı Koşul</b></td>
                 <td><b>&hArr;</b></td>
                 <td>Ancak ve ancak</td>
-                <td>İki bileşen de **aynı doğruluk değerine sahip olduğunda (D&hArr;D veya Y&hArr;Y)** sonuç Doğru (D) olur. Farklıysa Yanlıştır.</td>
+                <td>İki bileşen de <strong>aynı doğruluk değerine sahip olduğunda (D&hArr;D veya Y&hArr;Y)</strong> sonuç Doğru (D) olur. Farklıysa Yanlıştır.</td>
             </tr>
         </tbody>
     </table>
@@ -88,9 +88,9 @@
     <h2>2. DOĞRULUK TABLOSU İLE DENETLEME MATEMATİĞİ</h2>
     <p>Bir tablonun satır sayısı, içerdiği farklı basit önerme sayısına ($n$) göre $2^n$ formülüyle belirlenir. (2 farklı önerme varsa $2^2=4$ satır oluşur). ÖSÜM bu tablolarda üç kritik kavramı sorgular:</p>
     <ul>
-        <li><b>Tutarlılık:</b> Bir önermenin doğruluk tablosundaki sonuç sütununda **en az bir tane Doğru (D)** değerinin bulunması o önermenin tutarlı olduğunu kanıtlar. Hepsi Y ise tutarsızdır.</li>
-        <li><b>Geçerlilik:</b> Bir önermenin sonuç sütunundaki tüm değerlerin **istisnasız Doğru (D)** olması durumudur (Totoloji). İçinde tek bir Y bile varsa o önerme geçersizdir.</li>
-        <li><b>Eş Değerlilik:</b> İki ayrı önermenin aynı satırlarda **tıpatıp aynı doğruluk değerlerine** (aynı D ve Y dizilimine) sahip olması durumudur.</li>
+        <li><b>Tutarlılık:</b> Bir önermenin doğruluk tablosundaki sonuç sütununda <strong>en az bir tane Doğru (D)</strong> değerinin bulunması o önermenin tutarlı olduğunu kanıtlar. Hepsi Y ise tutarsızdır.</li>
+        <li><b>Geçerlilik:</b> Bir önermenin sonuç sütunundaki tüm değerlerin <strong>istisnasız Doğru (D)</strong> olması durumudur (Totoloji). İçinde tek bir Y bile varsa o önerme geçersizdir.</li>
+        <li><b>Eş Değerlilik:</b> İki ayrı önermenin aynı satırlarda <strong>tıpatıp aynı doğruluk değerlerine</strong> (aynı D ve Y dizilimine) sahip olması durumudur.</li>
     </ul>
 
     <div class="warning-box">
@@ -106,14 +106,14 @@
 
     <div class="memory-box">
         <strong>🧠 ÇÖZÜMLÜ ÇİZELGEDE YOL KAPATMA MANTIĞI:</strong>
-        <br>Aynı dal (aynı dikey hat) üzerinde aşağıdan yukarıya doğru yürürken hem bir önermenin kendisine ($p$) hem de o önermenin değiline ($\sim p$) rastlanırsa, orada mantıksal bir çelişki doğmuş demektir. O dalın en altına **çarpı (X)** işareti konularak yol kapatılır. Açık dal kalmazsa önerme tutarsızdır.
+        <br>Aynı dal (aynı dikey hat) üzerinde aşağıdan yukarıya doğru yürürken hem bir önermenin kendisine ($p$) hem de o önermenin değiline ($\sim p$) rastlanırsa, orada mantıksal bir çelişki doğmuş demektir. O dalın en altına <strong>çarpı (X)</strong> işareti konularak yol kapatılır. Açık dal kalmazsa önerme tutarsızdır.
     </div>
 
     <h2>4. ÜNİTE PEKİŞTİRME SORULARI (DETAYLI AKADEMİK ÇÖZÜMLÜ)</h2>
 
     <div class="question-block">
         <div class="question-title"><b>Soru 1:</b> Sembolik mantıkta bileşik önermelerin adını ve karakterini belirleyen unsur, o önermede en son işleme giren ve tüm önermeyi parantez dışından kontrol eden ana eklemdir. 
-        <br>Buna göre, $\sim(p \lor q) \Rightarrow (p \land \sim q)$ bileşik önermesinin **ana eklemi** aşağıdakilerden hangisidir?</div>
+        <br>Buna göre, $\sim(p \lor q) \Rightarrow (p \land \sim q)$ bileşik önermesinin <strong>ana eklemi</strong> aşağıdakilerden hangisidir?</div>
         <ul class="options-list">
             <li>A) Değilleme Eklemi ($\sim$)</li>
             <li>B) Tümel Evetleme Eklemi ($\land$)</li>
@@ -133,7 +133,7 @@
 
     <div class="question-block">
         <div class="question-title"><b>Soru 2:</b> Sembolik mantıkta Koşul Eklemi'nin ($\Rightarrow$) sarsılmaz ve katı bir doğruluk tablosu kuralı vardır. Bu kurala göre önerme sadece tek bir satır kombinasyonunda Yanlış (Y) değerini alır, diğer tüm durumlarda tamamen Doğrudur. 
-        <br>Buna göre, $p \Rightarrow q$ önermesinin **tabloda Yanlış (Y) değerini alabilmesi için** p ve q bileşenlerinin doğruluk değerleri sırasıyla ne olmalıdır?</div>
+        <br>Buna göre, $p \Rightarrow q$ önermesinin <strong>tabloda Yanlış (Y) değerini alabilmesi için</strong> p ve q bileşenlerinin doğruluk değerleri sırasıyla ne olmalıdır?</div>
         <ul class="options-list">
             <li>A) p = Doğru , q = Doğru</li>
             <li>B) p = Yanlış , q = Doğru</li>
@@ -145,16 +145,16 @@
             <div class="solution-title">✓ Doğru Cevap: C</div>
             <b>Analitik Çözüm:</b> 
             <br>• Koşul ekleminin doğruluk cebirini hatırlayalım. "İse" bağlacı vaatte bulunmaya benzer. 
-            <br>• Sadece ve sadece **birinci önerme Doğru, ikinci önerme Yanlış olduğunda (D &rArr; Y)** sonuç kesin olarak <b>Yanlış (Y)</b> olur. Diğer tüm dizilimlerde ($D \Rightarrow D = D$, $Y \Rightarrow D = D$, $Y \Rightarrow Y = D$) sonuç doğrudur. ÖSÜM bu 100 numara kuralını tablolarda çok sık yoklar. Cevap C'dir.
+            <br>• Sadece ve sadece <strong>birinci önerme Doğru, ikinci önerme Yanlış olduğunda (D &rArr; Y)</strong> sonuç kesin olarak <b>Yanlış (Y)</b> olur. Diğer tüm dizilimlerde ($D \Rightarrow D = D$, $Y \Rightarrow D = D$, $Y \Rightarrow Y = D$) sonuç doğrudur. ÖSÜM bu 100 numara kuralını tablolarda çok sık yoklar. Cevap C'dir.
         </div>
     </div>
 
     <div class="question-block">
-        <div class="question-title"><b>Soru 3:</b> Bir mantık araştırmacısı, elindeki bileşik bir önermeyi doğruluk tablosunda denetlemiş ve sonuç sütunundaki dört satırın dördünün de **"D, D, D, D"** şeklinde tamamen Doğru değerlerden oluştuğunu görmüştür. 
-        <br>Sonuç sütunundaki tüm satırları doğru çıkan bu önerme için aşağıdaki **terimsel adlandırmalardan hangisi kesinlikle doğrudur**?</div>
+        <div class="question-title"><b>Soru 3:</b> Bir mantık araştırmacısı, elindeki bileşik bir önermeyi doğruluk tablosunda denetlemiş ve sonuç sütunundaki dört satırın dördünün de <strong>"D, D, D, D"</strong> şeklinde tamamen Doğru değerlerden oluştuğunu görmüştür. 
+        <br>Sonuç sütunundaki tüm satırları doğru çıkan bu önerme için aşağıdaki <strong>terimsel adlandırmalardan hangisi kesinlikle doğrudur</strong>?</div>
         <ul class="options-list">
             <li>A) Önerme sadece tutarlıdır, geçersizdir.</li>
-            <li>B) Önerme hem tutarlı hem de **GEÇERLİ** bir önermedir.</li>
+            <li>B) Önerme hem tutarlı hem de <strong>GEÇERLİ</strong> bir önermedir.</li>
             <li>C) Önerme tutarsız ve geçersizdir.</li>
             <li>D) Önerme eş değer bir bileşendir.</li>
             <li>E) Önerme tikel evetlemedir.</li>
@@ -164,14 +164,14 @@
             <b>Analitik Çözüm:</b> 
             <br>• Tablo denetleme tanımlarını uygulayalım:
             <br>&nbsp;&nbsp;&nbsp;&nbsp; - Bir önermenin tutarlı olması için tek bir "D" yeterlidir. Satırlarda D olduğu için bu önerme kesinlikle tutarlıdır.
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; - Bir önermenin **Geçerli** olabilmesi için ise tüm satırlarının istisnasız **Doğru (D)** çıkması şarttır (Totoloji).
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; - Bir önermenin <strong>Geçerli</strong> olabilmesi için ise tüm satırlarının istisnasız <strong>Doğru (D)</strong> çıkması şarttır (Totoloji).
             <br>• Elimizdeki önermenin tüm sütunu D çıktığı için bu önerme hem tutarlılık şartını hem de en üst sınır olan <b>Geçerlilik</b> şartını tam kapasite karşılamaktadır. Cevap B'dir.
         </div>
     </div>
 
     <div class="question-block">
         <div class="question-title"><b>Soru 4:</b> Çözümleyici Çizelge (Ağaç Yöntemi) ile denetleme yaparken, karşımıza çıkan karmaşık bileşik önermeleri çarpanlarına ayırmanın katı hiyerarşik bir strateji sırası vardır. Çatal açarak dallanma yapan kurallara geçmeden önce, her zaman alt alta yazılan kuralların tamamlanması gerekir. 
-        <br>Buna göre, aşağıdaki önermelerden hangisi çözümleyici çizelgede **çatal açarak değil, kesinlikle ALT ALTA yazma kuralına göre** çözülür?</div>
+        <br>Buna göre, aşağıdaki önermelerden hangisi çözümleyici çizelgede <strong>çatal açarak değil, kesinlikle ALT ALTA yazma kuralına göre</strong> çözülür?</div>
         <ul class="options-list">
             <li>A) $p \lor q$ (Tikel Evetleme)</li>
             <li>B) $p \Rightarrow q$ (Koşul Önermesi)</li>
@@ -182,17 +182,17 @@
         <div class="solution-box">
             <div class="solution-title">✓ Doğru Cevap: C</div>
             <b>Analitik Çözüm:</b> 
-            <br>• Çözümleyici çizelgenin geometrik açılım kurallarını eşleştirelim. "Veya" bağlacı ($\lor$), "İse" bağlacı ($\Rightarrow$) ve "Tümel evetlemenin değili" [$\sim(p \land q)$] mantıksal yapıları gereği alternatif yollar içerdiğinden **Çatal Açma** yöntemiyle çözülürler (A, B, D elenir).
+            <br>• Çözümleyici çizelgenin geometrik açılım kurallarını eşleştirelim. "Veya" bağlacı ($\lor$), "İse" bağlacı ($\Rightarrow$) ve "Tümel evetlemenin değili" [$\sim(p \land q)$] mantıksal yapıları gereği alternatif yollar içerdiğinden <strong>Çatal Açma</strong> yöntemiyle çözülürler (A, B, D elenir).
             <br>• Ancak "Ve" bağlacı olan <b>$p \land q$ (Tümel Evetleme) önermesi, iki bileşenin de aynı anda doğru olmasını zorunlu kıldığı için doğrusal bir hat üzerinde kesin olarak ALT ALTA yazılma</b> kuralına tabidir. p üste, q onun hemen altına yazılır. Cevap C'dir.
         </div>
     </div>
 
     <div class="question-block">
         <div class="question-title"><b>Soru 5:</b> Çözümleyici çizelge (ağaç yöntemi) tekniğiyle bir çıkarımın geçerliliğini denetlemek isteyen bir öğrenci, kuralları uygularken hata yapmamak için öğretmeninin panoya astığı o sarsılmaz geçerlilik kuralı adımlarını takip etmektedir. 
-        <br>Buna göre, çözümleyici çizelgede bir çıkarımın **geçerli olup olmadığını denetlemek için atılması gereken İLK ve zorunlu adım** aşağıdakilerden hangisidir?</div>
+        <br>Buna göre, çözümleyici çizelgede bir çıkarımın <strong>geçerli olup olmadığını denetlemek için atılması gereken İLK ve zorunlu adım</strong> aşağıdakilerden hangisidir?</div>
         <ul class="options-list">
             <li>A) Öncüllerin değili alınmalı, sonuç aynen bırakılmalıdır.</li>
-            <li>B) Öncüller aynen alınmalı, **sonuç cümlesinin önüne değilleme eklemi ($\sim$) getirilerek (sonucun değili alınarak)** hep birlikte tek bir dikey hat üzerinde tutarlılık denetlemesi yapılmalıdır.</li>
+            <li>B) Öncüller aynen alınmalı, <strong>sonuç cümlesinin önüne değilleme eklemi ($\sim$) getirilerek (sonucun değili alınarak)</strong> hep birlikte tek bir dikey hat üzerinde tutarlılık denetlemesi yapılmalıdır.</li>
             <li>C) Tüm önermeler çatal açılarak başlanmalıdır.</li>
             <li>D) Sonuç cümlesi çıkarımdan tamamen atılmalıdır.</li>
             <li>E) Önermelerin sadece harfleri yazılmalıdır.</li>
@@ -201,7 +201,7 @@
             <div class="solution-title">✓ Doğru Cevap: B</div>
             <b>Analitik Çözüm:</b> 
             <br>• Sembolik mantığın en hayati geçerlilik denetleme kuralını sorgulayan harika bir final sorusudur. Bir çıkarımın geçerli olması, öncüller doğruyken sonucun yanlış olmasının imkansız olması demektir.
-            <br>• Bunu ağaç yöntemiyle denetlemek için: <b>Öncüller aynen yazılır, sonuç cümlesinin DEĞİLİ (~) alınır</b> ve hep beraber çözülür. Eğer bu işlem sonunda tüm dallar çelişkiyle kapanır ve **tutarsız** çıkarsa, çıkarımın <b>GEÇERLİ</b> olduğu tescillenir. Bu algoritma ÖSÜM'ün mantık testlerindeki en sarsılmaz kuralıdır. Doğru şık B'dir.
+            <br>• Bunu ağaç yöntemiyle denetlemek için: <b>Öncüller aynen yazılır, sonuç cümlesinin DEĞİLİ (~) alınır</b> ve hep beraber çözülür. Eğer bu işlem sonunda tüm dallar çelişkiyle kapanır ve <strong>tutarsız</strong> çıkarsa, çıkarımın <b>GEÇERLİ</b> olduğu tescillenir. Bu algoritma ÖSÜM'ün mantık testlerindeki en sarsılmaz kuralıdır. Doğru şık B'dir.
         </div>
     </div>
 

@@ -41,32 +41,32 @@
 
     <h2>1. REDOKS TEPKİMELERİ VE METALİK AKTİFLİK</h2>
     <p>Elektron alışverişi ile gerçekleşen kimyasal tepkimelere <b>indirgenme-yükseltgenme (redoks) tepkimeleri</b> denir. Elektron veren (yükseltgenen) madde, karşıdakini indirgediği için <b>indirgen</b> özellik gösterir. Elektron alan (indirgenen) madde ise karşıdakini yükselttiği için <b>yükseltgen</b> özellik gösterir.</p>
-    <p><b>Metalik Aktiflik:</b> Metallerin elektron verme (yükseltgenme) eğilimlerinin bir ölçüsüdür. Aktifliği Hidrojenden yüksek olan metallere aktif metaller, düşük olanlara ise soy metaller (Cu, Hg, Ag, Pt, Au) denir. Bir metal çubuk, kendisinden daha pasif bir metal iyonu içeren çözeltiye batırılırsa **kendiliğinden tepkime (aşınma) gerçekleşir**. Pasif bir metal aktif bir iyon çözeltisinde ise asla aşınmaz.</p>
+    <p><b>Metalik Aktiflik:</b> Metallerin elektron verme (yükseltgenme) eğilimlerinin bir ölçüsüdür. Aktifliği Hidrojenden yüksek olan metallere aktif metaller, düşük olanlara ise soy metaller (Cu, Hg, Ag, Pt, Au) denir. Bir metal çubuk, kendisinden daha pasif bir metal iyonu içeren çözeltiye batırılırsa <strong>kendiliğinden tepkime (aşınma) gerçekleşir</strong>. Pasif bir metal aktif bir iyon çözeltisinde ise asla aşınmaz.</p>
 
     <h2>2. GALVANİK HÜCRELER (PİLLER) VE ANOT-KATOT AYRIMI</h2>
-    <p>Kendiliğinden gerçekleşen (istemsiz olmayan) redoks tepkimelerinden kimyasal enerjiyi elektrik enerjisine dönüştüren sistemlere <b>galvanik hücre</b> denir. İki yarı hücreden oluşur ve aradaki yük denkliğini sağlamak için **tuz köprüsü** (anyonlar anoda, katyonlar katoda akar) kullanılır. Standart şartlarda (25°C, 1 M çözelti) pillerin çalışma mekanizması şu kurallara dayanır:</p>
+    <p>Kendiliğinden gerçekleşen (istemsiz olmayan) redoks tepkimelerinden kimyasal enerjiyi elektrik enerjisine dönüştüren sistemlere <b>galvanik hücre</b> denir. İki yarı hücreden oluşur ve aradaki yük denkliğini sağlamak için <strong>tuz köprüsü</strong> (anyonlar anoda, katyonlar katoda akar) kullanılır. Standart şartlarda (25°C, 1 M çözelti) pillerin çalışma mekanizması şu kurallara dayanır:</p>
     <ul>
-        <li><b>Anot (Yükseltgenme Hücresi):</b> Elektron verme (yükseltgenme) potansiyeli **büyük olan** metal anottur. Zamanla anot çubuğun kütlesi aşınarak <u>azalır</u>, çözeltideki katyon derişimi ise <u>artar</u>.</li>
-        <li><b>Katot (İndirgenme Hücresi):</b> Yükseltgenme potansiyeli **küçük olan** (pasif) metalin bulunduğu taraftır. Elektronlar dış devrede daima **Anottan Katoda doğru** akar. Çözeltideki katyonlar gelen elektronları alarak indirgenir. Katot çubuğunun kütlesi genellikle <u>artar</u>.</li>
+        <li><b>Anot (Yükseltgenme Hücresi):</b> Elektron verme (yükseltgenme) potansiyeli <strong>büyük olan</strong> metal anottur. Zamanla anot çubuğun kütlesi aşınarak <u>azalır</u>, çözeltideki katyon derişimi ise <u>artar</u>.</li>
+        <li><b>Katot (İndirgenme Hücresi):</b> Yükseltgenme potansiyeli <strong>küçük olan</strong> (pasif) metalin bulunduğu taraftır. Elektronlar dış devrede daima <strong>Anottan Katoda doğru</strong> akar. Çözeltideki katyonlar gelen elektronları alarak indirgenir. Katot çubuğunun kütlesi genellikle <u>artar</u>.</li>
     </ul>
     <p></p>
 
     <h2>3. NERST DENKLEMİ VE PİL POTANSİYELİNE ETKİ EDEN FAKTÖRLER</h2>
-    <p>Pil tepkimeleri tersinir (denge) tepkimeleridir ve ekzotermiktir (ısı veren). Dolayısıyla Le Chatelier ilkesine göre dengeyi **ürünler yönüne (sağa)** kaydıran tüm etkiler pil potansiyelini ($E_{pil}$) <b>artırır</b>; girenler yönüne kaydıranlar ise **azaltır**. Sıcaklık artırılırsa denge sola kayacağından pil gerilimi <u>azalır</u> (Piller soğukta daha verimli çalışır).</p>
+    <p>Pil tepkimeleri tersinir (denge) tepkimeleridir ve ekzotermiktir (ısı veren). Dolayısıyla Le Chatelier ilkesine göre dengeyi <strong>ürünler yönüne (sağa)</strong> kaydıran tüm etkiler pil potansiyelini ($E_{pil}$) <b>artırır</b>; girenler yönüne kaydıranlar ise <strong>azaltır</strong>. Sıcaklık artırılırsa denge sola kayacağından pil gerilimi <u>azalır</u> (Piller soğukta daha verimli çalışır).</p>
     <p><b>Nernst Denklemi:</b> Çözeltilerin derişimleri 1 Molar'dan farklı olduğunda pil potansiyelini hesaplamak için kullanılan analitik formüldür:</p>
     <p style="text-align: center; font-size: 11pt; font-weight: bold; margin: 12px 0;">
         E<sub>pil</sub> = E°<sub>pil</sub> - (0.0592 / n) . logQ
     </p>
     <p>Burada <b>E°<sub>pil</sub></b>: Standart pil potansiyeli, <b>n</b>: Alınan/verilen elektron sayısı, <b>Q</b>: Denge kesridir (Anot derişimi / Katot derişimi kalıbıdır).</p>
-    <p><b>Derişim Pilleri:</b> Elektrotları aynı, sadece yarı hücrelerdeki çözelti derişimleri farklı olan pillerdir. Derişimi **küçük olan hücre anot**, **büyük olan hücre katottur**. Derişimler eşitlendiğinde pil çalışmayı durdurur ($E_{pil} = 0$).</p>
+    <p><b>Derişim Pilleri:</b> Elektrotları aynı, sadece yarı hücrelerdeki çözelti derişimleri farklı olan pillerdir. Derişimi <strong>küçük olan hücre anot</strong>, <strong>büyük olan hücre katottur</strong>. Derişimler eşitlendiğinde pil çalışmayı durdurur ($E_{pil} = 0$).</p>
 
     <h2>4. ELEKTROLİZ VE FARADAY YASALARI</h2>
     <p>Kendiliğinden gerçekleşmeyen (istemsiz) bir redoks tepkimesinin, dışarıdan bir üreteç yardımıyla sisteme elektrik enerjisi verilerek zorla gerçekleştirilmesi sürecine <b>elektroliz</b> denir. Pillerin tam tersi çalışır; elektrik enerjisi kimyasal enerjiye dönüşür. Anotta yükseltgenme, katotta indirgenme kuralı burada da geçerlidir.</p>
     <div class="highlight-box">
         <strong>⚠️ ELEKTROLİZDE AÇIĞA ÇIKMA ÖNCELİK SIRALAMASI:</strong>
         <br>Birden fazla iyon içeren bir karışım (veya sulu çözelti) elektroliz edildiğinde:
-        <br>• <b>Katotta (İndirgenme):</b> Elektron alma (indirgenme) eğilimi **en büyük olan (en pasif)** iyon ilk önce açığa çıkar.
-        <br>• <b>Anotta (Yükseltgenme):</b> Elektron verme (yükseltgenme) eğilimi **en büyük olan (en aktif)** iyon ilk önce açığa çıkar.
+        <br>• <b>Katotta (İndirgenme):</b> Elektron alma (indirgenme) eğilimi <strong>en büyük olan (en pasif)</strong> iyon ilk önce açığa çıkar.
+        <br>• <b>Anotta (Yükseltgenme):</b> Elektron verme (yükseltgenme) eğilimi <strong>en büyük olan (en aktif)</strong> iyon ilk önce açığa çıkar.
     </div>
     <p><b>Faraday'ın I. Elektroliz Yasası:</b> Elektroliz devresinden geçen elektrik yükü miktarı (Q) ile elektrotlarda toplanan madde miktarı (m) doğrudan doğru orantılıdır:</p>
     <p style="text-align: center; font-size: 12pt; font-weight: bold; margin: 12px 0;">
@@ -114,7 +114,7 @@
             <div class="solution-title">✓ Doğru Cevap: E</div>
             <b>Geniş Çözüm Analizi:</b> 
             <br>• Derişim pillerinin karakteristik çalışma felsefesini inceleyelim:
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; - I. Öncül: Derişim pillerinde çözelti derişimi az olan yarı hücre daima **Anot** görevi üstlenir. 0.01 M &lt; 1.0 M olduğundan I. kap anottur. Doğrudur.
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; - I. Öncül: Derişim pillerinde çözelti derişimi az olan yarı hücre daima <strong>Anot</strong> görevi üstlenir. 0.01 M &lt; 1.0 M olduğundan I. kap anottur. Doğrudur.
             <br>&nbsp;&nbsp;&nbsp;&nbsp; - II. Öncül: II. kap katot hücresidir. Katotta indirgenme reaksiyonu gerçekleşeceğinden çözeltideki Ag⁺ iyonları elektron alarak katı metal halinde çöker; dolayısıyla çözeltideki Ag⁺ iyon derişimi zamanla <b>azalır</b> (I. kaptaki derişim ise yükseltgenmeyle artar). Doğrudur.
             <br>&nbsp;&nbsp;&nbsp;&nbsp; - III. Öncül: Derişim pillerini çalıştıran itici güç iki hücre arasındaki konsantrasyon farkıdır. Zamanla derişimler birbirine yaklaşıp tam eşitlendiği anda sistem dengeye ulaşır, potansiyel fark yok olur ve <b>pil durur (E_pil = 0)</b>. Bu da doğrudur.
         </div>

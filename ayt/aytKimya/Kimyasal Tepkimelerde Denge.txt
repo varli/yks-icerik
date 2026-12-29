@@ -45,10 +45,10 @@
         <li><b>Minimum Enerji Eğilimi:</b> Isı (entalpi) teriminin olduğu yöne doğrudur.</li>
         <li><b>Maksimum Düzensizlik Eğilimi:</b> Katıdan gaza doğru ya da gaz mol sayısının çok olduğu yöne doğrudur.</li>
     </ul>
-    <p>Bir tepkimenin dengeye ulaşabilmesi için bu iki zıt eğilimin genellikle **farklı yönlerde** olması gerekir. Denge anında makroskobik (gözle görülebilen renk, basınç, iletkenlik) özellikler sabit kalırken, mikroskobik (tanecikler arası dönüşümler) düzeydeki hareketlilik kesintisiz devam eder. Denge anında girenlerin ve ürünlerin derişimleri kesinlikle <b>sabit kalır</b> (birbirine eşit olmak zorunda değildir).</p>
+    <p>Bir tepkimenin dengeye ulaşabilmesi için bu iki zıt eğilimin genellikle <strong>farklı yönlerde</strong> olması gerekir. Denge anında makroskobik (gözle görülebilen renk, basınç, iletkenlik) özellikler sabit kalırken, mikroskobik (tanecikler arası dönüşümler) düzeydeki hareketlilik kesintisiz devam eder. Denge anında girenlerin ve ürünlerin derişimleri kesinlikle <b>sabit kalır</b> (birbirine eşit olmak zorunda değildir).</p>
 
     <h2>2. DENGE SABİTİ (K<sub>c</sub>) VE K<sub>p</sub> İLİŞKİSİ</h2>
-    <p>İleri ve geri hız bağıntılarının eşitliğinden türetilen Kimyasal Denge Sabiti ($K_c$), ürünlerin derişimleri çarpımının girenlerin derişimleri çarpımına oranına eşittir. Tıpkı hız bağıntısında olduğu gibi, **saf katı ve sıvılar denge bağıntısına yazılmaz**, sadece gazlar (g) ve sulu çözeltiler (suda) yazılır. Katsayılar üs olarak geçer. Örn: $aA(g) + bB(g) \rightleftharpoons cC(g)$ tepkimesi için:</p>
+    <p>İleri ve geri hız bağıntılarının eşitliğinden türetilen Kimyasal Denge Sabiti ($K_c$), ürünlerin derişimleri çarpımının girenlerin derişimleri çarpımına oranına eşittir. Tıpkı hız bağıntısında olduğu gibi, <strong>saf katı ve sıvılar denge bağıntısına yazılmaz</strong>, sadece gazlar (g) ve sulu çözeltiler (suda) yazılır. Katsayılar üs olarak geçer. Örn: $aA(g) + bB(g) \rightleftharpoons cC(g)$ tepkimesi için:</p>
     <p style="text-align: center; font-size: 12pt; font-weight: bold; margin: 12px 0;">
         K<sub>c</sub> = [C]<sup>c</sup> / ([A]<sup>a</sup> . [B]<sup>b</sup>)
     </p>
@@ -62,14 +62,14 @@
         <strong>⚠️ HES YASASININ DENGE SABİTİNE (K<sub>c</sub>) UYARLANMASI:</strong>
         <br>• Bir denge tepkimesi ters çevrilirse, denge sabitinin çarpmaya göre tersi alınır (<b>1 / K<sub>c</sub></b> olur).
         <br>• Bir tepkime n sayısı ile çarpılırsa, bu sayı denge sabitine üs olarak yansır (<b>K<sub>c</sub><sup>n</sup></b> olur).
-        <br>• Birden fazla denge basamağı toplanırsa, net tepkimenin denge sabiti basamakların K<sub>c</sub> değerlerinin **çarpımına** eşit olur (K<sub>net</sub> = K₁ . K₂).
+        <br>• Birden fazla denge basamağı toplanırsa, net tepkimenin denge sabiti basamakların K<sub>c</sub> değerlerinin <strong>çarpımına</strong> eşit olur (K<sub>net</sub> = K₁ . K₂).
     </div>
 
     <h2>3. LE CHATELIER İLKESİ (DENGEYE ETKİ EDEN FAKTÖRLER)</h2>
     <p>Dengedeki bir sisteme dışarıdan bir etki (derişim, sıcaklık, hacim, basınç) yapıldığında, sistem bu etkiyi azaltacak (zıtlık oluşturacak) yönde tepki verir ve yeniden dengeye kurulur:</p>
     <ul>
-        <li><b>Derişim:</b> Kaba bir maddeden eklenirse, sistem o maddeyi harcamak için **zıt yöne** kayar. Kaptan madde çekilirse, sistem o maddeyi yeniden üretmek için **maddenin olduğu yöne** kayar.</li>
-        <li><b>Hacim / Basınç:</b> Sabit sıcaklıkta kabın hacmi küçültülürse, gazların toplam basıncı artar. Sistem basıncı düşürmek amacıyla gazların **mol sayısının az olduğu yöne** kayar. Hacim büyütülürse sistem gaz mol sayısının çok olduğu yöne hareket eder.</li>
+        <li><b>Derişim:</b> Kaba bir maddeden eklenirse, sistem o maddeyi harcamak için <strong>zıt yöne</strong> kayar. Kaptan madde çekilirse, sistem o maddeyi yeniden üretmek için <strong>maddenin olduğu yöne</strong> kayar.</li>
+        <li><b>Hacim / Basınç:</b> Sabit sıcaklıkta kabın hacmi küçültülürse, gazların toplam basıncı artar. Sistem basıncı düşürmek amacıyla gazların <strong>mol sayısının az olduğu yöne</strong> kayar. Hacim büyütülürse sistem gaz mol sayısının çok olduğu yöne hareket eder.</li>
         <li><b>Sıcaklık:</b> <b>Denge sabiti K<sub>c</sub>'yi değiştirebilen YEGANE faktördür</b>. 
         <br>&bull; Endotermik tepkimelerde sıcaklık artarsa denge ürünlere kayar, <b>K<sub>c</sub> büyür</b>.
         <br>&bull; Ekzotermik tepkimelerde sıcaklık artarsa denge girenlere kayar, <b>K<sub>c</sub> küçülür</b>.</li>
@@ -90,7 +90,7 @@
         <div class="solution-box">
             <div class="solution-title">✓ Doğru Cevap: B</div>
             <b>Geniş Çözüm Analizi:</b> 
-            <br>• Denge sabiti formülünde mol sayıları değil, **Molar derişimler (M = n / V)** kullanılmalıdır. Kabın hacmi V = 2 Litre olarak verilmiştir. Her gazın denge derişimini hesaplayalım:
+            <br>• Denge sabiti formülünde mol sayıları değil, <strong>Molar derişimler (M = n / V)</strong> kullanılmalıdır. Kabın hacmi V = 2 Litre olarak verilmiştir. Her gazın denge derişimini hesaplayalım:
             <br>&nbsp;&nbsp;&nbsp;&nbsp; [N₂] = 2 mol / 2 L = 1 M &nbsp; | &nbsp; [H₂] = 2 mol / 2 L = 1 M &nbsp; | &nbsp; [NH₃] = 4 mol / 2 L = 2 M.
             <br>• Şimdi denge bağıntısını ($K_c$) kuralım: K<sub>c</sub> = [NH₃]² / ([N₂] . [H₂]³)
             <br>• Hesaplanan derişimleri formülde yerlerine koyalım:
@@ -112,7 +112,7 @@
             <div class="solution-title">✓ Doğru Cevap: D</div>
             <b>Geniş Çözüm Analizi:</b> 
             <br>• Genel dönüşüm formülümüz K<sub>p</sub> = K<sub>c</sub> . (R . T)<sup>&Delta;n</sup> şeklindedir.
-            <br>• Soruda verilen ilişki: K<sub>p</sub> = K<sub>c</sub> / (R.T) = K<sub>c</sub> . (R.T)⁻¹ biçimindedir. Buradan karşılaştırma yaparsak **&Delta;n = -1** olması gerektiği anlaşılır.
+            <br>• Soruda verilen ilişki: K<sub>p</sub> = K<sub>c</sub> / (R.T) = K<sub>c</sub> . (R.T)⁻¹ biçimindedir. Buradan karşılaştırma yaparsak <strong>&Delta;n = -1</strong> olması gerektiği anlaşılır.
             <br>• &Delta;n = n<sub>ürün(gaz)</sub> - n<sub>giren(gaz)</sub> formülünden şıkları inceleyelim:
             <br>&nbsp;&nbsp;&nbsp;&nbsp; - A şıkkı: &Delta;n = 2 - (1+1) = 0 &rarr; K<sub>p</sub> = K<sub>c</sub>
             <br>&nbsp;&nbsp;&nbsp;&nbsp; - B şıkkı: &Delta;n = 2 - (1+3) = -2
@@ -134,8 +134,8 @@
             <div class="solution-title">✓ Doğru Cevap: B</div>
             <b>Geniş Çözüm Analizi:</b> 
             <br>• İlk tepkime ile bizden istenen yeni tepkime arasındaki manipülasyon adımlarını tek tek belirleyelim:
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; 1) İlk tepkimede C sağdayken yeni tepkimede soldadır. Yani tepkime **ters çevrilmiştir**. Tepkime ters çevrilirse denge sabiti çarpmaya göre ters döner: K' = 1 / K<sub>c</sub> = 1/4 olur.
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; 2) Yeni tepkimenin tüm katsayıları ilk durumun tam **2 katıdır**. Bir tepkime katsayı ile çarpılırsa o sayı K'ye üs olarak yansır: K<sub>son</sub> = (K')² = (1/4)² = <b>1/16</b> olarak hesaplanır.
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; 1) İlk tepkimede C sağdayken yeni tepkimede soldadır. Yani tepkime <strong>ters çevrilmiştir</strong>. Tepkime ters çevrilirse denge sabiti çarpmaya göre ters döner: K' = 1 / K<sub>c</sub> = 1/4 olur.
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; 2) Yeni tepkimenin tüm katsayıları ilk durumun tam <strong>2 katıdır</strong>. Bir tepkime katsayı ile çarpılırsa o sayı K'ye üs olarak yansır: K<sub>son</sub> = (K')² = (1/4)² = <b>1/16</b> olarak hesaplanır.
         </div>
     </div>
 
@@ -151,9 +151,9 @@
         <div class="solution-box">
             <div class="solution-title">✓ Doğru Cevap: B</div>
             <b>Geniş Çözüm Analizi:</b> 
-            <br>• Le Chatelier ilkesine göre ekzotermik reaksiyonlarda ısı ürünler kısmındadır. Sıcaklık artırıldığında sistem ısıyı azaltmak için **girenler yönüne (sola)** hareket eder (I. öncül doğru).
+            <br>• Le Chatelier ilkesine göre ekzotermik reaksiyonlarda ısı ürünler kısmındadır. Sıcaklık artırıldığında sistem ısıyı azaltmak için <strong>girenler yönüne (sola)</strong> hareket eder (I. öncül doğru).
             <br>• Denge sola kaydığında ürün derişimleri azalır, giren derişimleri artar. K<sub>c</sub> = Ürün / Giren olduğundan denge sabitinin değeri net bir şekilde <b>küçülür</b> (II. öncül doğru).
-            <br>• III. Öncüldeki hıza etki analizi çok kritik bir ÖSYM tuzağıdır. **Sıcaklık artışı, tepkime yönünden bağımsız olarak hem ileri hem de geri hızı her zaman artırır**. Sadece geri hız ileri hıza kıyasla daha fazla arttığı için denge sola kaymıştır. Bir tarafın hızının azalması söz konusu olamaz. Bu yüzden üçüncü öncül yanlıştır.
+            <br>• III. Öncüldeki hıza etki analizi çok kritik bir ÖSYM tuzağıdır. <strong>Sıcaklık artışı, tepkime yönünden bağımsız olarak hem ileri hem de geri hızı her zaman artırır</strong>. Sadece geri hız ileri hıza kıyasla daha fazla arttığı için denge sola kaymıştır. Bir tarafın hızının azalması söz konusu olamaz. Bu yüzden üçüncü öncül yanlıştır.
         </div>
     </div>
 
@@ -170,7 +170,7 @@
             <div class="solution-title">✓ Doğru Cevap: B</div>
             <b>Geniş Çözüm Analizi:</b> 
             <br>• Piston aşağı itilip hacim (V) küçültüldüğünde tüm gazların derişimleri ve toplam sistem basıncı anlık olarak fırlar (I. öncül doğru).
-            <br>• Le Chatelier kuralına göre sistem bu artan sıkışıklığı azaltmak için gazların **mol sayısının az olduğu yöne** kaymak ister. Girenlerde 1+2 = 3 mol gaz, ürünlerde ise 1 mol gaz vardır. Az olan taraf ürünler olduğu için denge <b>ürünler yönüne (sağa)</b> kayar (II. öncül doğru).
+            <br>• Le Chatelier kuralına göre sistem bu artan sıkışıklığı azaltmak için gazların <strong>mol sayısının az olduğu yöne</strong> kaymak ister. Girenlerde 1+2 = 3 mol gaz, ürünlerde ise 1 mol gaz vardır. Az olan taraf ürünler olduğu için denge <b>ürünler yönüne (sağa)</b> kayar (II. öncül doğru).
             <br>• III. Öncül ise yine o sarsılmaz temel kurala toslamaktadır: <b>Denge sabiti K<sub>c</sub> sadece ve sadece sıcaklıkla değişir</b>. Hacim değişimi K<sub>c</sub>'yi değiştiremez. Bu yüzden üçüncü öncül yanlıştır.
         </div>
     </div>

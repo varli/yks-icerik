@@ -49,7 +49,7 @@
     <p>Gerçekleşirken dışarıya ısı veren tepkimelerdir. Isı terimi ürünler kısmına yazılır. Ürünlerin toplam entalpisi, girenlerinkinden küçüktür. Bu yüzden entalpi değişimi negatif değer alır: <b>&Delta;H &lt; 0</b>. (Örn: Donma, yoğuşma, sentez tepkimeleri, nötrleşme tepkimeleri ve Azot hariç tüm <u>yanma tepkimeleri</u>).</p>
 
     <h2>2. STANDART OLUŞUM ENTALPİSİ VE BAĞ ENERJİLERİ</h2>
-    <p><b>Standart Oluşum Entalpisi (&Delta;H°<sub>f</sub>):</b> 25°C sıcaklık ve 1 atm basınç altında (standart koşullarda), bir bileşiğin **kendi elementlerinin en kararlı doğal hallerinden** 1 mol oluşması sırasındaki entalpi değişimidir. Elementlerin standart koşullardaki en kararlı hallerinin standart oluşum entalpileri <b>sıfır kabul edilir</b> (Örn: O₂(g) için 0'dır, O₃(g) veya O₂(s) için sıfır değildir).</p>
+    <p><b>Standart Oluşum Entalpisi (&Delta;H°<sub>f</sub>):</b> 25°C sıcaklık ve 1 atm basınç altında (standart koşullarda), bir bileşiğin <strong>kendi elementlerinin en kararlı doğal hallerinden</strong> 1 mol oluşması sırasındaki entalpi değişimidir. Elementlerin standart koşullardaki en kararlı hallerinin standart oluşum entalpileri <b>sıfır kabul edilir</b> (Örn: O₂(g) için 0'dır, O₃(g) veya O₂(s) için sıfır değildir).</p>
     <p>Bir tepkimenin entalpi değişimi, ürünlerin standart oluşum entalpileri toplamından, girenlerin standart oluşum entalpileri toplamı çıkarılarak hesaplanır:</p>
     <p style="text-align: center; font-size: 11pt; font-weight: bold; margin: 12px 0;">
         &Delta;H°<sub>tepkime</sub> = &Sigma;n . &Delta;H°<sub>f(ürünler)</sub> - &Sigma;m . &Delta;H°<sub>f(girenler)</sub>
@@ -175,7 +175,7 @@
             <br>• Kimyasal bağ kuvvet analizlerini inceleyelim:
             <br>&nbsp;&nbsp;&nbsp;&nbsp; - I. Öncül: Aynı iki atom arasındaki çoklu bağlar (örn: C&equiv;C üçlü bağı, C=C ikili bağından), tekli bağlara kıyasla çok daha güçlüdür; bağı koparmak için gereken enerji (bağ enerjisi) daha büyüktür. Doğrudur.
             <br>&nbsp;&nbsp;&nbsp;&nbsp; - II. Öncül: Kimyasal bir bağı koparmak sisteme zorla enerji vermeyi gerektirir, bu yüzden bağ kopmaları istisnasız her zaman <b>endotermiktir</b> (Bağ oluşumları ise ekzotermiktir). Doğrudur.
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; - III. Öncül: Bağ enerjisi tabloları doğrudan bağın kopma enerjisini (girenler lehine) verdiği için entalpi hesabı yapılırken tam aksine **Girenlerin bağ enerjileri toplamından ürünlerin bağ enerjileri toplamı çıkarılır** ($\Delta H = \Sigma E_{kopan} - \Sigma E_{oluşan}$). Bu yüzden üçüncü öncül yanlıştır.
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; - III. Öncül: Bağ enerjisi tabloları doğrudan bağın kopma enerjisini (girenler lehine) verdiği için entalpi hesabı yapılırken tam aksine <strong>Girenlerin bağ enerjileri toplamından ürünlerin bağ enerjileri toplamı çıkarılır</strong> ($\Delta H = \Sigma E_{kopan} - \Sigma E_{oluşan}$). Bu yüzden üçüncü öncül yanlıştır.
         </div>
     </div>
 

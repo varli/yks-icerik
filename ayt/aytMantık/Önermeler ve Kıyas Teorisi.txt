@@ -40,12 +40,12 @@
     </div>
 
     <h2>1. ÖNERMENİN YAPISI VE ÇEŞİTLERİ</h2>
-    <p>Doğru veya yanlış bir doğruluk değeri taşıyan, en az iki terim ve bir bağdan oluşan bildirme cümlelerine <b>Önerme</b> denir. (Soru, ünlem, dilek ve emir cümleleri önerme değildir). Klasik mantıkta önermeler nitelik (**Olumlu/Olumsuz**) ve nicelik (**Tümel/Tikel/Tekil**) yönünden 4 ana koda ayrılır ve sembolize edilir:</p>
+    <p>Doğru veya yanlış bir doğruluk değeri taşıyan, en az iki terim ve bir bağdan oluşan bildirme cümlelerine <b>Önerme</b> denir. (Soru, ünlem, dilek ve emir cümleleri önerme değildir). Klasik mantıkta önermeler nitelik (<strong>Olumlu/Olumsuz</strong>) ve nicelik (<strong>Tümel/Tikel/Tekil</strong>) yönünden 4 ana koda ayrılır ve sembolize edilir:</p>
     <ul>
-        <li><b>A (Tümel Olumlu):</b> Sınıfın tamamını kapsar ve onaylar. (Örn: *Her insan ölümlüdür.*)</li>
-        <li><b>E (Tümel Olumsuz):</b> Sınıfın tamamını dışlar ve reddeder. (Örn: *Hiçbir taş canlı değildir.*)</li>
-        <li><b>I (Tikel Olumlu):</b> Sınıfın bir kısmını kapsar ve onaylar. (Örn: *Bazı öğrenciler çalışkandır.*)</li>
-        <li><b>O (Tikel Olumsuz):</b> Sınıfın bir kısmını dışlar ve reddeder. (Örn: *Bazı insanlar gözlüklü değildir.*)</li>
+        <li><b>A (Tümel Olumlu):</b> Sınıfın tamamını kapsar ve onaylar. (Örn: <em>Her insan ölümlüdür.</em>)</li>
+        <li><b>E (Tümel Olumsuz):</b> Sınıfın tamamını dışlar ve reddeder. (Örn: <em>Hiçbir taş canlı değildir.</em>)</li>
+        <li><b>I (Tikel Olumlu):</b> Sınıfın bir kısmını kapsar ve onaylar. (Örn: <em>Bazı öğrenciler çalışkandır.</em>)</li>
+        <li><b>O (Tikel Olumsuz):</b> Sınıfın bir kısmını dışlar ve reddeder. (Örn: <em>Bazı insanlar gözlüklü değildir.</em>)</li>
     </ul>
 
     <h2>2. ARİSTOTELES'İN KARŞI OLUM KARESİ (KARE DİYAGRAMI)</h2>
@@ -56,7 +56,7 @@
     <ol>
         <li><b>Üst Karşıtlık (A ile E arası):</b> Özneleri ve yüklemleri aynı olan iki tümel önermenin nitelikçe (olumlu/olumsuz) çelişmesidir. Biri doğruysa diğeri kesinlikle yanlıştır.</li>
         <li><b>Altıklar (A ile I / E ile O arası):</b> Sadece nicelik farkı (tümel/tikel) vardır. Tümel önerme doğruysa, onun altığı olan tikel önerme de otomatikman doğrudur.</li>
-        <li><b>Çelişiklik (A ile O / E ile I arası):</b> Çapraz ilişkidir. Hem nitelik hem nicelik yönünden tamamen zıttırlar. Biri doğruysa diğeri **mutlak surette** yanlıştır, ikisi aynı anda doğru veya yanlış olamaz.</li>
+        <li><b>Çelişiklik (A ile O / E ile I arası):</b> Çapraz ilişkidir. Hem nitelik hem nicelik yönünden tamamen zıttırlar. Biri doğruysa diğeri <strong>mutlak surette</strong> yanlıştır, ikisi aynı anda doğru veya yanlış olamaz.</li>
     </ol>
 
     <h2>3. ÖSÜM'NÜN FORMÜLÜ: ÖNERMELERDE DÖNDÜRME KURALLARI</h2>
@@ -81,22 +81,22 @@
     </div>
 
     <h2>4. MANTIKIN ZİRVESİ: KIYAS (TASIM) VE KURALLARI</h2>
-    <p>En az iki öncülden (veriden) hareketle zorunlu olarak bir sonuç çıkarma işlemine <b>Kıyas</b> denir. (Örn: *Her insan ölümlüdür (1. Öncül) / Sokrates insandır (2. Öncül) / O halde Sokrates ölümlüdür (Sonuç)*).
-    <br>Kıyasın içinde üç temel terim bulunur: <b>Büyük Terim</b> (Sonucun yüklemi), <b>Küçük Terim</b> (Sonucun öznesi) ve <b>Orta Terim</b> (Her iki öncülde de tekrarlanan ancak **sonuç cümlesinde kesinlikle yer almayan** köprü terimdir. Yukarıdaki örnekte 'insan' orta terimdir).</p>
+    <p>En az iki öncülden (veriden) hareketle zorunlu olarak bir sonuç çıkarma işlemine <b>Kıyas</b> denir. (Örn: <em>Her insan ölümlüdür (1. Öncül) / Sokrates insandır (2. Öncül) / O halde Sokrates ölümlüdür (Sonuç)</em>).
+    <br>Kıyasın içinde üç temel terim bulunur: <b>Büyük Terim</b> (Sonucun yüklemi), <b>Küçük Terim</b> (Sonucun öznesi) ve <b>Orta Terim</b> (Her iki öncülde de tekrarlanan ancak <strong>sonuç cümlesinde kesinlikle yer almayan</strong> köprü terimdir. Yukarıdaki örnekte 'insan' orta terimdir).</p>
 
     <h3>Sarsılmaz Kıyas Kuralları (ÖSYM Buradan Hata Buldurur):</h3>
     <ul>
-        <li>Her kıyasta büyük, küçük ve orta terim olmak üzere sadece ve sadece **üç terim** bulunmalıdır.</li>
-        <li>**İki olumsuz öncülden kesinlikle sonuç çıkmaz.** Öncüllerden en az biri olumlu olmalıdır.</li>
-        <li>**İki tikel öncülden kesinlikle sonuç çıkmaz.** Öncüllerden en az biri tümel olmalıdır.</li>
-        <li>Sonuç, her zaman öncüllerin **en zayıf ve kısıtlı olanına** uymak zorundadır. (Öncüllerden biri olumsuzsa sonuç olumsuz, biri tikelse sonuç tikel olmak zorundadır).</li>
+        <li>Her kıyasta büyük, küçük ve orta terim olmak üzere sadece ve sadece <strong>üç terim</strong> bulunmalıdır.</li>
+        <li><strong>İki olumsuz öncülden kesinlikle sonuç çıkmaz.</strong> Öncüllerden en az biri olumlu olmalıdır.</li>
+        <li><strong>İki tikel öncülden kesinlikle sonuç çıkmaz.</strong> Öncüllerden en az biri tümel olmalıdır.</li>
+        <li>Sonuç, her zaman öncüllerin <strong>en zayıf ve kısıtlı olanına</strong> uymak zorundadır. (Öncüllerden biri olumsuzsa sonuç olumsuz, biri tikelse sonuç tikel olmak zorundadır).</li>
     </ul>
 
     <h2>5. ÜNİTE PEKİŞTİRME SORULARI (DETAYLI AKADEMİK ÇÖZÜMLÜ)</h2>
 
     <div class="question-block">
-        <div class="question-title"><b>Soru 1:</b> *"Her canlı beslenir"* önermesi klasik mantıkta tümel olumlu ($A$) bir önermedir. Mantık öğretmeni Emre'den bu önermenin kurallara uygun olarak **"Düz Döndürmesini"** yapmasını istemiştir. 
-        <br>Buna göre, Emre'nin tahtaya yazması gereken **en doğru ve mantıksal düz döndürme cümlesi** aşağıdakilerden hangisidir?</div>
+        <div class="question-title"><b>Soru 1:</b> <em>"Her canlı beslenir"</em> önermesi klasik mantıkta tümel olumlu ($A$) bir önermedir. Mantık öğretmeni Emre'den bu önermenin kurallara uygun olarak <strong>"Düz Döndürmesini"</strong> yapmasını istemiştir. 
+        <br>Buna göre, Emre'nin tahtaya yazması gereken <strong>en doğru ve mantıksal düz döndürme cümlesi</strong> aşağıdakilerden hangisidir?</div>
         <ul class="options-list">
             <li>A) Hiçbir beslenen canlı değildir.</li>
             <li>B) Bazı beslenenler canlıdır.</li>
@@ -107,16 +107,16 @@
         <div class="solution-box">
             <div class="solution-title">✓ Doğru Cevap: B</div>
             <b>Analitik Çözüm:</b> 
-            <br>• Düz döndürmenin o meşhur altın şifresini işletelim: **"A" önermesinin düz döndürmesi "I" önermesi olur** (Kelimemiz: c<b>A</b>m<b>I</b>).
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; - Verilen cümle: *"Her canlı beslenir"* &rarr; Tümel Olumlu ($A$).
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; - Formüle göre yüklem (beslenir) başa gelecek, özne (canlı) sona gidecek ve cümle **Tikel Olumlu ($I$)** yapılacak.
+            <br>• Düz döndürmenin o meşhur altın şifresini işletelim: <strong>"A" önermesinin düz döndürmesi "I" önermesi olur</strong> (Kelimemiz: c<b>A</b>m<b>I</b>).
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; - Verilen cümle: <em>"Her canlı beslenir"</em> &rarr; Tümel Olumlu ($A$).
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; - Formüle göre yüklem (beslenir) başa gelecek, özne (canlı) sona gidecek ve cümle <strong>Tikel Olumlu ($I$)</strong> yapılacak.
             <br>&nbsp;&nbsp;&nbsp;&nbsp; - Bu kuralları tam karşılayan kalıp: <b>"Bazı beslenenler canlıdır"</b> ($I$) önermesidir. Cevap B'dir.
         </div>
     </div>
 
     <div class="question-block">
-        <div class="question-title"><b>Soru 2:</b> Aristoteles'in Karşı Olum Karesi'ne göre; çapraz konumda yer alan iki önerme (A ile O / E ile I) birbiriyle **"Çelişik"** ilişkisi içindedir. Çelişik önermelerin en katı kuralı, aynı anda doğru veya aynı anda yanlış olamamalarıdır. 
-        <br>Buna göre, *"Hiçbir kitap zararlı değildir"* ($E$) tümel olumsuz önermesinin **Karşı olum karesindeki çelişiği olan önerme** aşağıdakilerden hangisidir?</div>
+        <div class="question-title"><b>Soru 2:</b> Aristoteles'in Karşı Olum Karesi'ne göre; çapraz konumda yer alan iki önerme (A ile O / E ile I) birbiriyle <strong>"Çelişik"</strong> ilişkisi içindedir. Çelişik önermelerin en katı kuralı, aynı anda doğru veya aynı anda yanlış olamamalarıdır. 
+        <br>Buna göre, <em>"Hiçbir kitap zararlı değildir"</em> ($E$) tümel olumsuz önermesinin <strong>Karşı olum karesindeki çelişiği olan önerme</strong> aşağıdakilerden hangisidir?</div>
         <ul class="options-list">
             <li>A) Her kitap zararlıdır ($A$)</li>
             <li>B) Bazı kitaplar zararlıdır ($I$)</li>
@@ -127,28 +127,28 @@
         <div class="solution-box">
             <div class="solution-title">✓ Doğru Cevap: B</div>
             <b>Analitik Çözüm:</b> 
-            <br>• Karşı olum karesinin çapraz hatlarını hatırlayalım: Tümel Olumsuz ($E$) önermesinin tam çaprazındaki çelişiği **Tikel Olumlu ($I$)** önermesidir.
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; - Verilen önerme: *"Hiçbir kitap zararlı değildir"* ($E$).
+            <br>• Karşı olum karesinin çapraz hatlarını hatırlayalım: Tümel Olumsuz ($E$) önermesinin tam çaprazındaki çelişiği <strong>Tikel Olumlu ($I$)</strong> önermesidir.
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; - Verilen önerme: <em>"Hiçbir kitap zararlı değildir"</em> ($E$).
             <br>&nbsp;&nbsp;&nbsp;&nbsp; - Bu cümlenin öznelerini bozmadan tikel olumlu ($I$) kalıbına sokmamız gerekir.
             <br>&nbsp;&nbsp;&nbsp;&nbsp; - Doğru seçenek: <b>"Bazı kitaplar zararlıdır"</b> ($I$) cümlesidir. Biri doğruysa diğeri mutlak yanlıştır. Cevap B'dir.
         </div>
     </div>
 
     <div class="question-block">
-        <div class="question-title"><b>Soru 3:</b> Klasik mantıkta tikel olumsuz ($O$) önermelerin (Örn: *Bazı insanlar sporcu değildir*) döndürme kuralları çok katı istisnalara tabidir. 
-        <br>Buna göre önermelerde döndürme kuralları dikkate alındığında, **tikel olumsuz ($O$) bir önermenin düz döndürmesi** hakkında aşağıdakilerden hangisi kesinlikle doğrudur?</div>
+        <div class="question-title"><b>Soru 3:</b> Klasik mantıkta tikel olumsuz ($O$) önermelerin (Örn: <em>Bazı insanlar sporcu değildir</em>) döndürme kuralları çok katı istisnalara tabidir. 
+        <br>Buna göre önermelerde döndürme kuralları dikkate alındığında, <strong>tikel olumsuz ($O$) bir önermenin düz döndürmesi</strong> hakkında aşağıdakilerden hangisi kesinlikle doğrudur?</div>
         <ul class="options-list">
             <li>A) Düz döndürmesi tümel olumlu ($A$) olur.</li>
             <li>B) Düz döndürmesi tikel olumlu ($I$) olur.</li>
-            <li>C) Tikel olumsuz ($O$) önermenin **düz döndürmesi kesinlikle YAPILAMAZ / YOKTUR**.</li>
+            <li>C) Tikel olumsuz ($O$) önermenin <strong>düz döndürmesi kesinlikle YAPILAMAZ / YOKTUR</strong>.</li>
             <li>D) Düz döndürmesi kendisi gibi tikel olumsuz olur.</li>
             <li>E) Şifresi "at" kelimesidir.</li>
         </ul>
         <div class="solution-box">
             <div class="solution-title">✓ Doğru Cevap: C</div>
             <b>Analitik Çözüm:</b> 
-            <br>• Düz döndürmenin sesli harf yasasını denetleyelim: **"İKİ CAMI KIRDI"** formülündeki sessiz harflere göre: $A \rightarrow I$, $E \rightarrow E$, $I \rightarrow I$ dönüşümü geçerlidir.
-            <br>• Dikkat edilirse şifreli sesli harfler içinde **"O" (Tikel olumsuz)** harfi kesinlikle yer almaz. Mantık kurallarına göre tikel olumsuz bir önermenin doğruluğunu ve niteliğini bozmadan terimlerinin yerini değiştirmek imkansızdır. Bu yüzden <b>O önermesinin düz döndürmesi yoktur</b>. Sınavların en büyük tuzak bilgi şıkkıdır. Cevap C'dir.
+            <br>• Düz döndürmenin sesli harf yasasını denetleyelim: <strong>"İKİ CAMI KIRDI"</strong> formülündeki sessiz harflere göre: $A \rightarrow I$, $E \rightarrow E$, $I \rightarrow I$ dönüşümü geçerlidir.
+            <br>• Dikkat edilirse şifreli sesli harfler içinde <strong>"O" (Tikel olumsuz)</strong> harfi kesinlikle yer almaz. Mantık kurallarına göre tikel olumsuz bir önermenin doğruluğunu ve niteliğini bozmadan terimlerinin yerini değiştirmek imkansızdır. Bu yüzden <b>O önermesinin düz döndürmesi yoktur</b>. Sınavların en büyük tuzak bilgi şıkkıdır. Cevap C'dir.
         </div>
     </div>
 
@@ -170,15 +170,15 @@
             <div class="solution-title">✓ Doğru Cevap: C</div>
             <b>Analitik Çözüm:</b> 
             <br>• Kıyasın terim anatometrisini çıkaralım:
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; - Sonuç cümlesinin yüklemi olan "entelektüel" **Büyük Terim**'dir.
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; - Sonuç cümlesinin öznesi olan "İlber Ortaylı" **Küçük Terim**'dir.
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; - Hem 1. hem 2. öncülde ortaklaşa kullanılan, büyük ve küçük terimi birbirine bağlayan ama **sonuç cümlesinde asla yazılmayan** o sihirli köprü terim ise <b>"Profesör"</b>dür, yani tam anlamıyla <b>Orta Terim</b>'dir. Cevap C'dir.
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; - Sonuç cümlesinin yüklemi olan "entelektüel" <strong>Büyük Terim</strong>'dir.
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; - Sonuç cümlesinin öznesi olan "İlber Ortaylı" <strong>Küçük Terim</strong>'dir.
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; - Hem 1. hem 2. öncülde ortaklaşa kullanılan, büyük ve küçük terimi birbirine bağlayan ama <strong>sonuç cümlesinde asla yazılmayan</strong> o sihirli köprü terim ise <b>"Profesör"</b>dür, yani tam anlamıyla <b>Orta Terim</b>'dir. Cevap C'dir.
         </div>
     </div>
 
     <div class="question-block">
         <div class="question-title"><b>Soru 5:</b> Klasik mantıkta geçerli ve kurallara uygun bir kıyas tasımı oluşturabilmek için Aristoteles tarafından belirlenmiş katı sarsılmaz kurallar vardır. Bu kuralların ihlal edilmesi çıkarımı tamamen geçersiz kılar. 
-        <br>Buna göre, aşağıdaki kıyas kurallarından hangisi **mantıken kesinlikle doğrudur**?</div>
+        <br>Buna göre, aşağıdaki kıyas kurallarından hangisi <strong>mantıken kesinlikle doğrudur</strong>?</div>
         <ul class="options-list">
             <li>A) İki olumsuz öncülden her zaman tümel olumlu bir sonuç çıkar.</li>
             <li>B) İki tikel öncülden kesinlikle geçerli bir sonuç elde edilemez, öncüllerden en az biri tümel olmalıdır.</li>

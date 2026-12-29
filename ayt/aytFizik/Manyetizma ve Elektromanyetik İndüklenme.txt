@@ -56,7 +56,7 @@
 
     <h2>3. ELEKTROMANYETİK İNDÜKLENME VE LENZ KANUNU</h2>
     <p><b>Manyetik Akı (&Phi;):</b> Belirli bir yüzeyden dik olarak geçen manyetik alan çizgilerinin toplam miktarının bir ölçüsüdür. Birimi Weber'dir ve <b>&Phi; = B . A . cos(&alpha;)</b> şeklinde ifade edilir.</p>
-    <p><b>Faraday İndüksiyon Kanunu:</b> Bir devre sistemini çevreleyen toplam manyetik akı zamanla değişirse, devrede bu akı değişim hızıyla doğru orantılı bir **İndüksiyon Elektromotor Kuvveti (&epsilon;)** meydana gelir. Sistem kapalı bir devre ise indüksiyon akımı oluşur:</p>
+    <p><b>Faraday İndüksiyon Kanunu:</b> Bir devre sistemini çevreleyen toplam manyetik akı zamanla değişirse, devrede bu akı değişim hızıyla doğru orantılı bir <strong>İndüksiyon Elektromotor Kuvveti (&epsilon;)</strong> meydana gelir. Sistem kapalı bir devre ise indüksiyon akımı oluşur:</p>
     <p style="text-align: center; font-size: 12pt; font-weight: bold; margin: 12px 0;">
         &epsilon; = - &Delta;&Phi; / &Delta;t
     </p>
@@ -68,7 +68,7 @@
     </div>
 
     <h2>4. ÖZİNDÜKSİYON AKIMI</h2>
-    <p>Bir elektrik devresinin (özellikle bobin içeren devrelerin) **kendi üzerinden geçen akımın değiştirilmesi** (reosta ile akımın artırılması veya azaltılması, anahtarın açılıp kapatılması) sonucu devrenin kendi içinde oluşturduğu akıma <b>özindüksiyon akımı</b> denir. Özindüksiyon emk'si <b>&epsilon; = -L . &Delta;i / &Delta;t</b> (L: Özindüksiyon katsayısı) ile bulunur. Devre akımı artarken özindüksiyon akımı akıma zıt yönde oluşur; devre akımı azalırken ise akımla aynı yönde oluşarak akımı korumaya çalışır.</p>
+    <p>Bir elektrik devresinin (özellikle bobin içeren devrelerin) <strong>kendi üzerinden geçen akımın değiştirilmesi</strong> (reosta ile akımın artırılması veya azaltılması, anahtarın açılıp kapatılması) sonucu devrenin kendi içinde oluşturduğu akıma <b>özindüksiyon akımı</b> denir. Özindüksiyon emk'si <b>&epsilon; = -L . &Delta;i / &Delta;t</b> (L: Özindüksiyon katsayısı) ile bulunur. Devre akımı artarken özindüksiyon akımı akıma zıt yönde oluşur; devre akımı azalırken ise akımla aynı yönde oluşarak akımı korumaya çalışır.</p>
 
     <h2>5. ÜNİTE PEKİŞTİRME SORULARI (DETAYLI AKADEMİK ÇÖZÜMLÜ)</h2>
 
@@ -166,9 +166,9 @@
         <div class="solution-box">
             <div class="solution-title">✓ Doğru Cevap: B</div>
             <b>Geniş Çözüm Analizi:</b> 
-            <br>• Ohm Kanununa göre ($V = I \cdot R$) gerilim sabitken devrenin direnci (R) azaltılırsa, devreden geçen ana kol akımı (I) zamanla **artmaya** başlar.
+            <br>• Ohm Kanununa göre ($V = I \cdot R$) gerilim sabitken devrenin direnci (R) azaltılırsa, devreden geçen ana kol akımı (I) zamanla <strong>artmaya</strong> başlar.
             <br>• Lenz Kanununun özindüksiyona uyarlanmış temel felsefesi uyarınca; sistem kendi içinde artan akımı törpülemek, yani onu azaltmak isteyecektir.
-            <br>• Bir akımı azaltmanın yegane yolu ona karşı koyacak zıt bir etki üretmektir. Dolayısıyla meydana gelen özindüksiyon akımı, artan devre akımını dengelemek amacıyla **Devre akımına ZIT yönde** oluşur.
+            <br>• Bir akımı azaltmanın yegane yolu ona karşı koyacak zıt bir etki üretmektir. Dolayısıyla meydana gelen özindüksiyon akımı, artan devre akımını dengelemek amacıyla <strong>Devre akımına ZIT yönde</strong> oluşur.
         </div>
     </div>
 

@@ -40,8 +40,8 @@
     </div>
 
     <h2>1. ÇÖZÜNÜRLÜK ÇARPIMI (K<sub>çç</sub>) KAVRAMI</h2>
-    <p>Sıvı çözeltilerde gördüğümüz NaCl veya şeker gibi maddeler suda çok iyi çözünürken; AgCl, BaSO₄ veya PbI₂ gibi bazı iyonik katılar suda son derece az çözünürler. Suda az çözünen bu iyonik katılar saf suya atıldığında, çok küçük bir kısmı iyonlaşır ve kısa sürede çözünemeyen katısıyla dengede olan **doygun bir sulu çözelti** oluşturur. Bu heterojen denge sistemine <b>çözünürlük dengesi</b> denir.</p>
-    <p>Örnek olarak genel bir $X_mY_n(k)$ tuzunun suda iyonlaşma dengesini ve bu dengeden türetilen **Çözünürlük Çarpımı (K<sub>çç</sub>)** bağıntısını yazalım (Katı haldeki tuz denge bağıntısına <u>yazılmaz</u>):</p>
+    <p>Sıvı çözeltilerde gördüğümüz NaCl veya şeker gibi maddeler suda çok iyi çözünürken; AgCl, BaSO₄ veya PbI₂ gibi bazı iyonik katılar suda son derece az çözünürler. Suda az çözünen bu iyonik katılar saf suya atıldığında, çok küçük bir kısmı iyonlaşır ve kısa sürede çözünemeyen katısıyla dengede olan <strong>doygun bir sulu çözelti</strong> oluşturur. Bu heterojen denge sistemine <b>çözünürlük dengesi</b> denir.</p>
+    <p>Örnek olarak genel bir $X_mY_n(k)$ tuzunun suda iyonlaşma dengesini ve bu dengeden türetilen <strong>Çözünürlük Çarpımı (K<sub>çç</sub>)</strong> bağıntısını yazalım (Katı haldeki tuz denge bağıntısına <u>yazılmaz</u>):</p>
     <p style="text-align: center; font-size: 11pt; font-weight: bold; margin: 10px 0;">
         X<sub>m</sub>Y<sub>n</sub>(k) &rightleftharpoons; mX<sup>n+</sup>(suda) + nY<sup>m-</sup>(suda) &nbsp; &rArr; &nbsp; <b>K<sub>çç</sub> = [X<sup>n+</sup>]<sup>m</sup> . [Y<sup>m-</sup>]<sup>n</sup></b>
     </p>
@@ -67,7 +67,7 @@
     <ul>
         <li><b>Q<sub>çç</sub> &lt; K<sub>çç</sub>:</b> Çözelti henüz doymamıştır. Çökelme <u>olmaz</u>. Sistem daha fazla katı çözebilir.</li>
         <li><b>Q<sub>çç</sub> = K<sub>çç</sub>:</b> Çözelti tam doygunluk sınırındadır. Sistem dengededir, çökelme sınırındadır.</li>
-        <li><b>Q<sub>çç</sub> &gt; K<sub>çç</sub>:</b> İyon derişimleri dengenin taşıyabileceği sınırı aşmıştır. Çözelti aşırı doygundur ve sistem dengeye ulaşana kadar **iyonlar birleşerek dibe doğru çöker**. Çökelme bittiğinde çözelti doygun olarak yeniden dengeye kurulur ($Q_{çç} = K_{çç}$).</li>
+        <li><b>Q<sub>çç</sub> &gt; K<sub>çç</sub>:</b> İyon derişimleri dengenin taşıyabileceği sınırı aşmıştır. Çözelti aşırı doygundur ve sistem dengeye ulaşana kadar <strong>iyonlar birleşerek dibe doğru çöker</strong>. Çökelme bittiğinde çözelti doygun olarak yeniden dengeye kurulur ($Q_{çç} = K_{çç}$).</li>
     </ul>
 
     <h2>4. ÜNİTE PEKİŞTİRME SORULARI (DETAYLI AKADEMİK ÇÖZÜMLÜ)</h2>
@@ -132,9 +132,9 @@
             <div class="solution-title">✓ Doğru Cevap: B</div>
             <b>Geniş Çözüm Analizi:</b> 
             <br>• CaCO₃ katısının dengesi şöyledir: $CaCO_3(k) \rightleftharpoons Ca^{2+} + CO_3^{2-}$. Eklenen Na₂CO₃ tuzu ortama bolca ortak iyon olan <b>CO₃²⁻ (Karbonat)</b> iyonu salar.
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; - I. Öncül: Ortak iyon derişimi arttığı için Le Chatelier ilkesi uyarınca denge sola (katı oluşumuna) kayar. Sola kayma katının **çözünürlüğünü azaltır**. Doğrudur.
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; - I. Öncül: Ortak iyon derişimi arttığı için Le Chatelier ilkesi uyarınca denge sola (katı oluşumuna) kayar. Sola kayma katının <strong>çözünürlüğünü azaltır</strong>. Doğrudur.
             <br>&nbsp;&nbsp;&nbsp;&nbsp; - II. Öncül: Denge katı çöktürmek üzere sola kayarken ortamdaki serbest <b>Ca²⁺ iyonlarını harcar</b>, bu yüzden Ca²⁺ iyon derişimi zamanla azalır. Doğrudur.
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; - III. Öncül: Denge sabitleri ($K_{çç}$ dahil) **sadece sıcaklıkla değişir**. Ortak iyon eklemek denge yönünü değiştirse de $K_{çç}$ değerini <u>kesinlikle değiştiremez</u>, sabit kalır. Bu yüzden üçüncü ifade yanlıştır.
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; - III. Öncül: Denge sabitleri ($K_{çç}$ dahil) <strong>sadece sıcaklıkla değişir</strong>. Ortak iyon eklemek denge yönünü değiştirse de $K_{çç}$ değerini <u>kesinlikle değiştiremez</u>, sabit kalır. Bu yüzden üçüncü ifade yanlıştır.
         </div>
     </div>
 
@@ -150,7 +150,7 @@
         <div class="solution-box">
             <div class="solution-title">✓ Doğru Cevap: A</div>
             <b>Geniş Çözüm Analizi:</b> 
-            <br>• Sorudaki ipuçlarını yorumlayalım: Sistem ısıtıldığında dipteki katı kütlesi azalıyor ve iyon derişimleri artıyor. Demek ki sıcaklık artışı katının daha fazla çözünmesini sağlamış, yani dengeyi **sağa (ürünler lehine)** kaydırmıştır.
+            <br>• Sorudaki ipuçlarını yorumlayalım: Sistem ısıtıldığında dipteki katı kütlesi azalıyor ve iyon derişimleri artıyor. Demek ki sıcaklık artışı katının daha fazla çözünmesini sağlamış, yani dengeyi <strong>sağa (ürünler lehine)</strong> kaydırmıştır.
             <br>• Le Chatelier kuralına göre sıcaklık artışıyla sağa kayan tepkimeler kesinlikle ısı alan, yani <b>endotermik</b> karakterdedir (Isı + Katı &rightleftharpoons; İyonlar).
             <br>• Endotermik dengelerde sıcaklık arttıkça ürün iyon derişimleri artacağından çözünürlük çarpımı <b>K<sub>çç</sub> değeri büyür</b>.
         </div>
@@ -168,7 +168,7 @@
         <div class="solution-box">
             <div class="solution-title">✓ Doğru Cevap: B</div>
             <b>Geniş Çözüm Analizi:</b> 
-            <br>• Verilen değerleri karşılaştıralım: $Q_{çç} = 5\cdot10^{-6}$ ve $K_{çç} = 2\cdot10^{-8}$. Sayısal olarak **Q<sub>çç</sub> &gt; K<sub>çç</sub>** durumu mevcuttur.
+            <br>• Verilen değerleri karşılaştıralım: $Q_{çç} = 5\cdot10^{-6}$ ve $K_{çç} = 2\cdot10^{-8}$. Sayısal olarak <strong>Q<sub>çç</sub> &gt; K<sub>çç</sub></strong> durumu mevcuttur.
             <br>&nbsp;&nbsp;&nbsp;&nbsp; - I. Öncül: İyon çarpımı denge sınırını aştığı için çözelti aşırı doygundur. Sistem fazla iyonları katı formunda dibe çöktürmek ister, yani net bir <b>çökelme olayı yaşanır</b>. Doğrudur.
             <br>&nbsp;&nbsp;&nbsp;&nbsp; - II. Öncül: Çökelme reaksiyonu ortamdaki iyon miktarı tam olarak dengenin taşıyabileceği sınıra inene kadar sürer. Sistem yeniden dengeye ulaştığında her zaman <b>Q<sub>çç</sub> = K<sub>çç</sub></b> eşitliği yeniden kurulur ve çözelti doygun kalır. Doğrudur.
             <br>&nbsp;&nbsp;&nbsp;&nbsp; - III. Öncül: Q<sub>çç</sub> &gt; K<sub>çç</sub> durumu çözeltinin doymamış değil, tam aksine <b>aşırı doymuş (çökelme eğiliminde)</b> olduğunu gösterir. Üçüncü öncül yanlıştır.
