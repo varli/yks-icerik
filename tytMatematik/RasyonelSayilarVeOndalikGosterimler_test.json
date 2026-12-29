@@ -11,321 +11,321 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Rasyonel Sayılar ve Ondalık Gösterimler",
-      "question": "1/2 + 1/3 kaçtır?",
+      "question": "1/2 + 1/3 : 2/3 işleminin sonucu kaçtır?",
       "options": [
-        "2/6",
-        "3/5",
+        "5/4",
         "1",
+        "3/4",
         "5/6",
-        "2/5"
+        "2"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Ortak payda 6: 3/6+2/6=5/6."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Önce bölme yapılır: 1/3·3/2 = 1/2. 1/2+1/2 = 1."
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Rasyonel Sayılar ve Ondalık Gösterimler",
-      "question": "0,25 kesir olarak hangisine eşittir?",
+      "question": "Bir pastanın 1/4'ünü Ada, kalanın 1/3'ünü Bora yemiştir.\nBuna göre pastanın kaçta kaçı kalmıştır?",
       "options": [
-        "3/4",
-        "1/4",
-        "1/2",
+        "5/12",
         "1/3",
-        "2/5"
+        "1/2",
+        "7/12",
+        "2/3"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "0,25=25/100=1/4."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Ada'dan sonra 3/4 kalır. Bunun 2/3'ü kalır: 3/4·2/3 = 1/2."
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Rasyonel Sayılar ve Ondalık Gösterimler",
-      "question": "3/4 - 1/2 kaçtır?",
+      "question": "a = 3/4, b = 5/7 ve c = 7/9 olduğuna göre bu sayıların sıralanışı hangisidir?",
       "options": [
-        "1/2",
-        "1/3",
-        "2/3",
-        "3/8",
-        "1/4"
+        "a < b < c",
+        "b < a < c",
+        "a < c < b",
+        "c < a < b",
+        "b < c < a"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "3/4-2/4=1/4."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Yaklaşık değerler a = 0,75; b ≈ 0,714; c ≈ 0,778'dir. Paydaları paylarından sırasıyla 1, 2 ve 2 fazladır."
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "Rasyonel Sayılar ve Ondalık Gösterimler",
-      "question": "2,5 + 1,75 kaçtır?",
+      "question": "0,4 + 0,04 toplamının 0,11'e bölümü kaçtır?",
       "options": [
-        "4,5",
-        "5,25",
-        "4,25",
-        "3,25",
-        "4,15"
+        "0,4",
+        "4",
+        "40",
+        "44",
+        "47,6"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Ondalık sayılar toplanır: 2,50+1,75=4,25."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "0,44/0,11 = 44/11 = 4."
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "Rasyonel Sayılar ve Ondalık Gösterimler",
-      "question": "0,6 sayısının yüzde gösterimi nedir?",
+      "question": "Sayı doğrusunda 1/3 ile 5/6 noktalarına eşit uzaklıktaki sayı kaçtır?",
       "options": [
-        "%60",
-        "%6",
-        "%16",
-        "%40",
-        "%600"
+        "1/2",
+        "2/3",
+        "5/12",
+        "7/12",
+        "3/4"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "0,6·100=%60."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Orta nokta (1/3+5/6)/2 = (7/6)/2 = 7/12."
     },
     {
       "id": 6,
       "difficulty": "easy",
       "category": "Rasyonel Sayılar ve Ondalık Gösterimler",
-      "question": "Konu tekrarı: 1/2 + 1/3 kaçtır?",
+      "question": "1 − 1/(1 + 1/2) işleminin sonucu kaçtır?",
       "options": [
-        "3/5",
-        "1",
-        "5/6",
-        "2/5",
-        "2/6"
+        "1/2",
+        "2/3",
+        "−1/2",
+        "3/2",
+        "1/3"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Ortak payda 6: 3/6+2/6=5/6."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "1+1/2 = 3/2, tersi 2/3. 1−2/3 = 1/3."
     },
     {
       "id": 7,
       "difficulty": "medium",
       "category": "Rasyonel Sayılar ve Ondalık Gösterimler",
-      "question": "Konu tekrarı: 0,25 kesir olarak hangisine eşittir?",
+      "question": "Devirli 0,333… ve 0,1666… sayılarının toplamı kaçtır?",
       "options": [
-        "1/4",
-        "1/2",
         "1/3",
-        "2/5",
-        "3/4"
+        "5/9",
+        "4/9",
+        "2/3",
+        "1/2"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "0,25=25/100=1/4."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "0,333… = 1/3 ve 0,1666… = 1/6. Toplam 1/2."
     },
     {
       "id": 8,
       "difficulty": "medium",
       "category": "Rasyonel Sayılar ve Ondalık Gösterimler",
-      "question": "Konu tekrarı: 3/4 - 1/2 kaçtır?",
+      "question": "Bir su bardağı 0,2 litre su almaktadır.\n5 litrelik dolu bir damacanadan 18 bardak su doldurulursa damacanada kaç litre su kalır?",
       "options": [
-        "1/3",
-        "2/3",
-        "3/8",
-        "1/4",
-        "1/2"
+        "1,4",
+        "1,6",
+        "2,4",
+        "3,6",
+        "3,8"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "3/4-2/4=1/4."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "18·0,2 = 3,6 litre alınır. 5−3,6 = 1,4."
     },
     {
       "id": 9,
       "difficulty": "medium",
       "category": "Rasyonel Sayılar ve Ondalık Gösterimler",
-      "question": "Konu tekrarı: 2,5 + 1,75 kaçtır?",
+      "question": "x/6 kesri 1/2 ile 5/3 arasında olduğuna göre x kaç farklı tam sayı değeri alabilir?",
       "options": [
-        "5,25",
-        "4,25",
-        "3,25",
-        "4,15",
-        "4,5"
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Ondalık sayılar toplanır: 2,50+1,75=4,25."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "3/6 < x/6 < 10/6 ise x: 4, 5, 6, 7, 8, 9; 6 değer."
     },
     {
       "id": 10,
       "difficulty": "medium",
       "category": "Rasyonel Sayılar ve Ondalık Gösterimler",
-      "question": "Konu tekrarı: 0,6 sayısının yüzde gösterimi nedir?",
+      "question": "(1 − 1/2) · (1 − 1/3) · (1 − 1/4) · … · (1 − 1/10) çarpımının sonucu kaçtır?",
       "options": [
-        "%6",
-        "%16",
-        "%40",
-        "%600",
-        "%60"
+        "1/9",
+        "1/2",
+        "9/10",
+        "1/10",
+        "1/20"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "0,6·100=%60."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Çarpım 1/2·2/3·3/4·…·9/10 olur; ara terimler sadeleşir ve 1/10 kalır."
     },
     {
       "id": 11,
       "difficulty": "medium",
       "category": "Rasyonel Sayılar ve Ondalık Gösterimler",
-      "question": "Hızlı kontrol: 1/2 + 1/3 kaçtır?",
+      "question": "Bir kumaşın metresi 48 TL'dir.\nBu kumaştan 2,75 metre alan bir kişi kaç TL öder?",
       "options": [
-        "1",
-        "5/6",
-        "2/5",
-        "2/6",
-        "3/5"
+        "120",
+        "126",
+        "132",
+        "136",
+        "144"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Ortak payda 6: 3/6+2/6=5/6."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "2,75 = 11/4 ve 48·11/4 = 132."
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Rasyonel Sayılar ve Ondalık Gösterimler",
-      "question": "Hızlı kontrol: 0,25 kesir olarak hangisine eşittir?",
+      "question": "A = 2/3 + 3/4 + 4/5 olduğuna göre 1/3 + 1/4 + 1/5 toplamının A türünden değeri hangisidir?",
       "options": [
-        "1/2",
-        "1/3",
-        "2/5",
-        "3/4",
-        "1/4"
+        "3 − A",
+        "A − 3",
+        "1 − A",
+        "A/3",
+        "2 − A"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "0,25=25/100=1/4."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "2/3 = 1−1/3, 3/4 = 1−1/4, 4/5 = 1−1/5 olduğundan A = 3 − (1/3+1/4+1/5)."
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Rasyonel Sayılar ve Ondalık Gösterimler",
-      "question": "Hızlı kontrol: 3/4 - 1/2 kaçtır?",
+      "question": "Kısa kenarı 3/4 m, uzun kenarı 1,2 m olan dikdörtgen biçimindeki bir masanın alanı kaç m²'dir?",
       "options": [
-        "2/3",
-        "3/8",
-        "1/4",
-        "1/2",
-        "1/3"
+        "0,6",
+        "0,7",
+        "0,8",
+        "0,9",
+        "0,96"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "3/4-2/4=1/4."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "0,75·1,2 = 0,9."
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Rasyonel Sayılar ve Ondalık Gösterimler",
-      "question": "Hızlı kontrol: 2,5 + 1,75 kaçtır?",
+      "question": "Bir şişedeki meyve suyunun 2/5'i içildikten sonra şişede 0,9 litre kalmıştır.\nŞişe başlangıçta kaç litre meyve suyu içeriyordu?",
       "options": [
-        "4,25",
-        "3,25",
-        "4,15",
-        "4,5",
-        "5,25"
+        "1,35",
+        "1,5",
+        "1,8",
+        "2,25",
+        "2,4"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Ondalık sayılar toplanır: 2,50+1,75=4,25."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Kalan 3/5'i 0,9 litredir: 0,9·5/3 = 1,5."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Rasyonel Sayılar ve Ondalık Gösterimler",
-      "question": "Hızlı kontrol: 0,6 sayısının yüzde gösterimi nedir?",
+      "question": "Payı ve paydası pozitif tam sayı olan bir basit kesrin payı ve paydası 1'er artırılırsa kesrin değeri nasıl değişir?",
       "options": [
-        "%16",
-        "%40",
-        "%600",
-        "%60",
-        "%6"
+        "Azalır",
+        "Değişmez",
+        "2 katına çıkar",
+        "Artar",
+        "1 artar"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "0,6·100=%60."
+      "solution": "Örneğin 2/3 → 3/4. Basit kesirde değer 1'e yaklaşarak artar."
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Rasyonel Sayılar ve Ondalık Gösterimler",
-      "question": "TYT alıştırması: 1/2 + 1/3 kaçtır?",
+      "question": "0,125 sayısının 8 katı ile 0,75 sayısının 4 katının toplamı kaçtır?",
       "options": [
-        "5/6",
-        "2/5",
-        "2/6",
-        "3/5",
-        "1"
+        "4",
+        "5",
+        "13",
+        "13,5",
+        "14"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Ortak payda 6: 3/6+2/6=5/6."
+      "solution": "0,125·8 = 1 ve 0,75·4 = 3. Toplam 4."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Rasyonel Sayılar ve Ondalık Gösterimler",
-      "question": "TYT alıştırması: 0,25 kesir olarak hangisine eşittir?",
+      "question": "Bir satıcı, elindeki peynirin 1/6'sını sabah, 5/12'sini öğleden sonra satmıştır. Geriye 15 kg peynir kalmıştır.\nBaşlangıçta kaç kg peynir vardı?",
       "options": [
-        "1/3",
-        "2/5",
-        "3/4",
-        "1/4",
-        "1/2"
+        "12",
+        "18",
+        "24",
+        "30",
+        "36"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "0,25=25/100=1/4."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Satılan 2/12+5/12 = 7/12; kalan 5/12'si 15 kg ise tamamı 36 kg'dır."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Rasyonel Sayılar ve Ondalık Gösterimler",
-      "question": "TYT alıştırması: 3/4 - 1/2 kaçtır?",
+      "question": "a/b = 2/3 olduğuna göre (a + b)/(b − a) ifadesinin değeri kaçtır?",
       "options": [
-        "3/8",
-        "1/4",
-        "1/2",
-        "1/3",
-        "2/3"
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "3/4-2/4=1/4."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "a = 2k, b = 3k: 5k/k = 5."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Rasyonel Sayılar ve Ondalık Gösterimler",
-      "question": "TYT alıştırması: 2,5 + 1,75 kaçtır?",
+      "question": "Virgülü unutulduğu için 3,45 yerine 345 olarak okunan bir sayı, gerçek değerinden kaç fazla okunmuştur?",
       "options": [
-        "3,25",
-        "4,15",
-        "4,5",
-        "5,25",
-        "4,25"
+        "310,5",
+        "341,45",
+        "341,55",
+        "342,45",
+        "345,55"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Ondalık sayılar toplanır: 2,50+1,75=4,25."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "345 − 3,45 = 341,55."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Rasyonel Sayılar ve Ondalık Gösterimler",
-      "question": "TYT alıştırması: 0,6 sayısının yüzde gösterimi nedir?",
+      "question": "Bir depoda bulunan suyun her gün, o gün başındaki miktarının 1/2'si kullanılmaktadır.\n3 günün sonunda 25 litre su kaldığına göre başlangıçta kaç litre su vardı?",
       "options": [
-        "%40",
-        "%600",
-        "%60",
-        "%6",
-        "%16"
+        "25",
+        "75",
+        "100",
+        "150",
+        "200"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "0,6·100=%60."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Kalan (1/2)³ = 1/8'idir: 25·8 = 200."
     }
   ]
 }

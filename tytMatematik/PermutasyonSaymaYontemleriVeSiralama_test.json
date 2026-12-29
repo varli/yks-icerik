@@ -11,321 +11,321 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
-      "question": "5 farklı kitap bir rafa kaç farklı şekilde dizilir?",
+      "question": "Bir kafede 4 çeşit içecek ve 6 çeşit tatlı vardır.\nBir içecek ve bir tatlı kaç farklı şekilde seçilebilir?",
       "options": [
-        "60",
-        "100",
-        "240",
-        "120",
-        "25"
+        "10",
+        "12",
+        "20",
+        "24",
+        "30"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "5!=120."
+      "solution": "Çarpma yoluyla sayma: 4·6 = 24."
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
-      "question": "4 kişiden başkan ve başkan yardımcısı kaç farklı şekilde seçilir?",
+      "question": "Bir kafede 4 çeşit sıcak, 5 çeşit soğuk içecek vardır. Yalnız bir içecek alacak kişi kaç farklı seçim yapabilir?",
       "options": [
-        "24",
-        "12",
-        "6",
+        "1",
         "8",
-        "16"
+        "9",
+        "10",
+        "20"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Sıra önemli: P(4,2)=4·3=12."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Seçimlerden yalnız biri yapılacağından toplama kullanılır: 4+5 = 9."
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
-      "question": "3 farklı harf kaç farklı şekilde sıralanır?",
+      "question": "1, 2, 3, 4, 5 rakamlarıyla rakamları farklı üç basamaklı kaç çift sayı yazılabilir?",
       "options": [
-        "3",
-        "4",
-        "8",
-        "9",
-        "6"
+        "12",
+        "24",
+        "36",
+        "48",
+        "60"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "3!=6."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Birler basamağı 2 seçenek (2, 4), diğerleri 4·3: 24."
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
-      "question": "P(6,2) kaçtır?",
+      "question": "0, 1, 2, 3, 4 rakamlarıyla rakamları farklı üç basamaklı kaç sayı yazılabilir?",
       "options": [
         "24",
         "36",
-        "30",
-        "12",
-        "15"
+        "48",
+        "60",
+        "100"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "6·5=30."
+      "solution": "Yüzler 4 (0 olamaz), onlar 4, birler 3: 48."
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
-      "question": "1,2,3,4 rakamları birer kez kullanılarak kaç farklı 4 basamaklı sayı yazılır?",
+      "question": "5 kişi yan yana fotoğraf çektirecektir.\nBelirli iki kişi yan yana durmak koşuluyla kaç farklı sıralama yapılabilir?",
       "options": [
-        "24",
         "12",
-        "16",
-        "20",
-        "32"
+        "24",
+        "48",
+        "60",
+        "72"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "4 farklı rakamın sıralanışı 4!=24'tür."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "İki kişi bir bütün sayılır: 4!·2! = 48."
     },
     {
       "id": 6,
       "difficulty": "easy",
       "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
-      "question": "Konu tekrarı: 5 farklı kitap bir rafa kaç farklı şekilde dizilir?",
+      "question": "5 kişi yan yana fotoğraf çektirecektir.\nBelirli iki kişinin yan yana olmadığı kaç farklı sıralama vardır?",
       "options": [
-        "100",
-        "240",
+        "48",
+        "72",
+        "96",
         "120",
-        "25",
-        "60"
+        "144"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "5!=120."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Tüm durumlardan yan yana oldukları çıkarılır: 120−48 = 72."
     },
     {
       "id": 7,
       "difficulty": "medium",
       "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
-      "question": "Konu tekrarı: 4 kişiden başkan ve başkan yardımcısı kaç farklı şekilde seçilir?",
+      "question": "KALEM sözcüğünün harfleri kullanılarak beş harfli kaç farklı sözcük yazılabilir? (Anlamlı olması gerekmez.)",
       "options": [
-        "12",
-        "6",
-        "8",
-        "16",
-        "24"
+        "60",
+        "100",
+        "120",
+        "125",
+        "145"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Sıra önemli: P(4,2)=4·3=12."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Harfler farklıdır: 5! = 120."
     },
     {
       "id": 8,
       "difficulty": "medium",
       "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
-      "question": "Konu tekrarı: 3 farklı harf kaç farklı şekilde sıralanır?",
+      "question": "KAVAK sözcüğünün harflerinin yerleri değiştirilerek beş harfli kaç farklı sözcük yazılabilir? (Anlamlı olması gerekmez.)",
       "options": [
-        "4",
-        "8",
-        "9",
-        "6",
-        "3"
+        "30",
+        "60",
+        "120",
+        "126",
+        "132"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "3!=6."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "İki K ve iki A vardır: 5!/(2!·2!) = 30."
     },
     {
       "id": 9,
       "difficulty": "medium",
       "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
-      "question": "Konu tekrarı: P(6,2) kaçtır?",
+      "question": "3 matematik ve 2 fizik kitabı bir rafa, aynı dersin kitapları bir arada olacak şekilde dizilecektir.\nKaç farklı diziliş yapılabilir?",
       "options": [
+        "24",
         "36",
-        "30",
-        "12",
-        "15",
-        "24"
+        "48",
+        "120",
+        "132"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "6·5=30."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Gruplar 2! , içlerinde 3! ve 2!: 2·6·2 = 24."
     },
     {
       "id": 10,
       "difficulty": "medium",
       "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
-      "question": "Konu tekrarı: 1,2,3,4 rakamları birer kez kullanılarak kaç farklı 4 basamaklı sayı yazılır?",
+      "question": "A kentinden B'ye 3, B'den C'ye 4 farklı yol vardır.\nA'dan C'ye B üzerinden gidip aynı yolları kullanmadan yine B üzerinden dönmek kaç farklı şekilde mümkündür?",
       "options": [
-        "12",
-        "16",
-        "20",
-        "32",
-        "24"
+        "10",
+        "23",
+        "36",
+        "49",
+        "72"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "4 farklı rakamın sıralanışı 4!=24'tür."
+      "solution": "Gidiş 3·4, dönüş 3·2 (her yol bir eksilir): 12·6 = 72."
     },
     {
       "id": 11,
       "difficulty": "medium",
       "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
-      "question": "Hızlı kontrol: 5 farklı kitap bir rafa kaç farklı şekilde dizilir?",
+      "question": "Bir yarışta 6 koşucu vardır ve berabere biten olmamıştır.\nİlk üç sıra kaç farklı şekilde oluşabilir?",
       "options": [
-        "240",
-        "120",
-        "25",
+        "18",
+        "20",
         "60",
-        "100"
+        "120",
+        "216"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "5!=120."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "6·5·4 = 120."
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
-      "question": "Hızlı kontrol: 4 kişiden başkan ve başkan yardımcısı kaç farklı şekilde seçilir?",
+      "question": "4 haneli bir telefon şifresi 0-9 rakamlarından oluşmaktadır. Rakamlar tekrar edebilmekte ve şifre çift rakamla bitmektedir.\nKaç farklı şifre oluşturulabilir?",
       "options": [
-        "6",
-        "8",
-        "16",
-        "24",
-        "12"
+        "520",
+        "1520",
+        "2520",
+        "4500",
+        "5000"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Sıra önemli: P(4,2)=4·3=12."
+      "solution": "10·10·10·5 = 5000."
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
-      "question": "Hızlı kontrol: 3 farklı harf kaç farklı şekilde sıralanır?",
+      "question": "P(n, 2) = 42 olduğuna göre n kaçtır?",
       "options": [
-        "8",
-        "9",
-        "6",
         "3",
-        "4"
+        "4",
+        "5",
+        "6",
+        "7"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "3!=6."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "n(n−1) = 42 = 7·6 ise n = 7."
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
-      "question": "Hızlı kontrol: P(6,2) kaçtır?",
+      "question": "2 kız ve 3 erkek öğrenci, kızlar başta ve sonda olacak şekilde yan yana oturacaktır.\nKaç farklı oturuş vardır?",
       "options": [
-        "30",
         "12",
-        "15",
         "24",
-        "36"
+        "48",
+        "120",
+        "132"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "6·5=30."
+      "solution": "Kızlar uçlara 2!, erkekler ortaya 3!: 12."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
-      "question": "Hızlı kontrol: 1,2,3,4 rakamları birer kez kullanılarak kaç farklı 4 basamaklı sayı yazılır?",
+      "question": "1, 2, 3, 4 rakamları kullanılarak rakamları farklı ve 300'den büyük üç basamaklı kaç sayı yazılabilir?",
       "options": [
-        "16",
-        "20",
-        "32",
-        "24",
-        "12"
+        "2",
+        "6",
+        "8",
+        "12",
+        "18"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "4 farklı rakamın sıralanışı 4!=24'tür."
+      "solution": "Yüzler 3 veya 4 (2 seçenek), kalan 3·2: 12."
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
-      "question": "TYT alıştırması: 5 farklı kitap bir rafa kaç farklı şekilde dizilir?",
+      "question": "Bir bilgi yarışmasında 5 doğru-yanlış sorusu vardır.\nBu sorular kaç farklı şekilde yanıtlanabilir? (Boş bırakılmayacaktır.)",
       "options": [
-        "120",
+        "3",
+        "10",
+        "16",
         "25",
-        "60",
-        "100",
-        "240"
+        "32"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "5!=120."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Her soru için 2 seçenek: 2⁵ = 32."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
-      "question": "TYT alıştırması: 4 kişiden başkan ve başkan yardımcısı kaç farklı şekilde seçilir?",
+      "question": "4 farklı renkte boya ile üç bölmeli bir bayrak boyanacaktır. Yan yana bölmeler aynı renk olmayacaktır.\nKaç farklı bayrak elde edilir?",
       "options": [
-        "8",
-        "16",
-        "24",
-        "12",
-        "6"
+        "27",
+        "36",
+        "48",
+        "64",
+        "73"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Sıra önemli: P(4,2)=4·3=12."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "4·3·3 = 36. Birinci ve üçüncü bölme aynı renk olabilir."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
-      "question": "TYT alıştırması: 3 farklı harf kaç farklı şekilde sıralanır?",
+      "question": "(n + 1)!/(n − 1)! = 30 olduğuna göre n kaçtır?",
       "options": [
-        "9",
-        "6",
-        "3",
         "4",
-        "8"
+        "5",
+        "6",
+        "29",
+        "30"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "3!=6."
+      "solution": "(n+1)·n = 30 ise n = 5."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
-      "question": "TYT alıştırması: P(6,2) kaçtır?",
+      "question": "Ada, Bora, Can ve Defne tek sıra hâlinde gişede beklemektedir. Ada, Bora'nın önünde bir yerdedir.\nBu koşula uyan kaç farklı sıralama vardır?",
       "options": [
+        "2",
+        "6",
+        "8",
         "12",
-        "15",
-        "24",
-        "36",
-        "30"
+        "18"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "6·5=30."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "24 sıralamanın yarısında Ada, Bora'nın önündedir: 12."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
-      "question": "TYT alıştırması: 1,2,3,4 rakamları birer kez kullanılarak kaç farklı 4 basamaklı sayı yazılır?",
+      "question": "Bir sınıfta 1 başkan ve 1 başkan yardımcısı, 8 aday arasından seçilecektir.\nKaç farklı sonuç oluşabilir?",
       "options": [
-        "20",
-        "32",
-        "24",
-        "12",
-        "16"
+        "56",
+        "64",
+        "72",
+        "80",
+        "88"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "4 farklı rakamın sıralanışı 4!=24'tür."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Görevler farklı olduğundan sıra önemlidir: 8·7 = 56."
     }
   ]
 }

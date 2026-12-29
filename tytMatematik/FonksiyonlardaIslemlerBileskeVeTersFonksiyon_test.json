@@ -11,321 +11,321 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Fonksiyonlarda İşlemler, Bileşke ve Ters Fonksiyon",
-      "question": "f(x)=x+2, g(x)=3x ise (f+g)(x) nedir?",
+      "question": "f(x) = 2x + 1 ve g(x) = x² olduğuna göre (g∘f)(2) kaçtır?",
       "options": [
-        "4x",
-        "3x+6",
-        "x+6",
-        "4x+2",
-        "3x+2"
+        "16",
+        "20",
+        "25",
+        "29",
+        "33"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "(f+g)(x)=x+2+3x=4x+2."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "f(2) = 5, g(5) = 25. (f∘g)(2) ise 9'dur; sıra önemlidir."
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Fonksiyonlarda İşlemler, Bileşke ve Ters Fonksiyon",
-      "question": "f(x)=x+1, g(x)=2x ise (f∘g)(3) kaçtır?",
+      "question": "f(x) = 3x − 6 olduğuna göre f⁻¹(9) kaçtır?",
       "options": [
-        "12",
-        "7",
+        "3",
+        "5",
         "6",
-        "8",
-        "9"
+        "21",
+        "23"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "g(3)=6, f(6)=7."
+      "solution": "3x−6 = 9 ise x = 5."
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Fonksiyonlarda İşlemler, Bileşke ve Ters Fonksiyon",
-      "question": "f(x)=2x+5 ise f⁻¹(x) nedir?",
+      "question": "f(x) = x + 4 ve (f∘g)(x) = 2x + 7 olduğuna göre g(5) kaçtır?",
       "options": [
-        "(x+5)/2",
-        "2x-5",
-        "1/(2x+5)",
-        "x/2+5",
-        "(x-5)/2"
+        "11",
+        "12",
+        "13",
+        "17",
+        "18"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "y=2x+5 ⇒ x=(y-5)/2."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "g(x)+4 = 2x+7 ise g(x) = 2x+3; g(5) = 13."
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "Fonksiyonlarda İşlemler, Bileşke ve Ters Fonksiyon",
-      "question": "f(x)=x-3, g(x)=x² ise (g∘f)(x) nedir?",
+      "question": "Bir mağaza önce fiyattan 50 TL düşmekte, sonra kalan tutara %20 indirim yapmaktadır.\nEtiketi 450 TL olan ürün için kaç TL ödenir?",
       "options": [
-        "(x+3)²",
-        "2x-3",
-        "(x-3)²",
-        "x²-3",
-        "x²-9"
+        "250",
+        "270",
+        "290",
+        "310",
+        "320"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Önce f uygulanır: g(f(x))=(x-3)²."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Önce 400 TL, sonra 400·0,8 = 320. Sıra değişseydi 310 TL olurdu."
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "Fonksiyonlarda İşlemler, Bileşke ve Ters Fonksiyon",
-      "question": "f(x)=3x ve g(x)=x+4 ise (f-g)(2) kaçtır?",
+      "question": "(f + g)(3) = 10 ve (f − g)(3) = 4 olduğuna göre (f · g)(3) kaçtır?",
       "options": [
-        "0",
-        "-2",
-        "2",
-        "4",
-        "6"
+        "6",
+        "10",
+        "14",
+        "21",
+        "24"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "f(2)=6, g(2)=6; fark 0."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "f(3) = 7, g(3) = 3. Çarpım 21."
     },
     {
       "id": 6,
       "difficulty": "easy",
       "category": "Fonksiyonlarda İşlemler, Bileşke ve Ters Fonksiyon",
-      "question": "Konu tekrarı: f(x)=x+2, g(x)=3x ise (f+g)(x) nedir?",
+      "question": "f(x) = (2x + 1)/(x − 3) fonksiyonunun tersi için f⁻¹(3) kaçtır?",
       "options": [
-        "3x+6",
-        "x+6",
-        "4x+2",
-        "3x+2",
-        "4x"
+        "5",
+        "6",
+        "7",
+        "8",
+        "10"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "(f+g)(x)=x+2+3x=4x+2."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "(2x+1)/(x−3) = 3 ise 2x+1 = 3x−9, x = 10."
     },
     {
       "id": 7,
       "difficulty": "medium",
       "category": "Fonksiyonlarda İşlemler, Bileşke ve Ters Fonksiyon",
-      "question": "Konu tekrarı: f(x)=x+1, g(x)=2x ise (f∘g)(3) kaçtır?",
+      "question": "f(2) = 5, f(5) = 7 ve f(7) = 2'dir. f bire bir ve örtendir.\nBuna göre f⁻¹(5) + (f∘f)(5) kaçtır?",
       "options": [
+        "4",
+        "5",
         "7",
-        "6",
-        "8",
         "9",
         "12"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "g(3)=6, f(6)=7."
+      "solution": "f⁻¹(5) = 2; f(f(5)) = f(7) = 2. Toplam 4."
     },
     {
       "id": 8,
       "difficulty": "medium",
       "category": "Fonksiyonlarda İşlemler, Bileşke ve Ters Fonksiyon",
-      "question": "Konu tekrarı: f(x)=2x+5 ise f⁻¹(x) nedir?",
+      "question": "f(x) = 4x − a ve f⁻¹(6) = 3 olduğuna göre a kaçtır?",
       "options": [
-        "2x-5",
-        "1/(2x+5)",
-        "x/2+5",
-        "(x-5)/2",
-        "(x+5)/2"
+        "1",
+        "3",
+        "4",
+        "6",
+        "8"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "y=2x+5 ⇒ x=(y-5)/2."
+      "solution": "f(3) = 6: 12−a = 6, a = 6."
     },
     {
       "id": 9,
       "difficulty": "medium",
       "category": "Fonksiyonlarda İşlemler, Bileşke ve Ters Fonksiyon",
-      "question": "Konu tekrarı: f(x)=x-3, g(x)=x² ise (g∘f)(x) nedir?",
+      "question": "f(x) = 2x − 3 ve g(x) = x + 5 olduğuna göre (f∘g)(x) = 17 denklemini sağlayan x kaçtır?",
       "options": [
-        "2x-3",
-        "(x-3)²",
-        "x²-3",
-        "x²-9",
-        "(x+3)²"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Önce f uygulanır: g(f(x))=(x-3)²."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "2(x+5)−3 = 17 ise 2x+7 = 17, x = 5."
     },
     {
       "id": 10,
       "difficulty": "medium",
       "category": "Fonksiyonlarda İşlemler, Bileşke ve Ters Fonksiyon",
-      "question": "Konu tekrarı: f(x)=3x ve g(x)=x+4 ise (f-g)(2) kaçtır?",
+      "question": "f(x) = 5 − x olduğuna göre (f∘f)(8) kaçtır?",
       "options": [
-        "-2",
-        "2",
-        "4",
-        "6",
-        "0"
+        "−3",
+        "3",
+        "5",
+        "8",
+        "11"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "f(2)=6, g(2)=6; fark 0."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "f(8) = −3, f(−3) = 8. f kendi tersidir."
     },
     {
       "id": 11,
       "difficulty": "medium",
       "category": "Fonksiyonlarda İşlemler, Bileşke ve Ters Fonksiyon",
-      "question": "Hızlı kontrol: f(x)=x+2, g(x)=3x ise (f+g)(x) nedir?",
+      "question": "f(x) = 3x + 2 fonksiyonunun tersi hangisidir?",
       "options": [
-        "x+6",
-        "4x+2",
-        "3x+2",
-        "4x",
-        "3x+6"
+        "(x + 2)/3",
+        "(x − 2)/3",
+        "3x − 2",
+        "x/3 − 2",
+        "2x + 3"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "(f+g)(x)=x+2+3x=4x+2."
+      "solution": "y = 3x+2 ise x = (y−2)/3."
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Fonksiyonlarda İşlemler, Bileşke ve Ters Fonksiyon",
-      "question": "Hızlı kontrol: f(x)=x+1, g(x)=2x ise (f∘g)(3) kaçtır?",
+      "question": "Fahrenhayt sıcaklığı F(c) = 1,8c + 32 fonksiyonuyla bulunur.\nF⁻¹(86) kaçtır?",
       "options": [
-        "6",
-        "8",
-        "9",
-        "12",
-        "7"
+        "23",
+        "25",
+        "27",
+        "30",
+        "32"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "g(3)=6, f(6)=7."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "1,8c = 54 ise c = 30."
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Fonksiyonlarda İşlemler, Bileşke ve Ters Fonksiyon",
-      "question": "Hızlı kontrol: f(x)=2x+5 ise f⁻¹(x) nedir?",
+      "question": "f(x) = x + 2 ve g(x) = 3x olduğuna göre (f∘g)(x) − (g∘f)(x) kaçtır?",
       "options": [
-        "1/(2x+5)",
-        "x/2+5",
-        "(x-5)/2",
-        "(x+5)/2",
-        "2x-5"
+        "−6",
+        "−4",
+        "−2",
+        "0",
+        "4"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "y=2x+5 ⇒ x=(y-5)/2."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "(3x+2)−(3x+6) = −4."
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Fonksiyonlarda İşlemler, Bileşke ve Ters Fonksiyon",
-      "question": "Hızlı kontrol: f(x)=x-3, g(x)=x² ise (g∘f)(x) nedir?",
+      "question": "f doğrusal bir fonksiyon ve f(f(x)) = 4x + 9'dur. f artan olduğuna göre f(1) kaçtır?",
       "options": [
-        "(x-3)²",
-        "x²-3",
-        "x²-9",
-        "(x+3)²",
-        "2x-3"
+        "4",
+        "5",
+        "6",
+        "13",
+        "14"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Önce f uygulanır: g(f(x))=(x-3)²."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "f(x) = ax+b: a² = 4, a = 2; ab+b = 3b = 9, b = 3. f(1) = 5."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Fonksiyonlarda İşlemler, Bileşke ve Ters Fonksiyon",
-      "question": "Hızlı kontrol: f(x)=3x ve g(x)=x+4 ise (f-g)(2) kaçtır?",
+      "question": "f = {(1, 3), (2, 1), (3, 2)} olduğuna göre (f∘f∘f)(1) kaçtır?",
       "options": [
+        "1",
         "2",
+        "3",
         "4",
-        "6",
-        "0",
-        "-2"
+        "6"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "f(2)=6, g(2)=6; fark 0."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "1 → 3 → 2 → 1."
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Fonksiyonlarda İşlemler, Bileşke ve Ters Fonksiyon",
-      "question": "TYT alıştırması: f(x)=x+2, g(x)=3x ise (f+g)(x) nedir?",
+      "question": "f(x) = x² (x ≥ 0) olduğuna göre f⁻¹(49) + f(2) kaçtır?",
       "options": [
-        "4x+2",
-        "3x+2",
-        "4x",
-        "3x+6",
-        "x+6"
+        "3",
+        "5",
+        "7",
+        "9",
+        "11"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "(f+g)(x)=x+2+3x=4x+2."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "f⁻¹(49) = 7, f(2) = 4. Toplam 11."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Fonksiyonlarda İşlemler, Bileşke ve Ters Fonksiyon",
-      "question": "TYT alıştırması: f(x)=x+1, g(x)=2x ise (f∘g)(3) kaçtır?",
+      "question": "(f∘g)(x) = 6x + 1 ve g(x) = 2x − 1 olduğuna göre f(5) kaçtır?",
       "options": [
-        "8",
-        "9",
-        "12",
-        "7",
-        "6"
+        "19",
+        "22",
+        "31",
+        "34",
+        "37"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "g(3)=6, f(6)=7."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "g(x) = 5 için x = 3; f(5) = 18+1 = 19."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Fonksiyonlarda İşlemler, Bileşke ve Ters Fonksiyon",
-      "question": "TYT alıştırması: f(x)=2x+5 ise f⁻¹(x) nedir?",
+      "question": "f(x) = 2x ve (f + g)(x) = 5x − 1 olduğuna göre g(4) kaçtır?",
       "options": [
-        "x/2+5",
-        "(x-5)/2",
-        "(x+5)/2",
-        "2x-5",
-        "1/(2x+5)"
+        "8",
+        "10",
+        "11",
+        "12",
+        "19"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "y=2x+5 ⇒ x=(y-5)/2."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "g(x) = 3x−1; g(4) = 11."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Fonksiyonlarda İşlemler, Bileşke ve Ters Fonksiyon",
-      "question": "TYT alıştırması: f(x)=x-3, g(x)=x² ise (g∘f)(x) nedir?",
+      "question": "f⁻¹(x) = 2x − 5 olduğuna göre f(7) kaçtır?",
       "options": [
-        "x²-3",
-        "x²-9",
-        "(x+3)²",
-        "2x-3",
-        "(x-3)²"
+        "1",
+        "5",
+        "6",
+        "8",
+        "9"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Önce f uygulanır: g(f(x))=(x-3)²."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "f(7) = a ise f⁻¹(a) = 7: 2a−5 = 7, a = 6."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Fonksiyonlarda İşlemler, Bileşke ve Ters Fonksiyon",
-      "question": "TYT alıştırması: f(x)=3x ve g(x)=x+4 ise (f-g)(2) kaçtır?",
+      "question": "Bir makine girilen sayıyı 3 ile çarpıp 4 eklemekte, ikinci makine çıkan sonucun yarısını almaktadır.\nSonuç 11 olduğuna göre ilk makineye girilen sayı kaçtır?",
       "options": [
-        "4",
         "6",
-        "0",
-        "-2",
-        "2"
+        "8",
+        "9",
+        "10",
+        "11"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "f(2)=6, g(2)=6; fark 0."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "(3x+4)/2 = 11 ise 3x = 18, x = 6."
     }
   ]
 }

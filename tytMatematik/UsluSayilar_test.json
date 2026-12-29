@@ -11,321 +11,321 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Üslü Sayılar",
-      "question": "2³ · 2⁴ işleminin sonucu hangi üslü ifadeye eşittir?",
+      "question": "2ˣ = 5 olduğuna göre 2ˣ⁺³ kaçtır?",
       "options": [
-        "4⁷",
-        "2¹",
-        "4³",
-        "2⁷",
-        "2¹²"
+        "40",
+        "125",
+        "132",
+        "139",
+        "146"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Tabanlar aynıysa çarpımda üsler toplanır: 2^(3+4)=2⁷."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "2ˣ⁺³ = 2ˣ·2³ = 5·8 = 40."
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Üslü Sayılar",
-      "question": "(3²)³ kaçtır?",
+      "question": "3ˣ⁻¹ = 27 olduğuna göre x kaçtır?",
       "options": [
-        "2187",
-        "729",
-        "81",
-        "243",
-        "512"
+        "2",
+        "3",
+        "4",
+        "5",
+        "9"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "(3²)³=3⁶=729."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "27 = 3³ olduğundan x−1 = 3, x = 4."
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Üslü Sayılar",
-      "question": "5⁰ kaçtır?",
+      "question": "Bir bakteri kolonisindeki bakteri sayısı her saat 2 katına çıkmaktadır. Başlangıçta 2⁵ bakteri bulunmaktadır.\nBakteri sayısı kaç saat sonra 2¹² olur?",
       "options": [
-        "0",
         "5",
-        "10",
-        "25",
-        "1"
+        "6",
+        "7",
+        "12",
+        "17"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "0'dan farklı her sayının sıfırıncı kuvveti 1'dir."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "2⁵·2ᵗ = 2¹² ise t = 7."
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "Üslü Sayılar",
-      "question": "2⁻³ aşağıdakilerden hangisidir?",
+      "question": "(2⁵ + 2⁵ + 2⁵ + 2⁵) ifadesinin eşiti aşağıdakilerden hangisidir?",
       "options": [
-        "1/6",
-        "8",
-        "1/8",
-        "-8",
-        "-6"
+        "2²⁰",
+        "8⁵",
+        "2⁹",
+        "4²⁰",
+        "2⁷"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "2⁻³=1/2³=1/8."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "4 tane 2⁵ toplamı 4·2⁵ = 2²·2⁵ = 2⁷."
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "Üslü Sayılar",
-      "question": "4³ / 4² kaçtır?",
+      "question": "4³ · 8² / 2⁹ işleminin sonucu kaçtır?",
       "options": [
-        "4",
-        "1",
-        "2",
         "8",
-        "16"
+        "16",
+        "32",
+        "36",
+        "40"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Aynı tabanda bölmede üsler çıkarılır: 4^(3-2)=4."
+      "solution": "4³ = 2⁶, 8² = 2⁶. 2¹²/2⁹ = 2³ = 8."
     },
     {
       "id": 6,
       "difficulty": "easy",
       "category": "Üslü Sayılar",
-      "question": "Konu tekrarı: 2³ · 2⁴ işleminin sonucu hangi üslü ifadeye eşittir?",
+      "question": "a = 2³⁰, b = 3²⁰ ve c = 5¹⁰ olduğuna göre doğru sıralama hangisidir?",
       "options": [
-        "2¹",
-        "4³",
-        "2⁷",
-        "2¹²",
-        "4⁷"
+        "a < b < c",
+        "a < c < b",
+        "b < a < c",
+        "c < b < a",
+        "c < a < b"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Tabanlar aynıysa çarpımda üsler toplanır: 2^(3+4)=2⁷."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Üsler 10'da eşitlenir: a = 8¹⁰, b = 9¹⁰, c = 5¹⁰."
     },
     {
       "id": 7,
       "difficulty": "medium",
       "category": "Üslü Sayılar",
-      "question": "Konu tekrarı: (3²)³ kaçtır?",
+      "question": "(−2)⁴ − 2⁴ + (−2)³ işleminin sonucu kaçtır?",
       "options": [
-        "729",
-        "81",
-        "243",
-        "512",
-        "2187"
+        "−56",
+        "−40",
+        "−24",
+        "−8",
+        "8"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "(3²)³=3⁶=729."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "(−2)⁴ = 16, 2⁴ = 16, (−2)³ = −8. 16−16−8 = −8."
     },
     {
       "id": 8,
       "difficulty": "medium",
       "category": "Üslü Sayılar",
-      "question": "Konu tekrarı: 5⁰ kaçtır?",
+      "question": "2ˣ⁺² + 2ˣ = 40 olduğuna göre x kaçtır?",
       "options": [
-        "5",
-        "10",
-        "25",
+        "0",
         "1",
-        "0"
+        "2",
+        "3",
+        "4"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "0'dan farklı her sayının sıfırıncı kuvveti 1'dir."
+      "solution": "2ˣ(4+1) = 40 ise 2ˣ = 8, x = 3."
     },
     {
       "id": 9,
       "difficulty": "medium",
       "category": "Üslü Sayılar",
-      "question": "Konu tekrarı: 2⁻³ aşağıdakilerden hangisidir?",
+      "question": "9ˣ = 27² olduğuna göre x kaçtır?",
       "options": [
-        "8",
-        "1/8",
-        "-8",
-        "-6",
-        "1/6"
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "2⁻³=1/2³=1/8."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "3²ˣ = 3⁶ ise 2x = 6, x = 3."
     },
     {
       "id": 10,
       "difficulty": "medium",
       "category": "Üslü Sayılar",
-      "question": "Konu tekrarı: 4³ / 4² kaçtır?",
+      "question": "Işık bir saniyede yaklaşık 3·10⁵ km yol almaktadır.\nGüneş'ten Dünya'ya 500 saniyede ulaşan ışığın aldığı yol kaç km'dir?",
       "options": [
-        "1",
-        "2",
-        "8",
-        "16",
-        "4"
+        "1,5·10⁷",
+        "3·10⁸",
+        "1,5·10⁸",
+        "1,5·10⁹",
+        "3,5·10⁷"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Aynı tabanda bölmede üsler çıkarılır: 4^(3-2)=4."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "3·10⁵·5·10² = 15·10⁷ = 1,5·10⁸."
     },
     {
       "id": 11,
       "difficulty": "medium",
       "category": "Üslü Sayılar",
-      "question": "Hızlı kontrol: 2³ · 2⁴ işleminin sonucu hangi üslü ifadeye eşittir?",
+      "question": "2⁸ · 5⁶ sayısı kaç basamaklıdır?",
       "options": [
-        "4³",
-        "2⁷",
-        "2¹²",
-        "4⁷",
-        "2¹"
+        "7",
+        "8",
+        "9",
+        "14",
+        "15"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Tabanlar aynıysa çarpımda üsler toplanır: 2^(3+4)=2⁷."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "2⁸·5⁶ = 2²·(2·5)⁶ = 4·10⁶ = 4 000 000; 7 basamaklıdır."
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Üslü Sayılar",
-      "question": "Hızlı kontrol: (3²)³ kaçtır?",
+      "question": "(1/2)⁻³ + (1/3)⁻² işleminin sonucu kaçtır?",
       "options": [
-        "81",
-        "243",
-        "512",
-        "2187",
-        "729"
+        "12",
+        "13",
+        "15",
+        "17",
+        "19"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "(3²)³=3⁶=729."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "2³ + 3² = 8+9 = 17."
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Üslü Sayılar",
-      "question": "Hızlı kontrol: 5⁰ kaçtır?",
+      "question": "3ˣ = a olduğuna göre 27ˣ⁺¹ ifadesinin a türünden eşiti hangisidir?",
       "options": [
-        "10",
-        "25",
-        "1",
-        "0",
-        "5"
+        "3a³",
+        "27a³",
+        "a³ + 27",
+        "9a³",
+        "a⁴"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "0'dan farklı her sayının sıfırıncı kuvveti 1'dir."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "27ˣ⁺¹ = 27·(3ˣ)³ = 27a³."
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Üslü Sayılar",
-      "question": "Hızlı kontrol: 2⁻³ aşağıdakilerden hangisidir?",
+      "question": "Bir kâğıt art arda ikiye katlanmakta ve her katlamada kat sayısı iki katına çıkmaktadır.\nKat sayısının 100'ü geçmesi için kâğıt en az kaç kez katlanmalıdır?",
       "options": [
-        "1/8",
-        "-8",
-        "-6",
-        "1/6",
-        "8"
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "2⁻³=1/2³=1/8."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "2⁶ = 64, 2⁷ = 128 olduğundan en az 7 kez katlanmalıdır."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Üslü Sayılar",
-      "question": "Hızlı kontrol: 4³ / 4² kaçtır?",
+      "question": "(3¹⁰ − 3⁸)/(3⁹ − 3⁸) işleminin sonucu kaçtır?",
       "options": [
-        "2",
-        "8",
-        "16",
+        "3",
         "4",
-        "1"
+        "8",
+        "9",
+        "10"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Aynı tabanda bölmede üsler çıkarılır: 4^(3-2)=4."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Pay 3⁸(9−1), payda 3⁸(3−1): 8/2 = 4."
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Üslü Sayılar",
-      "question": "TYT alıştırması: 2³ · 2⁴ işleminin sonucu hangi üslü ifadeye eşittir?",
+      "question": "2ᵃ = 3 ve 3ᵇ = 8 olduğuna göre a · b çarpımı kaçtır?",
       "options": [
-        "2⁷",
-        "2¹²",
-        "4⁷",
-        "2¹",
-        "4³"
+        "3",
+        "4",
+        "6",
+        "24",
+        "25"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Tabanlar aynıysa çarpımda üsler toplanır: 2^(3+4)=2⁷."
+      "solution": "3ᵇ = (2ᵃ)ᵇ = 2ᵃᵇ = 8 = 2³ ise a·b = 3."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Üslü Sayılar",
-      "question": "TYT alıştırması: (3²)³ kaçtır?",
+      "question": "(x − 2)⁰ ifadesinin tanımlı olması için x hangi değeri alamaz?",
       "options": [
-        "243",
-        "512",
-        "2187",
-        "729",
-        "81"
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "(3²)³=3⁶=729."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "0⁰ tanımsız olduğundan x−2 sıfır olamaz; x ≠ 2."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Üslü Sayılar",
-      "question": "TYT alıştırması: 5⁰ kaçtır?",
+      "question": "Bir dosyanın boyutu 2¹³ KB'dir. 1 MB = 2¹⁰ KB olduğuna göre bu dosyalardan 32 tanesi kaç MB yer kaplar?",
       "options": [
-        "25",
-        "1",
-        "0",
-        "5",
-        "10"
+        "128",
+        "256",
+        "512",
+        "1024",
+        "1152"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "0'dan farklı her sayının sıfırıncı kuvveti 1'dir."
+      "solution": "2¹³·2⁵ = 2¹⁸ KB; 2¹⁸/2¹⁰ = 2⁸ = 256 MB."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Üslü Sayılar",
-      "question": "TYT alıştırması: 2⁻³ aşağıdakilerden hangisidir?",
+      "question": "5²ˣ = 9 olduğuna göre 5ˣ⁺¹ kaçtır?",
       "options": [
-        "-8",
-        "-6",
-        "1/6",
-        "8",
-        "1/8"
+        "14",
+        "15",
+        "45",
+        "49",
+        "53"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "2⁻³=1/2³=1/8."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "(5ˣ)² = 9 ve 5ˣ pozitif olduğundan 5ˣ = 3. 5ˣ⁺¹ = 3·5 = 15."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Üslü Sayılar",
-      "question": "TYT alıştırması: 4³ / 4² kaçtır?",
+      "question": "0,00036 sayısının bilimsel gösterimi aşağıdakilerden hangisidir?",
       "options": [
-        "8",
-        "16",
-        "4",
-        "1",
-        "2"
+        "3,6 · 10⁻³",
+        "36 · 10⁻⁵",
+        "3,6 · 10⁴",
+        "0,36 · 10⁻³",
+        "3,6 · 10⁻⁴"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Aynı tabanda bölmede üsler çıkarılır: 4^(3-2)=4."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Bilimsel gösterimde katsayı 1 ile 10 arasında olmalıdır: 0,00036 = 3,6·10⁻⁴."
     }
   ]
 }

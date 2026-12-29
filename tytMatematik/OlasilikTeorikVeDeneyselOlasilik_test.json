@@ -11,321 +11,321 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Olasılık - Teorik ve Deneysel Olasılık",
-      "question": "Adil bir zar atıldığında 6 gelme olasılığı kaçtır?",
+      "question": "İki zar birlikte atıldığında üst yüze gelen sayıların toplamının 9 olma olasılığı kaçtır?",
       "options": [
-        "1/3",
-        "1/4",
-        "1/5",
+        "1/12",
+        "1/9",
         "1/6",
-        "1/2"
+        "1/4",
+        "5/36"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "6 eş olası sonuçtan biri 6'dır."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "(3,6), (4,5), (5,4), (6,3): 4/36 = 1/9."
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Olasılık - Teorik ve Deneysel Olasılık",
-      "question": "Bir madeni para atıldığında yazı gelme olasılığı kaçtır?",
+      "question": "Bir torbada 4 kırmızı ve 6 mavi top vardır.\nTorbadan geri konulmadan çekilen iki topun da kırmızı olma olasılığı kaçtır?",
       "options": [
-        "1",
-        "1/2",
-        "0",
-        "1/4",
-        "1/3"
+        "4/25",
+        "1/5",
+        "2/15",
+        "2/5",
+        "3/10"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "İki eş olası sonuç vardır; yazı bunlardan biridir."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "4/10·3/9 = 12/90 = 2/15."
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Olasılık - Teorik ve Deneysel Olasılık",
-      "question": "Bir zar atıldığında çift sayı gelme olasılığı kaçtır?",
+      "question": "Bir torbada 3 kırmızı ve 2 beyaz top vardır.\nTorbadan geri konulmadan çekilen iki topun farklı renkte olma olasılığı kaçtır?",
       "options": [
-        "1/6",
-        "1/3",
-        "2/3",
-        "5/6",
+        "2/5",
+        "3/5",
+        "3/10",
+        "6/25",
         "1/2"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Çift sonuçlar 2,4,6: 3/6=1/2."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "C(3,1)·C(2,1)/C(5,2) = 6/10 = 3/5."
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "Olasılık - Teorik ve Deneysel Olasılık",
-      "question": "1'den 10'a kadar numaralı kartlardan biri seçiliyor. 5'in katı gelme olasılığı kaçtır?",
+      "question": "Bir madenî para 3 kez atılıyor.\nEn az bir kez yazı gelme olasılığı kaçtır?",
       "options": [
-        "2/5",
-        "3/5",
-        "1/5",
-        "1/10",
-        "1/2"
+        "1/8",
+        "7/8",
+        "3/8",
+        "1/2",
+        "3/4"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "5 ve 10 olmak üzere 2 uygun sonuç vardır: 2/10=1/5."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Hiç yazı gelmemesi 1/8'dir: 1−1/8 = 7/8."
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "Olasılık - Teorik ve Deneysel Olasılık",
-      "question": "Bir torbada 3 kırmızı, 2 mavi top vardır. Rastgele seçilen topun mavi olma olasılığı kaçtır?",
+      "question": "Bir zar 200 kez atılmış ve 6 sayısı 40 kez gelmiştir.\nBuna göre 6 gelmesinin deneysel olasılığı kaçtır?",
       "options": [
-        "2/5",
+        "1/6",
+        "1/4",
+        "1/40",
         "1/5",
-        "3/5",
-        "1/2",
-        "2/3"
+        "3/20"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Toplam 5 topun 2'si mavidir: 2/5."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Deneysel olasılık 40/200 = 1/5'tir. Teorik olasılık ise 1/6'dır."
     },
     {
       "id": 6,
       "difficulty": "easy",
       "category": "Olasılık - Teorik ve Deneysel Olasılık",
-      "question": "Konu tekrarı: Adil bir zar atıldığında 6 gelme olasılığı kaçtır?",
+      "question": "1'den 20'ye kadar numaralı kartlardan biri rastgele çekiliyor.\nÇekilen sayının asal olma olasılığı kaçtır?",
       "options": [
-        "1/4",
-        "1/5",
-        "1/6",
+        "7/20",
+        "9/20",
         "1/2",
-        "1/3"
+        "3/10",
+        "2/5"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "6 eş olası sonuçtan biri 6'dır."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Asallar 2, 3, 5, 7, 11, 13, 17, 19: 8/20 = 2/5."
     },
     {
       "id": 7,
       "difficulty": "medium",
       "category": "Olasılık - Teorik ve Deneysel Olasılık",
-      "question": "Konu tekrarı: Bir madeni para atıldığında yazı gelme olasılığı kaçtır?",
+      "question": "Bir okçunun hedefi vurma olasılığı 3/4'tür.\nİki atışta hedefi en az bir kez vurma olasılığı kaçtır?",
       "options": [
-        "1/2",
-        "0",
-        "1/4",
-        "1/3",
-        "1"
+        "9/16",
+        "3/8",
+        "1/16",
+        "7/8",
+        "15/16"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "İki eş olası sonuç vardır; yazı bunlardan biridir."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "İkisini de kaçırma 1/16'dır: 1−1/16 = 15/16."
     },
     {
       "id": 8,
       "difficulty": "medium",
       "category": "Olasılık - Teorik ve Deneysel Olasılık",
-      "question": "Konu tekrarı: Bir zar atıldığında çift sayı gelme olasılığı kaçtır?",
+      "question": "Hilesiz bir zar atılıyor.\nÇift gelmiş olduğu bilindiğine göre 4'ten büyük olma olasılığı kaçtır?",
       "options": [
         "1/3",
-        "2/3",
-        "5/6",
+        "1/6",
         "1/2",
-        "1/6"
+        "2/3",
+        "1/4"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Çift sonuçlar 2,4,6: 3/6=1/2."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Çiftler 2, 4, 6'dır; 4'ten büyük olan yalnız 6'dır: 1/3."
     },
     {
       "id": 9,
       "difficulty": "medium",
       "category": "Olasılık - Teorik ve Deneysel Olasılık",
-      "question": "Konu tekrarı: 1'den 10'a kadar numaralı kartlardan biri seçiliyor. 5'in katı gelme olasılığı kaçtır?",
+      "question": "Bir sınıftaki 12 kız ve 18 erkek öğrenciden kızların 4'ü, erkeklerin 6'sı gözlüklüdür.\nRastgele seçilen bir öğrencinin gözlüklü kız olma olasılığı kaçtır?",
       "options": [
-        "3/5",
-        "1/5",
-        "1/10",
-        "1/2",
-        "2/5"
+        "2/15",
+        "1/3",
+        "2/5",
+        "4/9",
+        "1/5"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "5 ve 10 olmak üzere 2 uygun sonuç vardır: 2/10=1/5."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Gözlüklü kız 4, toplam 30: 4/30 = 2/15."
     },
     {
       "id": 10,
       "difficulty": "medium",
       "category": "Olasılık - Teorik ve Deneysel Olasılık",
-      "question": "Konu tekrarı: Bir torbada 3 kırmızı, 2 mavi top vardır. Rastgele seçilen topun mavi olma olasılığı kaçtır?",
+      "question": "Bir çekilişte A'nın kazanma olasılığı 1/4, B'nin 1/3'tür. Yalnız bir kişi kazanacaktır.\nA veya B'nin kazanma olasılığı kaçtır?",
       "options": [
-        "1/5",
-        "3/5",
-        "1/2",
-        "2/3",
-        "2/5"
+        "1/12",
+        "2/7",
+        "5/12",
+        "7/12",
+        "1/2"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Toplam 5 topun 2'si mavidir: 2/5."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Olaylar ayrıktır: 1/4+1/3 = 7/12."
     },
     {
       "id": 11,
       "difficulty": "medium",
       "category": "Olasılık - Teorik ve Deneysel Olasılık",
-      "question": "Hızlı kontrol: Adil bir zar atıldığında 6 gelme olasılığı kaçtır?",
+      "question": "4 kız ve 3 erkek arasından rastgele seçilen 2 kişinin ikisinin de kız olma olasılığı kaçtır?",
       "options": [
-        "1/5",
-        "1/6",
-        "1/2",
-        "1/3",
-        "1/4"
+        "4/7",
+        "1/7",
+        "2/7",
+        "3/7",
+        "16/49"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "6 eş olası sonuçtan biri 6'dır."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "C(4,2)/C(7,2) = 6/21 = 2/7."
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Olasılık - Teorik ve Deneysel Olasılık",
-      "question": "Hızlı kontrol: Bir madeni para atıldığında yazı gelme olasılığı kaçtır?",
+      "question": "Eş bölmeli bir çarkta 3 kırmızı, 4 sarı ve 5 yeşil bölme vardır.\nÇark bir kez çevrildiğinde ibrenin yeşilde durmama olasılığı kaçtır?",
       "options": [
-        "0",
+        "7/12",
+        "5/12",
         "1/4",
         "1/3",
-        "1",
-        "1/2"
+        "3/4"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "İki eş olası sonuç vardır; yazı bunlardan biridir."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "1−5/12 = 7/12."
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Olasılık - Teorik ve Deneysel Olasılık",
-      "question": "Hızlı kontrol: Bir zar atıldığında çift sayı gelme olasılığı kaçtır?",
+      "question": "Bir torbadaki 5 beyaz topa kaç siyah top eklenirse rastgele çekilen bir topun beyaz olma olasılığı 1/4 olur?",
       "options": [
-        "2/3",
-        "5/6",
-        "1/2",
-        "1/6",
-        "1/3"
+        "5",
+        "10",
+        "12",
+        "15",
+        "20"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Çift sonuçlar 2,4,6: 3/6=1/2."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "5/(5+x) = 1/4 ise x = 15."
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Olasılık - Teorik ve Deneysel Olasılık",
-      "question": "Hızlı kontrol: 1'den 10'a kadar numaralı kartlardan biri seçiliyor. 5'in katı gelme olasılığı kaçtır?",
+      "question": "İki zar birlikte atıldığında aynı sayıların gelme olasılığı kaçtır?",
       "options": [
-        "1/5",
-        "1/10",
-        "1/2",
-        "2/5",
-        "3/5"
+        "1/36",
+        "1/6",
+        "1/12",
+        "1/3",
+        "5/6"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "5 ve 10 olmak üzere 2 uygun sonuç vardır: 2/10=1/5."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "6 eş durum vardır: 6/36 = 1/6."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Olasılık - Teorik ve Deneysel Olasılık",
-      "question": "Hızlı kontrol: Bir torbada 3 kırmızı, 2 mavi top vardır. Rastgele seçilen topun mavi olma olasılığı kaçtır?",
+      "question": "Yarın yağmur yağma olasılığı 0,3'tür. Yağmur yağarsa Ece'nin otobüsle gitme olasılığı 0,9; yağmazsa 0,4'tür.\nEce'nin yarın otobüsle gitme olasılığı kaçtır?",
       "options": [
-        "3/5",
-        "1/2",
-        "2/3",
-        "2/5",
-        "1/5"
+        "0,27",
+        "0,28",
+        "0,36",
+        "0,55",
+        "0,65"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Toplam 5 topun 2'si mavidir: 2/5."
+      "solution": "0,3·0,9+0,7·0,4 = 0,27+0,28 = 0,55."
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Olasılık - Teorik ve Deneysel Olasılık",
-      "question": "TYT alıştırması: Adil bir zar atıldığında 6 gelme olasılığı kaçtır?",
+      "question": "1, 2, 3, 4 rakamlarıyla yazılan rakamları farklı iki basamaklı sayılardan biri seçiliyor.\nSeçilen sayının 3 ile bölünme olasılığı kaçtır?",
       "options": [
-        "1/6",
-        "1/2",
         "1/3",
         "1/4",
-        "1/5"
+        "1/2",
+        "1/6",
+        "5/12"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "6 eş olası sonuçtan biri 6'dır."
+      "solution": "12 sayıdan 12, 21, 24, 42 uygundur: 4/12 = 1/3."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Olasılık - Teorik ve Deneysel Olasılık",
-      "question": "TYT alıştırması: Bir madeni para atıldığında yazı gelme olasılığı kaçtır?",
+      "question": "Bir kutudaki 10 ampulden 2'si bozuktur.\nRastgele seçilen 2 ampulün ikisinin de sağlam olma olasılığı kaçtır?",
       "options": [
-        "1/4",
-        "1/3",
-        "1",
-        "1/2",
-        "0"
+        "16/25",
+        "4/5",
+        "1/45",
+        "17/45",
+        "28/45"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "İki eş olası sonuç vardır; yazı bunlardan biridir."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "C(8,2)/C(10,2) = 28/45."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Olasılık - Teorik ve Deneysel Olasılık",
-      "question": "TYT alıştırması: Bir zar atıldığında çift sayı gelme olasılığı kaçtır?",
+      "question": "Bir A olayının olma olasılığı, olmama olasılığının 4 katıdır.\nA olayının olma olasılığı kaçtır?",
       "options": [
-        "5/6",
-        "1/2",
-        "1/6",
-        "1/3",
-        "2/3"
+        "1/5",
+        "1/4",
+        "4/5",
+        "3/4",
+        "2/5"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Çift sonuçlar 2,4,6: 3/6=1/2."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "4x+x = 1 ise x = 1/5; olma olasılığı 4/5."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Olasılık - Teorik ve Deneysel Olasılık",
-      "question": "TYT alıştırması: 1'den 10'a kadar numaralı kartlardan biri seçiliyor. 5'in katı gelme olasılığı kaçtır?",
+      "question": "Bir para ile bir zar birlikte atılıyor.\nPara tura ve zar 3'ten küçük gelme olasılığı kaçtır?",
       "options": [
-        "1/10",
-        "1/2",
-        "2/5",
-        "3/5",
-        "1/5"
+        "1/3",
+        "1/4",
+        "1/6",
+        "1/12",
+        "5/6"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "5 ve 10 olmak üzere 2 uygun sonuç vardır: 2/10=1/5."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "1/2·2/6 = 1/6."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Olasılık - Teorik ve Deneysel Olasılık",
-      "question": "TYT alıştırması: Bir torbada 3 kırmızı, 2 mavi top vardır. Rastgele seçilen topun mavi olma olasılığı kaçtır?",
+      "question": "Kenarı 10 cm olan kare biçimindeki bir hedefin içinde kenarı 4 cm olan küçük bir kare vardır.\nHedefe rastgele isabet eden bir okun küçük kareye gelme olasılığı kaçtır?",
       "options": [
-        "1/2",
-        "2/3",
         "2/5",
-        "1/5",
-        "3/5"
+        "1/4",
+        "3/5",
+        "21/25",
+        "4/25"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Toplam 5 topun 2'si mavidir: 2/5."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Alanlar oranı 16/100 = 4/25."
     }
   ]
 }

@@ -11,247 +11,7 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Birinci Dereceden Eşitsizlik",
-      "question": "x + 3 > 7 eşitsizliğini sağlayan x değerleri için aşağıdakilerden hangisi doğrudur?",
-      "options": [
-        "x > 4",
-        "x < 4",
-        "x ≥ 4",
-        "x ≤ 4",
-        "x > 10"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Her iki taraftan 3 çıkarılır: x > 4."
-    },
-    {
-      "id": 2,
-      "difficulty": "easy",
-      "category": "Birinci Dereceden Eşitsizlik",
-      "question": "2x - 5 ≤ 9 eşitsizliğinin çözümü aşağıdakilerden hangisidir?",
-      "options": [
-        "x ≤ 2",
-        "x ≤ 7",
-        "x ≥ 7",
-        "x < 7",
-        "x ≥ 2"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "2x - 5 ≤ 9 ⇒ 2x ≤ 14 ⇒ x ≤ 7."
-    },
-    {
-      "id": 3,
-      "difficulty": "easy",
-      "category": "Negatif Sayıyla Bölme",
-      "question": "-3x > 12 eşitsizliğinin çözümü aşağıdakilerden hangisidir?",
-      "options": [
-        "x > -4",
-        "x < -4",
-        "x ≥ -4",
-        "x < 4",
-        "x > 4"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Her iki taraf -3'e bölünürken eşitsizliğin yönü değişir: x < -4."
-    },
-    {
-      "id": 4,
-      "difficulty": "easy",
-      "category": "Aralık",
-      "question": "-2 < x ≤ 5 eşitsizliğini sağlayan tam sayıların sayısı kaçtır?",
-      "options": [
-        "5",
-        "6",
-        "7",
-        "8",
-        "9"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Tam sayılar -1, 0, 1, 2, 3, 4 ve 5'tir. Toplam 7 tane vardır."
-    },
-    {
-      "id": 5,
-      "difficulty": "easy",
-      "category": "Eşitsizlik Kurma",
-      "question": "Bir sayının 4 fazlası 11'den küçüktür. Bu durumu ifade eden eşitsizlik aşağıdakilerden hangisidir?",
-      "options": [
-        "x + 4 < 11",
-        "x - 4 < 11",
-        "4x < 11",
-        "x + 11 < 4",
-        "x + 4 > 11"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Sayı x seçilirse '4 fazlası' x + 4, '11'den küçüktür' ifadesi de < 11 olur."
-    },
-    {
-      "id": 6,
-      "difficulty": "medium",
-      "category": "Birinci Dereceden Eşitsizlik",
-      "question": "3(x - 2) ≥ 2x + 5 eşitsizliğinin çözümü aşağıdakilerden hangisidir?",
-      "options": [
-        "x ≥ 11",
-        "x ≤ 11",
-        "x > 1",
-        "x ≥ 1",
-        "x ≤ -11"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "3x - 6 ≥ 2x + 5 ⇒ x ≥ 11."
-    },
-    {
-      "id": 7,
-      "difficulty": "medium",
-      "category": "Birinci Dereceden Eşitsizlik",
-      "question": "5 - 2x < 11 eşitsizliğinin çözümü aşağıdakilerden hangisidir?",
-      "options": [
-        "x < -3",
-        "x > -3",
-        "x < 3",
-        "x > 3",
-        "x ≥ -3"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "5 - 2x < 11 ⇒ -2x < 6. -2'ye bölünürken yön değişir ve x > -3 bulunur."
-    },
-    {
-      "id": 8,
-      "difficulty": "medium",
-      "category": "Çift Taraflı Eşitsizlik",
-      "question": "1 < 2x + 3 ≤ 9 eşitsizliğinin çözümü aşağıdakilerden hangisidir?",
-      "options": [
-        "-1 < x ≤ 3",
-        "-2 < x ≤ 6",
-        "1 < x ≤ 9",
-        "-1 ≤ x < 3",
-        "x > -1"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "1 < 2x + 3 ≤ 9 ⇒ -2 < 2x ≤ 6 ⇒ -1 < x ≤ 3."
-    },
-    {
-      "id": 9,
-      "difficulty": "medium",
-      "category": "Tam Sayı Çözümler",
-      "question": "2x + 1 < 10 eşitsizliğini sağlayan pozitif tam sayı x değerlerinin toplamı kaçtır?",
-      "options": [
-        "6",
-        "10",
-        "15",
-        "4",
-        "3"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "2x + 1 < 10 ⇒ x < 4,5. Pozitif tam sayılar 1, 2, 3, 4'tür ve toplamları 10'dur."
-    },
-    {
-      "id": 10,
-      "difficulty": "medium",
-      "category": "Eşitsizlik Sistemi",
-      "question": "x > 2 ve x ≤ 7 koşullarını birlikte sağlayan tam sayıların sayısı kaçtır?",
-      "options": [
-        "4",
-        "5",
-        "6",
-        "7",
-        "3"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Koşulları sağlayan tam sayılar 3, 4, 5, 6 ve 7'dir. Toplam 5 tane vardır."
-    },
-    {
-      "id": 11,
-      "difficulty": "medium",
-      "category": "Kesirli Eşitsizlik",
-      "question": "(x - 1) / 3 ≥ 2 eşitsizliğinin çözümü aşağıdakilerden hangisidir?",
-      "options": [
-        "x ≥ 5",
-        "x ≥ 7",
-        "x ≤ 7",
-        "x > 7",
-        "x ≤ 5"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "(x - 1)/3 ≥ 2 ⇒ x - 1 ≥ 6 ⇒ x ≥ 7."
-    },
-    {
-      "id": 12,
-      "difficulty": "medium",
-      "category": "Problem",
-      "question": "Bir sinema salonunda öğrenci bileti 60 TL'dir. Biletler için en fazla 420 TL harcayacak bir öğrenci en çok kaç bilet alabilir?",
-      "options": [
-        "5",
-        "6",
-        "7",
-        "8",
-        "9"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "60x ≤ 420 ⇒ x ≤ 7. En fazla 7 bilet alınabilir."
-    },
-    {
-      "id": 13,
-      "difficulty": "medium",
-      "category": "Problem",
-      "question": "Bir taksi yolculuğunun sabit açılış ücreti 30 TL, kilometre başına ücreti 12 TL'dir. Toplam ücretin 150 TL'yi aşmaması için en fazla kaç kilometre yol gidilebilir?",
-      "options": [
-        "8",
-        "9",
-        "10",
-        "11",
-        "12"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "30 + 12x ≤ 150 ⇒ 12x ≤ 120 ⇒ x ≤ 10."
-    },
-    {
-      "id": 14,
-      "difficulty": "medium",
-      "category": "Eşitsizlik",
-      "question": "4x + 7 > 2x + 15 eşitsizliğinin çözümü aşağıdakilerden hangisidir?",
-      "options": [
-        "x > 4",
-        "x < 4",
-        "x ≥ 4",
-        "x > 11",
-        "x < 11"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "4x + 7 > 2x + 15 ⇒ 2x > 8 ⇒ x > 4."
-    },
-    {
-      "id": 15,
-      "difficulty": "hard",
-      "category": "Tam Sayı Çözümler",
-      "question": "-5 ≤ 2x - 1 < 8 eşitsizliğini sağlayan kaç farklı tam sayı x vardır?",
-      "options": [
-        "5",
-        "6",
-        "7",
-        "8",
-        "9"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "-5 ≤ 2x - 1 < 8 ⇒ -4 ≤ 2x < 9 ⇒ -2 ≤ x < 4,5. Tam sayılar -2,-1,0,1,2,3,4 olmak üzere 7 tanedir."
-    },
-    {
-      "id": 16,
-      "difficulty": "hard",
-      "category": "Parametreli Eşitsizlik",
-      "question": "x bir tam sayı olmak üzere 3x - 4 < 14 eşitsizliğini sağlayan en büyük x değeri kaçtır?",
+      "question": "3x − 5 < 13 eşitsizliğini sağlayan kaç farklı pozitif tam sayı vardır?",
       "options": [
         "4",
         "5",
@@ -261,71 +21,311 @@
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "3x - 4 < 14 ⇒ 3x < 18 ⇒ x < 6. En büyük tam sayı x = 5'tir."
+      "solution": "3x < 18 ise x < 6: 1, 2, 3, 4, 5."
+    },
+    {
+      "id": 2,
+      "difficulty": "easy",
+      "category": "Birinci Dereceden Eşitsizlik",
+      "question": "−2 < x < 5 ve 1 < y < 4 olmak üzere x ve y tam sayılardır.\nBuna göre x − y farkı en çok kaçtır?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "x en çok 4, y en az 2'dir: 4−2 = 2."
+    },
+    {
+      "id": 3,
+      "difficulty": "easy",
+      "category": "Negatif Sayıyla Bölme",
+      "question": "−3 ≤ x ≤ 2 olduğuna göre x² ifadesinin alabileceği değerler aralığı hangisidir? (x gerçel sayı)",
+      "options": [
+        "4 ≤ x² ≤ 9",
+        "0 ≤ x² ≤ 9",
+        "0 < x² < 9",
+        "−9 ≤ x² ≤ 4",
+        "0 ≤ x² ≤ 4"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Aralık 0'ı içerdiğinden en küçük değer 0, en büyük değer (−3)² = 9'dur."
+    },
+    {
+      "id": 4,
+      "difficulty": "easy",
+      "category": "Aralık",
+      "question": "Bir internet paketinin aylık sabit ücreti 100 TL, her GB için ücreti 8 TL'dir.\nFaturası 260 TL'yi geçmesin isteyen bir kullanıcı ayda en çok kaç GB kullanabilir?",
+      "options": [
+        "18",
+        "20",
+        "22",
+        "32",
+        "34"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "100+8x ≤ 260 ise 8x ≤ 160, x ≤ 20."
+    },
+    {
+      "id": 5,
+      "difficulty": "easy",
+      "category": "Eşitsizlik Kurma",
+      "question": "a < b < 0 olduğuna göre aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "a² < b²",
+        "a · b < 0",
+        "a + b > 0",
+        "a² > b²",
+        "a/b < 1"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "a'nın mutlak değeri daha büyüktür; kareler alınınca a² > b² olur. a/b ise 1'den büyüktür."
+    },
+    {
+      "id": 6,
+      "difficulty": "medium",
+      "category": "Birinci Dereceden Eşitsizlik",
+      "question": "2x − 1 ≤ x + 4 < 3x + 2 eşitsizlik sistemini sağlayan tam sayıların toplamı kaçtır?",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "12",
+        "14"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "x ≤ 5 ve 2 < 2x ise x > 1. Tam sayılar 2, 3, 4, 5; toplam 14."
+    },
+    {
+      "id": 7,
+      "difficulty": "medium",
+      "category": "Birinci Dereceden Eşitsizlik",
+      "question": "Bir asansör en çok 450 kg taşıyabilmektedir. Asansörde 78 kg'lık bir görevli ile her biri 25 kg olan koliler taşınacaktır.\nBir seferde en çok kaç koli taşınabilir?",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "78+25k ≤ 450 ise 25k ≤ 372, k ≤ 14,88. En çok 14 koli."
+    },
+    {
+      "id": 8,
+      "difficulty": "medium",
+      "category": "Çift Taraflı Eşitsizlik",
+      "question": "(x − 1)/2 − (x + 2)/3 > 1 eşitsizliğinin çözüm kümesi hangisidir?",
+      "options": [
+        "x > 13",
+        "x > 7",
+        "x < 13",
+        "x > 11",
+        "x > 1"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "6 ile çarpılır: 3x−3−2x−4 > 6 ise x > 13."
+    },
+    {
+      "id": 9,
+      "difficulty": "medium",
+      "category": "Tam Sayı Çözümler",
+      "question": "0 < x < 1 olduğuna göre x, x² ve 1/x sayılarının doğru sıralanışı hangisidir?",
+      "options": [
+        "x² < x < 1/x",
+        "x < x² < 1/x",
+        "1/x < x < x²",
+        "x² < 1/x < x",
+        "1/x < x² < x"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Örneğin x = 1/2 için x² = 1/4, 1/x = 2'dir."
+    },
+    {
+      "id": 10,
+      "difficulty": "medium",
+      "category": "Eşitsizlik Sistemi",
+      "question": "−4 < x ≤ 3 olduğuna göre 5 − 2x ifadesinin alabileceği en küçük tam sayı değeri kaçtır?",
+      "options": [
+        "−4",
+        "−3",
+        "−2",
+        "−1",
+        "0"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "−2 ile çarpınca yön değişir: −6 ≤ −2x < 8 ise −1 ≤ 5−2x < 13."
+    },
+    {
+      "id": 11,
+      "difficulty": "medium",
+      "category": "Kesirli Eşitsizlik",
+      "question": "Bir öğrencinin ilk iki sınav notu 60 ve 72'dir.\nÜç sınavın ortalamasının en az 70 olması için üçüncü sınavdan en az kaç almalıdır?",
+      "options": [
+        "70",
+        "75",
+        "78",
+        "80",
+        "82"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "(132+x)/3 ≥ 70 ise x ≥ 78."
+    },
+    {
+      "id": 12,
+      "difficulty": "medium",
+      "category": "Problem",
+      "question": "x ve y gerçel sayılar olmak üzere 2 < x < 6 ve −1 < y < 3'tür.\n2x − y ifadesinin alabileceği kaç farklı tam sayı değeri vardır?",
+      "options": [
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "4 < 2x < 12 ve −3 < −y < 1 ise 1 < 2x−y < 13. Tam sayılar 2'den 12'ye kadar 11 tanedir."
+    },
+    {
+      "id": 13,
+      "difficulty": "medium",
+      "category": "Problem",
+      "question": "a · b < 0 ve a < b olduğuna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+      "options": [
+        "a + b < 0",
+        "a² < b²",
+        "b < 0",
+        "a < 0 < b",
+        "a + b > 0"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Çarpım negatifse sayılar zıt işaretlidir; küçük olan a negatif, b pozitiftir."
+    },
+    {
+      "id": 14,
+      "difficulty": "medium",
+      "category": "Eşitsizlik",
+      "question": "Bir taksi A firmasında 50 TL açılış ve km başına 20 TL, B firmasında 20 TL açılış ve km başına 25 TL ücret almaktadır.\nA firmasının daha ucuz olması için yol en az kaç tam kilometre olmalıdır?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "10",
+        "11"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "50+20x < 20+25x ise 30 < 5x, x > 6. En az 7 km."
+    },
+    {
+      "id": 15,
+      "difficulty": "hard",
+      "category": "Tam Sayı Çözümler",
+      "question": "3 < √x < 5 eşitsizliğini sağlayan kaç farklı x tam sayısı vardır?",
+      "options": [
+        "0",
+        "1",
+        "14",
+        "15",
+        "16"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "9 < x < 25 ise 10'dan 24'e kadar 15 tam sayı vardır."
+    },
+    {
+      "id": 16,
+      "difficulty": "hard",
+      "category": "Parametreli Eşitsizlik",
+      "question": "Kenar uzunlukları 5 cm ve 9 cm olan bir üçgenin üçüncü kenarı kaç farklı tam sayı değeri alabilir?",
+      "options": [
+        "9",
+        "10",
+        "13",
+        "14",
+        "15"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "9−5 < x < 9+5 ise 4 < x < 14: 5'ten 13'e 9 değer."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Problem",
-      "question": "Bir öğrencinin 5 sınavdan aldığı puanların ortalamasının en az 70 olması isteniyor. İlk dört sınav puanı 65, 72, 68 ve 75 olduğuna göre son sınavdan en az kaç puan almalıdır?",
+      "question": "x bir tam sayı olmak üzere −7 ≤ 2x + 3 < 9 eşitsizliğini sağlayan x değerlerinin en büyüğü ile en küçüğünün toplamı kaçtır?",
       "options": [
-        "65",
-        "68",
-        "70",
-        "72",
-        "75"
+        "−8",
+        "−7",
+        "−6",
+        "−5",
+        "−3"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "(65+72+68+75+x)/5 ≥ 70 ⇒ 280+x ≥ 350 ⇒ x ≥ 70."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "−10 ≤ 2x < 6 ise −5 ≤ x < 3. En küçük −5, en büyük 2: toplam −3."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Problem",
-      "question": "Bir kargo şirketi 2 kg'a kadar sabit 50 TL, 2 kg'dan sonraki her kilogram için 15 TL ücret almaktadır. Kargo ücretinin 125 TL'yi aşmaması için kargonun ağırlığı en fazla kaç kg olabilir?",
+      "question": "Bir çiftçinin elindeki yumurtalar 6'lı kolilere konulduğunda 12 koli tam dolmakta, 13. koli tam dolmamakta ama boş da kalmamaktadır.\nBuna göre yumurta sayısı en çok kaçtır?",
       "options": [
-        "5",
-        "6",
-        "7",
-        "8",
-        "9"
+        "73",
+        "76",
+        "77",
+        "78",
+        "79"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Ağırlık x kg olsun. x>2 için 50 + 15(x-2) ≤ 125 ⇒ 15(x-2) ≤ 75 ⇒ x ≤ 7."
+      "solution": "72 < y < 78 olduğundan en çok 77'dir."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Eşitsizlik Sistemi",
-      "question": "2x - 3 ≥ 5 ve 3x + 1 < 19 eşitsizliklerini birlikte sağlayan tam sayı x değerlerinin toplamı kaçtır?",
+      "question": "1/6 < 1/x < 1/2 eşitsizliğini sağlayan x tam sayılarının toplamı kaçtır?",
       "options": [
-        "4",
-        "5",
         "9",
         "10",
-        "15"
+        "12",
+        "15",
+        "20"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "İlk eşitsizlik x ≥ 4, ikinci eşitsizlik x < 6 verir. Tam sayılar 4 ve 5 olduğundan toplam 9'dur."
+      "solution": "Pozitif sayılarda ters çevrilince yön değişir: 2 < x < 6. 3+4+5 = 12."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Çift Taraflı Eşitsizlik",
-      "question": "2 < (x + 1) / 2 ≤ 5 eşitsizliğini sağlayan tam sayı x değerlerinin toplamı kaçtır?",
+      "question": "−1 < a < 0 olduğuna göre\nI. a³ > a\nII. a² > 0\nIII. 1/a < a\nifadelerinden hangileri doğrudur?",
       "options": [
-        "30",
-        "32",
-        "35",
-        "39",
-        "42"
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "2 < (x+1)/2 ≤ 5 ⇒ 4 < x+1 ≤ 10 ⇒ 3 < x ≤ 9. Tam sayılar 4,5,6,7,8,9 ve toplamları 39'dur."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "a = −1/2 için a³ = −1/8 > −1/2, a² = 1/4 > 0 ve 1/a = −2 < −1/2'dir. Üçü de aralık boyunca doğrudur."
     }
   ]
 }

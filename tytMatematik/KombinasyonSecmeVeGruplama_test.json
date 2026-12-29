@@ -11,321 +11,321 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Kombinasyon - Seçme ve Gruplama",
-      "question": "5 kişiden 2 kişi kaç farklı şekilde seçilir?",
+      "question": "8 kişilik bir gruptan 2 kişilik bir temizlik ekibi kaç farklı şekilde seçilebilir?",
       "options": [
-        "8",
-        "15",
-        "20",
-        "10",
-        "5"
+        "28",
+        "56",
+        "64",
+        "72",
+        "80"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "C(5,2)=10."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Sıra önemli değildir: C(8, 2) = 28."
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Kombinasyon - Seçme ve Gruplama",
-      "question": "C(6,1) kaçtır?",
+      "question": "5 kız ve 4 erkek arasından 2 kız ve 1 erkekten oluşan bir ekip kaç farklı şekilde kurulabilir?",
       "options": [
-        "36",
-        "6",
-        "1",
-        "5",
-        "10"
+        "14",
+        "20",
+        "40",
+        "60",
+        "84"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "6 elemandan 1 seçim 6 farklı şekilde yapılır."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "C(5, 2)·C(4, 1) = 10·4 = 40."
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Kombinasyon - Seçme ve Gruplama",
-      "question": "C(7,0) kaçtır?",
+      "question": "Bir toplantıda herkes birbiriyle birer kez tokalaşmış, toplam 45 tokalaşma olmuştur.\nToplantıda kaç kişi vardır?",
       "options": [
-        "0",
-        "7",
-        "14",
-        "49",
-        "1"
+        "10",
+        "12",
+        "15",
+        "16",
+        "17"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Hiç eleman seçmenin tek yolu vardır: C(7,0)=1."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "n(n−1)/2 = 45 ise n(n−1) = 90, n = 10."
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "Kombinasyon - Seçme ve Gruplama",
-      "question": "8 kişiden 3 kişilik ekip kaç farklı şekilde seçilir?",
+      "question": "Bir öğrenci 7 sorudan 5'ini yanıtlayacaktır. İlk 2 soru zorunludur.\nSorular kaç farklı şekilde seçilebilir?",
       "options": [
-        "48",
-        "64",
-        "56",
-        "24",
-        "32"
+        "1",
+        "5",
+        "6",
+        "10",
+        "15"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "C(8,3)=8·7·6/(3·2·1)=56."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Kalan 5 sorudan 3'ü seçilir: C(5, 3) = 10."
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "Kombinasyon - Seçme ve Gruplama",
-      "question": "C(9,2) kaçtır?",
+      "question": "4 doktor ve 5 hemşire arasından en az 1 doktor bulunan 3 kişilik bir ekip kaç farklı şekilde seçilebilir?",
       "options": [
-        "36",
-        "18",
-        "27",
-        "45",
-        "72"
+        "60",
+        "70",
+        "74",
+        "80",
+        "84"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "C(9,2)=9·8/2=36."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Tümünden yalnız hemşireler çıkarılır: C(9, 3)−C(5, 3) = 84−10 = 74."
     },
     {
       "id": 6,
       "difficulty": "easy",
       "category": "Kombinasyon - Seçme ve Gruplama",
-      "question": "Konu tekrarı: 5 kişiden 2 kişi kaç farklı şekilde seçilir?",
+      "question": "Bir çember üzerindeki 7 noktadan köşeleri bu noktalar olan kaç farklı üçgen çizilebilir?",
       "options": [
-        "15",
-        "20",
-        "10",
-        "5",
-        "8"
+        "21",
+        "28",
+        "35",
+        "42",
+        "210"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "C(5,2)=10."
+      "solution": "Çember üzerinde üç nokta doğrusal olmaz: C(7, 3) = 35."
     },
     {
       "id": 7,
       "difficulty": "medium",
       "category": "Kombinasyon - Seçme ve Gruplama",
-      "question": "Konu tekrarı: C(6,1) kaçtır?",
+      "question": "C(n, 2) = 21 olduğuna göre n kaçtır?",
       "options": [
         "6",
-        "1",
-        "5",
-        "10",
-        "36"
+        "7",
+        "8",
+        "42",
+        "43"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "6 elemandan 1 seçim 6 farklı şekilde yapılır."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "n(n−1) = 42 ise n = 7."
     },
     {
       "id": 8,
       "difficulty": "medium",
       "category": "Kombinasyon - Seçme ve Gruplama",
-      "question": "Konu tekrarı: C(7,0) kaçtır?",
+      "question": "Bir pizzacıda 6 çeşit malzeme vardır.\nEn az 1, en çok 2 çeşit malzeme seçilerek kaç farklı pizza yapılabilir?",
       "options": [
-        "7",
-        "14",
-        "49",
-        "1",
-        "0"
+        "9",
+        "12",
+        "15",
+        "18",
+        "21"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Hiç eleman seçmenin tek yolu vardır: C(7,0)=1."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "C(6, 1)+C(6, 2) = 6+15 = 21."
     },
     {
       "id": 9,
       "difficulty": "medium",
       "category": "Kombinasyon - Seçme ve Gruplama",
-      "question": "Konu tekrarı: 8 kişiden 3 kişilik ekip kaç farklı şekilde seçilir?",
+      "question": "6 kişi, 3'er kişilik iki farklı odaya kaç farklı şekilde yerleştirilebilir?",
       "options": [
-        "64",
-        "56",
-        "24",
-        "32",
-        "48"
+        "5",
+        "10",
+        "15",
+        "20",
+        "40"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "C(8,3)=8·7·6/(3·2·1)=56."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "İlk odaya 3 kişi seçilir, kalan 3 kişi ikinci odaya gider: C(6, 3) = 20."
     },
     {
       "id": 10,
       "difficulty": "medium",
       "category": "Kombinasyon - Seçme ve Gruplama",
-      "question": "Konu tekrarı: C(9,2) kaçtır?",
+      "question": "6 kişi, aralarında maç yapacak 3'er kişilik iki takıma kaç farklı şekilde ayrılabilir?",
       "options": [
-        "18",
-        "27",
-        "45",
-        "72",
-        "36"
+        "1",
+        "6",
+        "10",
+        "15",
+        "20"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "C(9,2)=9·8/2=36."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Takımların adı olmadığından C(6, 3) sonucu 2'ye bölünür: 10."
     },
     {
       "id": 11,
       "difficulty": "medium",
       "category": "Kombinasyon - Seçme ve Gruplama",
-      "question": "Hızlı kontrol: 5 kişiden 2 kişi kaç farklı şekilde seçilir?",
+      "question": "9 kişilik bir gruptaki iki arkadaş ekibe ya birlikte girmek ya da hiç girmemek istemektedir.\n4 kişilik bir ekip kaç farklı şekilde seçilebilir?",
       "options": [
-        "20",
-        "10",
-        "5",
-        "8",
-        "15"
+        "7",
+        "21",
+        "35",
+        "56",
+        "70"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "C(5,2)=10."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "İkisi de varsa C(7, 2) = 21, ikisi de yoksa C(7, 4) = 35. Toplam 56."
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Kombinasyon - Seçme ve Gruplama",
-      "question": "Hızlı kontrol: C(6,1) kaçtır?",
+      "question": "C(10, 3) = C(10, x) ve x ≠ 3 olduğuna göre x kaçtır?",
       "options": [
-        "1",
+        "3",
+        "4",
         "5",
-        "10",
-        "36",
-        "6"
+        "6",
+        "7"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "6 elemandan 1 seçim 6 farklı şekilde yapılır."
+      "solution": "C(n, r) = C(n, n−r) olduğundan x = 7."
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Kombinasyon - Seçme ve Gruplama",
-      "question": "Hızlı kontrol: C(7,0) kaçtır?",
+      "question": "Bir satranç turnuvasında 6 oyuncu birbirleriyle ikişer maç yapacaktır.\nToplam kaç maç oynanır?",
       "options": [
-        "14",
-        "49",
-        "1",
-        "0",
-        "7"
+        "30",
+        "36",
+        "60",
+        "66",
+        "72"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Hiç eleman seçmenin tek yolu vardır: C(7,0)=1."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "C(6, 2) = 15 eşleşme vardır; ikişer maçtan 30."
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Kombinasyon - Seçme ve Gruplama",
-      "question": "Hızlı kontrol: 8 kişiden 3 kişilik ekip kaç farklı şekilde seçilir?",
+      "question": "Paralel 4 yatay doğru ile bunları kesen paralel 5 doğru çizilmiştir.\nBu doğrularla kaç farklı paralelkenar oluşur?",
       "options": [
-        "56",
-        "24",
-        "32",
-        "48",
-        "64"
+        "40",
+        "60",
+        "126",
+        "146",
+        "166"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "C(8,3)=8·7·6/(3·2·1)=56."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Her gruptan 2 doğru seçilir: C(4, 2)·C(5, 2) = 6·10 = 60."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Kombinasyon - Seçme ve Gruplama",
-      "question": "Hızlı kontrol: C(9,2) kaçtır?",
+      "question": "Bir torbada 1'den 9'a kadar numaralanmış 9 top vardır.\nToplamları çift olan 2 top kaç farklı şekilde seçilebilir?",
       "options": [
-        "27",
-        "45",
-        "72",
+        "12",
+        "16",
+        "20",
         "36",
-        "18"
+        "40"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "C(9,2)=9·8/2=36."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "İki tek C(5, 2) = 10 ya da iki çift C(4, 2) = 6: 16."
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Kombinasyon - Seçme ve Gruplama",
-      "question": "TYT alıştırması: 5 kişiden 2 kişi kaç farklı şekilde seçilir?",
+      "question": "10 kişiden 3 kişi seçilecek, seçilenlerden biri ekip lideri olacaktır.\nBu iş kaç farklı şekilde yapılabilir?",
       "options": [
-        "10",
-        "5",
-        "8",
-        "15",
-        "20"
+        "240",
+        "360",
+        "480",
+        "720",
+        "840"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "C(5,2)=10."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "C(10, 3)·3 = 120·3 = 360."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Kombinasyon - Seçme ve Gruplama",
-      "question": "TYT alıştırması: C(6,1) kaçtır?",
+      "question": "Bir düzgün çokgenin 9 köşegeni vardır.\nBu çokgen kaç kenarlıdır?",
       "options": [
+        "2",
+        "3",
+        "4",
         "5",
-        "10",
-        "36",
-        "6",
-        "1"
+        "6"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "6 elemandan 1 seçim 6 farklı şekilde yapılır."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "n(n−3)/2 = 9 ise n(n−3) = 18, n = 6."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Kombinasyon - Seçme ve Gruplama",
-      "question": "TYT alıştırması: C(7,0) kaçtır?",
+      "question": "Bir manavdan 5 çeşit meyveden 3 çeşidi seçilecektir. Elma ve armut birlikte seçilmeyecektir.\nKaç farklı seçim yapılabilir?",
       "options": [
-        "49",
         "1",
-        "0",
-        "7",
-        "14"
+        "2",
+        "3",
+        "6",
+        "7"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Hiç eleman seçmenin tek yolu vardır: C(7,0)=1."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Tüm seçimler C(5, 3) = 10; elma ve armutun birlikte olduğu 3 seçim çıkarılır: 7."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Kombinasyon - Seçme ve Gruplama",
-      "question": "TYT alıştırması: 8 kişiden 3 kişilik ekip kaç farklı şekilde seçilir?",
+      "question": "4 evli çift arasından, içinde evli çift bulunmayan 2 kişilik bir grup kaç farklı şekilde seçilebilir?",
       "options": [
+        "8",
+        "12",
+        "20",
         "24",
-        "32",
-        "48",
-        "64",
-        "56"
+        "28"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "C(8,3)=8·7·6/(3·2·1)=56."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "C(8, 2)−4 = 28−4 = 24."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Kombinasyon - Seçme ve Gruplama",
-      "question": "TYT alıştırması: C(9,2) kaçtır?",
+      "question": "A = {1, 2, 3, 4, 5, 6} kümesinden rakamları küçükten büyüğe sıralı üç basamaklı kaç sayı oluşturulabilir? (Rakamlar farklıdır.)",
       "options": [
-        "45",
-        "72",
-        "36",
-        "18",
-        "27"
+        "20",
+        "24",
+        "60",
+        "120",
+        "125"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "C(9,2)=9·8/2=36."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Seçilen her 3 rakam yalnız bir şekilde artan sıralanır: C(6, 3) = 20."
     }
   ]
 }

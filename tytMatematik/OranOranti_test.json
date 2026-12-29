@@ -11,321 +11,321 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Oran Orantı",
-      "question": "2/3 = x/12 olduğuna göre x kaçtır?",
+      "question": "a/b = 2/3 ve b/c = 4/5 olduğuna göre a/c oranı kaçtır?",
       "options": [
-        "9",
-        "10",
-        "18",
-        "8",
-        "6"
+        "2/5",
+        "3/10",
+        "5/6",
+        "6/5",
+        "8/15"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "İçler-dışlar: 3x=24 ⇒ x=8."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "a/c = (a/b)·(b/c) = 2/3·4/5 = 8/15."
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Oran Orantı",
-      "question": "a:b=3:5 ve a=12 ise b kaçtır?",
+      "question": "x/2 = y/3 = z/5 ve x + y + z = 60 olduğuna göre z kaçtır?",
       "options": [
+        "24",
         "30",
-        "20",
-        "15",
-        "18",
-        "24"
+        "36",
+        "42",
+        "48"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "12/b=3/5 ⇒ 3b=60 ⇒ b=20."
+      "solution": "2k+3k+5k = 60 ise k = 6, z = 30."
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Oran Orantı",
-      "question": "4 işçi bir işi 6 günde yapıyorsa aynı hızla 8 işçi kaç günde yapar?",
+      "question": "120 TL, yaşları 3, 4 ve 5 olan üç kardeşe yaşlarıyla doğru orantılı olarak dağıtılacaktır.\nEn büyük kardeş kaç TL alır?",
       "options": [
-        "2",
-        "4",
-        "6",
-        "12",
-        "3"
+        "30",
+        "40",
+        "45",
+        "50",
+        "60"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "İşçi sayısı ile süre ters orantılıdır: 4·6=8·t ⇒ t=3."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "3k+4k+5k = 120 ise k = 10. En büyük 50 TL alır."
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "Oran Orantı",
-      "question": "Bir haritada 2 cm gerçekte 10 km ise 7 cm kaç km'yi gösterir?",
+      "question": "130 fidan, alanları 2, 3 ve 4 ile ters orantılı olacak şekilde üç bahçeye dikilecektir.\nEn çok fidan dikilen bahçeye kaç fidan dikilir?",
       "options": [
-        "28",
+        "60",
         "70",
-        "35",
-        "14",
-        "20"
+        "80",
+        "90",
+        "100"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "2 cm→10 km ise 1 cm→5 km, 7 cm→35 km."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Paylar 1/2 : 1/3 : 1/4 = 6 : 4 : 3. 13k = 130, k = 10; en çok 60."
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "Oran Orantı",
-      "question": "x ve y doğru orantılıdır. x=6 iken y=15 ise x=10 iken y kaçtır?",
+      "question": "Ölçeği 1/500 000 olan bir haritada iki kent arası 6 cm'dir.\nBu kentler arası gerçekte kaç km'dir?",
       "options": [
-        "25",
-        "18",
-        "20",
-        "24",
-        "30"
+        "12",
+        "30",
+        "60",
+        "300",
+        "318"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "y/x sabittir: 15/6=y/10 ⇒ y=25."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "6·500 000 = 3 000 000 cm = 30 km."
     },
     {
       "id": 6,
       "difficulty": "easy",
       "category": "Oran Orantı",
-      "question": "Konu tekrarı: 2/3 = x/12 olduğuna göre x kaçtır?",
+      "question": "Bir tarifte 6 kişi için 450 gram un kullanılmaktadır.\nAynı tarif 10 kişi için hazırlanırsa kaç gram un gerekir?",
       "options": [
-        "10",
-        "18",
-        "8",
-        "6",
-        "9"
+        "550",
+        "600",
+        "675",
+        "700",
+        "750"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "İçler-dışlar: 3x=24 ⇒ x=8."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Kişi başına 75 gram: 10·75 = 750."
     },
     {
       "id": 7,
       "difficulty": "medium",
       "category": "Oran Orantı",
-      "question": "Konu tekrarı: a:b=3:5 ve a=12 ise b kaçtır?",
+      "question": "Bir çiftlikte 12 ineğe 20 gün yetecek yem vardır. Çiftliğe 4 inek daha alınmıştır.\nYem, tüm ineklere kaç gün yeter? (İnekler eşit miktarda yem yemektedir.)",
       "options": [
-        "20",
+        "12",
+        "14",
         "15",
-        "18",
-        "24",
-        "30"
+        "16",
+        "18"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "12/b=3/5 ⇒ 3b=60 ⇒ b=20."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Ters orantı: 12·20 = 16·x, x = 15."
     },
     {
       "id": 8,
       "difficulty": "medium",
       "category": "Oran Orantı",
-      "question": "Konu tekrarı: 4 işçi bir işi 6 günde yapıyorsa aynı hızla 8 işçi kaç günde yapar?",
+      "question": "Bir sınıfta kızların erkeklere oranı 3/4'tür.\nSınıf mevcudu 30'dan fazla, 40'tan az olduğuna göre bu sınıfta kaç kişi vardır?",
       "options": [
-        "4",
-        "6",
-        "12",
-        "3",
-        "2"
+        "35",
+        "36",
+        "40",
+        "42",
+        "44"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "İşçi sayısı ile süre ters orantılıdır: 4·6=8·t ⇒ t=3."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Mevcut 3k+4k = 7k olduğundan 7'nin katı olmalıdır; 30 ile 40 arasında yalnız 35 vardır."
     },
     {
       "id": 9,
       "difficulty": "medium",
       "category": "Oran Orantı",
-      "question": "Konu tekrarı: Bir haritada 2 cm gerçekte 10 km ise 7 cm kaç km'yi gösterir?",
+      "question": "a ile b doğru, b ile c ters orantılıdır. a = 4 iken b = 6 ve c = 3'tür.\na = 8 olduğunda c kaç olur?",
       "options": [
-        "70",
-        "35",
-        "14",
-        "20",
-        "28"
+        "1,5",
+        "3",
+        "4",
+        "6",
+        "9"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "2 cm→10 km ise 1 cm→5 km, 7 cm→35 km."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "a iki katına çıkınca b = 12 olur. b·c = 18 sabit ise c = 18/12 = 1,5."
     },
     {
       "id": 10,
       "difficulty": "medium",
       "category": "Oran Orantı",
-      "question": "Konu tekrarı: x ve y doğru orantılıdır. x=6 iken y=15 ise x=10 iken y kaçtır?",
+      "question": "Bir fotoğraf 10 cm x 15 cm boyutlarındadır. Oranı bozulmadan uzun kenarı 24 cm olacak şekilde büyütülmüştür.\nYeni fotoğrafın kısa kenarı kaç cm'dir?",
       "options": [
+        "16",
         "18",
-        "20",
-        "24",
-        "30",
-        "25"
+        "19",
+        "21",
+        "23"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "y/x sabittir: 15/6=y/10 ⇒ y=25."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "10/15 = x/24 ise x = 16."
     },
     {
       "id": 11,
       "difficulty": "medium",
       "category": "Oran Orantı",
-      "question": "Hızlı kontrol: 2/3 = x/12 olduğuna göre x kaçtır?",
+      "question": "(a + b)/b = 7/4 olduğuna göre a/b oranı kaçtır?",
       "options": [
-        "18",
-        "8",
-        "6",
-        "9",
-        "10"
+        "4/3",
+        "3/4",
+        "7/3",
+        "3/7",
+        "11/4"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "İçler-dışlar: 3x=24 ⇒ x=8."
+      "solution": "a/b + 1 = 7/4 ise a/b = 3/4."
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Oran Orantı",
-      "question": "Hızlı kontrol: a:b=3:5 ve a=12 ise b kaçtır?",
+      "question": "3a = 4b = 6c olduğuna göre a, b ve c sırasıyla hangi sayılarla orantılıdır?",
       "options": [
-        "15",
-        "18",
-        "24",
-        "30",
-        "20"
+        "3, 4, 6",
+        "2, 3, 4",
+        "4, 3, 2",
+        "6, 4, 3",
+        "4, 2, 3"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "12/b=3/5 ⇒ 3b=60 ⇒ b=20."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Hepsi 12k'ya eşitlenir: a = 4k, b = 3k, c = 2k."
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Oran Orantı",
-      "question": "Hızlı kontrol: 4 işçi bir işi 6 günde yapıyorsa aynı hızla 8 işçi kaç günde yapar?",
+      "question": "İki dişli çarktan büyüğü 45, küçüğü 30 dişlidir ve çarklar birbirine geçmiştir.\nBüyük çark 16 tur attığında küçük çark kaç tur atar?",
       "options": [
-        "6",
-        "12",
-        "3",
-        "2",
-        "4"
+        "10",
+        "18",
+        "20",
+        "24",
+        "32"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "İşçi sayısı ile süre ters orantılıdır: 4·6=8·t ⇒ t=3."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Diş sayısı ile tur sayısı ters orantılıdır: 45·16 = 30·x, x = 24."
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Oran Orantı",
-      "question": "Hızlı kontrol: Bir haritada 2 cm gerçekte 10 km ise 7 cm kaç km'yi gösterir?",
+      "question": "Ali, Buse ve Can bir işe sırasıyla 20 000, 30 000 ve 50 000 TL koymuş ve 24 000 TL kâr etmişlerdir. Kâr, konulan parayla orantılı paylaşılacaktır.\nBuse kaç TL alır?",
       "options": [
-        "35",
-        "14",
-        "20",
-        "28",
-        "70"
+        "4800",
+        "6000",
+        "7200",
+        "8000",
+        "9600"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "2 cm→10 km ise 1 cm→5 km, 7 cm→35 km."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Buse'nin payı 30/100'dür: 24 000·0,3 = 7200."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Oran Orantı",
-      "question": "Hızlı kontrol: x ve y doğru orantılıdır. x=6 iken y=15 ise x=10 iken y kaçtır?",
+      "question": "6 işçi günde 8 saat çalışarak 15 günde 90 metre duvar örmektedir.\nAynı hızla 9 işçi günde 10 saat çalışarak 8 günde kaç metre duvar örer?",
       "options": [
-        "20",
-        "24",
-        "30",
-        "25",
-        "18"
+        "60",
+        "72",
+        "80",
+        "90",
+        "108"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "y/x sabittir: 15/6=y/10 ⇒ y=25."
+      "solution": "Birim işçi-saatte 90/720 = 1/8 metre. 9·10·8 = 720 işçi-saat eder: 90 metre."
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Oran Orantı",
-      "question": "TYT alıştırması: 2/3 = x/12 olduğuna göre x kaçtır?",
+      "question": "Bir karışımda A, B ve C maddeleri 2 : 3 : 7 oranında bulunmaktadır.\nKarışımda C, A'dan 40 gram fazla olduğuna göre karışımın tamamı kaç gramdır?",
       "options": [
-        "8",
-        "6",
-        "9",
-        "10",
-        "18"
+        "72",
+        "84",
+        "96",
+        "108",
+        "120"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "İçler-dışlar: 3x=24 ⇒ x=8."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "7k−2k = 40 ise k = 8. Toplam 12k = 96."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Oran Orantı",
-      "question": "TYT alıştırması: a:b=3:5 ve a=12 ise b kaçtır?",
+      "question": "Gölge boyu cismin boyuyla doğru orantılıdır. Aynı anda 1,6 metrelik bir çocuğun gölgesi 2 metre, bir ağacın gölgesi 15 metredir.\nAğacın boyu kaç metredir?",
       "options": [
-        "18",
-        "24",
-        "30",
-        "20",
-        "15"
+        "7,6",
+        "9,6",
+        "10",
+        "12",
+        "14"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "12/b=3/5 ⇒ 3b=60 ⇒ b=20."
+      "solution": "1,6/2 = x/15 ise x = 12."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Oran Orantı",
-      "question": "TYT alıştırması: 4 işçi bir işi 6 günde yapıyorsa aynı hızla 8 işçi kaç günde yapar?",
+      "question": "x sayısı (y − 1) ile doğru orantılıdır. y = 4 iken x = 12'dir.\ny = 9 iken x kaçtır?",
       "options": [
-        "12",
-        "3",
-        "2",
-        "4",
-        "6"
+        "21",
+        "24",
+        "27",
+        "30",
+        "32"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "İşçi sayısı ile süre ters orantılıdır: 4·6=8·t ⇒ t=3."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "x = k(y−1): 12 = 3k, k = 4. x = 4·8 = 32."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Oran Orantı",
-      "question": "TYT alıştırması: Bir haritada 2 cm gerçekte 10 km ise 7 cm kaç km'yi gösterir?",
+      "question": "Bir otomobil 5 litre yakıtla 80 km gitmektedir. Yakıtın litresi 45 TL'dir.\n240 km'lik bir yolculuğun yakıt gideri kaç TL'dir?",
       "options": [
-        "14",
-        "20",
-        "28",
-        "70",
-        "35"
+        "135",
+        "225",
+        "450",
+        "540",
+        "675"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "2 cm→10 km ise 1 cm→5 km, 7 cm→35 km."
+      "solution": "240 km için 15 litre gerekir: 15·45 = 675."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Oran Orantı",
-      "question": "TYT alıştırması: x ve y doğru orantılıdır. x=6 iken y=15 ise x=10 iken y kaçtır?",
+      "question": "a, b ve c pozitif sayılardır.\na/b = 3/5 ve a + b = 40 olduğuna göre b − a kaçtır?",
       "options": [
-        "24",
-        "30",
-        "25",
-        "18",
-        "20"
+        "5",
+        "10",
+        "15",
+        "20",
+        "25"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "y/x sabittir: 15/6=y/10 ⇒ y=25."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "8k = 40 ise k = 5: a = 15, b = 25. Fark 10."
     }
   ]
 }

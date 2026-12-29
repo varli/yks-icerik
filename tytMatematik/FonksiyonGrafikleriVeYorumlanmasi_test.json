@@ -11,321 +11,321 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Fonksiyon Grafikleri ve Yorumlanması",
-      "question": "f(x)=2x+1 doğrusunun y eksenini kestiği noktanın ordinatı kaçtır?",
+      "question": "f(x) = 2x − 6 fonksiyonunun grafiği x eksenini hangi noktada keser?",
       "options": [
-        "0",
-        "2",
-        "3",
-        "1",
-        "-2"
+        "(−3, 0)",
+        "(3, 0)",
+        "(0, −6)",
+        "(0, 3)",
+        "(6, 0)"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "y ekseninde x=0'dır; f(0)=1."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "y = 0 yazılır: 2x−6 = 0, x = 3."
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Fonksiyon Grafikleri ve Yorumlanması",
-      "question": "y=3x-6 doğrusu x eksenini hangi noktada keser?",
+      "question": "Bir doğrusal fonksiyonun grafiği (0, 4) ve (2, 0) noktalarından geçmektedir.\nBuna göre f(5) kaçtır?",
       "options": [
-        "(6,0)",
-        "(2,0)",
-        "(0,2)",
-        "(3,0)",
-        "(0,-6)"
+        "−10",
+        "−8",
+        "−6",
+        "−4",
+        "−3"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "x ekseninde y=0: 3x-6=0 ⇒ x=2."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Eğim −2: f(x) = 4−2x, f(5) = −6."
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Fonksiyon Grafikleri ve Yorumlanması",
-      "question": "f(x)=x² grafiği hangi noktadan geçer?",
+      "question": "Bir mumun boyu yakıldıktan 2 saat sonra 16 cm, 5 saat sonra 10 cm'dir. Mum sabit hızla erimektedir.\nMumun başlangıçtaki boyu kaç cm'dir?",
       "options": [
-        "(2,2)",
-        "(-2,-4)",
-        "(1,0)",
-        "(0,1)",
-        "(2,4)"
+        "18",
+        "20",
+        "22",
+        "26",
+        "28"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "x=2 için y=4'tür."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Saatte 2 cm erir. 2 saat önce 16+4 = 20 cm'dir."
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "Fonksiyon Grafikleri ve Yorumlanması",
-      "question": "y=-2x+5 doğrusunun eğimi kaçtır?",
+      "question": "y = f(x) grafiği 3 birim yukarı ötelenirse elde edilen grafiğin denklemi hangisidir?",
       "options": [
-        "5",
-        "1/2",
-        "-2",
-        "-5",
-        "2"
+        "y = f(x + 3)",
+        "y = f(x) + 3",
+        "y = f(x − 3)",
+        "y = 3f(x)",
+        "y = f(x) − 3"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "y=mx+n formunda eğim x'in katsayısıdır: -2."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Yukarı ötelemede her noktanın y değeri 3 artar."
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "Fonksiyon Grafikleri ve Yorumlanması",
-      "question": "Sabit f(x)=4 fonksiyonunun grafiği hangi doğruya paraleldir?",
+      "question": "f(x) = x² − 4x + 3 fonksiyonunun grafiği x eksenini hangi noktalarda keser?",
       "options": [
-        "x eksenine",
-        "y eksenine",
-        "y=x doğrusuna",
-        "y=-x doğrusuna",
-        "hiçbirine"
+        "−1 ve −3",
+        "−1 ve 3",
+        "0 ve 4",
+        "1 ve 3",
+        "3 ve 4"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "y=4 yatay bir doğru olduğundan x eksenine paraleldir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "x²−4x+3 = (x−1)(x−3) = 0."
     },
     {
       "id": 6,
       "difficulty": "easy",
       "category": "Fonksiyon Grafikleri ve Yorumlanması",
-      "question": "Konu tekrarı: f(x)=2x+1 doğrusunun y eksenini kestiği noktanın ordinatı kaçtır?",
+      "question": "Bir aracın deposundaki yakıt, gidilen yola göre doğrusal azalmaktadır.\nYol (km): 0 | 100 | 200\nYakıt (L): 50 | 42 | 34\nYakıt kaç km sonra biter?",
       "options": [
-        "2",
-        "3",
-        "1",
-        "-2",
-        "0"
+        "475",
+        "500",
+        "550",
+        "600",
+        "625"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "y ekseninde x=0'dır; f(0)=1."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "100 km'de 8 L harcanır: 50/8·100 = 625 km."
     },
     {
       "id": 7,
       "difficulty": "medium",
       "category": "Fonksiyon Grafikleri ve Yorumlanması",
-      "question": "Konu tekrarı: y=3x-6 doğrusu x eksenini hangi noktada keser?",
+      "question": "y = ax + 6 doğrusu (3, 0) noktasından geçtiğine göre a kaçtır?",
       "options": [
-        "(2,0)",
-        "(0,2)",
-        "(3,0)",
-        "(0,-6)",
-        "(6,0)"
+        "−6",
+        "−5",
+        "−4",
+        "−3",
+        "−2"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "x ekseninde y=0: 3x-6=0 ⇒ x=2."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "3a+6 = 0 ise a = −2."
     },
     {
       "id": 8,
       "difficulty": "medium",
       "category": "Fonksiyon Grafikleri ve Yorumlanması",
-      "question": "Konu tekrarı: f(x)=x² grafiği hangi noktadan geçer?",
+      "question": "Bir grafiğin fonksiyon belirtip belirtmediğini anlamak için aşağıdakilerden hangisi yapılır?",
       "options": [
-        "(-2,-4)",
-        "(1,0)",
-        "(0,1)",
-        "(2,4)",
-        "(2,2)"
+        "Dikey doğrular çizilir; her biri grafiği en çok bir noktada kesmelidir",
+        "Yatay doğrular çizilir; her biri grafiği en çok bir noktada kesmelidir",
+        "Grafiğin orijinden geçip geçmediğine bakılır",
+        "Grafiğin x eksenini kesip kesmediğine bakılır",
+        "Grafiğin simetrik olup olmadığına bakılır"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "x=2 için y=4'tür."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Her x değerine tek bir y karşılık gelmelidir; bu dikey doğru testiyle görülür. Yatay doğru testi bire birlik içindir."
     },
     {
       "id": 9,
       "difficulty": "medium",
       "category": "Fonksiyon Grafikleri ve Yorumlanması",
-      "question": "Konu tekrarı: y=-2x+5 doğrusunun eğimi kaçtır?",
+      "question": "f(x) = |x − 2| fonksiyonunun grafiği ile y = 3 doğrusunun kesim noktaları arasındaki uzaklık kaç birimdir?",
       "options": [
-        "1/2",
-        "-2",
-        "-5",
-        "2",
-        "5"
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "y=mx+n formunda eğim x'in katsayısıdır: -2."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "x−2 = ±3 ise x = 5 ve x = −1. Uzaklık 6."
     },
     {
       "id": 10,
       "difficulty": "medium",
       "category": "Fonksiyon Grafikleri ve Yorumlanması",
-      "question": "Konu tekrarı: Sabit f(x)=4 fonksiyonunun grafiği hangi doğruya paraleldir?",
+      "question": "f doğrusal fonksiyonunun grafiği orijinden ve (4, 10) noktasından geçmektedir.\nf(a) = 25 olduğuna göre a kaçtır?",
       "options": [
-        "y eksenine",
-        "y=x doğrusuna",
-        "y=-x doğrusuna",
-        "hiçbirine",
-        "x eksenine"
+        "4",
+        "6",
+        "8",
+        "10",
+        "12"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "y=4 yatay bir doğru olduğundan x eksenine paraleldir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "f(x) = 5x/2: 5a/2 = 25, a = 10."
     },
     {
       "id": 11,
       "difficulty": "medium",
       "category": "Fonksiyon Grafikleri ve Yorumlanması",
-      "question": "Hızlı kontrol: f(x)=2x+1 doğrusunun y eksenini kestiği noktanın ordinatı kaçtır?",
+      "question": "y = x + 2 ve y = −x + 8 doğrularının kesim noktasının koordinatları toplamı kaçtır?",
       "options": [
-        "3",
-        "1",
-        "-2",
-        "0",
-        "2"
+        "6",
+        "7",
+        "8",
+        "10",
+        "11"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "y ekseninde x=0'dır; f(0)=1."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "x+2 = −x+8 ise x = 3, y = 5. Toplam 8."
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Fonksiyon Grafikleri ve Yorumlanması",
-      "question": "Hızlı kontrol: y=3x-6 doğrusu x eksenini hangi noktada keser?",
+      "question": "Bir bitkinin boyu, dikildiği andan itibaren haftalara göre şöyledir:\nHafta: 0 | 1 | 2 | 3\nBoy (cm): 5 | 8 | 11 | 14\nBitkinin boyunu veren fonksiyon hangisidir?",
       "options": [
-        "(0,2)",
-        "(3,0)",
-        "(0,-6)",
-        "(6,0)",
-        "(2,0)"
+        "f(x) = 3x + 5",
+        "f(x) = 5x + 3",
+        "f(x) = 3x",
+        "f(x) = x + 5",
+        "f(x) = 8x"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "x ekseninde y=0: 3x-6=0 ⇒ x=2."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Başlangıç 5 cm, haftalık artış 3 cm'dir."
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Fonksiyon Grafikleri ve Yorumlanması",
-      "question": "Hızlı kontrol: f(x)=x² grafiği hangi noktadan geçer?",
+      "question": "f fonksiyonunun grafiği (1, 4), (2, 7), (4, 1) noktalarından geçmektedir.\nBuna göre f(f(4)) + f(2) kaçtır?",
       "options": [
-        "(1,0)",
-        "(0,1)",
-        "(2,4)",
-        "(2,2)",
-        "(-2,-4)"
+        "5",
+        "8",
+        "10",
+        "11",
+        "14"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "x=2 için y=4'tür."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "f(4) = 1, f(1) = 4; f(2) = 7. Toplam 11."
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Fonksiyon Grafikleri ve Yorumlanması",
-      "question": "Hızlı kontrol: y=-2x+5 doğrusunun eğimi kaçtır?",
+      "question": "x eksenini 6'da, y eksenini 4'te kesen doğru ile eksenlerin oluşturduğu üçgenin alanı kaç birimkaredir?",
       "options": [
-        "-2",
-        "-5",
-        "2",
-        "5",
-        "1/2"
+        "10",
+        "12",
+        "20",
+        "24",
+        "28"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "y=mx+n formunda eğim x'in katsayısıdır: -2."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Dik kenarlar 6 ve 4: 6·4/2 = 12."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Fonksiyon Grafikleri ve Yorumlanması",
-      "question": "Hızlı kontrol: Sabit f(x)=4 fonksiyonunun grafiği hangi doğruya paraleldir?",
+      "question": "f(x) = x² + 2x fonksiyonunun alabileceği en küçük değer kaçtır?",
       "options": [
-        "y=x doğrusuna",
-        "y=-x doğrusuna",
-        "hiçbirine",
-        "x eksenine",
-        "y eksenine"
+        "−5",
+        "−4",
+        "−2",
+        "−1",
+        "0"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "y=4 yatay bir doğru olduğundan x eksenine paraleldir."
+      "solution": "x²+2x = (x+1)²−1 olduğundan en küçük değer −1'dir."
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Fonksiyon Grafikleri ve Yorumlanması",
-      "question": "TYT alıştırması: f(x)=2x+1 doğrusunun y eksenini kestiği noktanın ordinatı kaçtır?",
+      "question": "A ve B depolarındaki su miktarları (litre) zamana (dakika) bağlı olarak A(t) = 300 − 20t ve B(t) = 60 + 10t'dir.\nDepolardaki su kaçıncı dakikada eşit olur?",
       "options": [
-        "1",
-        "-2",
-        "0",
-        "2",
-        "3"
+        "8",
+        "10",
+        "12",
+        "13",
+        "14"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "y ekseninde x=0'dır; f(0)=1."
+      "solution": "300−20t = 60+10t ise 240 = 30t, t = 8."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Fonksiyon Grafikleri ve Yorumlanması",
-      "question": "TYT alıştırması: y=3x-6 doğrusu x eksenini hangi noktada keser?",
+      "question": "f fonksiyonunun grafiği (−2, 5) noktasından geçiyorsa y = f(x − 3) fonksiyonunun grafiği hangi noktadan kesinlikle geçer?",
       "options": [
-        "(3,0)",
-        "(0,-6)",
-        "(6,0)",
-        "(2,0)",
-        "(0,2)"
+        "(−5, 5)",
+        "(−2, 8)",
+        "(−2, 2)",
+        "(1, 8)",
+        "(1, 5)"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "x ekseninde y=0: 3x-6=0 ⇒ x=2."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "x−3 = −2 olmalıdır: x = 1, y = 5. Grafik 3 birim sağa kayar."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Fonksiyon Grafikleri ve Yorumlanması",
-      "question": "TYT alıştırması: f(x)=x² grafiği hangi noktadan geçer?",
+      "question": "[0, 6] aralığında azalan bir f fonksiyonu için f(2) = 9 ve f(5) = 3'tür.\nBuna göre f(4) aşağıdakilerden hangisi olabilir?",
       "options": [
-        "(0,1)",
-        "(2,4)",
-        "(2,2)",
-        "(-2,-4)",
-        "(1,0)"
+        "2",
+        "3",
+        "6",
+        "9",
+        "11"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "x=2 için y=4'tür."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Fonksiyon azaldığından 3 < f(4) < 9 olmalıdır."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Fonksiyon Grafikleri ve Yorumlanması",
-      "question": "TYT alıştırması: y=-2x+5 doğrusunun eğimi kaçtır?",
+      "question": "Bir internet kafede ilk saat 40 TL, sonraki her saat 15 TL'dir. Ödenen ücret 100 TL olduğuna göre kafede kaç saat kalınmıştır?",
       "options": [
-        "-5",
-        "2",
+        "3",
+        "4",
         "5",
-        "1/2",
-        "-2"
+        "6",
+        "7"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "y=mx+n formunda eğim x'in katsayısıdır: -2."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "40+15(x−1) = 100 ise x−1 = 4, x = 5."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Fonksiyon Grafikleri ve Yorumlanması",
-      "question": "TYT alıştırması: Sabit f(x)=4 fonksiyonunun grafiği hangi doğruya paraleldir?",
+      "question": "y = 2x + 1 doğrusuna paralel olan ve (0, −3) noktasından geçen doğru x = 5 için hangi y değerini alır?",
       "options": [
-        "y=-x doğrusuna",
-        "hiçbirine",
-        "x eksenine",
-        "y eksenine",
-        "y=x doğrusuna"
+        "−6",
+        "−5",
+        "−4",
+        "−3",
+        "7"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "y=4 yatay bir doğru olduğundan x eksenine paraleldir."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "y = 2x−3: 10−3 = 7."
     }
   ]
 }

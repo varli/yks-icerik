@@ -11,55 +11,247 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Binom Açılımı",
-      "question": "(x + 2)^2 ifadesinin açılımı aşağıdakilerden hangisidir?",
+      "question": "(x + y)⁷ açılımında kaç terim vardır?",
       "options": [
-        "x² + 2x + 4",
-        "x² + 4x + 4",
-        "x² + 4",
-        "x² + 2x + 2",
-        "x² + 4x + 2"
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "(a+b)²=a²+2ab+b². Buna göre (x+2)²=x²+4x+4."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Terim sayısı üssün 1 fazlasıdır: 8."
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Binom Açılımı",
-      "question": "(a - 3)^2 ifadesinin açılımı aşağıdakilerden hangisidir?",
+      "question": "(2x + 1)⁵ açılımındaki katsayılar toplamı kaçtır?",
       "options": [
-        "a² - 6a + 9",
-        "a² - 9",
-        "a² + 6a + 9",
-        "a² - 3a + 9",
-        "a² - 6a - 9"
+        "162",
+        "243",
+        "729",
+        "810",
+        "891"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "(a-b)²=a²-2ab+b² olduğundan (a-3)²=a²-6a+9."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Katsayılar toplamı için x = 1 yazılır: 3⁵ = 243."
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Katsayılar",
-      "question": "(x + y)^4 açılımında toplam kaç terim vardır?",
+      "question": "(x + 2)⁴ açılımında x² li terimin katsayısı kaçtır?",
       "options": [
-        "3",
-        "4",
-        "5",
-        "6",
-        "8"
+        "12",
+        "16",
+        "24",
+        "32",
+        "38"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "(x+y)^n açılımında n+1 terim vardır. n=4 için 5 terim bulunur."
+      "solution": "C(4, 2)·2² = 6·4 = 24."
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "Binom Katsayısı",
-      "question": "(x + y)^5 açılımında x³y² teriminin katsayısı kaçtır?",
+      "question": "(x − 1)⁶ açılımında x³ lü terimin katsayısı kaçtır?",
+      "options": [
+        "−20",
+        "−15",
+        "−6",
+        "15",
+        "20"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "C(6, 3)·(−1)³ = −20."
+    },
+    {
+      "id": 5,
+      "difficulty": "easy",
+      "category": "Sabit Terim",
+      "question": "(3x − 2)⁴ açılımındaki sabit terim kaçtır?",
+      "options": [
+        "16",
+        "81",
+        "89",
+        "97",
+        "105"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "x = 0 yazılır: (−2)⁴ = 16."
+    },
+    {
+      "id": 6,
+      "difficulty": "medium",
+      "category": "Binom Katsayısı",
+      "question": "(x + 1/x)⁶ açılımındaki sabit terim kaçtır?",
+      "options": [
+        "1",
+        "6",
+        "12",
+        "15",
+        "20"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Üs 6−2r = 0 ise r = 3; C(6, 3) = 20."
+    },
+    {
+      "id": 7,
+      "difficulty": "medium",
+      "category": "Terim Bulma",
+      "question": "(x² + 2)⁵ açılımında x⁶ lı terimin katsayısı kaçtır?",
+      "options": [
+        "10",
+        "20",
+        "40",
+        "60",
+        "80"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "(x²)³·2² terimi: C(5, 2)·4 = 40."
+    },
+    {
+      "id": 8,
+      "difficulty": "medium",
+      "category": "Binom Katsayıları",
+      "question": "(x + a)³ açılımında x² li terimin katsayısı 15 olduğuna göre a kaçtır?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "3a = 15 ise a = 5."
+    },
+    {
+      "id": 9,
+      "difficulty": "medium",
+      "category": "Binom Katsayıları",
+      "question": "99³ sayısını hesaplamak için (100 − 1)³ açılımı kullanılıyor.\nBuna göre 99³ kaçtır?",
+      "options": [
+        "960 099",
+        "960 199",
+        "960 299",
+        "970 199",
+        "970 299"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "1 000 000 − 30 000 + 300 − 1 = 970 299."
+    },
+    {
+      "id": 10,
+      "difficulty": "medium",
+      "category": "Ortanca Terim",
+      "question": "(x + y)ⁿ açılımında baştan 3. terimin katsayısı 28 olduğuna göre n kaçtır?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "C(n, 2) = 28 ise n(n−1) = 56, n = 8."
+    },
+    {
+      "id": 11,
+      "difficulty": "medium",
+      "category": "Terim Bulma",
+      "question": "(x + 3y)⁴ açılımında x³y li terimin katsayısı kaçtır?",
+      "options": [
+        "4",
+        "12",
+        "27",
+        "108",
+        "116"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "C(4, 1)·3 = 12."
+    },
+    {
+      "id": 12,
+      "difficulty": "medium",
+      "category": "Binom Katsayısı",
+      "question": "(2x − y)³ açılımı aşağıdakilerden hangisidir?",
+      "options": [
+        "8x³ − 6x²y + 12xy² − y³",
+        "8x³ − y³",
+        "8x³ − 12x²y + 6xy² − y³",
+        "2x³ − 6x²y + 6xy² − y³",
+        "8x³ + 12x²y + 6xy² + y³"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "(2x)³ − 3(2x)²y + 3(2x)y² − y³."
+    },
+    {
+      "id": 13,
+      "difficulty": "medium",
+      "category": "Pascal Üçgeni",
+      "question": "(1 + x)⁵ ile (1 − x)⁵ açılımlarının toplamında sabit terim kaçtır?",
+      "options": [
+        "1",
+        "2",
+        "5",
+        "10",
+        "11"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Her birinin sabit terimi 1'dir: 1+1 = 2."
+    },
+    {
+      "id": 14,
+      "difficulty": "medium",
+      "category": "Katsayı Bulma",
+      "question": "Bir dikdörtgenler prizmasının ayrıtları eşit ve (x + 2) cm uzunluğundadır.\nBu küpün hacminin açılımında x li terimin katsayısı kaçtır?",
+      "options": [
+        "6",
+        "8",
+        "12",
+        "16",
+        "18"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "(x+2)³ = x³+6x²+12x+8."
+    },
+    {
+      "id": 15,
+      "difficulty": "hard",
+      "category": "Sabit Terim",
+      "question": "(x − 2y)⁵ açılımındaki katsayılar toplamı kaçtır?",
+      "options": [
+        "−94",
+        "−63",
+        "−32",
+        "−1",
+        "1"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "x = y = 1 yazılır: (−1)⁵ = −1."
+    },
+    {
+      "id": 16,
+      "difficulty": "hard",
+      "category": "Belirli Terim",
+      "question": "Pascal üçgeninin 6. satırı 1, 5, 10, 10, 5, 1 sayılarından oluşmaktadır.\n7. satırdaki en büyük sayı kaçtır?",
       "options": [
         "5",
         "10",
@@ -67,265 +259,73 @@
         "20",
         "25"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "x³y² teriminin katsayısı C(5,2)=10'dur."
-    },
-    {
-      "id": 5,
-      "difficulty": "easy",
-      "category": "Sabit Terim",
-      "question": "(x + 3)^3 açılımındaki sabit terim kaçtır?",
-      "options": [
-        "3",
-        "9",
-        "18",
-        "27",
-        "81"
-      ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Sabit terim 3³=27'dir."
-    },
-    {
-      "id": 6,
-      "difficulty": "medium",
-      "category": "Binom Katsayısı",
-      "question": "(2x + 1)^4 açılımında x²'li terimin katsayısı kaçtır?",
-      "options": [
-        "16",
-        "20",
-        "24",
-        "32",
-        "36"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "x² için k=2 seçilir: C(4,2)(2x)²=6·4x²=24x²."
-    },
-    {
-      "id": 7,
-      "difficulty": "medium",
-      "category": "Terim Bulma",
-      "question": "(x + 2)^5 açılımında x³'lü terimin katsayısı kaçtır?",
-      "options": [
-        "20",
-        "40",
-        "60",
-        "80",
-        "120"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "x³ elde etmek için 2 iki kez seçilir: C(5,2)x³·2²=10·4x³=40x³."
-    },
-    {
-      "id": 8,
-      "difficulty": "medium",
-      "category": "Binom Katsayıları",
-      "question": "(x + y)^6 açılımındaki katsayıların toplamı kaçtır?",
-      "options": [
-        "32",
-        "48",
-        "64",
-        "96",
-        "128"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "x=1 ve y=1 yazılırsa katsayılar toplamı (1+1)^6=64 bulunur."
-    },
-    {
-      "id": 9,
-      "difficulty": "medium",
-      "category": "Binom Katsayıları",
-      "question": "(x - 1)^7 açılımındaki katsayıların toplamı kaçtır?",
-      "options": [
-        "-1",
-        "0",
-        "1",
-        "7",
-        "128"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Katsayılar toplamı için x=1 yazılır: (1-1)^7=0."
-    },
-    {
-      "id": 10,
-      "difficulty": "medium",
-      "category": "Ortanca Terim",
-      "question": "(x + y)^6 açılımının ortanca terimi aşağıdakilerden hangisidir?",
-      "options": [
-        "15x⁴y²",
-        "20x³y³",
-        "15x²y⁴",
-        "6x⁵y",
-        "6xy⁵"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "7 terim olduğundan ortanca terim 4. terimdir: C(6,3)x³y³=20x³y³."
-    },
-    {
-      "id": 11,
-      "difficulty": "medium",
-      "category": "Terim Bulma",
-      "question": "(2x - 3)^3 açılımında x²'li terim aşağıdakilerden hangisidir?",
-      "options": [
-        "-12x²",
-        "-24x²",
-        "-36x²",
-        "12x²",
-        "36x²"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "x²'li terim C(3,1)(2x)²(-3)=3·4x²·(-3)=-36x²."
-    },
-    {
-      "id": 12,
-      "difficulty": "medium",
-      "category": "Binom Katsayısı",
-      "question": "(x² + y)^5 açılımında x⁶y² teriminin katsayısı kaçtır?",
-      "options": [
-        "5",
-        "10",
-        "15",
-        "20",
-        "30"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "(x²)³y² için y iki kez seçilir. Katsayı C(5,2)=10'dur."
-    },
-    {
-      "id": 13,
-      "difficulty": "medium",
-      "category": "Pascal Üçgeni",
-      "question": "Pascal üçgeninin 6. satırındaki (1, 5, 10, 10, 5, 1) sayıların toplamı kaçtır?",
-      "options": [
-        "16",
-        "25",
-        "30",
-        "32",
-        "64"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Bu satır (a+b)^5'in katsayılarıdır. Toplam 2^5=32'dir."
-    },
-    {
-      "id": 14,
-      "difficulty": "medium",
-      "category": "Katsayı Bulma",
-      "question": "(1 + 2x)^5 açılımında x teriminin katsayısı kaçtır?",
-      "options": [
-        "5",
-        "8",
-        "10",
-        "16",
-        "20"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "x'li terim C(5,1)(2x)=5·2x=10x olduğundan katsayı 10'dur."
-    },
-    {
-      "id": 15,
-      "difficulty": "hard",
-      "category": "Sabit Terim",
-      "question": "(x² + 1/x)^6 açılımındaki sabit terim kaçtır?",
-      "options": [
-        "10",
-        "15",
-        "20",
-        "30",
-        "60"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Genel terimde x'in kuvveti 2(6-k)-k=12-3k'dır. Sabit terim için k=4 olur. Katsayı C(6,4)=15'tir."
-    },
-    {
-      "id": 16,
-      "difficulty": "hard",
-      "category": "Belirli Terim",
-      "question": "(x - 2)^8 açılımında x⁵'li terimin katsayısı kaçtır?",
-      "options": [
-        "-224",
-        "-448",
-        "224",
-        "448",
-        "896"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "x⁵ için (-2) üç kez seçilir: C(8,3)x⁵(-2)³=56·(-8)x⁵=-448x⁵."
+      "solution": "Üstteki iki sayı toplanır: 10+10 = 20."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Binom Katsayıları",
-      "question": "(2x + 3)^5 açılımındaki katsayıların toplamı kaçtır?",
+      "question": "(x + 1)⁸ açılımında x³ lü terimin katsayısı, x⁵ li terimin katsayısının kaç katıdır?",
       "options": [
-        "625",
-        "1250",
-        "243",
-        "3125",
-        "7776"
+        "1",
+        "2",
+        "3",
+        "5",
+        "8"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Katsayılar toplamı için x=1 yazılır: (2+3)^5=5^5=3125."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "C(8, 3) = C(8, 5) = 56 olduğundan oran 1'dir."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Tek-Çift Dereceli Terimler",
-      "question": "(1 + x)^8 açılımında x'in çift kuvvetli terimlerinin katsayıları toplamı kaçtır?",
+      "question": "(x + 2)ⁿ açılımındaki sabit terim 64 olduğuna göre katsayılar toplamı kaçtır?",
       "options": [
-        "64",
-        "128",
-        "192",
-        "256",
-        "512"
+        "512",
+        "729",
+        "844",
+        "959",
+        "1074"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Çift dereceli katsayıların toplamı [(1+1)^8+(1-1)^8]/2=256/2=128'dir."
+      "solution": "2ⁿ = 64 ise n = 6. x = 1 için 3⁶ = 729."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Terim Katsayısı",
-      "question": "(x² - 2/x)^6 açılımında x³'lü terimin katsayısı kaçtır?",
+      "question": "C(5, 0) + C(5, 1) + C(5, 2) + C(5, 3) + C(5, 4) + C(5, 5) toplamı kaçtır?",
       "options": [
-        "-120",
-        "-160",
-        "160",
-        "240",
-        "320"
+        "10",
+        "16",
+        "25",
+        "31",
+        "32"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Genel terimde x kuvveti 2(6-k)-k=12-3k. 12-3k=3 ⇒ k=3. Katsayı C(6,3)(-2)^3=20·(-8)=-160."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "(1+1)⁵ = 2⁵ = 32."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Binom ve Katsayı",
-      "question": "(1 + x)^10 açılımında x⁴ ve x⁶ terimlerinin katsayıları toplamı kaçtır?",
+      "question": "(x − 3)(x + 1)⁴ çarpımının açılımında x² li terimin katsayısı kaçtır?",
       "options": [
-        "210",
-        "420",
-        "504",
-        "630",
-        "840"
+        "−14",
+        "−12",
+        "6",
+        "10",
+        "14"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "C(10,4)+C(10,6)=210+210=420. Simetriden bu iki katsayı eşittir."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "x·4x ile −3·6x² toplanır: 4−18 = −14."
     }
   ]
 }

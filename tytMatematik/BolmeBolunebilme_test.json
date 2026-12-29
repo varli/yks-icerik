@@ -11,39 +11,199 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Bölme ve Bölünebilme",
-      "question": "456 sayısı aşağıdakilerden hangisine tam bölünür?",
+      "question": "Bir A sayısı 12 ile bölündüğünde bölüm 7, kalan 5 olmaktadır.\nBuna göre A sayısının 8 ile bölümünden kalan kaçtır?",
       "options": [
-        "7",
-        "11",
-        "13",
+        "0",
+        "1",
         "3",
+        "4",
         "5"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Rakamları toplamı 4+5+6=15 olduğundan 456, 3'e tam bölünür."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "A = 12·7+5 = 89 ve 89 = 8·11+1."
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Bölme ve Bölünebilme",
-      "question": "725 sayısının 5 ile bölümünden kalan kaçtır?",
+      "question": "Üç basamaklı 5a4 sayısının 9 ile bölümünden kalan 2'dir.\nBuna göre a kaçtır?",
       "options": [
-        "4",
-        "0",
         "1",
         "2",
-        "3"
+        "3",
+        "4",
+        "5"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Son basamak 5 olduğundan sayı 5'e tam bölünür; kalan 0'dır."
+      "solution": "Rakamlar toplamı 9+a'nın 9 ile bölümünden kalan 2 olmalıdır; a = 2."
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Bölme ve Bölünebilme",
-      "question": "438 sayısının 9 ile bölümünden kalan kaçtır?",
+      "question": "Dört basamaklı 7a2b sayısı 5 ile bölündüğünde 3 kalanını veren bir çift sayıdır.\nBu sayı 3 ile tam bölünebildiğine göre a'nın alabileceği değerler toplamı kaçtır?",
+      "options": [
+        "10",
+        "12",
+        "15",
+        "18",
+        "20"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "5'e bölümünden kalan 3 ve sayı çift ise b = 8. 7+a+2+8 = 17+a, 3'ün katı ise a = 1, 4, 7; toplam 12."
+    },
+    {
+      "id": 4,
+      "difficulty": "easy",
+      "category": "Bölme ve Bölünebilme",
+      "question": "Bir öğretmen 100'den fazla cevizi 6 öğrenciye eşit paylaştırdığında 4, 8 öğrenciye eşit paylaştırdığında 4 ceviz artmaktadır.\nBuna göre en az kaç ceviz vardır?",
+      "options": [
+        "104",
+        "112",
+        "116",
+        "124",
+        "148"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Ceviz sayısının 4 eksiği 6 ve 8'e, yani 24'e bölünür. 100'den büyük en küçük değer 120+4 = 124."
+    },
+    {
+      "id": 5,
+      "difficulty": "easy",
+      "category": "Bölme ve Bölünebilme",
+      "question": "Bugün günlerden salı olduğuna göre 75 gün sonra hangi gündür?",
+      "options": [
+        "Pazartesi",
+        "Çarşamba",
+        "Cuma",
+        "Cumartesi",
+        "Pazar"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "75 = 7·10+5. Salıdan 5 gün sonrası pazardır."
+    },
+    {
+      "id": 6,
+      "difficulty": "easy",
+      "category": "Bölme ve Bölünebilme",
+      "question": "Üç basamaklı 4ab sayısı hem 5 hem de 9 ile tam bölünebilmektedir.\nBuna göre bu koşula uyan kaç farklı sayı vardır?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "b = 0 için a = 5 (450); b = 5 için a = 0 veya 9 olur (405 ve 495). Toplam 3 sayı vardır."
+    },
+    {
+      "id": 7,
+      "difficulty": "medium",
+      "category": "Bölme ve Bölünebilme",
+      "question": "x sayısının 7 ile bölümünden kalan 3, y sayısının 7 ile bölümünden kalan 5'tir.\nBuna göre x · y çarpımının 7 ile bölümünden kalan kaçtır?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Kalanlar çarpılır: 3·5 = 15 ve 15 = 7·2+1."
+    },
+    {
+      "id": 8,
+      "difficulty": "medium",
+      "category": "Bölme ve Bölünebilme",
+      "question": "2⁴ · 3² · 5 sayısının kaç tane pozitif tam sayı böleni vardır?",
+      "options": [
+        "30",
+        "40",
+        "46",
+        "52",
+        "58"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Üslerin birer fazlası çarpılır: 5·3·2 = 30."
+    },
+    {
+      "id": 9,
+      "difficulty": "medium",
+      "category": "Bölme ve Bölünebilme",
+      "question": "Bir bölme işleminde bölen 9, bölüm 14'tür.\nBuna göre bölünen sayı en çok kaç olabilir?",
+      "options": [
+        "130",
+        "133",
+        "134",
+        "135",
+        "136"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Kalan en çok 8 olabilir: 9·14+8 = 134."
+    },
+    {
+      "id": 10,
+      "difficulty": "medium",
+      "category": "Bölme ve Bölünebilme",
+      "question": "Bir A sayısının 15 ile bölümünden kalan 11'dir.\nBuna göre A sayısının 5 ile bölümünden kalan kaçtır?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "A = 15k+11; 15k, 5'e tam bölünür. 11'in 5 ile bölümünden kalan 1'dir."
+    },
+    {
+      "id": 11,
+      "difficulty": "medium",
+      "category": "Bölme ve Bölünebilme",
+      "question": "Dört basamaklı 23a6 sayısı 4 ile tam bölünebildiğine göre a yerine yazılabilecek rakamlar kaç tanedir?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Son iki basamak a6, 4'ün katı olmalıdır: 16, 36, 56, 76, 96. 5 değer vardır."
+    },
+    {
+      "id": 12,
+      "difficulty": "medium",
+      "category": "Bölme ve Bölünebilme",
+      "question": "1'den 100'e kadar olan (1 ve 100 dâhil) doğal sayılardan kaç tanesi 3 ile bölünür fakat 5 ile bölünmez?",
+      "options": [
+        "18",
+        "20",
+        "22",
+        "24",
+        "27"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "3'e bölünen 33, hem 3 hem 5'e (15'e) bölünen 6 sayı vardır: 33−6 = 27."
+    },
+    {
+      "id": 13,
+      "difficulty": "medium",
+      "category": "Bölme ve Bölünebilme",
+      "question": "Bir fabrikada üretilen ürünlere 1'den başlayarak numara verilmekte; numarası 6'nın katı olanlar kalite kontrolüne, 8'in katı olanlar ağırlık kontrolüne alınmaktadır.\nİlk 120 üründen kaç tanesi her iki kontrole de alınır?",
       "options": [
         "2",
         "3",
@@ -51,281 +211,121 @@
         "5",
         "6"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Rakamlar toplamı 15'tir. 15'in 9 ile bölümünden kalan 6'dır."
-    },
-    {
-      "id": 4,
-      "difficulty": "easy",
-      "category": "Bölme ve Bölünebilme",
-      "question": "Bir sayı 6'ya tam bölünüyorsa kesinlikle hangisine de tam bölünür?",
-      "options": [
-        "8",
-        "9",
-        "3",
-        "4",
-        "5"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "6=2·3 olduğundan 6'ya bölünen sayı 2 ve 3'e de bölünür."
-    },
-    {
-      "id": 5,
-      "difficulty": "easy",
-      "category": "Bölme ve Bölünebilme",
-      "question": "53a sayısı 3'e tam bölünüyor. a'nın alabileceği en küçük değer kaçtır?",
-      "options": [
-        "1",
-        "0",
-        "2",
-        "3",
-        "4"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "5+3+a=8+a, 3'ün katı olmalıdır. En küçük a=1'dir."
-    },
-    {
-      "id": 6,
-      "difficulty": "easy",
-      "category": "Bölme ve Bölünebilme",
-      "question": "Konu tekrarı: 456 sayısı aşağıdakilerden hangisine tam bölünür?",
-      "options": [
-        "11",
-        "13",
-        "3",
-        "5",
-        "7"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Rakamları toplamı 4+5+6=15 olduğundan 456, 3'e tam bölünür."
-    },
-    {
-      "id": 7,
-      "difficulty": "medium",
-      "category": "Bölme ve Bölünebilme",
-      "question": "Konu tekrarı: 725 sayısının 5 ile bölümünden kalan kaçtır?",
-      "options": [
-        "0",
-        "1",
-        "2",
-        "3",
-        "4"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Son basamak 5 olduğundan sayı 5'e tam bölünür; kalan 0'dır."
-    },
-    {
-      "id": 8,
-      "difficulty": "medium",
-      "category": "Bölme ve Bölünebilme",
-      "question": "Konu tekrarı: 438 sayısının 9 ile bölümünden kalan kaçtır?",
-      "options": [
-        "3",
-        "4",
-        "5",
-        "6",
-        "2"
-      ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Rakamlar toplamı 15'tir. 15'in 9 ile bölümünden kalan 6'dır."
-    },
-    {
-      "id": 9,
-      "difficulty": "medium",
-      "category": "Bölme ve Bölünebilme",
-      "question": "Konu tekrarı: Bir sayı 6'ya tam bölünüyorsa kesinlikle hangisine de tam bölünür?",
-      "options": [
-        "9",
-        "3",
-        "4",
-        "5",
-        "8"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "6=2·3 olduğundan 6'ya bölünen sayı 2 ve 3'e de bölünür."
-    },
-    {
-      "id": 10,
-      "difficulty": "medium",
-      "category": "Bölme ve Bölünebilme",
-      "question": "Konu tekrarı: 53a sayısı 3'e tam bölünüyor. a'nın alabileceği en küçük değer kaçtır?",
-      "options": [
-        "0",
-        "2",
-        "3",
-        "4",
-        "1"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "5+3+a=8+a, 3'ün katı olmalıdır. En küçük a=1'dir."
-    },
-    {
-      "id": 11,
-      "difficulty": "medium",
-      "category": "Bölme ve Bölünebilme",
-      "question": "Hızlı kontrol: 456 sayısı aşağıdakilerden hangisine tam bölünür?",
-      "options": [
-        "13",
-        "3",
-        "5",
-        "7",
-        "11"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Rakamları toplamı 4+5+6=15 olduğundan 456, 3'e tam bölünür."
-    },
-    {
-      "id": 12,
-      "difficulty": "medium",
-      "category": "Bölme ve Bölünebilme",
-      "question": "Hızlı kontrol: 725 sayısının 5 ile bölümünden kalan kaçtır?",
-      "options": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "0"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Son basamak 5 olduğundan sayı 5'e tam bölünür; kalan 0'dır."
-    },
-    {
-      "id": 13,
-      "difficulty": "medium",
-      "category": "Bölme ve Bölünebilme",
-      "question": "Hızlı kontrol: 438 sayısının 9 ile bölümünden kalan kaçtır?",
-      "options": [
-        "4",
-        "5",
-        "6",
-        "2",
-        "3"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Rakamlar toplamı 15'tir. 15'in 9 ile bölümünden kalan 6'dır."
+      "solution": "Her iki kontrole EKOK(6, 8) = 24'ün katları girer: 120/24 = 5."
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Bölme ve Bölünebilme",
-      "question": "Hızlı kontrol: Bir sayı 6'ya tam bölünüyorsa kesinlikle hangisine de tam bölünür?",
+      "question": "Rakamları farklı üç basamaklı 7ab sayısı 10 ile tam bölünmektedir ve 3 ile bölündüğünde 1 kalanını vermektedir.\nBuna göre a'nın alabileceği en büyük değer kaçtır?",
       "options": [
-        "3",
-        "4",
-        "5",
+        "6",
+        "7",
         "8",
-        "9"
+        "9",
+        "10"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "6=2·3 olduğundan 6'ya bölünen sayı 2 ve 3'e de bölünür."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "b = 0'dır. 7+a'nın 3'e bölümünden kalan 1 olmalıdır: a = 0, 3, 6, 9. Rakamlar farklı olduğundan a = 3, 6, 9; en büyüğü 9."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Bölme ve Bölünebilme",
-      "question": "Hızlı kontrol: 53a sayısı 3'e tam bölünüyor. a'nın alabileceği en küçük değer kaçtır?",
+      "question": "Ardışık üç doğal sayının çarpımı için aşağıdakilerden hangisi her zaman doğrudur?",
       "options": [
-        "2",
-        "3",
-        "4",
-        "1",
-        "0"
+        "5 ile tam bölünür",
+        "9 ile tam bölünür",
+        "12 ile tam bölünür",
+        "Tek sayıdır",
+        "6 ile tam bölünür"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "5+3+a=8+a, 3'ün katı olmalıdır. En küçük a=1'dir."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Ardışık üç sayıdan en az biri 2'nin, biri 3'ün katıdır; çarpım 6'ya bölünür. 1·2·3 = 6, 12'ye bölünmez."
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Bölme ve Bölünebilme",
-      "question": "TYT alıştırması: 456 sayısı aşağıdakilerden hangisine tam bölünür?",
+      "question": "A = 3k + 2 olduğuna göre A² + 1 sayısının 3 ile bölümünden kalan kaçtır? (k bir doğal sayıdır.)",
       "options": [
+        "0",
+        "1",
+        "2",
         "3",
-        "5",
-        "7",
-        "11",
-        "13"
+        "4"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Rakamları toplamı 4+5+6=15 olduğundan 456, 3'e tam bölünür."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "A'nın kalanı 2'dir; A²'nin kalanı 4'ten 1 olur. 1+1 = 2."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Bölme ve Bölünebilme",
-      "question": "TYT alıştırması: 725 sayısının 5 ile bölümünden kalan kaçtır?",
+      "question": "Bir bölme işleminde bölünen ile bölenin toplamı 130, bölüm 8, kalan 4'tür.\nBuna göre bölen kaçtır?",
       "options": [
-        "2",
-        "3",
-        "4",
-        "0",
-        "1"
+        "10",
+        "11",
+        "12",
+        "13",
+        "14"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Son basamak 5 olduğundan sayı 5'e tam bölünür; kalan 0'dır."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Bölen x ise bölünen 8x+4'tür: 9x+4 = 130, x = 14."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Bölme ve Bölünebilme",
-      "question": "TYT alıştırması: 438 sayısının 9 ile bölümünden kalan kaçtır?",
+      "question": "7¹⁰⁰ sayısının birler basamağındaki rakam kaçtır?",
       "options": [
-        "5",
-        "6",
-        "2",
+        "1",
         "3",
-        "4"
+        "5",
+        "7",
+        "9"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Rakamlar toplamı 15'tir. 15'in 9 ile bölümünden kalan 6'dır."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "7'nin kuvvetlerinin son rakamı 7, 9, 3, 1 diye 4'lü döner. 100, 4'ün katı olduğundan son rakam 1'dir."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Bölme ve Bölünebilme",
-      "question": "TYT alıştırması: Bir sayı 6'ya tam bölünüyorsa kesinlikle hangisine de tam bölünür?",
+      "question": "Üç basamaklı aa4 sayısının 11 ile bölümünden kalan kaçtır?",
       "options": [
+        "0",
+        "2",
         "4",
-        "5",
-        "8",
-        "9",
-        "3"
+        "6",
+        "7"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "6=2·3 olduğundan 6'ya bölünen sayı 2 ve 3'e de bölünür."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "aa4 = 110a + 4 ve 110a, 11'e tam bölünür. Kalan 4'tür."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Bölme ve Bölünebilme",
-      "question": "TYT alıştırması: 53a sayısı 3'e tam bölünüyor. a'nın alabileceği en küçük değer kaçtır?",
+      "question": "Boyu 180 cm olan bir tahta, birbirine eşit ve cm cinsinden tam sayı uzunlukta parçalara ayrılacaktır.\nParça sayısı 10'dan çok, 20'den az olduğuna göre kaç farklı parça sayısı seçilebilir?",
       "options": [
-        "3",
-        "4",
-        "1",
         "0",
-        "2"
+        "1",
+        "2",
+        "3",
+        "4"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "5+3+a=8+a, 3'ün katı olmalıdır. En küçük a=1'dir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "180'in 10 ile 20 arasındaki bölenleri 12, 15 ve 18'dir."
     }
   ]
 }
