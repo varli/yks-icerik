@@ -8,8 +8,6 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "İntegral tanımı",
       "question": "∫(3x² − 4x + 1) dx integrali aşağıdakilerden hangisine eşittir?",
       "options": [
         "x³ − 2x² + x + c",
@@ -24,8 +22,6 @@
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Sabit integral",
       "question": "∫₁³ (2x + 1) dx integralinin değeri kaçtır?",
       "options": [
         "6",
@@ -40,8 +36,6 @@
     },
     {
       "id": 3,
-      "difficulty": "easy",
-      "category": "Kuvvet integrali",
       "question": "f'(x) = 6x − 2 ve f(1) = 4 olduğuna göre f(2) kaçtır?",
       "options": [
         "7",
@@ -56,8 +50,6 @@
     },
     {
       "id": 4,
-      "difficulty": "medium",
-      "category": "Polinom integrali",
       "question": "∫₀¹ 2x(x² + 1)³ dx integralinin değeri kaçtır?",
       "options": [
         "7/4",
@@ -72,8 +64,6 @@
     },
     {
       "id": 5,
-      "difficulty": "easy",
-      "category": "Belirsiz integral",
       "question": "y = 4 − x² parabolü ile x ekseni arasında kalan bölgenin alanı kaç birimkaredir?",
       "options": [
         "32/3",
@@ -90,8 +80,6 @@
     },
     {
       "id": 6,
-      "difficulty": "medium",
-      "category": "Üstel integral",
       "question": "y = x² parabolü ile y = 2x doğrusu arasında kalan bölgenin alanı kaç birimkaredir?",
       "options": [
         "2/3",
@@ -106,8 +94,6 @@
     },
     {
       "id": 7,
-      "difficulty": "medium",
-      "category": "Logaritmik integral",
       "question": "f fonksiyonunun grafiği ile x ekseni arasında, [0, 2] aralığında eksenin üstünde 7 birimkarelik, [2, 5] aralığında eksenin altında 3 birimkarelik bölge oluşmaktadır.\nBuna göre ∫₀⁵ f(x) dx integralinin değeri kaçtır?",
       "options": [
         "3",
@@ -124,8 +110,6 @@
     },
     {
       "id": 8,
-      "difficulty": "medium",
-      "category": "Trigonometrik integral",
       "question": "∫₁⁵ f(x) dx = 12 ve ∫₃⁵ f(x) dx = 5 olduğuna göre ∫₁³ f(x) dx kaçtır?",
       "options": [
         "5",
@@ -140,8 +124,6 @@
     },
     {
       "id": 9,
-      "difficulty": "medium",
-      "category": "Trigonometrik integral",
       "question": "∫₀³ |x − 1| dx integralinin değeri kaçtır?",
       "options": [
         "3/2",
@@ -156,8 +138,6 @@
     },
     {
       "id": 10,
-      "difficulty": "medium",
-      "category": "Belirli integral",
       "question": "∫₋₂² (x³ + 3x²) dx integralinin değeri kaçtır?",
       "options": [
         "0",
@@ -172,8 +152,6 @@
     },
     {
       "id": 11,
-      "difficulty": "easy",
-      "category": "Temel Teorem",
       "question": "Doğrusal bir yolda hareket eden bir aracın hızı v(t) = 3t² + 2t (m/s) olarak veriliyor.\nAraç ilk 3 saniyede kaç metre yol alır?",
       "options": [
         "27",
@@ -188,8 +166,6 @@
     },
     {
       "id": 12,
-      "difficulty": "medium",
-      "category": "Belirli integral hesabı",
       "question": "∫₀⁴ √x dx integralinin değeri kaçtır?",
       "options": [
         "8/3",
@@ -204,8 +180,6 @@
     },
     {
       "id": 13,
-      "difficulty": "medium",
-      "category": "Alan",
       "question": "∫₀⁴ f(x) dx = 10 olduğuna göre ∫₀² f(2x) dx kaçtır?",
       "options": [
         "2",
@@ -220,8 +194,6 @@
     },
     {
       "id": 14,
-      "difficulty": "hard",
-      "category": "Alan işareti",
       "question": "a > 0 olmak üzere, ∫₀ᵃ (2x − 1) dx = 6 olduğuna göre a kaçtır?",
       "options": [
         "1",
@@ -236,8 +208,6 @@
     },
     {
       "id": 15,
-      "difficulty": "medium",
-      "category": "İntegral özellikleri",
       "question": "f fonksiyonu x < 1 için 2x, x ≥ 1 için 3 olarak tanımlanmıştır.\n∫₀³ f(x) dx integralinin değeri kaçtır?",
       "options": [
         "5",
@@ -252,8 +222,6 @@
     },
     {
       "id": 16,
-      "difficulty": "hard",
-      "category": "Simetri",
       "question": "f fonksiyonunun grafiği (0, 0), (2, 4) ve (6, 0) noktalarını sırayla birleştiren doğru parçalarından oluşmaktadır.\nBuna göre ∫₀⁶ f(x) dx integralinin değeri kaçtır?",
       "options": [
         "12",
@@ -270,8 +238,6 @@
     },
     {
       "id": 17,
-      "difficulty": "hard",
-      "category": "Simetri",
       "question": "f(1) = 2 ve f(3) = 9 olduğuna göre ∫₁³ f'(x) dx integralinin değeri kaçtır?",
       "options": [
         "2",
@@ -286,8 +252,6 @@
     },
     {
       "id": 18,
-      "difficulty": "medium",
-      "category": "Değişken dönüşümü",
       "question": "∫₁² (x² + 1)/x² dx integralinin değeri kaçtır?",
       "options": [
         "3/2",
@@ -302,8 +266,6 @@
     },
     {
       "id": 19,
-      "difficulty": "hard",
-      "category": "Alan hesabı",
       "question": "y = √x eğrisi ile y = x doğrusu arasında kalan bölgenin alanı kaç birimkaredir?",
       "options": [
         "1/3",
@@ -318,8 +280,6 @@
     },
     {
       "id": 20,
-      "difficulty": "hard",
-      "category": "Genel uygulama",
       "question": "Bir musluktan t. dakikada akan suyun hızı v(t) = 20 − 2t (litre/dakika) olarak azalmakta ve sıfır olunca musluk kapanmaktadır.\nMusluktan toplam kaç litre su akar?",
       "options": [
         "50",

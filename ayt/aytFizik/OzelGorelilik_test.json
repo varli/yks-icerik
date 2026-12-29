@@ -8,8 +8,6 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Postülalar",
       "question": "Yere göre 0,5c hızla giden bir uzay gemisi, hareket yönünde ışık sinyali gönderiyor.\nYerdeki gözlemci sinyalin boşluktaki hızını kaç c ölçer?",
       "options": [
         "0,5",
@@ -24,8 +22,6 @@
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Işık hızı",
       "question": "Michelson-Morley deneyinin amacı ve sonucu aşağıdakilerden hangisidir?",
       "options": [
         "Esir rüzgârını saptamak; saptanamamıştır.",
@@ -40,8 +36,6 @@
     },
     {
       "id": 3,
-      "difficulty": "medium",
-      "category": "Zaman genişlemesi",
       "question": "Yere göre 0,6c hızla giden uzay gemisindeki saate göre 8 yıl geçiyor.\nYerdeki gözlemciye göre kaç yıl geçmiştir?",
       "options": [
         "4,8",
@@ -56,8 +50,6 @@
     },
     {
       "id": 4,
-      "difficulty": "medium",
-      "category": "Zaman genişlemesi",
       "question": "Öz boyu 100 m olan bir uzay gemisi, boyu doğrultusunda yere göre 0,8c hızla gidiyor.\nYerdeki gözlemci geminin boyunu kaç m ölçer?",
       "options": [
         "36",
@@ -72,8 +64,6 @@
     },
     {
       "id": 5,
-      "difficulty": "easy",
-      "category": "Öz zaman",
       "question": "Boyu doğrultusunda 0,6c hızla giden uzay gemisinin boyu yerdeki gözlemciye göre 40 m'dir.\nGeminin öz boyu kaç m'dir?",
       "options": [
         "24",
@@ -88,8 +78,6 @@
     },
     {
       "id": 6,
-      "difficulty": "medium",
-      "category": "Uzunluk büzülmesi",
       "question": "Öz boyutları 10 m uzunluk ve 4 m yükseklik olan bir uzay gemisi, uzunluğu doğrultusunda 0,8c hızla gidiyor.\nYerdeki gözlemci geminin uzunluğunu ve yüksekliğini kaç m ölçer?",
       "options": [
         "10 ve 4",
@@ -106,8 +94,6 @@
     },
     {
       "id": 7,
-      "difficulty": "hard",
-      "category": "Uzunluk büzülmesi",
       "question": "Yere göre ışık hızına yakın sabit hızla giden bir uzay gemisiyle ilgili,\nI. Yerdeki gözlemciye göre gemideki saat yavaş çalışır.\nII. Yerdeki gözlemciye göre geminin harekete dik boyutları kısalır.\nIII. Gemideki yolcu, geminin boyunu öz boyuna eşit ölçer.\nyargılarından hangileri doğrudur?",
       "options": [
         "Yalnız I",
@@ -122,8 +108,6 @@
     },
     {
       "id": 8,
-      "difficulty": "medium",
-      "category": "Göreli hız",
       "question": "Aşağıdakilerden hangisi özel göreliliğin temel kabullerinden (postulatlarından) biridir?",
       "options": [
         "Zaman bütün gözlemciler için aynı akar.",
@@ -138,8 +122,6 @@
     },
     {
       "id": 9,
-      "difficulty": "hard",
-      "category": "Enerji-kütle",
       "question": "Hareketli bir saatin, yerdeki gözlemciye göre 2 kat yavaş çalışması için saatin hızı kaç c olmalıdır?",
       "options": [
         "1/2",
@@ -154,8 +136,6 @@
     },
     {
       "id": 10,
-      "difficulty": "medium",
-      "category": "Durgunluk enerjisi",
       "question": "Durgun 1 kg'lık kütlenin tamamı enerjiye dönüşseydi kaç J enerji açığa çıkardı? (c = 3·10⁸ m/s)",
       "options": [
         "3·10⁸",
@@ -170,8 +150,6 @@
     },
     {
       "id": 11,
-      "difficulty": "hard",
-      "category": "Göreli momentum",
       "question": "Durgun kütlesi m olan bir parçacık 0,8c hızla hareket ediyor.\nParçacığın toplam enerjisi kaç mc²'dir?",
       "options": [
         "5/3",
@@ -186,8 +164,6 @@
     },
     {
       "id": 12,
-      "difficulty": "medium",
-      "category": "Işık hızı sınırı",
       "question": "Durgun kütlesi m olan bir parçacık 0,6c hızla hareket ediyor.\nParçacığın kinetik enerjisi kaç mc²'dir?",
       "options": [
         "1/4",
@@ -202,8 +178,6 @@
     },
     {
       "id": 13,
-      "difficulty": "easy",
-      "category": "Eşzamanlılık",
       "question": "İkiz kardeşlerden biri 0,6c hızla uzaya gidip aynı hızla geri dönüyor. Dünya'daki ikize göre yolculuk 20 yıl sürüyor.\nUzaya giden ikiz bu sürede kaç yıl yaşlanır? (Dönüş anındaki hızlanma süresi önemsizdir.)",
       "options": [
         "12",
@@ -218,8 +192,6 @@
     },
     {
       "id": 14,
-      "difficulty": "hard",
-      "category": "İkizler paradoksu",
       "question": "Durgun kütlesi sıfırdan farklı bir cismin ışık hızına ulaşamamasının nedeni aşağıdakilerden hangisidir?",
       "options": [
         "Cismin boyunun giderek uzaması",
@@ -234,8 +206,6 @@
     },
     {
       "id": 15,
-      "difficulty": "medium",
-      "category": "Göreli enerji",
       "question": "Özel göreliliğin sonuçları, günlük hayattaki hızlarda neden fark edilmez?",
       "options": [
         "Günlük hayatta ışık hızı daha küçük olduğundan",
@@ -250,8 +220,6 @@
     },
     {
       "id": 16,
-      "difficulty": "hard",
-      "category": "Lorentz faktörü",
       "question": "Bir gözlemciye göre farklı yerlerde aynı anda gerçekleşen iki olay, ona göre bu olayların doğrultusunda hızla giden başka bir gözlemci tarafından nasıl algılanır?",
       "options": [
         "Farklı zamanlarda gerçekleşmiş olarak",
@@ -266,8 +234,6 @@
     },
     {
       "id": 17,
-      "difficulty": "medium",
-      "category": "Klasik limit",
       "question": "Kendi durgun sisteminde ortalama ömrü 2 μs olan parçacıklar, yere göre 0,8c hızla hareket ediyor.\nYerdeki gözlemciye göre bu parçacıkların ortalama ömrü kaç μs'dir?",
       "options": [
         "6/5",
@@ -282,8 +248,6 @@
     },
     {
       "id": 18,
-      "difficulty": "hard",
-      "category": "Foton",
       "question": "Penceresiz bir uzay gemisi sabit hızla doğrusal olarak ilerlemektedir.\nGemideki bir bilim insanı, gemi içinde yaptığı deneylerle aşağıdakilerden hangisini belirleyemez?",
       "options": [
         "Işığın boşluktaki hızını",
@@ -298,8 +262,6 @@
     },
     {
       "id": 19,
-      "difficulty": "medium",
-      "category": "Göreli gözlem",
       "question": "Öz kenar uzunluğu 10 m olan kare levha, bir kenarına paralel olarak 0,6c hızla hareket ediyor.\nYerdeki gözlemci levhanın alanını kaç m² ölçer?",
       "options": [
         "36",
@@ -314,8 +276,6 @@
     },
     {
       "id": 20,
-      "difficulty": "hard",
-      "category": "Genel görelilik sınırı",
       "question": "Dünya'da nabzı dakikada 70 olan bir astronot, 0,8c sabit hızla giden gemide aynı koşullarda nabzını kendi saatiyle ölçüyor.\nAstronot dakikada kaç atım sayar?",
       "options": [
         "42",

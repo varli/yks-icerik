@@ -8,8 +8,6 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Dizi tanımı",
       "question": "Genel terimi aₙ = n² − 2n olan dizinin beşinci terimi kaçtır?",
       "options": [
         "15",
@@ -24,8 +22,6 @@
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Genel terim",
       "question": "Bir aritmetik dizide a₃ = 11 ve a₇ = 27 olduğuna göre a₁₀ kaçtır?",
       "options": [
         "35",
@@ -40,8 +36,6 @@
     },
     {
       "id": 3,
-      "difficulty": "easy",
-      "category": "Aritmetik dizi",
       "question": "İlk terimi 5, ortak farkı 3 olan aritmetik dizinin ilk 10 teriminin toplamı kaçtır?",
       "options": [
         "155",
@@ -56,8 +50,6 @@
     },
     {
       "id": 4,
-      "difficulty": "medium",
-      "category": "Aritmetik dizi",
       "question": "Pozitif terimli bir geometrik dizide a₂ = 6 ve a₅ = 48 olduğuna göre a₇ kaçtır?",
       "options": [
         "47",
@@ -72,8 +64,6 @@
     },
     {
       "id": 5,
-      "difficulty": "medium",
-      "category": "Aritmetik dizi",
       "question": "İlk terimi 2, ortak çarpanı 3 olan geometrik dizinin ilk 5 teriminin toplamı kaçtır?",
       "options": [
         "80",
@@ -88,8 +78,6 @@
     },
     {
       "id": 6,
-      "difficulty": "medium",
-      "category": "Aritmetik toplam",
       "question": "x − 2, x + 1 ve 3x − 6 bir aritmetik dizinin ardışık üç terimi olduğuna göre x kaçtır?",
       "options": [
         "3",
@@ -104,8 +92,6 @@
     },
     {
       "id": 7,
-      "difficulty": "easy",
-      "category": "Geometrik dizi",
       "question": "4, x ve 25 pozitif terimli bir geometrik dizinin ardışık üç terimi olduğuna göre x kaçtır?",
       "options": [
         "8",
@@ -120,8 +106,6 @@
     },
     {
       "id": 8,
-      "difficulty": "medium",
-      "category": "Geometrik dizi",
       "question": "Genel terimi aₙ = (6n + a)/(2n + 3) olan dizi sabit dizi olduğuna göre a kaçtır?",
       "options": [
         "9",
@@ -136,8 +120,6 @@
     },
     {
       "id": 9,
-      "difficulty": "medium",
-      "category": "Geometrik dizi",
       "question": "a₁ = 3 ve aₙ₊₁ = aₙ + 2n olduğuna göre a₅ kaçtır?",
       "options": [
         "13",
@@ -152,8 +134,6 @@
     },
     {
       "id": 10,
-      "difficulty": "hard",
-      "category": "Geometrik toplam",
       "question": "Bir konser salonunun ilk sırasında 20 koltuk vardır ve her sırada bir öncekinden 2 fazla koltuk bulunmaktadır.\nSalonda 15 sıra olduğuna göre toplam kaç koltuk vardır?",
       "options": [
         "495",
@@ -168,8 +148,6 @@
     },
     {
       "id": 11,
-      "difficulty": "medium",
-      "category": "Dizi değeri",
       "question": "81 metre yükseklikten bırakılan bir top, her sıçrayışında bir önceki yüksekliğinin 2/3'ü kadar yükselmektedir.\nTop dördüncü sıçrayışında kaç metre yükselir?",
       "options": [
         "16",
@@ -184,8 +162,6 @@
     },
     {
       "id": 12,
-      "difficulty": "hard",
-      "category": "Dizi denklemi",
       "question": "n pozitif tam sayı olmak üzere,\nI. 1/(n − 3),\nII. √(n − 1),\nIII. (n + 1)/(2n − 5)\nifadelerinden hangileri bir dizinin genel terimi olabilir?",
       "options": [
         "Yalnız I",
@@ -200,8 +176,6 @@
     },
     {
       "id": 13,
-      "difficulty": "medium",
-      "category": "Aritmetik orta",
       "question": "İlk n teriminin toplamı Sₙ = n² + 3n olan bir dizinin altıncı terimi kaçtır?",
       "options": [
         "14",
@@ -216,8 +190,6 @@
     },
     {
       "id": 14,
-      "difficulty": "hard",
-      "category": "Geometrik orta",
       "question": "Genel terimi aₙ = (n + 12)/n olan dizinin kaç terimi tam sayıdır?",
       "options": [
         "2",
@@ -232,8 +204,6 @@
     },
     {
       "id": 15,
-      "difficulty": "medium",
-      "category": "Dizi toplamı",
       "question": "Bir aritmetik dizide a₄ + a₈ = 30 olduğuna göre a₆ kaçtır?",
       "options": [
         "10",
@@ -248,8 +218,6 @@
     },
     {
       "id": 16,
-      "difficulty": "hard",
-      "category": "Tek terimler",
       "question": "Pozitif terimli bir geometrik dizide a₃·a₉ = 64 olduğuna göre a₆ kaçtır?",
       "options": [
         "4",
@@ -264,8 +232,6 @@
     },
     {
       "id": 17,
-      "difficulty": "medium",
-      "category": "Öteleme",
       "question": "a₁ = 2, a₂ = 5 ve aₙ₊₂ = aₙ₊₁ + aₙ olduğuna göre a₆ kaçtır?",
       "options": [
         "19",
@@ -280,8 +246,6 @@
     },
     {
       "id": 18,
-      "difficulty": "hard",
-      "category": "Monotonluk",
       "question": "Genel terimi aₙ = 20 − 3n olan dizinin kaç terimi pozitiftir?",
       "options": [
         "4",
@@ -296,8 +260,6 @@
     },
     {
       "id": 19,
-      "difficulty": "medium",
-      "category": "Sabit dizi",
       "question": "Artan bir aritmetik dizinin ardışık üç teriminin toplamı 21, çarpımı 231'dir.\nBu terimlerin en büyüğü kaçtır?",
       "options": [
         "3",
@@ -312,8 +274,6 @@
     },
     {
       "id": 20,
-      "difficulty": "hard",
-      "category": "Dizi analizi",
       "question": "Bir öğrenci ilk gün 3 soru, sonraki her gün bir önceki günün 2 katı kadar soru çözmüştür.\nÖğrenci 6 günde toplam kaç soru çözmüştür?",
       "options": [
         "93",

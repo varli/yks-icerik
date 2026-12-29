@@ -8,8 +8,6 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Tanım",
       "question": "log₂32 − log₃9 işleminin sonucu kaçtır?",
       "options": [
         "3",
@@ -24,8 +22,6 @@
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Temel değer",
       "question": "log₃(x − 1) = 2 olduğuna göre x kaçtır?",
       "options": [
         "7",
@@ -40,8 +36,6 @@
     },
     {
       "id": 3,
-      "difficulty": "easy",
-      "category": "Özel değer",
       "question": "log₂x + log₂(x − 2) = 3 olduğuna göre x kaçtır?",
       "options": [
         "3",
@@ -56,8 +50,6 @@
     },
     {
       "id": 4,
-      "difficulty": "easy",
-      "category": "Özel değer",
       "question": "log2 = a ve log3 = b olduğuna göre log12 aşağıdakilerden hangisine eşittir?",
       "options": [
         "a + 2b",
@@ -72,8 +64,6 @@
     },
     {
       "id": 5,
-      "difficulty": "medium",
-      "category": "Çarpım özelliği",
       "question": "log₂3 · log₃5 · log₅8 çarpımı kaçtır?",
       "options": [
         "2",
@@ -88,8 +78,6 @@
     },
     {
       "id": 6,
-      "difficulty": "medium",
-      "category": "Bölüm özelliği",
       "question": "f(x) = logₓ₋₂(7 − x) ifadesi kaç farklı x tam sayısı için tanımlıdır?",
       "options": [
         "2",
@@ -104,8 +92,6 @@
     },
     {
       "id": 7,
-      "difficulty": "medium",
-      "category": "Üs özelliği",
       "question": "5 üzeri log₅7 ile e üzeri ln2 sayılarının toplamı kaçtır?",
       "options": [
         "1",
@@ -120,8 +106,6 @@
     },
     {
       "id": 8,
-      "difficulty": "medium",
-      "category": "Denklem",
       "question": "log₄8 işleminin sonucu kaçtır?",
       "options": [
         "3/2",
@@ -136,8 +120,6 @@
     },
     {
       "id": 9,
-      "difficulty": "hard",
-      "category": "Denklem",
       "question": "log₂5 = a olduğuna göre log5 (10 tabanında) aşağıdakilerden hangisine eşittir?",
       "options": [
         "a/(a + 1)",
@@ -152,8 +134,6 @@
     },
     {
       "id": 10,
-      "difficulty": "medium",
-      "category": "Taban değiştirme",
       "question": "ln e³ + log 0,01 işleminin sonucu kaçtır?",
       "options": [
         "0",
@@ -168,8 +148,6 @@
     },
     {
       "id": 11,
-      "difficulty": "hard",
-      "category": "Logaritmik denklem",
       "question": "log₃(log₂x) = 1 olduğuna göre x kaçtır?",
       "options": [
         "8",
@@ -184,8 +162,6 @@
     },
     {
       "id": 12,
-      "difficulty": "medium",
-      "category": "Üstel-logaritmik ilişki",
       "question": "log₂(x + 1) < 3 eşitsizliğini sağlayan kaç farklı x tam sayısı vardır?",
       "options": [
         "5",
@@ -200,8 +176,6 @@
     },
     {
       "id": 13,
-      "difficulty": "easy",
-      "category": "Artanlık",
       "question": "Bir depremin büyüklüğü, sismograftaki en büyük genliğin 10 tabanına göre logaritmasıyla belirlenmektedir (R = log(A/A₀)).\nBüyüklüğü 7 olan bir depremin genliği, büyüklüğü 5 olan depremin genliğinin kaç katıdır?",
       "options": [
         "2",
@@ -216,8 +190,6 @@
     },
     {
       "id": 14,
-      "difficulty": "medium",
-      "category": "Azalanlık",
       "question": "log₂50 sayısı ardışık hangi iki tam sayı arasındadır?",
       "options": [
         "3 ile 4",
@@ -232,8 +204,6 @@
     },
     {
       "id": 15,
-      "difficulty": "hard",
-      "category": "Eşitsizlik",
       "question": "(log₃x)² − 4log₃x + 3 = 0 denkleminin köklerinin çarpımı kaçtır?",
       "options": [
         "3",
@@ -248,8 +218,6 @@
     },
     {
       "id": 16,
-      "difficulty": "hard",
-      "category": "Eşitsizlik",
       "question": "log₂3 = a olduğuna göre log₆12 aşağıdakilerden hangisine eşittir?",
       "options": [
         "(a + 1)/(a + 2)",
@@ -264,8 +232,6 @@
     },
     {
       "id": 17,
-      "difficulty": "medium",
-      "category": "Grafik",
       "question": "f(x) = 2ˣ⁻¹ + 3 olduğuna göre f⁻¹(11) kaçtır?",
       "options": [
         "2",
@@ -280,8 +246,6 @@
     },
     {
       "id": 18,
-      "difficulty": "hard",
-      "category": "Parametre",
       "question": "Bir bakteri kültüründe t saat sonraki bakteri sayısı N(t) = 1000·2^(t/5) ile hesaplanmaktadır.\nBakteri sayısı kaç saat sonra 8000 olur?",
       "options": [
         "3",
@@ -296,8 +260,6 @@
     },
     {
       "id": 19,
-      "difficulty": "medium",
-      "category": "Üstel dönüşüm",
       "question": "a = log₂3, b = log₃2 ve c = log₄16 olduğuna göre aşağıdaki sıralamalardan hangisi doğrudur?",
       "options": [
         "a < b < c",
@@ -312,8 +274,6 @@
     },
     {
       "id": 20,
-      "difficulty": "hard",
-      "category": "Genel özellik",
       "question": "log2 ≈ 0,301 olduğuna göre 2²⁰ sayısı kaç basamaklıdır?",
       "options": [
         "5",

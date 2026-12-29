@@ -8,8 +8,6 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Periyot",
       "question": "Düzgün çembersel hareket yapan bir cisim 10 saniyede 20 tur atıyor.\nCismin frekansı kaç Hz'dir?",
       "options": [
         "0,5",
@@ -24,8 +22,6 @@
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Frekans",
       "question": "Yarıçapı 2 m olan çemberde düzgün dolanan bir cismin periyodu 4 s'dir.\nCismin çizgisel sürati kaç m/s'dir? (π = 3)",
       "options": [
         "1,5",
@@ -40,8 +36,6 @@
     },
     {
       "id": 3,
-      "difficulty": "medium",
-      "category": "Çizgisel hız",
       "question": "Saniyede 5 tur dönen bir pervanenin açısal hızı kaç rad/s'dir? (π = 3)",
       "options": [
         "15",
@@ -56,8 +50,6 @@
     },
     {
       "id": 4,
-      "difficulty": "medium",
-      "category": "Merkezcil ivme",
       "question": "Yarıçapı 3 m olan çemberde 6 m/s süratle düzgün dolanan cismin merkezcil ivmesi kaç m/s²'dir?",
       "options": [
         "12",
@@ -72,8 +64,6 @@
     },
     {
       "id": 5,
-      "difficulty": "easy",
-      "category": "Merkezcil kuvvet",
       "question": "2 kg kütleli bir cisim, 2 m yarıçaplı çemberde 4 m/s süratle düzgün dolanıyor.\nCisme etki eden merkezcil kuvvet kaç N'dir?",
       "options": [
         "2",
@@ -88,8 +78,6 @@
     },
     {
       "id": 6,
-      "difficulty": "medium",
-      "category": "Hız değişimi",
       "question": "Yatay ve 80 m yarıçaplı bir virajda tekerleklerle yol arasındaki statik sürtünme katsayısı 0,5'tir.\nAraç virajı savrulmadan en çok kaç m/s süratle dönebilir? (g = 10 m/s²)",
       "options": [
         "20",
@@ -104,8 +92,6 @@
     },
     {
       "id": 7,
-      "difficulty": "hard",
-      "category": "Dönme periyodu",
       "question": "1 kg kütleli cisim, 2 m uzunluğundaki iple düşey düzlemde döndürülüyor. Cismin en üst noktadaki sürati 6 m/s'dir.\nBu noktada ipteki gerilme kaç N'dir? (g = 10 m/s²)",
       "options": [
         "8",
@@ -120,8 +106,6 @@
     },
     {
       "id": 8,
-      "difficulty": "medium",
-      "category": "Düzgün çembersel hareket",
       "question": "2 kg kütleli cisim, 2,5 m uzunluğundaki iple düşey düzlemde döndürülüyor. Cismin en alt noktadaki sürati 5 m/s'dir.\nBu noktada ipteki gerilme kaç N'dir? (g = 10 m/s²)",
       "options": [
         "0",
@@ -136,8 +120,6 @@
     },
     {
       "id": 9,
-      "difficulty": "hard",
-      "category": "Dikey çember",
       "question": "Bir cisim 1,6 m uzunluğundaki iple düşey düzlemde döndürülüyor.\nİpin en üst noktada gevşememesi için cismin bu noktadaki sürati en az kaç m/s olmalıdır? (g = 10 m/s²)",
       "options": [
         "0",
@@ -152,8 +134,6 @@
     },
     {
       "id": 10,
-      "difficulty": "medium",
-      "category": "Yatay viraj",
       "question": "Sabit açısal hızla dönen bir disk üzerinde K noktası merkezden r, L noktası 3r uzaktadır.\nBuna göre,\nI. K ve L'nin açısal hızları eşittir.\nII. L'nin çizgisel sürati K'ninkinin 3 katıdır.\nIII. K ve L'nin merkezcil ivmeleri eşittir.\nyargılarından hangileri doğrudur?",
       "options": [
         "Yalnız I",
@@ -168,8 +148,6 @@
     },
     {
       "id": 11,
-      "difficulty": "easy",
-      "category": "Açısal hız",
       "question": "Yatay yolda kaymadan yuvarlanan tekerleğin merkezinin yere göre sürati v'dir.\nTekerleğin en üst noktasının yere göre sürati kaç v'dir?",
       "options": [
         "0",
@@ -186,8 +164,6 @@
     },
     {
       "id": 12,
-      "difficulty": "medium",
-      "category": "Açısal hız",
       "question": "Yatay yolda sabit v süratiyle kaymadan yuvarlanan bir tekerlek için,\nI. Yere değen noktasının yere göre anlık hızı sıfırdır.\nII. Merkezinin yere göre sürati v'dir.\nIII. Çevresindeki noktaların merkeze göre sürati v'dir.\nyargılarından hangileri doğrudur?",
       "options": [
         "Yalnız I",
@@ -202,8 +178,6 @@
     },
     {
       "id": 13,
-      "difficulty": "hard",
-      "category": "Yuvarlanma",
       "question": "Düzgün çembersel hareket yapan bir cismin çizgisel hız vektörü ile ivme vektörü arasındaki açı kaç derecedir?",
       "options": [
         "0",
@@ -218,8 +192,6 @@
     },
     {
       "id": 14,
-      "difficulty": "medium",
-      "category": "Yuvarlanma enerjisi",
       "question": "Sürtünmesiz yatay düzlemde ipe bağlı bir cisim düzgün çembersel hareket yaparken ip kopuyor.\nCismin bundan sonraki hareketi aşağıdakilerden hangisidir?",
       "options": [
         "Merkezden dışa doğru yarıçap boyunca hızlanarak gider.",
@@ -234,8 +206,6 @@
     },
     {
       "id": 15,
-      "difficulty": "hard",
-      "category": "Yuvarlanma ivmesi",
       "question": "Yarıçapı değişmeyen çemberde dolanan cismin sürati 2 katına çıkarılırsa merkezcil kuvvet kaç katına çıkar?",
       "options": [
         "1",
@@ -250,8 +220,6 @@
     },
     {
       "id": 16,
-      "difficulty": "medium",
-      "category": "Merkezcil kuvvet işi",
       "question": "Tavana iple asılı bir cisim, ip düşeyle 37° açı yapacak biçimde yatay düzlemde 1,2 m yarıçaplı çember üzerinde düzgün dolanıyor.\nCismin sürati kaç m/s'dir? (g = 10 m/s², tan37° = 0,75)",
       "options": [
         "2",
@@ -266,8 +234,6 @@
     },
     {
       "id": 17,
-      "difficulty": "hard",
-      "category": "Açısal momentum",
       "question": "Yarıçapı 30 m olan sürtünmesiz bir viraj, yatayla 37° açı yapacak biçimde eğimlendirilmiştir.\nAraç bu virajı kaymadan kaç m/s süratle dönebilir? (g = 10 m/s², tan37° = 0,75)",
       "options": [
         "10",
@@ -282,8 +248,6 @@
     },
     {
       "id": 18,
-      "difficulty": "medium",
-      "category": "Dönme kinetik enerjisi",
       "question": "Aşağıdakilerin hangisinde merkezcil kuvveti sağlayan kuvvet doğru verilmiştir?",
       "options": [
         "Yatay virajı dönen otomobil: sürtünme kuvveti",
@@ -298,8 +262,6 @@
     },
     {
       "id": 19,
-      "difficulty": "hard",
-      "category": "Kaymadan yuvarlanma",
       "question": "Yarıçapı 0,4 m olan bir tekerlek yatay yolda kaymadan 5 tur dönüyor.\nTekerleğin merkezi kaç m yer değiştirir? (π = 3)",
       "options": [
         "2",
@@ -314,8 +276,6 @@
     },
     {
       "id": 20,
-      "difficulty": "hard",
-      "category": "Çembersel hareket analizi",
       "question": "Birbirine düz kayışla bağlı K ve L kasnaklarının yarıçapları r ve 2r'dir. Kayış kaymamaktadır.\nK'nin açısal hızı, L'nin açısal hızının kaç katıdır?",
       "options": [
         "1/4",

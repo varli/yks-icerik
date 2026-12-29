@@ -8,8 +8,6 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Açısal momentum",
       "question": "2 kg kütleli cisim, 4 m yarıçaplı çemberde 3 m/s süratle dolanıyor.\nCismin merkeze göre açısal momentumu kaç kg·m²/s'dir?",
       "options": [
         "6",
@@ -24,8 +22,6 @@
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Atalet momenti",
       "question": "3 kg kütleli noktasal bir cisim, dönme ekseninden 2 m uzaktadır.\nCismin bu eksene göre eylemsizlik momenti kaç kg·m²'dir?",
       "options": [
         "1,5",
@@ -40,8 +36,6 @@
     },
     {
       "id": 3,
-      "difficulty": "medium",
-      "category": "Noktasal kütle",
       "question": "Eylemsizlik momenti 4 kg·m² olan bir tekerlek 5 rad/s açısal hızla dönüyor.\nTekerleğin dönme kinetik enerjisi kaç J'dür?",
       "options": [
         "10",
@@ -56,8 +50,6 @@
     },
     {
       "id": 4,
-      "difficulty": "medium",
-      "category": "Açısal momentum korunumu",
       "question": "Eylemsizlik momenti 0,5 kg·m² olan disk 20 rad/s açısal hızla dönüyor.\nDiskin açısal momentumu kaç kg·m²/s'dir?",
       "options": [
         "5",
@@ -72,8 +64,6 @@
     },
     {
       "id": 5,
-      "difficulty": "easy",
-      "category": "Tork ilişkisi",
       "question": "Eylemsizlik momenti 6 kg·m², açısal hızı 3 rad/s olan bir buz patencisi kollarını kapatınca eylemsizlik momenti 2 kg·m² oluyor.\nPatencinin yeni açısal hızı kaç rad/s'dir? (Sürtünme önemsizdir.)",
       "options": [
         "1",
@@ -88,8 +78,6 @@
     },
     {
       "id": 6,
-      "difficulty": "medium",
-      "category": "Buz patencisi",
       "question": "Dış torkun sıfır olduğu bir ortamda dönen patenci kollarını kapatınca eylemsizlik momenti 1/3'üne iniyor.\nPatencinin dönme kinetik enerjisi kaç katına çıkar?",
       "options": [
         "1",
@@ -104,8 +92,6 @@
     },
     {
       "id": 7,
-      "difficulty": "medium",
-      "category": "Atalet momenti değişimi",
       "question": "Aralarında d uzaklığı bulunan iki kütle birbirini F kuvvetiyle çekiyor.\nUzaklık 3d yapılırsa çekim kuvveti kaç F olur?",
       "options": [
         "1/9",
@@ -120,8 +106,6 @@
     },
     {
       "id": 8,
-      "difficulty": "hard",
-      "category": "Dönme enerjisi",
       "question": "Bir gezegenin kütlesi Dünya'nınkinin 2 katı, yarıçapı da Dünya'nınkinin 2 katıdır.\nGezegenin yüzeyindeki çekim ivmesi, Dünya'nın yüzeyindeki çekim ivmesinin kaç katıdır?",
       "options": [
         "1/4",
@@ -136,8 +120,6 @@
     },
     {
       "id": 9,
-      "difficulty": "medium",
-      "category": "Açısal momentum hesabı",
       "question": "Aynı gezegen çevresinde dolanan K ve L uydularının yörünge yarıçapları R ve 4R'dir.\nL'nin dolanım periyodu K'ninkinin kaç katıdır?",
       "options": [
         "2",
@@ -152,8 +134,6 @@
     },
     {
       "id": 10,
-      "difficulty": "hard",
-      "category": "Dönme dengesi",
       "question": "Kepler yasalarına göre bir gezegenin hareketiyle ilgili,\nI. Yörüngesi, odaklarından birinde Güneş'in bulunduğu elipstir.\nII. Gezegeni Güneş'e bağlayan doğru parçası eşit sürelerde eşit alanlar tarar.\nIII. Gezegen Güneş'e yaklaştıkça yavaşlar.\nyargılarından hangileri doğrudur?",
       "options": [
         "Yalnız I",
@@ -168,8 +148,6 @@
     },
     {
       "id": 11,
-      "difficulty": "medium",
-      "category": "Paralel eksen",
       "question": "Bir gezegen çevresinde R yarıçaplı çembersel yörüngedeki uydunun çizgisel sürati v'dir.\nAynı gezegen çevresinde 4R yarıçaplı çembersel yörüngedeki uydunun sürati kaç v'dir?",
       "options": [
         "1/2",
@@ -184,8 +162,6 @@
     },
     {
       "id": 12,
-      "difficulty": "hard",
-      "category": "Yuvarlanma",
       "question": "Eliptik yörüngedeki bir gezegenin Güneş'e en uzak konumunun uzaklığı, en yakın konumunun uzaklığının 3 katıdır. En uzak konumdaki sürati 10 km/s'dir.\nGezegenin en yakın konumdaki sürati kaç km/s'dir?",
       "options": [
         "8",
@@ -200,8 +176,6 @@
     },
     {
       "id": 13,
-      "difficulty": "medium",
-      "category": "Açısal ivme",
       "question": "Sabit bir eksen etrafında dönen cismin açısal momentumu 3 saniyede 4 kg·m²/s'den 16 kg·m²/s'ye çıkıyor.\nCisme etki eden ortalama net tork kaç N·m'dir?",
       "options": [
         "3",
@@ -216,8 +190,6 @@
     },
     {
       "id": 14,
-      "difficulty": "hard",
-      "category": "Açısal momentum korunumu",
       "question": "Eylemsizlik momenti 3 kg·m² olan yatay disk, sürtünmesiz düşey eksen etrafında 8 rad/s ile dönüyor. Diskin üzerine düşey olarak düşen macun yapışıyor. Macunun eksene göre eylemsizlik momenti 1 kg·m²'dir.\nSistemin son açısal hızı kaç rad/s olur?",
       "options": [
         "6",
@@ -232,8 +204,6 @@
     },
     {
       "id": 15,
-      "difficulty": "easy",
-      "category": "Birim",
       "question": "Sayfa düzleminde, saat yönünün tersine düzgün dolanan cismin çemberin merkezine göre açısal momentumunun yönü aşağıdakilerden hangisidir?",
       "options": [
         "Sayfadan içeri",
@@ -248,8 +218,6 @@
     },
     {
       "id": 16,
-      "difficulty": "medium",
-      "category": "Atalet momenti dağılımı",
       "question": "Kütleleri ve yarıçapları eşit, homojen bir halka, bir disk ve bir dolu küre, eğik düzlemin aynı yüksekliğinden aynı anda serbest bırakılıyor. Cisimler kaymadan yuvarlanıyor.\nEğik düzlemin altına varma sırası aşağıdakilerden hangisidir?",
       "options": [
         "Halka, disk, küre",
@@ -264,8 +232,6 @@
     },
     {
       "id": 17,
-      "difficulty": "hard",
-      "category": "Açısal impuls",
       "question": "Eylemsizlik momenti 2 kg·m² olan bir diske 6 N·m büyüklüğünde net tork uygulanıyor.\nDiskin açısal ivmesi kaç rad/s²'dir?",
       "options": [
         "2",
@@ -280,8 +246,6 @@
     },
     {
       "id": 18,
-      "difficulty": "medium",
-      "category": "Dönme ve enerji",
       "question": "Sürtünmesiz düşey eksen etrafında serbestçe dönen platformun kenarındaki çocuk, merkeze doğru yürüyor.\nSistemin açısal momentumu (L), açısal hızı (ω) ve dönme kinetik enerjisi (E) nasıl değişir?",
       "options": [
         "L artar, ω artar, E artar.",
@@ -296,8 +260,6 @@
     },
     {
       "id": 19,
-      "difficulty": "hard",
-      "category": "Tork ve momentum",
       "question": "Dünya çevresinde çembersel yörüngede dolanan bir uydunun periyodu aşağıdakilerden hangisine bağlı değildir?",
       "options": [
         "Uydunun kütlesine",
@@ -312,8 +274,6 @@
     },
     {
       "id": 20,
-      "difficulty": "hard",
-      "category": "Genel analiz",
       "question": "Güneş çevresinde eliptik yörüngede dolanan bir gezegen, K konumunda Güneş'e en yakın, M konumunda en uzaktadır.\nGezegenin bu konumlardaki süratleri ve Güneş'e göre açısal momentumları için aşağıdakilerden hangisi doğrudur?",
       "options": [
         "Sürati M'de büyük, açısal momentumu eşittir.",

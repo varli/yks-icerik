@@ -8,8 +8,6 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Dalga tanımı",
       "question": "Çift yarıkla yapılan girişim deneyinde yarıklar arası uzaklık 0,3 mm, yarık düzlemi ile perde arası uzaklık 2 m, ışığın dalga boyu 600 nm'dir.\nSaçak aralığı kaç mm'dir? (Ortam havadır.)",
       "options": [
         "4",
@@ -24,8 +22,6 @@
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Dalga boyu",
       "question": "Çift yarıkla yapılan girişim deneyinde saçak aralığını artırmak için,\nI. Perdeyi yarık düzleminden uzaklaştırmak,\nII. Dalga boyu daha büyük ışık kullanmak,\nIII. Yarıklar arası uzaklığı artırmak\nişlemlerinden hangileri tek başına yapılabilir?",
       "options": [
         "Yalnız I",
@@ -40,8 +36,6 @@
     },
     {
       "id": 3,
-      "difficulty": "medium",
-      "category": "Dalga bağıntısı",
       "question": "Havada yapılan çift yarık deneyinde saçak aralığı 8 mm'dir.\nYarık düzlemi ile perde arası, kırıcılık indisi 4/3 olan suyla doldurulursa saçak aralığı kaç mm olur?",
       "options": [
         "4",
@@ -56,8 +50,6 @@
     },
     {
       "id": 4,
-      "difficulty": "easy",
-      "category": "Frekans",
       "question": "Çift yarık deneyinde 500 nm dalga boylu ışık kullanılıyor.\nMerkezî aydınlık saçaktan sonraki 3. aydınlık saçağın yarıklara olan yol farkı kaç nm'dir?",
       "options": [
         "500",
@@ -72,8 +64,6 @@
     },
     {
       "id": 5,
-      "difficulty": "medium",
-      "category": "Ortam değişimi",
       "question": "Çift yarık deneyinde 600 nm dalga boylu ışık kullanılıyor.\n2. karanlık saçağın yarıklara olan yol farkı kaç nm'dir?",
       "options": [
         "300",
@@ -88,8 +78,6 @@
     },
     {
       "id": 6,
-      "difficulty": "medium",
-      "category": "Yansıma",
       "question": "Tek yarıkla yapılan kırınım deneyinde merkezî aydınlık saçağın dışındaki aydınlık saçakların genişliği 3 mm'dir.\nMerkezî aydınlık saçağın genişliği kaç mm'dir?",
       "options": [
         "1,5",
@@ -104,8 +92,6 @@
     },
     {
       "id": 7,
-      "difficulty": "medium",
-      "category": "Kırılma",
       "question": "Tek yarıkla yapılan kırınım deneyinde yalnızca yarığın genişliği azaltılıyor.\nPerdedeki desen için aşağıdakilerden hangisi doğrudur?",
       "options": [
         "Saçaklar daralır.",
@@ -120,8 +106,6 @@
     },
     {
       "id": 8,
-      "difficulty": "hard",
-      "category": "Kırınım",
       "question": "Bir dalga leğeninde frekansı 3 Hz olan dalgalar 12 cm/s hızla yayılıyor.\nBu dalgaların dalga boyu kaç cm'dir?",
       "options": [
         "3",
@@ -136,8 +120,6 @@
     },
     {
       "id": 9,
-      "difficulty": "hard",
-      "category": "Girişim",
       "question": "Aynı fazda çalışan özdeş iki dalga kaynağı, dalga boyu 4 cm olan su dalgaları üretiyor. P noktasının kaynaklara uzaklıkları 18 cm ve 12 cm'dir.\nP noktası için aşağıdakilerden hangisi doğrudur?",
       "options": [
         "2. düğüm çizgisi üzerindedir.",
@@ -152,8 +134,6 @@
     },
     {
       "id": 10,
-      "difficulty": "hard",
-      "category": "Girişim",
       "question": "Aynı fazda çalışan özdeş iki dalga kaynağı, dalga boyu 3 cm olan su dalgaları üretiyor. Bir noktanın kaynaklara olan yol farkı 9 cm'dir.\nBu nokta kaçıncı dalga katarı (maksimum çizgisi) üzerindedir?",
       "options": [
         "3",
@@ -168,8 +148,6 @@
     },
     {
       "id": 11,
-      "difficulty": "medium",
-      "category": "Duran dalga",
       "question": "Sireni çalan bir ambulans, duran bir gözlemciye yaklaşıyor.\nGözlemcinin algıladığı sesin frekansı ve dalga boyu, kaynağınkine göre nasıldır?",
       "options": [
         "Frekansı küçük, dalga boyu büyüktür.",
@@ -184,8 +162,6 @@
     },
     {
       "id": 12,
-      "difficulty": "medium",
-      "category": "Duran dalga",
       "question": "Uzak galaksilerden gelen ışığın tayf çizgilerinin kırmızıya kayması aşağıdakilerden hangisini gösterir?",
       "options": [
         "Galaksilerin bize yaklaştığını",
@@ -200,8 +176,6 @@
     },
     {
       "id": 13,
-      "difficulty": "hard",
-      "category": "Doppler olayı",
       "question": "Frekansı 600 Hz olan bir siren, duran gözlemciye 40 m/s hızla yaklaşıyor. Sesin havadaki hızı 340 m/s'dir.\nGözlemcinin algıladığı frekans kaç Hz'dir?",
       "options": [
         "540",
@@ -216,8 +190,6 @@
     },
     {
       "id": 14,
-      "difficulty": "hard",
-      "category": "Doppler olayı",
       "question": "Çift yarık deneyinde kırmızı ışık yerine mavi ışık kullanılıyor, başka bir şey değiştirilmiyor.\nPerdedeki saçaklar için aşağıdakilerden hangisi doğrudur?",
       "options": [
         "Saçak aralığı azalır.",
@@ -232,8 +204,6 @@
     },
     {
       "id": 15,
-      "difficulty": "easy",
-      "category": "Ses dalgası",
       "question": "Çift yarık deneyi beyaz ışıkla yapılıyor.\nPerdede oluşan desen için aşağıdakilerden hangisi doğrudur?",
       "options": [
         "Bütün saçaklar beyaz renklidir.",
@@ -248,8 +218,6 @@
     },
     {
       "id": 16,
-      "difficulty": "medium",
-      "category": "Dalga enerjisi",
       "question": "Işığın kutuplanabilmesi (polarize olması) aşağıdakilerden hangisini gösterir?",
       "options": [
         "Boyuna dalga olduğunu",
@@ -264,8 +232,6 @@
     },
     {
       "id": 17,
-      "difficulty": "medium",
-      "category": "Polarizasyon",
       "question": "Young'ın çift yarık deneyi, ışığın hangi özelliğini ortaya koymuştur?",
       "options": [
         "Tanecik özelliğini",
@@ -280,8 +246,6 @@
     },
     {
       "id": 18,
-      "difficulty": "hard",
-      "category": "Hız-frekans",
       "question": "Çift yarık deneyinde saçak aralığı 2 mm'dir.\nMerkezî aydınlık saçağın ortası ile 5. aydınlık saçağın ortası arasındaki uzaklık kaç mm'dir?",
       "options": [
         "5",
@@ -296,8 +260,6 @@
     },
     {
       "id": 19,
-      "difficulty": "hard",
-      "category": "Girişim saçakları",
       "question": "Çift yarık deneyinde 600 nm dalga boylu ışık kullanılıyor. Perdedeki P noktasının yarıklara olan yol farkı 2400 nm'dir.\nP noktasında kaçıncı aydınlık saçak oluşur?",
       "options": [
         "0",
@@ -314,8 +276,6 @@
     },
     {
       "id": 20,
-      "difficulty": "medium",
-      "category": "Dalga taşınımı",
       "question": "Doppler olayıyla ilgili,\nI. Hem ses hem ışık dalgalarında gözlenir.\nII. Kaynak ve gözlemci birbirine göre hareketsizse frekans değişmez.\nIII. Kaynak yaklaştıkça sesin havadaki yayılma hızı artar.\nyargılarından hangileri doğrudur?",
       "options": [
         "Yalnız I",

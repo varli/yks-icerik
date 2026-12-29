@@ -8,8 +8,6 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Kuantum fikri",
       "question": "Dalga boyu 3100 Å olan bir fotonun enerjisi kaç eV'tur? (h·c = 12400 eV·Å)",
       "options": [
         "1",
@@ -24,8 +22,6 @@
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Planck hipotezi",
       "question": "Bağlanma (eşik) enerjisi 2 eV olan metale 5 eV enerjili fotonlar düşürülüyor.\nSökülen elektronların en büyük kinetik enerjisi kaç eV'tur?",
       "options": [
         "2",
@@ -40,8 +36,6 @@
     },
     {
       "id": 3,
-      "difficulty": "medium",
-      "category": "Foton",
       "question": "Eşik enerjisi 4 eV olan metale 7 eV enerjili fotonlar gönderiliyor.\nFotoelektrik akımı sıfırlayan kesme potansiyelinin büyüklüğü kaç V'tur?",
       "options": [
         "2",
@@ -56,8 +50,6 @@
     },
     {
       "id": 4,
-      "difficulty": "medium",
-      "category": "Dalga-parçacık ikiliği",
       "question": "Elektron sökebilen tek renkli ışığın rengi değiştirilmeden yalnızca şiddeti artırılıyor.\nBu durumda aşağıdakilerden hangisi gerçekleşir?",
       "options": [
         "Elektronların en büyük kinetik enerjisi artar.",
@@ -72,8 +64,6 @@
     },
     {
       "id": 5,
-      "difficulty": "medium",
-      "category": "De Broglie dalga boyu",
       "question": "Bir fotoselde kullanılan ışığın frekansı artırılıyor.\nBuna göre,\nI. Fotonların enerjisi artar.\nII. Sökülen elektronların en büyük kinetik enerjisi artar.\nIII. Metalin eşik enerjisi artar.\nyargılarından hangileri doğrudur? (İlk durumda da elektron sökülmektedir.)",
       "options": [
         "Yalnız I",
@@ -88,8 +78,6 @@
     },
     {
       "id": 6,
-      "difficulty": "easy",
-      "category": "Belirsizlik ilkesi",
       "question": "Eşik enerjisi 2 eV olan bir metalden elektron sökebilecek en büyük dalga boyu kaç Å'dur? (h·c = 12400 eV·Å)",
       "options": [
         "3100",
@@ -104,8 +92,6 @@
     },
     {
       "id": 7,
-      "difficulty": "hard",
-      "category": "Belirsizlik ilkesi",
       "question": "Compton saçılmasında saçılan fotonun, gelen fotona göre dalga boyu, frekansı ve hızı nasıldır?",
       "options": [
         "Dalga boyu büyük, frekansı küçük, hızı aynıdır.",
@@ -120,8 +106,6 @@
     },
     {
       "id": 8,
-      "difficulty": "medium",
-      "category": "Atom modeli",
       "question": "Enerjisi 50 keV olan bir foton durgun elektrona çarparak 40 keV enerjiyle saçılıyor.\nElektronun kazandığı kinetik enerji kaç keV'tur?",
       "options": [
         "10",
@@ -136,8 +120,6 @@
     },
     {
       "id": 9,
-      "difficulty": "medium",
-      "category": "Enerji geçişi",
       "question": "Bir parçacığın momentumu 2 katına çıkarılırsa parçacığa eşlik eden de Broglie dalga boyu kaç katına çıkar?",
       "options": [
         "1/4",
@@ -152,8 +134,6 @@
     },
     {
       "id": 10,
-      "difficulty": "hard",
-      "category": "Spektrum",
       "question": "0,1 kg kütleli bir top 6,6 m/s hızla hareket ediyor.\nTopa eşlik eden de Broglie dalga boyu kaç m'dir? (h = 6,6·10⁻³⁴ J·s)",
       "options": [
         "10⁻³⁵",
@@ -168,8 +148,6 @@
     },
     {
       "id": 11,
-      "difficulty": "easy",
-      "category": "Kuantum olasılık",
       "question": "Siyah cismin sıcaklığı artırıldığında ışıma şiddetinin en büyük olduğu dalga boyu ve toplam ışıma şiddeti nasıl değişir?",
       "options": [
         "Dalga boyu büyür, toplam şiddet artar.",
@@ -184,8 +162,6 @@
     },
     {
       "id": 12,
-      "difficulty": "medium",
-      "category": "Dalga fonksiyonu",
       "question": "Planck'ın siyah cisim ışımasını açıklarken ortaya koyduğu düşünce aşağıdakilerden hangisidir?",
       "options": [
         "Enerji kesikli paketler hâlinde yayılır.",
@@ -200,8 +176,6 @@
     },
     {
       "id": 13,
-      "difficulty": "hard",
-      "category": "Tünelleme",
       "question": "Klasik fiziğin siyah cisim ışımasında, dalga boyu küçüldükçe ışıma şiddetinin sonsuza gideceğini öngörmesi hangi adla bilinir?",
       "options": [
         "Compton olayı",
@@ -216,8 +190,6 @@
     },
     {
       "id": 14,
-      "difficulty": "medium",
-      "category": "Kuantum dolanıklık",
       "question": "Fotoelektrik olayla ilgili,\nI. Eşik enerjisi metalin cinsine bağlıdır.\nII. Bir foton, enerjisini tek bir elektrona aktarır.\nIII. Eşik frekansından küçük frekanslı ışığın şiddeti yeterince artırılırsa elektron sökülür.\nyargılarından hangileri doğrudur?",
       "options": [
         "Yalnız I",
@@ -232,8 +204,6 @@
     },
     {
       "id": 15,
-      "difficulty": "medium",
-      "category": "Kuantum sayıları",
       "question": "Bir metalden sökülen elektronların en büyük kinetik enerjisinin ışığın frekansına bağlı grafiği doğrusaldır. Doğrunun uzantısı enerji eksenini −2 eV'ta, frekans eksenini f₀'da kesmektedir.\nBu metale 3f₀ frekanslı ışık düşürülürse elektronların en büyük kinetik enerjisi kaç eV olur?",
       "options": [
         "2",
@@ -250,8 +220,6 @@
     },
     {
       "id": 16,
-      "difficulty": "hard",
-      "category": "Spin",
       "question": "Aşağıdaki olaylardan hangisi ışığın dalga modeliyle açıklanır?",
       "options": [
         "Fotoelektrik olay",
@@ -266,8 +234,6 @@
     },
     {
       "id": 17,
-      "difficulty": "medium",
-      "category": "Kuantum ölçüm",
       "question": "Bir fotonun dalga boyu yarıya indirilirse momentumu kaç katına çıkar?",
       "options": [
         "1/2",
@@ -282,8 +248,6 @@
     },
     {
       "id": 18,
-      "difficulty": "hard",
-      "category": "Klasik-kuantum sınırı",
       "question": "Yeşil ışık bir metalden elektron sökebilmektedir.\nAynı metale tek başına düşürüldüğünde aşağıdaki ışıklardan hangisi kesinlikle elektron söker?",
       "options": [
         "Sarı",
@@ -298,8 +262,6 @@
     },
     {
       "id": 19,
-      "difficulty": "medium",
-      "category": "Kuantum teknoloji",
       "question": "Elektron mikroskoplarının ışık mikroskoplarından daha küçük ayrıntıları gösterebilmesi aşağıdakilerden hangisiyle açıklanır?",
       "options": [
         "Elektronlara eşlik eden dalga boyunun çok küçük olmasıyla",
@@ -314,8 +276,6 @@
     },
     {
       "id": 20,
-      "difficulty": "hard",
-      "category": "Genel kuantum",
       "question": "Bir metale 4 eV enerjili fotonlar düşürüldüğünde sökülen elektronların en büyük kinetik enerjisi 1 eV oluyor.\nAynı metale 7 eV enerjili fotonlar düşürülürse en büyük kinetik enerji kaç eV olur?",
       "options": [
         "0",

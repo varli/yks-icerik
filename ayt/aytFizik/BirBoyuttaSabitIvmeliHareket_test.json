@@ -8,8 +8,6 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "İvme",
       "question": "Durmakta olan bir araç 4 m/s² büyüklüğünde sabit ivmeyle hızlanıyor.\nAraç ilk 5 saniyede kaç m yol alır?",
       "options": [
         "50",
@@ -24,8 +22,6 @@
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Sabit hız",
       "question": "Hızı 10 m/s olan bir araç sabit ivmeyle hızlanarak 4 saniyede 30 m/s hıza ulaşıyor.\nBu sürede aracın aldığı yol kaç m'dir?",
       "options": [
         "30",
@@ -40,8 +36,6 @@
     },
     {
       "id": 3,
-      "difficulty": "medium",
-      "category": "Hız",
       "question": "20 m/s hızla giden bir araç frene basıldıktan sonra düzgün yavaşlayarak 40 m sonra duruyor.\nAracın ivmesinin büyüklüğü kaç m/s²'dir?",
       "options": [
         "1",
@@ -56,8 +50,6 @@
     },
     {
       "id": 4,
-      "difficulty": "medium",
-      "category": "Yer değiştirme",
       "question": "Doğrusal yolda duruştan harekete geçen bir araç 0-4 s arasında düzgün hızlanarak 20 m/s hıza ulaşıyor, 4-8 s arasında bu hızla gidiyor ve 8-10 s arasında düzgün yavaşlayarak duruyor.\nAracın 10 saniyede aldığı yol kaç m'dir?",
       "options": [
         "140",
@@ -74,8 +66,6 @@
     },
     {
       "id": 5,
-      "difficulty": "medium",
-      "category": "Serbest düşme",
       "question": "Hava direncinin önemsenmediği ortamda 80 m yükseklikten serbest bırakılan cisim yere kaç saniyede düşer? (g = 10 m/s²)",
       "options": [
         "4",
@@ -90,8 +80,6 @@
     },
     {
       "id": 6,
-      "difficulty": "hard",
-      "category": "Serbest düşme",
       "question": "Hava direncinin önemsenmediği ortamda serbest bırakılan bir cisim yere düşmeden önceki son 1 saniyede 35 m yol alıyor.\nCismin bırakıldığı yükseklik kaç m'dir? (g = 10 m/s²)",
       "options": [
         "45",
@@ -106,8 +94,6 @@
     },
     {
       "id": 7,
-      "difficulty": "medium",
-      "category": "Düşey atış",
       "question": "Yerden düşey yukarı 30 m/s hızla atılan cismin çıkabileceği en büyük yükseklik kaç m'dir? (g = 10 m/s², hava direnci önemsizdir.)",
       "options": [
         "30",
@@ -122,8 +108,6 @@
     },
     {
       "id": 8,
-      "difficulty": "hard",
-      "category": "Düşey atış",
       "question": "Yerden düşey yukarı 40 m/s hızla atılan bir cismin 6 saniye sonraki hızı için aşağıdakilerden hangisi doğrudur? (g = 10 m/s², hava direnci önemsizdir.)",
       "options": [
         "Aşağı yönde 20 m/s",
@@ -138,8 +122,6 @@
     },
     {
       "id": 9,
-      "difficulty": "medium",
-      "category": "Grafikler",
       "question": "Yerden 25 m yükseklikteki bir noktadan düşey yukarı 20 m/s hızla atılan cisim kaç saniye sonra yere düşer? (g = 10 m/s², hava direnci önemsizdir.)",
       "options": [
         "2",
@@ -154,8 +136,6 @@
     },
     {
       "id": 10,
-      "difficulty": "medium",
-      "category": "Grafikler",
       "question": "40 m yükseklikten düşey aşağı 10 m/s hızla atılan cisim yere kaç m/s hızla çarpar? (g = 10 m/s², hava direnci önemsizdir.)",
       "options": [
         "10",
@@ -170,8 +150,6 @@
     },
     {
       "id": 11,
-      "difficulty": "hard",
-      "category": "Konum grafiği",
       "question": "Havada serbest bırakılan bir cisim bir süre sonra limit hıza ulaşıyor.\nBu hareketle ilgili,\nI. Limit hıza ulaşıldığında cisme etki eden net kuvvet sıfırdır.\nII. Limit hıza ulaşılıncaya kadar cismin ivmesi azalır.\nIII. Cismin en geniş kesit alanı daha büyük olsaydı limit hızı da daha büyük olurdu.\nyargılarından hangileri doğrudur?",
       "options": [
         "Yalnız I",
@@ -186,8 +164,6 @@
     },
     {
       "id": 12,
-      "difficulty": "medium",
-      "category": "Yavaşlama",
       "question": "Aynı havada düşen, aynı biçim ve büyüklükteki iki küreden L'nin kütlesi K'nin kütlesinin 4 katıdır. Hava direnci hızın karesiyle doğru orantılıdır.\nL'nin limit hızı K'nin limit hızının kaç katıdır?",
       "options": [
         "1",
@@ -202,8 +178,6 @@
     },
     {
       "id": 13,
-      "difficulty": "hard",
-      "category": "Göreli hareket",
       "question": "Doğrusal yolda hareket eden bir cisim için,\nI. Konum-zaman grafiğinin eğimi hızı verir.\nII. Hız-zaman grafiğinin eğimi ivmeyi verir.\nIII. İvme-zaman grafiğinin altındaki alan hızdaki değişimi verir.\nyargılarından hangileri doğrudur?",
       "options": [
         "Yalnız I",
@@ -218,8 +192,6 @@
     },
     {
       "id": 14,
-      "difficulty": "medium",
-      "category": "Ortalama hız",
       "question": "72 km/h hızla giden bir sürücü engeli gördükten 0,5 s sonra frene basıyor ve araç 5 m/s² büyüklüğünde ivmeyle yavaşlayarak duruyor.\nEngelin görüldüğü andan itibaren araç kaç m yol alır?",
       "options": [
         "20",
@@ -234,8 +206,6 @@
     },
     {
       "id": 15,
-      "difficulty": "medium",
-      "category": "Ortalama sürat",
       "question": "K aracı 10 m/s sabit hızla L aracının yanından geçtiği anda, durmakta olan L aracı 2 m/s² sabit ivmeyle aynı yönde harekete başlıyor.\nL aracı K aracına kaç saniye sonra yetişir?",
       "options": [
         "5",
@@ -250,8 +220,6 @@
     },
     {
       "id": 16,
-      "difficulty": "hard",
-      "category": "Serbest düşme",
       "question": "Yüksek bir kuleden önce K cismi, 1 saniye sonra aynı noktadan L cismi serbest bırakılıyor.\nK bırakıldıktan 3 saniye sonra cisimler arasındaki uzaklık kaç m'dir? (g = 10 m/s², hava direnci önemsizdir; cisimler henüz yere düşmemiştir.)",
       "options": [
         "5",
@@ -266,8 +234,6 @@
     },
     {
       "id": 17,
-      "difficulty": "medium",
-      "category": "İvme yönü",
       "question": "Serbest düşen bir cismin 3. saniye içinde (2. ve 3. saniyeler arasında) aldığı yol kaç m'dir? (g = 10 m/s², hava direnci önemsizdir.)",
       "options": [
         "20",
@@ -282,8 +248,6 @@
     },
     {
       "id": 18,
-      "difficulty": "hard",
-      "category": "Hız değişimi",
       "question": "Havası boşaltılmış uzun bir tüpte bir tüy ile demir bilye aynı yükseklikten aynı anda serbest bırakılıyor.\nBuna göre,\nI. Tüpün tabanına aynı anda ulaşırlar.\nII. Tabana çarpma hızları eşittir.\nIII. Tabana çarpma anındaki kinetik enerjileri eşittir.\nyargılarından hangileri doğrudur?",
       "options": [
         "Yalnız I",
@@ -298,8 +262,6 @@
     },
     {
       "id": 19,
-      "difficulty": "medium",
-      "category": "Birimler",
       "question": "Doğrusal yolda 5 m/s hızla giden bir aracın ivmesi önce 3 saniye boyunca 2 m/s², sonra 4 saniye boyunca −1 m/s² oluyor.\nAracın 7. saniye sonundaki hızı kaç m/s'dir?",
       "options": [
         "5",
@@ -316,8 +278,6 @@
     },
     {
       "id": 20,
-      "difficulty": "hard",
-      "category": "Hareket analizi",
       "question": "Hava direncinin önemsenmediği ortamda düşey yukarı atılan bir cisim için tepe noktasında aşağıdakilerden hangisi doğrudur?",
       "options": [
         "Hızı ve ivmesi sıfırdır.",

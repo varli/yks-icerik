@@ -8,8 +8,6 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Toplam formülü",
       "question": "sin75° değeri aşağıdakilerden hangisine eşittir?",
       "options": [
         "(√6 + √2)/4",
@@ -24,8 +22,6 @@
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Fark formülü",
       "question": "cos70°·cos10° + sin70°·sin10° işleminin sonucu kaçtır?",
       "options": [
         "√3/2",
@@ -40,8 +36,6 @@
     },
     {
       "id": 3,
-      "difficulty": "easy",
-      "category": "Kosinüs toplamı",
       "question": "a ve b dar açılardır. tana = 1/2 ve tanb = 1/3 olduğuna göre a + b kaç derecedir?",
       "options": [
         "30",
@@ -56,8 +50,6 @@
     },
     {
       "id": 4,
-      "difficulty": "medium",
-      "category": "Tanjant toplamı",
       "question": "x dar açı ve sinx = 3/5 olduğuna göre sin2x kaçtır?",
       "options": [
         "12/25",
@@ -72,8 +64,6 @@
     },
     {
       "id": 5,
-      "difficulty": "medium",
-      "category": "İki kat açı",
       "question": "cosx = 1/3 olduğuna göre cos2x kaçtır?",
       "options": [
         "7/9",
@@ -88,8 +78,6 @@
     },
     {
       "id": 6,
-      "difficulty": "medium",
-      "category": "Yarım açı",
       "question": "(1 + cos2x)/sin2x ifadesinin en sade biçimi aşağıdakilerden hangisidir?",
       "options": [
         "tanx",
@@ -104,8 +92,6 @@
     },
     {
       "id": 7,
-      "difficulty": "medium",
-      "category": "Yarım açı",
       "question": "sin15°·cos15° çarpımı kaçtır?",
       "options": [
         "1/4",
@@ -120,8 +106,6 @@
     },
     {
       "id": 8,
-      "difficulty": "easy",
-      "category": "Denklem",
       "question": "cos²22,5° − sin²22,5° işleminin sonucu kaçtır?",
       "options": [
         "√2/2",
@@ -136,8 +120,6 @@
     },
     {
       "id": 9,
-      "difficulty": "medium",
-      "category": "Denklem",
       "question": "0 ≤ x < 2π olmak üzere, sinx = 1/2 denkleminin köklerinin toplamı aşağıdakilerden hangisidir?",
       "options": [
         "π/6",
@@ -152,8 +134,6 @@
     },
     {
       "id": 10,
-      "difficulty": "hard",
-      "category": "Denklem",
       "question": "0 ≤ x < 2π olmak üzere, 2cos²x − 3cosx + 1 = 0 denkleminin kaç farklı kökü vardır?",
       "options": [
         "1",
@@ -168,8 +148,6 @@
     },
     {
       "id": 11,
-      "difficulty": "hard",
-      "category": "Denklem dönüşümü",
       "question": "0 ≤ x < 2π olmak üzere, tanx = √3 denkleminin köklerinin toplamı aşağıdakilerden hangisidir?",
       "options": [
         "π/3",
@@ -184,8 +162,6 @@
     },
     {
       "id": 12,
-      "difficulty": "medium",
-      "category": "Özel açı",
       "question": "0° < x < 90° olmak üzere, sin2x = cosx denklemini sağlayan x kaç derecedir?",
       "options": [
         "15",
@@ -200,8 +176,6 @@
     },
     {
       "id": 13,
-      "difficulty": "hard",
-      "category": "Özel açı",
       "question": "sinx + cosx = 4/3 olduğuna göre sin2x kaçtır?",
       "options": [
         "4/9",
@@ -216,8 +190,6 @@
     },
     {
       "id": 14,
-      "difficulty": "medium",
-      "category": "Özdeşlik",
       "question": "tanx = 1/3 olduğuna göre tan2x kaçtır?",
       "options": [
         "3/4",
@@ -232,8 +204,6 @@
     },
     {
       "id": 15,
-      "difficulty": "hard",
-      "category": "Özdeşlik",
       "question": "a ve b dar açılardır. sina = 3/5 ve cosb = 5/13 olduğuna göre cos(a − b) kaçtır?",
       "options": [
         "16/65",
@@ -248,8 +218,6 @@
     },
     {
       "id": 16,
-      "difficulty": "medium",
-      "category": "Denklem",
       "question": "cos20°·cos40°·cos80° çarpımı kaçtır?",
       "options": [
         "1/4",
@@ -264,8 +232,6 @@
     },
     {
       "id": 17,
-      "difficulty": "hard",
-      "category": "Denklem",
       "question": "k bir tam sayı olmak üzere, cosx = cos(π/5) denkleminin çözüm kümesi aşağıdakilerden hangisiyle ifade edilir?",
       "options": [
         "x = π/5 + kπ",
@@ -280,8 +246,6 @@
     },
     {
       "id": 18,
-      "difficulty": "medium",
-      "category": "Denklem çözüm sayısı",
       "question": "(sin15° − cos15°)² işleminin sonucu kaçtır?",
       "options": [
         "1/4",
@@ -296,8 +260,6 @@
     },
     {
       "id": 19,
-      "difficulty": "hard",
-      "category": "Toplam-fark uygulaması",
       "question": "0° ≤ x < 360° olmak üzere, sin3x = 1 denkleminin kaç farklı kökü vardır?",
       "options": [
         "1",
@@ -312,8 +274,6 @@
     },
     {
       "id": 20,
-      "difficulty": "hard",
-      "category": "Genel uygulama",
       "question": "x bir gerçel sayı olmak üzere, 4sinx·cosx ifadesinin alabileceği en büyük değer kaçtır?",
       "options": [
         "1",

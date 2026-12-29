@@ -8,8 +8,6 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Radyoaktivite",
       "question": "Kütle numarası 238, atom numarası 92 olan çekirdek bir alfa ışıması yapıyor.\nOluşan çekirdeğin kütle ve atom numaraları aşağıdakilerden hangisidir?",
       "options": [
         "234 ve 92",
@@ -24,8 +22,6 @@
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Alfa ışını",
       "question": "Bir çekirdek beta eksi (β⁻) ışıması yaptığında kütle numarası (A) ve atom numarası (Z) nasıl değişir?",
       "options": [
         "A değişmez, Z 1 azalır.",
@@ -40,8 +36,6 @@
     },
     {
       "id": 3,
-      "difficulty": "easy",
-      "category": "Beta ışını",
       "question": "Kütle numarası 238, atom numarası 92 olan çekirdek, alfa ve beta eksi ışımaları yaparak kütle numarası 206, atom numarası 82 olan çekirdeğe dönüşüyor.\nBu sırada kaç beta eksi ışıması yapılmıştır?",
       "options": [
         "4",
@@ -56,8 +50,6 @@
     },
     {
       "id": 4,
-      "difficulty": "medium",
-      "category": "Gama ışını",
       "question": "Kütle numarası 232, atom numarası 90 olan çekirdek, alfa ve beta eksi ışımalarıyla kütle numarası 208 olan çekirdeğe dönüşüyor.\nBu sırada kaç alfa ışıması yapılmıştır?",
       "options": [
         "4",
@@ -72,8 +64,6 @@
     },
     {
       "id": 5,
-      "difficulty": "medium",
-      "category": "Nüfuz gücü",
       "question": "Uyarılmış bir çekirdek gama ışıması yaptığında aşağıdakilerden hangisi gerçekleşir?",
       "options": [
         "Çekirdeğin enerjisi azalır.",
@@ -88,8 +78,6 @@
     },
     {
       "id": 6,
-      "difficulty": "medium",
-      "category": "Yarı ömür",
       "question": "Yarı ömrü 5 gün olan radyoaktif bir maddenin 80 gramından 15 gün sonra kaç gramı bozunmadan kalır?",
       "options": [
         "5",
@@ -104,8 +92,6 @@
     },
     {
       "id": 7,
-      "difficulty": "easy",
-      "category": "Yarı ömür hesabı",
       "question": "Radyoaktif bir maddenin 24 gün sonunda 1/16'sı bozunmadan kalıyor.\nMaddenin yarı ömrü kaç gündür?",
       "options": [
         "2",
@@ -120,8 +106,6 @@
     },
     {
       "id": 8,
-      "difficulty": "hard",
-      "category": "Bozunma yasası",
       "question": "Alfa, beta ve gama ışımalarının maddeye giricilikleri aşağıdakilerin hangisinde küçükten büyüğe doğru sıralanmıştır?",
       "options": [
         "Alfa, beta, gama",
@@ -136,8 +120,6 @@
     },
     {
       "id": 9,
-      "difficulty": "medium",
-      "category": "Aktivite",
       "question": "Radyoaktif bir kaynaktan çıkan ışınlar düzgün manyetik alana dik giriyor.\nHangi ışıma sapmadan ilerler?",
       "options": [
         "Alfa",
@@ -152,8 +134,6 @@
     },
     {
       "id": 10,
-      "difficulty": "easy",
-      "category": "Becquerel",
       "question": "²³⁵U çekirdeği bir nötron yutarak ¹⁴¹Ba ve ⁹²Kr çekirdeklerine bölünüyor.\nBu tepkimede kaç nötron açığa çıkar?",
       "options": [
         "3",
@@ -168,8 +148,6 @@
     },
     {
       "id": 11,
-      "difficulty": "hard",
-      "category": "Alfa bozunması",
       "question": "Döteryum (²H) ve trityum (³H) çekirdekleri birleşerek helyum (⁴He) çekirdeği oluşturuyor.\nBu tepkimede açığa çıkan diğer parçacık aşağıdakilerden hangisidir?",
       "options": [
         "Proton",
@@ -184,8 +162,6 @@
     },
     {
       "id": 12,
-      "difficulty": "hard",
-      "category": "Beta bozunması",
       "question": "Çekirdek tepkimeleriyle ilgili,\nI. Güneş'in enerjisi füzyon tepkimelerinden kaynaklanır.\nII. Günümüzdeki nükleer santrallerde fisyondan yararlanılır.\nIII. Füzyon, oda sıcaklığında kendiliğinden gerçekleşir.\nyargılarından hangileri doğrudur?",
       "options": [
         "Yalnız I",
@@ -200,8 +176,6 @@
     },
     {
       "id": 13,
-      "difficulty": "medium",
-      "category": "Gama bozunması",
       "question": "Bir çekirdek tepkimesinde 2 mg'lık kütle enerjiye dönüşüyor.\nAçığa çıkan enerji kaç J'dür? (c = 3·10⁸ m/s)",
       "options": [
         "6·10²",
@@ -216,8 +190,6 @@
     },
     {
       "id": 14,
-      "difficulty": "medium",
-      "category": "Nükleer kuvvet",
       "question": "Beta artı (β⁺) bozunması sırasında çekirdekte aşağıdakilerden hangisi gerçekleşir?",
       "options": [
         "Bir nötron protona dönüşür.",
@@ -232,8 +204,6 @@
     },
     {
       "id": 15,
-      "difficulty": "hard",
-      "category": "Bağlanma enerjisi",
       "question": "Başlangıçta 800 çekirdek içeren radyoaktif bir örnekte bozunmadan kalan çekirdek sayısı 5. yılda 400, 10. yılda 200 oluyor.\nBozunmadan kalan çekirdek sayısı 15. yılda kaç olur?",
       "options": [
         "0",
@@ -250,8 +220,6 @@
     },
     {
       "id": 16,
-      "difficulty": "medium",
-      "category": "Kütle kusuru",
       "question": "Radyoaktif bir maddenin yarı ömrü aşağıdakilerden hangisine bağlıdır?",
       "options": [
         "Çekirdeğin türüne",
@@ -266,8 +234,6 @@
     },
     {
       "id": 17,
-      "difficulty": "hard",
-      "category": "Fisyon",
       "question": "Yarı ömrü 5730 yıl olan karbon-14'ün bir ahşap kalıntıdaki miktarı, canlı ağaçtakinin 1/4'ü olarak ölçülüyor.\nKalıntının yaşı yaklaşık kaç yıldır?",
       "options": [
         "2865",
@@ -282,8 +248,6 @@
     },
     {
       "id": 18,
-      "difficulty": "medium",
-      "category": "Füzyon",
       "question": "Kütle numarası 60, atom numarası 27 olan kobalt çekirdeğinde kaç nötron vardır?",
       "options": [
         "27",
@@ -298,8 +262,6 @@
     },
     {
       "id": 19,
-      "difficulty": "easy",
-      "category": "Radyasyon güvenliği",
       "question": "Bir X çekirdeği art arda bir alfa ve iki beta eksi ışıması yapıyor.\nOluşan çekirdek için aşağıdakilerden hangisi doğrudur?",
       "options": [
         "X ile aynı kütle numaralıdır.",
@@ -314,8 +276,6 @@
     },
     {
       "id": 20,
-      "difficulty": "hard",
-      "category": "Nükleer enerji",
       "question": "Bir çekirdeğin kütlesi, onu oluşturan serbest proton ve nötronların kütleleri toplamından küçüktür.\nBu kütle farkı aşağıdakilerden hangisinin karşılığıdır?",
       "options": [
         "Elektronların kinetik enerjisinin",

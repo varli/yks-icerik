@@ -8,8 +8,6 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Temel oran",
       "question": "1230°lik açının esas ölçüsü kaç derecedir?",
       "options": [
         "150",
@@ -24,8 +22,6 @@
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Temel oran",
       "question": "−17π/6 radyanlık açının esas ölçüsü aşağıdakilerden hangisidir?",
       "options": [
         "π/6",
@@ -40,8 +36,6 @@
     },
     {
       "id": 3,
-      "difficulty": "easy",
-      "category": "Temel oran",
       "question": "sin150° + cos240° + tan225° işleminin sonucu kaçtır?",
       "options": [
         "0",
@@ -56,8 +50,6 @@
     },
     {
       "id": 4,
-      "difficulty": "medium",
-      "category": "Özdeşlik",
       "question": "α ikinci bölgede bir açı ve sinα = 3/5 olduğuna göre tanα kaçtır?",
       "options": [
         "−3/4",
@@ -72,8 +64,6 @@
     },
     {
       "id": 5,
-      "difficulty": "medium",
-      "category": "Özdeşlik",
       "question": "(1 − cos²x)/(sinx·cosx) ifadesinin en sade biçimi aşağıdakilerden hangisidir?",
       "options": [
         "tanx",
@@ -88,8 +78,6 @@
     },
     {
       "id": 6,
-      "difficulty": "medium",
-      "category": "Bölge işareti",
       "question": "sin(π − x) + cos(π/2 + x) + tan(π + x) ifadesinin en sade biçimi aşağıdakilerden hangisidir?",
       "options": [
         "2sinx + tanx",
@@ -104,8 +92,6 @@
     },
     {
       "id": 7,
-      "difficulty": "easy",
-      "category": "Periyot",
       "question": "Bir ABC üçgeninde |AB| = 8 cm, |AC| = 5 cm ve m(BAC) = 60°'dir.\nBuna göre |BC| kaç santimetredir?",
       "options": [
         "6",
@@ -120,8 +106,6 @@
     },
     {
       "id": 8,
-      "difficulty": "medium",
-      "category": "Grafik",
       "question": "Bir üçgende 30°lik açının karşısındaki kenar 6 cm'dir.\nBu üçgenin çevrel çemberinin yarıçapı kaç santimetredir?",
       "options": [
         "3",
@@ -136,8 +120,6 @@
     },
     {
       "id": 9,
-      "difficulty": "medium",
-      "category": "Toplam formülü",
       "question": "sinx + cosx = 1/2 olduğuna göre sinx·cosx çarpımı kaçtır?",
       "options": [
         "3/8",
@@ -152,8 +134,6 @@
     },
     {
       "id": 10,
-      "difficulty": "medium",
-      "category": "Fark formülü",
       "question": "a = sin40°, b = cos40° ve c = tan50° olduğuna göre aşağıdaki sıralamalardan hangisi doğrudur?",
       "options": [
         "b < a < c",
@@ -168,8 +148,6 @@
     },
     {
       "id": 11,
-      "difficulty": "hard",
-      "category": "İki kat açı",
       "question": "x bir gerçel sayı olmak üzere, 3sinx − 2 ifadesinin alabileceği kaç farklı tam sayı değeri vardır?",
       "options": [
         "3",
@@ -184,8 +162,6 @@
     },
     {
       "id": 12,
-      "difficulty": "hard",
-      "category": "İki kat açı",
       "question": "1/(1 − sinx) + 1/(1 + sinx) ifadesinin en sade biçimi aşağıdakilerden hangisidir?",
       "options": [
         "2cosec²x",
@@ -200,8 +176,6 @@
     },
     {
       "id": 13,
-      "difficulty": "medium",
-      "category": "Denklem",
       "question": "Aynı limandan ayrılan iki gemiden biri 3 km, diğeri 5 km doğrusal yol almıştır. Gemilerin rotaları arasındaki açı 120°'dir.\nGemiler arasındaki uzaklık kaç kilometredir?",
       "options": [
         "2",
@@ -216,8 +190,6 @@
     },
     {
       "id": 14,
-      "difficulty": "medium",
-      "category": "Denklem",
       "question": "Birim çember üzerinde ve üçüncü bölgede bulunan bir noktanın apsisi −√3/2'dir.\nBu noktanın ordinatı kaçtır?",
       "options": [
         "−1/2",
@@ -232,8 +204,6 @@
     },
     {
       "id": 15,
-      "difficulty": "hard",
-      "category": "Denklem",
       "question": "İki kenarının uzunluğu 6 cm ve 8 cm, bu kenarlar arasındaki açısı 150° olan üçgenin alanı kaç santimetrekaredir?",
       "options": [
         "6",
@@ -248,8 +218,6 @@
     },
     {
       "id": 16,
-      "difficulty": "medium",
-      "category": "Kotanjant",
       "question": "tanx = 2 olduğuna göre (sinx + cosx)/(sinx − cosx) ifadesinin değeri kaçtır?",
       "options": [
         "2",
@@ -264,8 +232,6 @@
     },
     {
       "id": 17,
-      "difficulty": "hard",
-      "category": "Dönüşüm",
       "question": "sin²10° + sin²20° + sin²70° + sin²80° toplamı kaçtır?",
       "options": [
         "0",
@@ -280,8 +246,6 @@
     },
     {
       "id": 18,
-      "difficulty": "medium",
-      "category": "Üçgen uygulaması",
       "question": "Bir dönme dolaptaki kabinin t. dakikadaki yerden yüksekliği h(t) = 25 − 20cos(πt/6) metredir.\nKabin yere en yakın konumdan başlayarak kaç dakikada bir tur tamamlar?",
       "options": [
         "3",
@@ -296,8 +260,6 @@
     },
     {
       "id": 19,
-      "difficulty": "hard",
-      "category": "Özdeşlik uygulaması",
       "question": "sin160°, cos200° ve tan250° değerlerinin işaretleri sırasıyla aşağıdakilerden hangisidir?",
       "options": [
         "+, +, −",
@@ -312,8 +274,6 @@
     },
     {
       "id": 20,
-      "difficulty": "hard",
-      "category": "Trigonometrik grafik",
       "question": "Kenar uzunlukları 5 cm, 6 cm ve 7 cm olan bir üçgende 7 cm'lik kenarın karşısındaki açının kosinüsü kaçtır?",
       "options": [
         "2/5",

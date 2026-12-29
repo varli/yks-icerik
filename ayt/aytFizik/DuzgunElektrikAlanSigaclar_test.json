@@ -8,8 +8,6 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Düzgün alan",
       "question": "Aralarında 2 cm uzaklık bulunan paralel iletken levhalara 100 V gerilim uygulanıyor.\nLevhalar arasındaki elektrik alan kaç V/m'dir?",
       "options": [
         "50",
@@ -24,8 +22,6 @@
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Potansiyel fark",
       "question": "Büyüklüğü 3000 N/C olan düzgün elektrik alanda 2 μC'luk yüke etki eden kuvvet kaç mN'dur?",
       "options": [
         "1,5",
@@ -40,8 +36,6 @@
     },
     {
       "id": 3,
-      "difficulty": "medium",
-      "category": "Yüklü parçacık",
       "question": "Aralarında 200 V gerilim bulunan paralel levhalardan birinin yanında durgun hâlden serbest bırakılan 3 μC yüklü parçacık diğer levhaya ulaşıyor.\nParçacığın kazandığı kinetik enerji kaç mJ'dür? (Yer çekimi önemsizdir.)",
       "options": [
         "0,15",
@@ -56,8 +50,6 @@
     },
     {
       "id": 4,
-      "difficulty": "medium",
-      "category": "Paralel levhalar",
       "question": "Gerilimi V olan üretece bağlı paralel levhalardan birinin yanından durgun hâlden bırakılan yüklü parçacık karşı levhaya çarpıyor. Gerilim değişmeden levhalar arası uzaklık 2 katına çıkarılırsa,\nI. Parçacığın levhaya çarpma hızı değişmez.\nII. Karşı levhaya ulaşma süresi artar.\nIII. Parçacığın ivmesi yarıya iner.\nyargılarından hangileri doğru olur? (Yer çekimi önemsizdir.)",
       "options": [
         "Yalnız I",
@@ -72,8 +64,6 @@
     },
     {
       "id": 5,
-      "difficulty": "easy",
-      "category": "Sığaç tanımı",
       "question": "Paralel levhalı bir sığacın levha alanı 2 katına çıkarılıp levhalar arası uzaklık yarıya indiriliyor.\nSığacın sığası kaç katına çıkar?",
       "options": [
         "1",
@@ -88,8 +78,6 @@
     },
     {
       "id": 6,
-      "difficulty": "easy",
-      "category": "Kapasitans",
       "question": "Sığası 5 μF olan sığaç 12 V'luk üretece bağlanıyor.\nSığacın yükü kaç μC olur?",
       "options": [
         "2,4",
@@ -104,8 +92,6 @@
     },
     {
       "id": 7,
-      "difficulty": "medium",
-      "category": "Paralel levhalı sığaç",
       "question": "Sığası 4 μF olan sığaç 100 V gerilimle dolduruluyor.\nSığaçta depolanan enerji kaç mJ'dür?",
       "options": [
         "10",
@@ -120,8 +106,6 @@
     },
     {
       "id": 8,
-      "difficulty": "medium",
-      "category": "Sığa değişimi",
       "question": "Üretece bağlı bir sığacın levhaları birbirinden uzaklaştırılıyor.\nSığacın sığası (C), gerilimi (V) ve yükü (Q) nasıl değişir?",
       "options": [
         "C azalır, V artar, Q değişmez.",
@@ -136,8 +120,6 @@
     },
     {
       "id": 9,
-      "difficulty": "medium",
-      "category": "Yalıtkan madde",
       "question": "Doldurulduktan sonra üreteçten ayrılan bir sığacın levhaları birbirinden uzaklaştırılıyor.\nBuna göre sığacın,\nI. Yükü değişmez.\nII. Gerilimi azalır.\nIII. Depoladığı enerji artar.\nyargılarından hangileri doğrudur?",
       "options": [
         "Yalnız I",
@@ -152,8 +134,6 @@
     },
     {
       "id": 10,
-      "difficulty": "hard",
-      "category": "Sığaç enerjisi",
       "question": "Sığaları 3 μF ve 6 μF olan iki sığaç paralel bağlanıyor.\nEş değer sığa kaç μF'tır?",
       "options": [
         "2",
@@ -168,8 +148,6 @@
     },
     {
       "id": 11,
-      "difficulty": "medium",
-      "category": "Sığaç bağlı durum",
       "question": "Sığaları 3 μF ve 6 μF olan iki sığaç seri bağlanıyor.\nEş değer sığa kaç μF'tır?",
       "options": [
         "1",
@@ -184,8 +162,6 @@
     },
     {
       "id": 12,
-      "difficulty": "hard",
-      "category": "Yalıtılmış sığaç",
       "question": "Sığaları 3 μF ve 6 μF olan seri bağlı sığaçlar 18 V'luk üretece bağlanıyor.\n3 μF'lık sığacın uçları arasındaki gerilim kaç V'tur?",
       "options": [
         "12",
@@ -200,8 +176,6 @@
     },
     {
       "id": 13,
-      "difficulty": "medium",
-      "category": "Sığaç seri bağlama",
       "question": "Sığaları 2 μF ve 4 μF olan paralel bağlı sığaçlar 10 V'luk üretece bağlanıyor.\nSistemin toplam yükü kaç μC'dur?",
       "options": [
         "60",
@@ -216,8 +190,6 @@
     },
     {
       "id": 14,
-      "difficulty": "medium",
-      "category": "Sığaç paralel bağlama",
       "question": "Sığaları 1 μF ve 2 μF olan paralel bağlı iki sığaca, 6 μF'lık bir sığaç seri olarak bağlanıyor.\nEş değer sığa kaç μF'tır?",
       "options": [
         "1,5",
@@ -232,8 +204,6 @@
     },
     {
       "id": 15,
-      "difficulty": "hard",
-      "category": "Elektrik alan enerjisi",
       "question": "Kütlesi 4·10⁻⁶ kg, yükü 2·10⁻⁹ C olan yağ damlası, aralarında 1 cm uzaklık bulunan yatay paralel levhalar arasında dengededir.\nLevhalar arasındaki gerilim kaç V'tur? (g = 10 m/s²)",
       "options": [
         "50",
@@ -248,8 +218,6 @@
     },
     {
       "id": 16,
-      "difficulty": "medium",
-      "category": "Parçacık hareketi",
       "question": "Yatay paralel levhalar arasına, levhalara paralel hızla giren elektronun hareketi için aşağıdakilerden hangisi doğrudur? (Yer çekimi önemsizdir.)",
       "options": [
         "Pozitif levhaya doğru parabolik yörünge izler.",
@@ -264,8 +232,6 @@
     },
     {
       "id": 17,
-      "difficulty": "hard",
-      "category": "Elektrik alan ve hız",
       "question": "Aşağıdakilerden hangisi sığa birimi olan farada eşittir?",
       "options": [
         "Coulomb/volt",
@@ -280,8 +246,6 @@
     },
     {
       "id": 18,
-      "difficulty": "hard",
-      "category": "Sığaç enerjisi karşılaştırması",
       "question": "Levhaları arasında hava bulunan sığaç üretece bağlıyken levhaların arası yalıtkan (dielektrik) bir maddeyle dolduruluyor.\nBuna göre sığacın,\nI. Sığası artar.\nII. Yükü artar.\nIII. Gerilimi artar.\nyargılarından hangileri doğrudur?",
       "options": [
         "Yalnız I",
@@ -296,8 +260,6 @@
     },
     {
       "id": 19,
-      "difficulty": "medium",
-      "category": "Kuvvet işi",
       "question": "Aralarında 4 cm uzaklık bulunan paralel levhalara 400 V gerilim uygulanıyor. K noktası negatif levhadan 1 cm uzaktadır.\nK noktasının negatif levhaya göre potansiyeli kaç V'tur?",
       "options": [
         "50",
@@ -314,8 +276,6 @@
     },
     {
       "id": 20,
-      "difficulty": "hard",
-      "category": "Sığaç analizi",
       "question": "Yüklü bir parçacık, V gerilimiyle durgun hâlden hızlandırıldığında v hızına ulaşıyor.\nAynı parçacık 4V gerilimiyle hızlandırılırsa kaç v hızına ulaşır?",
       "options": [
         "√2",

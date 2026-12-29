@@ -8,8 +8,6 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Artanlık",
       "question": "f(x) = x³ − 12x fonksiyonunun azalan olduğu en geniş açık aralık aşağıdakilerden hangisidir?",
       "options": [
         "(−∞, −2)",
@@ -24,8 +22,6 @@
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Azalanlık",
       "question": "f(x) = x³ − 3x² − 9x + 5 fonksiyonunun yerel maksimum değeri kaçtır?",
       "options": [
         "1",
@@ -40,8 +36,6 @@
     },
     {
       "id": 3,
-      "difficulty": "medium",
-      "category": "Kritik nokta",
       "question": "Bir f fonksiyonunun türevi olan f' fonksiyonunun grafiği, kolları yukarı doğru ve x eksenini −1 ve 3 apsisli noktalarda kesen bir paraboldür.\nBuna göre f fonksiyonunun yerel minimum noktasının apsisi kaçtır?",
       "options": [
         "−1",
@@ -58,8 +52,6 @@
     },
     {
       "id": 4,
-      "difficulty": "medium",
-      "category": "Minimum",
       "question": "Toplamı 12 olan x ve y pozitif sayıları için x²·y çarpımı en çok kaç olabilir?",
       "options": [
         "99",
@@ -74,8 +66,6 @@
     },
     {
       "id": 5,
-      "difficulty": "medium",
-      "category": "Maksimum",
       "question": "Kenarı 12 cm olan kare biçimindeki bir kartonun köşelerinden kenarı x cm olan kareler kesilip kalan kısım katlanarak üstü açık bir kutu yapılıyor.\nKutunun hacminin en büyük olması için x kaç olmalıdır?",
       "options": [
         "1",
@@ -90,8 +80,6 @@
     },
     {
       "id": 6,
-      "difficulty": "hard",
-      "category": "Ekstremum testi",
       "question": "Bir dikdörtgenin iki köşesi x ekseninde, diğer iki köşesi y = 12 − x² parabolünün x ekseni üstünde kalan kısmındadır.\nBu dikdörtgenin alanı en çok kaç birimkaredir?",
       "options": [
         "16",
@@ -106,8 +94,6 @@
     },
     {
       "id": 7,
-      "difficulty": "hard",
-      "category": "Ekstremum testi",
       "question": "f(x) = x³ + ax² + bx fonksiyonunun x = 1 ve x = 3'te yerel ekstremumları olduğuna göre a + b toplamı kaçtır?",
       "options": [
         "3",
@@ -122,8 +108,6 @@
     },
     {
       "id": 8,
-      "difficulty": "medium",
-      "category": "İkinci türev testi",
       "question": "f(x) = x³ + mx² + 12x fonksiyonu bütün gerçel sayılarda artan olduğuna göre m'nin alabileceği kaç farklı tam sayı değeri vardır?",
       "options": [
         "7",
@@ -138,8 +122,6 @@
     },
     {
       "id": 9,
-      "difficulty": "medium",
-      "category": "İkinci türev testi",
       "question": "[0, 3] aralığında tanımlı f(x) = x³ − 3x + 2 fonksiyonunun en büyük ve en küçük değerlerinin toplamı kaçtır?",
       "options": [
         "2",
@@ -154,8 +136,6 @@
     },
     {
       "id": 10,
-      "difficulty": "hard",
-      "category": "Konkavlık",
       "question": "x > 0 olmak üzere, x + 16/x ifadesinin alabileceği en küçük değer kaçtır?",
       "options": [
         "8",
@@ -170,8 +150,6 @@
     },
     {
       "id": 11,
-      "difficulty": "hard",
-      "category": "Konkavlık",
       "question": "Bir fabrikanın x bin adet üretimden kârı K(x) = −x³ + 9x² + 48x (bin TL) ile modellenmektedir (x > 0).\nKârın en fazla olması için kaç bin adet üretim yapılmalıdır?",
       "options": [
         "6",
@@ -186,8 +164,6 @@
     },
     {
       "id": 12,
-      "difficulty": "medium",
-      "category": "Büküm noktası",
       "question": "f fonksiyonunun türevi f'(x) = (x − 2)²·(x + 1) olduğuna göre,\nI. x = 2'de f'nin yerel ekstremumu vardır.\nII. x = −1'de f'nin yerel minimumu vardır.\nIII. f, (−1, ∞) aralığında artandır.\nyargılarından hangileri doğrudur?",
       "options": [
         "Yalnız I",
@@ -202,8 +178,6 @@
     },
     {
       "id": 13,
-      "difficulty": "medium",
-      "category": "Teğet yataylığı",
       "question": "y = √x eğrisi üzerinde, A(9/2, 0) noktasına en yakın noktanın apsisi kaçtır?",
       "options": [
         "1",
@@ -218,8 +192,6 @@
     },
     {
       "id": 14,
-      "difficulty": "hard",
-      "category": "Optimizasyon",
       "question": "Bir kenarı duvar olan dikdörtgen biçimindeki 72 m²'lik bir alanın diğer üç kenarı çitle çevrilecektir.\nEn az kaç metre çit gerekir?",
       "options": [
         "24",
@@ -234,8 +206,6 @@
     },
     {
       "id": 15,
-      "difficulty": "medium",
-      "category": "Ortalama değişim",
       "question": "x > 0 olmak üzere, f(x) = x² + a/x fonksiyonunun x = 2'de yerel minimumu olduğuna göre a kaçtır?",
       "options": [
         "4",
@@ -250,8 +220,6 @@
     },
     {
       "id": 16,
-      "difficulty": "hard",
-      "category": "Ortalama değer teoremi",
       "question": "Bir hareketlinin t. saniyedeki konumu x(t) = t³ − 9t² + 24t metredir (t ≥ 0).\nHareketlinin hızının sıfır olduğu iki an arasında kaç saniye vardır?",
       "options": [
         "1",
@@ -266,8 +234,6 @@
     },
     {
       "id": 17,
-      "difficulty": "medium",
-      "category": "Grafik analizi",
       "question": "f(x) = x⁴ − 2x² fonksiyonunun kaç tane yerel ekstremum noktası vardır?",
       "options": [
         "1",
@@ -282,8 +248,6 @@
     },
     {
       "id": 18,
-      "difficulty": "hard",
-      "category": "Parametre",
       "question": "f(x) = 2x³ − 3x² + k fonksiyonunun yerel maksimum değeri 7 olduğuna göre yerel minimum değeri kaçtır?",
       "options": [
         "3",
@@ -298,8 +262,6 @@
     },
     {
       "id": 19,
-      "difficulty": "medium",
-      "category": "Grafik eğimi",
       "question": "y = x³ − 6x² eğrisine çizilen teğetlerden eğimi en küçük olanın eğimi kaçtır?",
       "options": [
         "−12",
@@ -314,8 +276,6 @@
     },
     {
       "id": 20,
-      "difficulty": "hard",
-      "category": "Genel uygulama",
       "question": "f(x) = |x² − 4| fonksiyonunun kaç tane yerel ekstremum noktası vardır?",
       "options": [
         "1",

@@ -8,8 +8,6 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Limit tanımı",
       "question": "x, 2'ye yaklaşırken (x² − 4)/(x − 2) ifadesinin limiti kaçtır?",
       "options": [
         "4",
@@ -24,8 +22,6 @@
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Doğrudan limit",
       "question": "x, 3'e yaklaşırken (x² − x − 6)/(x² − 9) ifadesinin limiti kaçtır?",
       "options": [
         "1",
@@ -40,8 +36,6 @@
     },
     {
       "id": 3,
-      "difficulty": "easy",
-      "category": "Polinom limiti",
       "question": "x, 4'e yaklaşırken (√x − 2)/(x − 4) ifadesinin limiti kaçtır?",
       "options": [
         "1/4",
@@ -56,8 +50,6 @@
     },
     {
       "id": 4,
-      "difficulty": "medium",
-      "category": "Belirsizlik",
       "question": "f(x) fonksiyonu x < 2 için ax + 1, x ≥ 2 için x² + 3 olarak tanımlanmıştır.\nf'nin x = 2 noktasında limiti olduğuna göre a kaçtır?",
       "options": [
         "2",
@@ -72,8 +64,6 @@
     },
     {
       "id": 5,
-      "difficulty": "medium",
-      "category": "Sadeleştirme",
       "question": "x, 3'e soldan yaklaşırken |x − 3|/(x − 3) ifadesinin limiti kaçtır?",
       "options": [
         "−1",
@@ -88,8 +78,6 @@
     },
     {
       "id": 6,
-      "difficulty": "medium",
-      "category": "Sonsuzda limit",
       "question": "f fonksiyonunun grafiği x = 1'e soldan yaklaşırken 3 ordinatına, sağdan yaklaşırken 1 ordinatına yaklaşmaktadır; ayrıca f(1) = 2'dir.\nBuna göre f'nin x = 1'deki soldan limiti, sağdan limiti ve f(1) değerinin toplamı kaçtır?",
       "options": [
         "3",
@@ -106,8 +94,6 @@
     },
     {
       "id": 7,
-      "difficulty": "easy",
-      "category": "Sabit limit",
       "question": "f(x), x ≠ 5 için (x² − 25)/(x − 5), x = 5 için k olarak tanımlanmıştır.\nf fonksiyonu x = 5'te sürekli olduğuna göre k kaçtır?",
       "options": [
         "0",
@@ -122,8 +108,6 @@
     },
     {
       "id": 8,
-      "difficulty": "medium",
-      "category": "Sağ-sol limit",
       "question": "f(x) = (x + 1)/(x² − 4x + 3) fonksiyonunun sürekli olmadığı x değerlerinin toplamı kaçtır?",
       "options": [
         "0",
@@ -138,8 +122,6 @@
     },
     {
       "id": 9,
-      "difficulty": "hard",
-      "category": "Süreklilik",
       "question": "x, a'ya yaklaşırken f(x)'in limiti 3, g(x)'in limiti −1'dir.\nBuna göre [f²(x) − g(x)]/[f(x) + g(x)] ifadesinin limiti kaçtır?",
       "options": [
         "2",
@@ -154,8 +136,6 @@
     },
     {
       "id": 10,
-      "difficulty": "medium",
-      "category": "Süreksizlik",
       "question": "x, 1'e yaklaşırken (x³ − 1)/(x − 1) ifadesinin limiti kaçtır?",
       "options": [
         "2",
@@ -170,8 +150,6 @@
     },
     {
       "id": 11,
-      "difficulty": "hard",
-      "category": "Trigonometrik limit",
       "question": "x, −2'ye yaklaşırken (x² + ax + 6)/(x + 2) ifadesinin limiti bir gerçel sayı olan L'dir.\nBuna göre a + L toplamı kaçtır?",
       "options": [
         "6",
@@ -186,8 +164,6 @@
     },
     {
       "id": 12,
-      "difficulty": "hard",
-      "category": "Trigonometrik limit",
       "question": "Bir f fonksiyonu ve a gerçel sayısı için,\nI. f'nin x = a'da limiti varsa f(a) tanımlıdır.\nII. f, x = a'da sürekliyse bu noktada limiti vardır.\nIII. x = a'daki sağdan ve soldan limitler aynı gerçel sayıya eşitse f'nin bu noktada limiti vardır.\nyargılarından hangileri kesinlikle doğrudur?",
       "options": [
         "Yalnız I",
@@ -202,8 +178,6 @@
     },
     {
       "id": 13,
-      "difficulty": "medium",
-      "category": "Sonsuzda rasyonel limit",
       "question": "x, 0'a yaklaşırken [(x + 3)² − 9]/x ifadesinin limiti kaçtır?",
       "options": [
         "0",
@@ -218,8 +192,6 @@
     },
     {
       "id": 14,
-      "difficulty": "medium",
-      "category": "Sonsuzda rasyonel limit",
       "question": "f(x) = 1/(x² − 6x + m) fonksiyonu bütün gerçel sayılarda sürekli olduğuna göre m'nin alabileceği en küçük tam sayı değeri kaçtır?",
       "options": [
         "5",
@@ -234,8 +206,6 @@
     },
     {
       "id": 15,
-      "difficulty": "hard",
-      "category": "Parametreli limit",
       "question": "x, 5'e yaklaşırken (x − 5)/(√(x + 4) − 3) ifadesinin limiti kaçtır?",
       "options": [
         "3",
@@ -250,8 +220,6 @@
     },
     {
       "id": 16,
-      "difficulty": "medium",
-      "category": "Süreklilik parametresi",
       "question": "f(x) = x + |x|/x fonksiyonunun x = 0'daki sağdan limiti ile soldan limitinin farkı (sağdan − soldan) kaçtır?",
       "options": [
         "0",
@@ -266,8 +234,6 @@
     },
     {
       "id": 17,
-      "difficulty": "hard",
-      "category": "Mutlak değer limiti",
       "question": "Bir otoparkın ücreti t saatlik park süresi için 0 < t ≤ 2 ise 50 TL, 2 < t ≤ 5 ise 80 TL, 5 < t ≤ 8 ise 120 TL'dir. Ücret f(t) fonksiyonuyla gösteriliyor.\nBuna göre f'nin t = 5'teki soldan ve sağdan limitlerinin toplamı kaçtır?",
       "options": [
         "130",
@@ -282,8 +248,6 @@
     },
     {
       "id": 18,
-      "difficulty": "medium",
-      "category": "Limit işlem özellikleri",
       "question": "f fonksiyonu x < 0 için x² − 1, 0 ≤ x ≤ 2 için ax + b, x > 2 için 9 − x olarak tanımlanmıştır.\nf bütün gerçel sayılarda sürekli olduğuna göre a + b toplamı kaçtır?",
       "options": [
         "1",
@@ -298,8 +262,6 @@
     },
     {
       "id": 19,
-      "difficulty": "hard",
-      "category": "Süreklilik ve limit",
       "question": "a sıfırdan farklı bir gerçel sayıdır. x, a'ya yaklaşırken (x² − a²)/(x − a) ifadesinin limiti 14 olduğuna göre a kaçtır?",
       "options": [
         "2",
@@ -314,8 +276,6 @@
     },
     {
       "id": 20,
-      "difficulty": "hard",
-      "category": "Limit analizi",
       "question": "x, 1'e yaklaşırken (1/x − 1)/(x − 1) ifadesinin limiti kaçtır?",
       "options": [
         "1",

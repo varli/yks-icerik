@@ -8,8 +8,6 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Tork",
       "question": "Bir kapıya, menteşelerden 0,5 m uzakta ve kapı yüzeyine dik olarak 20 N'lik kuvvet uygulanıyor.\nKuvvetin dönme eksenine göre torku kaç N·m'dir?",
       "options": [
         "10",
@@ -24,8 +22,6 @@
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Tork yönü",
       "question": "2 m uzunluğundaki çubuğun bir ucu sabit eksene bağlıdır. Diğer ucuna, çubukla 37° açı yapan 50 N'lik kuvvet uygulanıyor.\nKuvvetin eksene göre torku kaç N·m'dir? (sin37° = 0,6; cos37° = 0,8)",
       "options": [
         "20",
@@ -40,8 +36,6 @@
     },
     {
       "id": 3,
-      "difficulty": "medium",
-      "category": "Tork hesabı",
       "question": "4 m uzunluğunda ve 100 N ağırlığındaki homojen kalas, K ve L uçlarından desteklenerek yatay dengededir. K'den 1 m uzağa 60 N ağırlığında bir yük konuyor.\nK desteğinin tepki kuvveti kaç N'dir?",
       "options": [
         "65",
@@ -56,8 +50,6 @@
     },
     {
       "id": 4,
-      "difficulty": "medium",
-      "category": "Kuvvet kolu",
       "question": "6 m uzunluğunda ve 30 N ağırlığındaki homojen çubuk, K ucundan 2 m uzaktaki bir destek üzerinde duruyor.\nÇubuğun yatay dengede kalması için K ucuna kaç N ağırlığında bir yük asılmalıdır?",
       "options": [
         "15",
@@ -74,8 +66,6 @@
     },
     {
       "id": 5,
-      "difficulty": "easy",
-      "category": "Denge koşulu",
       "question": "160 N ağırlığındaki homojen merdiven, sürtünmesiz düşey duvara dayalı ve yatayla 53° açı yapacak biçimde dengededir.\nDuvarın merdivene uyguladığı kuvvet kaç N'dir? (sin53° = 0,8; cos53° = 0,6)",
       "options": [
         "60",
@@ -90,8 +80,6 @@
     },
     {
       "id": 6,
-      "difficulty": "medium",
-      "category": "Denge koşulu",
       "question": "Sayfa düzlemindeki bir çubuğu saat yönünde döndürmeye çalışan kuvvetin tork vektörünün yönü aşağıdakilerden hangisidir?",
       "options": [
         "Sayfa düzleminden dışarı",
@@ -106,8 +94,6 @@
     },
     {
       "id": 7,
-      "difficulty": "hard",
-      "category": "Kaldıraç",
       "question": "Bir cismin hem öteleme hem de dönme dengesinde olmasıyla ilgili,\nI. Cisme etki eden net kuvvet sıfırdır.\nII. Cisme etki eden net tork sıfırdır.\nIII. Cisim kesinlikle durmaktadır.\nyargılarından hangileri doğrudur?",
       "options": [
         "Yalnız I",
@@ -122,8 +108,6 @@
     },
     {
       "id": 8,
-      "difficulty": "medium",
-      "category": "Kütle merkezi",
       "question": "x ekseni üzerinde 2 kg kütleli cisim x = 0 noktasında, 6 kg kütleli cisim x = 8 m noktasındadır.\nBu iki cismin kütle merkezi x eksenini kaçıncı metrede keser?",
       "options": [
         "2",
@@ -138,8 +122,6 @@
     },
     {
       "id": 9,
-      "difficulty": "easy",
-      "category": "Kütle merkezi",
       "question": "Her birinin uzunluğu 4 cm olan iki homojen ve özdeş tel, birer uçlarından birbirine dik olarak eklenmiştir.\nSistemin kütle merkezinin birleşme noktasına uzaklığı kaç cm'dir?",
       "options": [
         "√2",
@@ -154,8 +136,6 @@
     },
     {
       "id": 10,
-      "difficulty": "hard",
-      "category": "Kütle merkezi hesabı",
       "question": "Köşeleri (0, 0), (12, 0), (12, 12), (0, 12) olan homojen kare levhanın (6, 6) ile (12, 12) köşeleri arasındaki 6x6'lık kare parçası kesilip atılıyor.\nKalan parçanın kütle merkezinin x koordinatı kaçtır?",
       "options": [
         "4",
@@ -172,8 +152,6 @@
     },
     {
       "id": 11,
-      "difficulty": "medium",
-      "category": "Ağırlık merkezi",
       "question": "Yarıçapı 6 cm olan homojen dairesel levhadan, merkezi levhanın merkezinden 3 cm uzakta olan 3 cm yarıçaplı daire kesilip atılıyor.\nKütle merkezi kaç cm yer değiştirir?",
       "options": [
         "0,5",
@@ -188,8 +166,6 @@
     },
     {
       "id": 12,
-      "difficulty": "hard",
-      "category": "Devrilme",
       "question": "Yüksekliği 12 cm olan homojen üçgen levhanın kütle merkezi tabandan kaç cm yukarıdadır?",
       "options": [
         "3",
@@ -204,8 +180,6 @@
     },
     {
       "id": 13,
-      "difficulty": "medium",
-      "category": "Dönme dengesi",
       "question": "Kapı kollarının menteşelerden uzak kenara takılmasının nedeni aşağıdakilerden hangisidir?",
       "options": [
         "Kapının ağırlığını azaltmak",
@@ -220,8 +194,6 @@
     },
     {
       "id": 14,
-      "difficulty": "hard",
-      "category": "Tork yönü",
       "question": "Ortasından desteklenen homojen bir tahterevallide 30 kg kütleli çocuk desteğin 2 m solunda oturuyor.\nDenge için 40 kg kütleli çocuk desteğin kaç m sağına oturmalıdır?",
       "options": [
         "1",
@@ -236,8 +208,6 @@
     },
     {
       "id": 15,
-      "difficulty": "medium",
-      "category": "Merdiven dengesi",
       "question": "Çok yüksek ve homojen bir gökdelenin kütle merkezi ile ağırlık merkezi için aşağıdakilerden hangisi doğrudur?",
       "options": [
         "Kütle merkezi biraz daha aşağıdadır.",
@@ -252,8 +222,6 @@
     },
     {
       "id": 16,
-      "difficulty": "hard",
-      "category": "Atalet momenti",
       "question": "100 N ağırlığındaki homojen çubuk bir ucundan duvara menteşelidir. Diğer ucuna bağlı ip, çubukla 30° açı yaparak çubuğu yatay dengede tutuyor.\nİpteki gerilme kuvveti kaç N'dir? (sin30° = 0,5)",
       "options": [
         "15",
@@ -270,8 +238,6 @@
     },
     {
       "id": 17,
-      "difficulty": "medium",
-      "category": "Açısal dinamik",
       "question": "Taban kenarı 30 cm, yüksekliği 40 cm olan homojen dikdörtgenler prizması biçimindeki kutu, kaymanın olmadığı bir düzlem üzerindedir. Düzlemin eğimi yavaşça artırılıyor.\nKutu, eğim açısı kaç dereceyi geçtiğinde devrilir? (tan37° = 3/4)",
       "options": [
         "30",
@@ -286,8 +252,6 @@
     },
     {
       "id": 18,
-      "difficulty": "hard",
-      "category": "Kütle merkezi hareketi",
       "question": "Bir direksiyona, aralarındaki dik uzaklık 0,6 m olan zıt yönlü ve 10'ar N büyüklüğünde iki paralel kuvvet uygulanıyor.\nBu kuvvetlerin toplam torku kaç N·m'dir?",
       "options": [
         "0",
@@ -302,8 +266,6 @@
     },
     {
       "id": 19,
-      "difficulty": "medium",
-      "category": "Denge torku",
       "question": "Taban kenarı 60 cm, yüksekliği 80 cm olan 160 N ağırlığındaki homojen kutuya, üst kenarından yatay F kuvveti uygulanıyor. Kutu kaymamaktadır.\nKutuyu devirmeye başlayacak en küçük F kaç N'dir?",
       "options": [
         "20",
@@ -318,8 +280,6 @@
     },
     {
       "id": 20,
-      "difficulty": "hard",
-      "category": "Denge analizi",
       "question": "Kütle ve ağırlık merkeziyle ilgili,\nI. Bir cismin kütle merkezi, cismin maddesinin dışında olabilir.\nII. Homojen bir kürenin kütle merkezi geometrik merkezidir.\nIII. Ağırlık merkezinden geçen bir eksene asılan cisme ağırlığının uyguladığı tork sıfırdır.\nyargılarından hangileri doğrudur?",
       "options": [
         "Yalnız I",

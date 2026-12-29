@@ -8,8 +8,6 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Mekanik iş",
       "question": "Yatay düzlemdeki bir cisim, yatayla 60° açı yapan 20 N'lik kuvvetle 5 m çekiliyor.\nBu kuvvetin yaptığı iş kaç J'dir? (cos60° = 0,5)",
       "options": [
         "25",
@@ -24,8 +22,6 @@
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "İş",
       "question": "2 kg kütleli cismin hızı 4 m/s'den 10 m/s'ye çıkıyor.\nBu sırada cisme etki eden net kuvvetin yaptığı iş kaç J'dir?",
       "options": [
         "22",
@@ -40,8 +36,6 @@
     },
     {
       "id": 3,
-      "difficulty": "medium",
-      "category": "Kinetik enerji",
       "question": "60 kg kütleli bir öğrenci 10 m yüksekliğindeki merdiveni 20 saniyede çıkıyor.\nÖğrencinin yer çekimine karşı ortalama gücü kaç W'tır? (g = 10 m/s²)",
       "options": [
         "120",
@@ -56,8 +50,6 @@
     },
     {
       "id": 4,
-      "difficulty": "medium",
-      "category": "Kinetik enerji",
       "question": "Sürtünmesiz bir rayda 5 m yükseklikten serbest bırakılan cisim yatay düzleme kaç m/s hızla ulaşır? (g = 10 m/s²)",
       "options": [
         "10",
@@ -72,8 +64,6 @@
     },
     {
       "id": 5,
-      "difficulty": "easy",
-      "category": "Potansiyel enerji",
       "question": "Sürtünmesiz rayda 5 m yükseklikten serbest bırakılan cisim, sürtünme katsayısı 0,5 olan yatay yola giriyor.\nCisim yatay yolda kaç m ilerleyip durur? (g = 10 m/s²)",
       "options": [
         "2,5",
@@ -90,8 +80,6 @@
     },
     {
       "id": 6,
-      "difficulty": "medium",
-      "category": "Enerji korunumu",
       "question": "Yay sabiti 200 N/m olan bir yay 20 cm sıkıştırılıyor.\nYayda depolanan esneklik potansiyel enerjisi kaç J'dir?",
       "options": [
         "2",
@@ -106,8 +94,6 @@
     },
     {
       "id": 7,
-      "difficulty": "hard",
-      "category": "Enerji dönüşümü",
       "question": "Yay sabiti 200 N/m olan yay 10 cm sıkıştırılıp önüne 0,5 kg kütleli cisim konularak sürtünmesiz yatay düzlemde serbest bırakılıyor.\nCisim yaydan kaç m/s hızla ayrılır?",
       "options": [
         "1",
@@ -122,8 +108,6 @@
     },
     {
       "id": 8,
-      "difficulty": "medium",
-      "category": "Güç",
       "question": "Doğrusal yolda hareket eden bir cisme hareket yönünde uygulanan kuvvet, ilk 4 m boyunca 10 N'dir; sonraki 4 m'de düzgün azalarak sıfır oluyor.\nBu kuvvetin 8 m boyunca yaptığı iş kaç J'dir?",
       "options": [
         "60",
@@ -140,8 +124,6 @@
     },
     {
       "id": 9,
-      "difficulty": "easy",
-      "category": "Güç",
       "question": "Gücü 2000 W olan bir motor, 100 kg kütleli yükü 5 saniyede sabit hızla 8 m yükseltiyor.\nMotorun verimi yüzde kaçtır? (g = 10 m/s²)",
       "options": [
         "%40",
@@ -156,8 +138,6 @@
     },
     {
       "id": 10,
-      "difficulty": "medium",
-      "category": "Verim",
       "question": "Bir vinç, yükü düşey doğrultuda sabit süratle yukarı çekiyor.\nBu sırada yük için,\nI. Kinetik enerjisi değişmez.\nII. Net kuvvetin yaptığı iş sıfırdır.\nIII. Mekanik enerjisi değişmez.\nyargılarından hangileri doğrudur?",
       "options": [
         "Yalnız I",
@@ -172,8 +152,6 @@
     },
     {
       "id": 11,
-      "difficulty": "hard",
-      "category": "Yay enerjisi",
       "question": "Hava direncinin önemsenmediği ortamda 40 m yükseklikten serbest bırakılan bir cismin kinetik enerjisi, yere göre potansiyel enerjisinin 3 katı olduğunda cisim yerden kaç m yüksektedir?",
       "options": [
         "5",
@@ -188,8 +166,6 @@
     },
     {
       "id": 12,
-      "difficulty": "medium",
-      "category": "Yay ve hız",
       "question": "Yatay düzlemde ipe bağlı bir cisim düzgün çembersel hareket yapıyor.\nBir tam dönüşte ip gerilme kuvvetinin yaptığı iş için aşağıdakilerden hangisi doğrudur?",
       "options": [
         "Sıfırdır, çünkü kuvvet hıza her an diktir.",
@@ -204,8 +180,6 @@
     },
     {
       "id": 13,
-      "difficulty": "hard",
-      "category": "İş-enerji teoremi",
       "question": "Yatay yolda 20 m/s sabit hızla giden bir araca etki eden toplam direnç kuvveti 800 N'dir.\nAraç motorunun harekete aktardığı güç kaç kW'tır?",
       "options": [
         "2",
@@ -220,8 +194,6 @@
     },
     {
       "id": 14,
-      "difficulty": "medium",
-      "category": "Sürtünme işi",
       "question": "4 kg kütleli cisim 3 m yükseklikteki eğik düzlemin tepesinden serbest bırakılıyor ve en alt noktaya 6 m/s hızla ulaşıyor.\nSürtünme nedeniyle ısıya dönüşen enerji kaç J'dir? (g = 10 m/s²)",
       "options": [
         "16",
@@ -236,8 +208,6 @@
     },
     {
       "id": 15,
-      "difficulty": "hard",
-      "category": "Eğik düzlem",
       "question": "2 kg kütleli bir cisim, düşey duran yayın üst ucundan 80 cm yukarıdan serbest bırakılıyor ve yayı en fazla 20 cm sıkıştırıyor.\nYay sabiti kaç N/m'dir? (g = 10 m/s², enerji kaybı yoktur.)",
       "options": [
         "400",
@@ -252,8 +222,6 @@
     },
     {
       "id": 16,
-      "difficulty": "medium",
-      "category": "Çarpışma ve enerji",
       "question": "Yatay yolda v hızıyla giden bir araç frenlendiğinde x kadar yol alıp duruyor.\nAynı araç, aynı sabit fren kuvvetiyle 2v hızından kaç x yol alarak durur?",
       "options": [
         "1",
@@ -268,8 +236,6 @@
     },
     {
       "id": 17,
-      "difficulty": "hard",
-      "category": "Güç ve hız",
       "question": "Sürtünmesiz yatay düzlemde duran m ve 4m kütleli K ve L cisimlerine eşit yatay kuvvetler eşit yollar boyunca uygulanıyor.\nCisimlerin kazandığı kinetik enerjilerin K/L oranı kaçtır?",
       "options": [
         "1/4",
@@ -284,8 +250,6 @@
     },
     {
       "id": 18,
-      "difficulty": "medium",
-      "category": "Enerji birimleri",
       "question": "Sürtünmesiz bir ray, r yarıçaplı düşey çembersel halkaya bağlanmaktadır.\nBir cismin halkanın tepesinden raydan ayrılmadan geçebilmesi için en az hangi yükseklikten serbest bırakılması gerekir?",
       "options": [
         "2r",
@@ -300,8 +264,6 @@
     },
     {
       "id": 19,
-      "difficulty": "hard",
-      "category": "Değişken kuvvet",
       "question": "Bir pompa, 1 dakikada 600 kg suyu 10 m yukarı sabit hızla çıkarıyor.\nPompanın suya aktardığı güç kaç W'tır? (g = 10 m/s²)",
       "options": [
         "1000",
@@ -316,8 +278,6 @@
     },
     {
       "id": 20,
-      "difficulty": "hard",
-      "category": "Mekanik enerji",
       "question": "Boyu 2,5 m olan ipin ucundaki cisim, ip düşeyle 60° açı yaparken serbest bırakılıyor.\nCisim en alt noktadan kaç m/s hızla geçer? (g = 10 m/s², cos60° = 0,5; sürtünme yoktur.)",
       "options": [
         "2,5",

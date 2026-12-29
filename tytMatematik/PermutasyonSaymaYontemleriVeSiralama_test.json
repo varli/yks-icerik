@@ -9,8 +9,6 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
       "question": "Bir kafede 4 çeşit içecek ve 6 çeşit tatlı vardır.\nBir içecek ve bir tatlı kaç farklı şekilde seçilebilir?",
       "options": [
         "10",
@@ -25,8 +23,6 @@
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
       "question": "Bir kafede 4 çeşit sıcak, 5 çeşit soğuk içecek vardır. Yalnız bir içecek alacak kişi kaç farklı seçim yapabilir?",
       "options": [
         "1",
@@ -41,8 +37,6 @@
     },
     {
       "id": 3,
-      "difficulty": "easy",
-      "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
       "question": "1, 2, 3, 4, 5 rakamlarıyla rakamları farklı üç basamaklı kaç çift sayı yazılabilir?",
       "options": [
         "12",
@@ -57,8 +51,6 @@
     },
     {
       "id": 4,
-      "difficulty": "easy",
-      "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
       "question": "0, 1, 2, 3, 4 rakamlarıyla rakamları farklı üç basamaklı kaç sayı yazılabilir?",
       "options": [
         "24",
@@ -73,8 +65,6 @@
     },
     {
       "id": 5,
-      "difficulty": "easy",
-      "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
       "question": "5 kişi yan yana fotoğraf çektirecektir.\nBelirli iki kişi yan yana durmak koşuluyla kaç farklı sıralama yapılabilir?",
       "options": [
         "12",
@@ -89,8 +79,6 @@
     },
     {
       "id": 6,
-      "difficulty": "easy",
-      "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
       "question": "5 kişi yan yana fotoğraf çektirecektir.\nBelirli iki kişinin yan yana olmadığı kaç farklı sıralama vardır?",
       "options": [
         "48",
@@ -105,8 +93,6 @@
     },
     {
       "id": 7,
-      "difficulty": "medium",
-      "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
       "question": "KALEM sözcüğünün harfleri kullanılarak beş harfli kaç farklı sözcük yazılabilir? (Anlamlı olması gerekmez.)",
       "options": [
         "60",
@@ -121,8 +107,6 @@
     },
     {
       "id": 8,
-      "difficulty": "medium",
-      "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
       "question": "KAVAK sözcüğünün harflerinin yerleri değiştirilerek beş harfli kaç farklı sözcük yazılabilir? (Anlamlı olması gerekmez.)",
       "options": [
         "30",
@@ -137,8 +121,6 @@
     },
     {
       "id": 9,
-      "difficulty": "medium",
-      "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
       "question": "3 matematik ve 2 fizik kitabı bir rafa, aynı dersin kitapları bir arada olacak şekilde dizilecektir.\nKaç farklı diziliş yapılabilir?",
       "options": [
         "24",
@@ -153,8 +135,6 @@
     },
     {
       "id": 10,
-      "difficulty": "medium",
-      "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
       "question": "A kentinden B'ye 3, B'den C'ye 4 farklı yol vardır.\nA'dan C'ye B üzerinden gidip aynı yolları kullanmadan yine B üzerinden dönmek kaç farklı şekilde mümkündür?",
       "options": [
         "10",
@@ -169,8 +149,6 @@
     },
     {
       "id": 11,
-      "difficulty": "medium",
-      "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
       "question": "Bir yarışta 6 koşucu vardır ve berabere biten olmamıştır.\nİlk üç sıra kaç farklı şekilde oluşabilir?",
       "options": [
         "18",
@@ -185,8 +163,6 @@
     },
     {
       "id": 12,
-      "difficulty": "medium",
-      "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
       "question": "4 haneli bir telefon şifresi 0-9 rakamlarından oluşmaktadır. Rakamlar tekrar edebilmekte ve şifre çift rakamla bitmektedir.\nKaç farklı şifre oluşturulabilir?",
       "options": [
         "520",
@@ -201,8 +177,6 @@
     },
     {
       "id": 13,
-      "difficulty": "medium",
-      "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
       "question": "P(n, 2) = 42 olduğuna göre n kaçtır?",
       "options": [
         "3",
@@ -217,8 +191,6 @@
     },
     {
       "id": 14,
-      "difficulty": "medium",
-      "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
       "question": "2 kız ve 3 erkek öğrenci, kızlar başta ve sonda olacak şekilde yan yana oturacaktır.\nKaç farklı oturuş vardır?",
       "options": [
         "12",
@@ -233,8 +205,6 @@
     },
     {
       "id": 15,
-      "difficulty": "hard",
-      "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
       "question": "1, 2, 3, 4 rakamları kullanılarak rakamları farklı ve 300'den büyük üç basamaklı kaç sayı yazılabilir?",
       "options": [
         "2",
@@ -249,8 +219,6 @@
     },
     {
       "id": 16,
-      "difficulty": "hard",
-      "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
       "question": "Bir bilgi yarışmasında 5 doğru-yanlış sorusu vardır.\nBu sorular kaç farklı şekilde yanıtlanabilir? (Boş bırakılmayacaktır.)",
       "options": [
         "3",
@@ -265,8 +233,6 @@
     },
     {
       "id": 17,
-      "difficulty": "hard",
-      "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
       "question": "4 farklı renkte boya ile üç bölmeli bir bayrak boyanacaktır. Yan yana bölmeler aynı renk olmayacaktır.\nKaç farklı bayrak elde edilir?",
       "options": [
         "27",
@@ -281,8 +247,6 @@
     },
     {
       "id": 18,
-      "difficulty": "hard",
-      "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
       "question": "(n + 1)!/(n − 1)! = 30 olduğuna göre n kaçtır?",
       "options": [
         "4",
@@ -297,8 +261,6 @@
     },
     {
       "id": 19,
-      "difficulty": "hard",
-      "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
       "question": "Ada, Bora, Can ve Defne tek sıra hâlinde gişede beklemektedir. Ada, Bora'nın önünde bir yerdedir.\nBu koşula uyan kaç farklı sıralama vardır?",
       "options": [
         "2",
@@ -313,8 +275,6 @@
     },
     {
       "id": 20,
-      "difficulty": "hard",
-      "category": "Permütasyon - Sayma Yöntemleri ve Sıralama",
       "question": "Bir sınıfta 1 başkan ve 1 başkan yardımcısı, 8 aday arasından seçilecektir.\nKaç farklı sonuç oluşabilir?",
       "options": [
         "56",

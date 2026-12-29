@@ -8,8 +8,6 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Newton I",
       "question": "Sürtünmesiz yatay düzlemde durmakta olan 4 kg kütleli cisme yatay doğrultuda 20 N büyüklüğünde kuvvet uygulanıyor.\nCismin ivmesi kaç m/s²'dir?",
       "options": [
         "5",
@@ -24,8 +22,6 @@
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Newton II",
       "question": "Yatay düzlemdeki 5 kg kütleli cisme yatay 30 N kuvvet uygulanıyor. Cisimle düzlem arasındaki kinetik sürtünme katsayısı 0,2'dir.\nHareket eden cismin ivmesi kaç m/s²'dir? (g = 10 m/s²)",
       "options": [
         "0",
@@ -40,8 +36,6 @@
     },
     {
       "id": 3,
-      "difficulty": "medium",
-      "category": "Newton III",
       "question": "Yatay düzlemde duran 10 kg kütleli cisme yatay 30 N kuvvet uygulanıyor. Statik sürtünme katsayısı 0,5'tir.\nCisme etki eden sürtünme kuvveti kaç N'dir? (g = 10 m/s²)",
       "options": [
         "0",
@@ -56,8 +50,6 @@
     },
     {
       "id": 4,
-      "difficulty": "medium",
-      "category": "Net kuvvet",
       "question": "Eğim açısı 30° olan sürtünmesiz eğik düzlemden serbest bırakılan cismin ivmesi kaç m/s²'dir? (g = 10 m/s², sin30° = 0,5)",
       "options": [
         "1",
@@ -72,8 +64,6 @@
     },
     {
       "id": 5,
-      "difficulty": "medium",
-      "category": "Ağırlık",
       "question": "Eğim açısı 37° olan eğik düzlemden serbest bırakılan cisim kayıyor. Kinetik sürtünme katsayısı 0,5'tir.\nCismin ivmesi kaç m/s²'dir? (g = 10 m/s², sin37° = 0,6; cos37° = 0,8)",
       "options": [
         "1",
@@ -88,8 +78,6 @@
     },
     {
       "id": 6,
-      "difficulty": "hard",
-      "category": "Sürtünme",
       "question": "Sürtünmesiz yatay düzlemde birbirine değen 2 kg ve 3 kg kütleli K ve L blokları, K'ye uygulanan yatay 20 N kuvvetle birlikte itiliyor.\nK'nin L'ye uyguladığı kuvvet kaç N'dir?",
       "options": [
         "4",
@@ -106,8 +94,6 @@
     },
     {
       "id": 7,
-      "difficulty": "medium",
-      "category": "Sürtünme",
       "question": "Sürtünmesiz yatay masadaki 4 kg kütleli K cismi, sürtünmesiz makaradan geçen iple düşey asılı 1 kg kütleli L cismine bağlıdır.\nSistem serbest bırakıldığında cisimlerin ivmesi kaç m/s² olur? (g = 10 m/s²)",
       "options": [
         "1",
@@ -124,8 +110,6 @@
     },
     {
       "id": 8,
-      "difficulty": "hard",
-      "category": "Eğik düzlem",
       "question": "Sürtünmesiz yatay masadaki 6 kg kütleli cisim, makaradan geçen iple düşey asılı 2 kg kütleli cisme bağlanıp serbest bırakılıyor.\nİpteki gerilme kuvveti kaç N'dir? (g = 10 m/s², makara sürtünmesiz ve kütlesizdir.)",
       "options": [
         "15",
@@ -140,8 +124,6 @@
     },
     {
       "id": 9,
-      "difficulty": "medium",
-      "category": "Denge",
       "question": "Kütlesi önemsiz, sürtünmesiz sabit makaradan geçen ipin uçlarına 3 kg ve 2 kg kütleli cisimler asılıp sistem serbest bırakılıyor.\nİpteki gerilme kuvveti kaç N olur? (g = 10 m/s²)",
       "options": [
         "20",
@@ -156,8 +138,6 @@
     },
     {
       "id": 10,
-      "difficulty": "medium",
-      "category": "Asansör",
       "question": "Yukarı yönde 2 m/s² ivmeyle hızlanan asansörde, tartının üzerinde duran 50 kg kütleli kişi için tartı kaç N gösterir? (g = 10 m/s²)",
       "options": [
         "200",
@@ -172,8 +152,6 @@
     },
     {
       "id": 11,
-      "difficulty": "hard",
-      "category": "Asansör",
       "question": "Aşağı yönde 3 m/s² ivmeyle hızlanan asansörde bulunan 60 kg kütleli kişiye asansör tabanının uyguladığı tepki kuvveti kaç N'dir? (g = 10 m/s²)",
       "options": [
         "140",
@@ -188,8 +166,6 @@
     },
     {
       "id": 12,
-      "difficulty": "medium",
-      "category": "Bağlı cisimler",
       "question": "Masa üzerinde duran bir kitaba Dünya'nın uyguladığı çekim kuvvetinin tepkisi aşağıdakilerden hangisidir?",
       "options": [
         "Kitabın Dünya'ya uyguladığı çekim kuvveti",
@@ -204,8 +180,6 @@
     },
     {
       "id": 13,
-      "difficulty": "hard",
-      "category": "Eylemsizlik",
       "question": "Hareket hâlindeki otobüs aniden fren yaptığında ayaktaki yolcuların öne doğru savrulması aşağıdakilerden hangisiyle açıklanır?",
       "options": [
         "Yolcuların ağırlığının artmasıyla",
@@ -220,8 +194,6 @@
     },
     {
       "id": 14,
-      "difficulty": "medium",
-      "category": "Sürtünme yönü",
       "question": "Yatay düzlemde 8 kg kütleli cisim, yatay bir kuvvetle sabit hızla çekiliyor. Kinetik sürtünme katsayısı 0,25'tir.\nUygulanan kuvvet kaç N'dir? (g = 10 m/s²)",
       "options": [
         "7",
@@ -236,8 +208,6 @@
     },
     {
       "id": 15,
-      "difficulty": "hard",
-      "category": "İvme ve kuvvet",
       "question": "Yatay düzlemdeki 10 kg kütleli cisim, yatayla yukarı doğru 37° açı yapan 50 N'lik kuvvetle çekilerek hareket ettiriliyor. Kinetik sürtünme katsayısı 0,5'tir.\nCismin ivmesi kaç m/s²'dir? (g = 10 m/s², sin37° = 0,6; cos37° = 0,8)",
       "options": [
         "0,5",
@@ -252,8 +222,6 @@
     },
     {
       "id": 16,
-      "difficulty": "medium",
-      "category": "Kuvvet bileşkesi",
       "question": "Sürtünmesiz yatay düzlemdeki 3 kg kütleli bloğun üzerinde 1 kg kütleli cisim durmaktadır. Cisim ile blok arasındaki statik sürtünme katsayısı 0,4'tür.\nAlttaki bloğa uygulanan yatay kuvvet en çok kaç N olursa üstteki cisim kaymadan birlikte hareket eder? (g = 10 m/s²)",
       "options": [
         "4",
@@ -268,8 +236,6 @@
     },
     {
       "id": 17,
-      "difficulty": "hard",
-      "category": "Merkezcil kuvvet",
       "question": "2 kg kütleli bir cisim, düşey duvara yatay F kuvvetiyle bastırılarak duruyor. Statik sürtünme katsayısı 0,5'tir.\nCismin kaymaması için F en az kaç N olmalıdır? (g = 10 m/s²)",
       "options": [
         "10",
@@ -284,8 +250,6 @@
     },
     {
       "id": 18,
-      "difficulty": "medium",
-      "category": "Eylemsizlik kütlesi",
       "question": "Katı yüzeyler arasındaki sürtünme kuvvetiyle ilgili,\nI. Kinetik sürtünme kuvveti, temas yüzeyinin alanına bağlı değildir.\nII. Kinetik sürtünme kuvveti, yüzeyin tepki kuvvetiyle doğru orantılıdır.\nIII. Duran cisme etki eden statik sürtünme kuvveti her zaman kₛ·N kadardır.\nyargılarından hangileri doğrudur?",
       "options": [
         "Yalnız I",
@@ -300,8 +264,6 @@
     },
     {
       "id": 19,
-      "difficulty": "hard",
-      "category": "Dinamik analiz",
       "question": "Aynı net kuvvet m₁ kütlesine 6 m/s², m₂ kütlesine 3 m/s² ivme kazandırıyor.\nBu kuvvet birbirine bağlanan iki kütleye birlikte uygulanırsa ivme kaç m/s² olur?",
       "options": [
         "1",
@@ -316,8 +278,6 @@
     },
     {
       "id": 20,
-      "difficulty": "hard",
-      "category": "Newton yasaları",
       "question": "Eğim açısı 37° olan eğik düzlemde bir cisim sabit hızla aşağı kayıyor.\nCisimle düzlem arasındaki kinetik sürtünme katsayısı kaçtır? (sin37° = 0,6; cos37° = 0,8)",
       "options": [
         "0,5",

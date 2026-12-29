@@ -8,8 +8,6 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Türev tanımı",
       "question": "f(x) = x³ − 4x² + 5 olduğuna göre f'(2) kaçtır?",
       "options": [
         "−4",
@@ -24,8 +22,6 @@
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Sabit türev",
       "question": "f(x) = (2x − 1)·(x² + 3) olduğuna göre f'(1) kaçtır?",
       "options": [
         "4",
@@ -40,8 +36,6 @@
     },
     {
       "id": 3,
-      "difficulty": "easy",
-      "category": "Kuvvet kuralı",
       "question": "f(x) = (3x − 1)/(x + 1) olduğuna göre f'(1) kaçtır?",
       "options": [
         "1",
@@ -56,8 +50,6 @@
     },
     {
       "id": 4,
-      "difficulty": "easy",
-      "category": "Polinom türevi",
       "question": "f(x) = (x² − 3)⁴ olduğuna göre f'(2) kaçtır?",
       "options": [
         "3",
@@ -72,8 +64,6 @@
     },
     {
       "id": 5,
-      "difficulty": "medium",
-      "category": "Çarpım kuralı",
       "question": "f(x) = x² + 3x olduğuna göre, h sıfıra yaklaşırken [f(2 + h) − f(2)]/h ifadesinin limiti kaçtır?",
       "options": [
         "4",
@@ -88,8 +78,6 @@
     },
     {
       "id": 6,
-      "difficulty": "medium",
-      "category": "Bölüm kuralı",
       "question": "y = x² − 3x + 4 eğrisinin x = 3 noktasındaki teğetinin denklemi aşağıdakilerden hangisidir?",
       "options": [
         "y = 3x + 4",
@@ -104,8 +92,6 @@
     },
     {
       "id": 7,
-      "difficulty": "medium",
-      "category": "Zincir kuralı",
       "question": "y = x² − 4x eğrisine x = 3 noktasında çizilen normalin eğimi kaçtır?",
       "options": [
         "1/2",
@@ -120,8 +106,6 @@
     },
     {
       "id": 8,
-      "difficulty": "medium",
-      "category": "Üstel türev",
       "question": "f(x) = √(2x + 1) olduğuna göre f'(4) kaçtır?",
       "options": [
         "1/3",
@@ -136,8 +120,6 @@
     },
     {
       "id": 9,
-      "difficulty": "medium",
-      "category": "Logaritma türevi",
       "question": "Doğrusal bir yolda hareket eden bir cismin t. saniyedeki konumu x(t) = t³ − 6t² + 9t metredir.\nCismin t = 4 anındaki hızı saniyede kaç metredir?",
       "options": [
         "4",
@@ -152,8 +134,6 @@
     },
     {
       "id": 10,
-      "difficulty": "medium",
-      "category": "Trigonometrik türev",
       "question": "Bir f fonksiyonunun grafiğine x = 2 noktasında çizilen teğet (0, 1) ve (2, 5) noktalarından geçmektedir.\ng(x) = x·f(x) olduğuna göre g'(2) kaçtır?",
       "options": [
         "7",
@@ -170,8 +150,6 @@
     },
     {
       "id": 11,
-      "difficulty": "medium",
-      "category": "Trigonometrik türev",
       "question": "f(x) = |x − 3| + x² fonksiyonunun türevinin olmadığı x değeri kaçtır?",
       "options": [
         "0",
@@ -186,8 +164,6 @@
     },
     {
       "id": 12,
-      "difficulty": "hard",
-      "category": "Türevde nokta",
       "question": "f'(5) = 3 ve g(x) = f(x² + 1) olduğuna göre g'(2) kaçtır?",
       "options": [
         "3",
@@ -202,8 +178,6 @@
     },
     {
       "id": 13,
-      "difficulty": "medium",
-      "category": "Teğet eğimi",
       "question": "f'(1) = 8 olduğuna göre, x, 1'e yaklaşırken [f(x) − f(1)]/(x² − 1) ifadesinin limiti kaçtır?",
       "options": [
         "2",
@@ -218,8 +192,6 @@
     },
     {
       "id": 14,
-      "difficulty": "hard",
-      "category": "Teğet denklemi",
       "question": "y = x² + ax + b eğrisinin x = 1 noktasındaki teğeti y = 5x − 2 doğrusudur.\nBuna göre a·b çarpımı kaçtır?",
       "options": [
         "3",
@@ -234,8 +206,6 @@
     },
     {
       "id": 15,
-      "difficulty": "easy",
-      "category": "Kritik nokta",
       "question": "f fonksiyonu x < 1 için x², x ≥ 1 için ax + b olarak tanımlanmıştır.\nf, x = 1'de türevli olduğuna göre a − b kaçtır?",
       "options": [
         "1",
@@ -250,8 +220,6 @@
     },
     {
       "id": 16,
-      "difficulty": "medium",
-      "category": "Türev işareti",
       "question": "f(x) = 1/x olduğuna göre f'(2) kaçtır?",
       "options": [
         "1/4",
@@ -266,8 +234,6 @@
     },
     {
       "id": 17,
-      "difficulty": "medium",
-      "category": "Türev işareti",
       "question": "y = x² − 6x + 1 eğrisinin hangi apsisli noktasındaki teğeti y = 2x + 7 doğrusuna paraleldir?",
       "options": [
         "1",
@@ -282,8 +248,6 @@
     },
     {
       "id": 18,
-      "difficulty": "hard",
-      "category": "Parametre",
       "question": "Bir f fonksiyonu için,\nI. f, x = a'da sürekli değilse bu noktada türevi yoktur.\nII. f, x = a'da sürekliyse bu noktada türevi vardır.\nIII. Grafiğin x = a'da sivri ucu varsa bu noktada türevi yoktur.\nyargılarından hangileri doğrudur?",
       "options": [
         "Yalnız I",
@@ -298,8 +262,6 @@
     },
     {
       "id": 19,
-      "difficulty": "hard",
-      "category": "İkinci türev",
       "question": "Bir küpün ayrıtı büyürken hacminin ayrıta göre anlık değişim oranı ayrıt 5 cm iken kaçtır (cm³/cm)?",
       "options": [
         "14",
@@ -314,8 +276,6 @@
     },
     {
       "id": 20,
-      "difficulty": "hard",
-      "category": "Genel yorum",
       "question": "f(1) = 2, f'(1) = 3, g(1) = 4 ve g'(1) = −1 olduğuna göre (f/g)'(1) kaçtır?",
       "options": [
         "7/8",

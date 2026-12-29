@@ -8,8 +8,6 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Elektrik yükü",
       "question": "Aralarında d uzaklığı bulunan iki noktasal yükün birbirine uyguladığı kuvvet F'dir.\nUzaklık 2d yapılırsa kuvvet kaç F olur?",
       "options": [
         "1/2",
@@ -24,8 +22,6 @@
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Yük korunumu",
       "question": "İki noktasal yükten birinin yükü 2 katına, diğerininki 6 katına, aralarındaki uzaklık da 2 katına çıkarılıyor.\nYükler arasındaki kuvvet kaç katına çıkar?",
       "options": [
         "3",
@@ -40,8 +36,6 @@
     },
     {
       "id": 3,
-      "difficulty": "medium",
-      "category": "Coulomb yasası",
       "question": "Aralarında 30 cm uzaklık bulunan 2 μC ve 3 μC'luk noktasal yüklerin birbirine uyguladığı kuvvet kaç N'dir? (k = 9·10⁹ N·m²/C²)",
       "options": [
         "0,18",
@@ -56,8 +50,6 @@
     },
     {
       "id": 4,
-      "difficulty": "medium",
-      "category": "Coulomb kuvveti",
       "question": "+q ve +4q yüklü noktasal iki cisim birbirini itiyor.\n+q yüküne etki eden kuvvetin büyüklüğü F olduğuna göre +4q yüküne etki eden kuvvet kaç F'dir?",
       "options": [
         "1",
@@ -72,8 +64,6 @@
     },
     {
       "id": 5,
-      "difficulty": "easy",
-      "category": "Yük etkileşimi",
       "question": "Aralarında 30 cm uzaklık bulunan +q ve +4q yükleri sabitlenmiştir.\nYükleri birleştiren doğru üzerinde elektrik alanın sıfır olduğu nokta +q yükünden kaç cm uzaktadır?",
       "options": [
         "5",
@@ -88,8 +78,6 @@
     },
     {
       "id": 6,
-      "difficulty": "medium",
-      "category": "Elektrik alan",
       "question": "4 μC'luk noktasal yükün 3 m uzağında oluşturduğu elektrik alanın büyüklüğü kaç N/C'dir? (k = 9·10⁹ N·m²/C²)",
       "options": [
         "800",
@@ -104,8 +92,6 @@
     },
     {
       "id": 7,
-      "difficulty": "medium",
-      "category": "Elektrik alan bağıntısı",
       "question": "+2 μC ve −2 μC'luk noktasal yükler arasındaki uzaklık 2 m'dir.\nYüklerin tam ortasındaki noktada elektrik alanın büyüklüğü kaç N/C'dir? (k = 9·10⁹ N·m²/C²)",
       "options": [
         "0",
@@ -120,8 +106,6 @@
     },
     {
       "id": 8,
-      "difficulty": "hard",
-      "category": "Elektrik alan yönü",
       "question": "Elektrik alan çizgileriyle ilgili,\nI. Birbirini kesmezler.\nII. Pozitif yükten çıkıp negatif yüke doğru yönelirler.\nIII. Sık oldukları bölgede elektrik alan daha küçüktür.\nyargılarından hangileri doğrudur?",
       "options": [
         "Yalnız I",
@@ -136,8 +120,6 @@
     },
     {
       "id": 9,
-      "difficulty": "hard",
-      "category": "Elektrik alan yönü",
       "question": "Yarıçapı R olan yüklü iletken kürenin merkezinden R/2 uzaktaki noktada elektrik alanın büyüklüğü, yüzeydeki alanın (E) kaç katıdır?",
       "options": [
         "1/4",
@@ -152,8 +134,6 @@
     },
     {
       "id": 10,
-      "difficulty": "medium",
-      "category": "Süperpozisyon",
       "question": "Yarıçapı R olan yüklü iletken kürenin yüzeyindeki elektrik alan 800 N/C'dir.\nKürenin merkezinden 2R uzaktaki elektrik alan kaç N/C'dir?",
       "options": [
         "0",
@@ -168,8 +148,6 @@
     },
     {
       "id": 11,
-      "difficulty": "easy",
-      "category": "Test yükü",
       "question": "Yükleri +6q ve −2q olan özdeş iki iletken küre birbirine dokundurulup ayrılıyor.\nKürelerden birinin son yükü aşağıdakilerden hangisidir?",
       "options": [
         "+4q",
@@ -184,8 +162,6 @@
     },
     {
       "id": 12,
-      "difficulty": "medium",
-      "category": "Alan birimi",
       "question": "Yükleri +6q ve −2q olan özdeş iletken küreler arasındaki kuvvet F'dir. Küreler dokundurulup yeniden aynı uzaklığa konuyor.\nAralarındaki kuvvetin büyüklüğü kaç F olur? (Küreler, aralarındaki uzaklığa göre çok küçüktür.)",
       "options": [
         "1/3",
@@ -200,8 +176,6 @@
     },
     {
       "id": 13,
-      "difficulty": "hard",
-      "category": "Alan ve uzaklık",
       "question": "Yarıçapları r ve 2r olan iletken kürelerin toplam yükü 12 μC'dur. Küreler birbirine dokundurulup ayrılıyor.\nBüyük kürenin yükü kaç μC olur?",
       "options": [
         "3",
@@ -216,8 +190,6 @@
     },
     {
       "id": 14,
-      "difficulty": "medium",
-      "category": "İletken denge",
       "question": "Büyüklüğü 500 N/C olan düzgün elektrik alana 2 μC'luk yük konuyor.\nYüke etki eden elektriksel kuvvet kaç mN'dur?",
       "options": [
         "1",
@@ -232,8 +204,6 @@
     },
     {
       "id": 15,
-      "difficulty": "hard",
-      "category": "Elektrik alan çizgileri",
       "question": "Kütlesi 2·10⁻⁶ kg, yükü 4·10⁻⁹ C olan parçacık düşey doğrultulu düzgün elektrik alanda dengededir.\nElektrik alanın büyüklüğü kaç N/C'dir? (g = 10 m/s²)",
       "options": [
         "500",
@@ -248,8 +218,6 @@
     },
     {
       "id": 16,
-      "difficulty": "medium",
-      "category": "Elektriksel kuvvet",
       "question": "Yalıtkan ipe asılı 80 g kütleli yüklü cisim, yatay düzgün elektrik alanda ip düşeyle 37° açı yapacak biçimde dengededir.\nCisme etki eden elektriksel kuvvet kaç N'dir? (g = 10 m/s², tan37° = 0,75)",
       "options": [
         "0,4",
@@ -264,8 +232,6 @@
     },
     {
       "id": 17,
-      "difficulty": "hard",
-      "category": "Denge noktası",
       "question": "Eşkenar üçgenin köşelerine eşit +q yükleri konmuştur. İki yükün birbirine uyguladığı kuvvetin büyüklüğü F'dir.\nYüklerden birine etki eden net kuvvetin büyüklüğü kaç F'dir?",
       "options": [
         "1",
@@ -280,8 +246,6 @@
     },
     {
       "id": 18,
-      "difficulty": "hard",
-      "category": "Elektrik dipolü",
       "question": "Düzgün bir elektrik alanda serbest bırakılan elektronun hareketi için aşağıdakilerden hangisi doğrudur? (Yer çekimi önemsizdir.)",
       "options": [
         "Alanla aynı yönde sabit ivmeyle hızlanır.",
@@ -296,8 +260,6 @@
     },
     {
       "id": 19,
-      "difficulty": "medium",
-      "category": "Kuvvet karşılaştırması",
       "question": "+q yüklü K cismi ile −4q yüklü L cismi arasındaki uzaklık 10 cm'dir.\nBu iki yükü birleştiren doğru üzerinde elektrik alanın sıfır olduğu nokta, K'nin L'den uzak tarafında, K'den kaç cm uzaktadır?",
       "options": [
         "5",
@@ -314,8 +276,6 @@
     },
     {
       "id": 20,
-      "difficulty": "hard",
-      "category": "Alan analizi",
       "question": "Aşağıdaki birimlerden hangisi elektrik alan birimidir?",
       "options": [
         "N·m",

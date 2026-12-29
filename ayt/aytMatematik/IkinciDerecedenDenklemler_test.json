@@ -8,8 +8,6 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Genel biçim",
       "question": "x² − 7x + 10 = 0 denkleminin kökleri x₁ ve x₂'dir.\nx₁ < x₂ olduğuna göre 2x₂ − x₁ kaçtır?",
       "options": [
         "3",
@@ -24,8 +22,6 @@
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Kök bulma",
       "question": "x² − 6x + m = 0 denkleminin eşit iki gerçel kökü olduğuna göre m kaçtır?",
       "options": [
         "3",
@@ -40,8 +36,6 @@
     },
     {
       "id": 3,
-      "difficulty": "medium",
-      "category": "Diskriminant",
       "question": "x² − 4x + m − 1 = 0 denkleminin farklı iki gerçel kökü olduğuna göre m'nin alabileceği en büyük tam sayı değeri kaçtır?",
       "options": [
         "2",
@@ -56,8 +50,6 @@
     },
     {
       "id": 4,
-      "difficulty": "easy",
-      "category": "Kök sayısı",
       "question": "x² + 5x − 3 = 0 denkleminin kökleri x₁ ve x₂ olduğuna göre 1/x₁ + 1/x₂ toplamı kaçtır?",
       "options": [
         "5/3",
@@ -72,8 +64,6 @@
     },
     {
       "id": 5,
-      "difficulty": "easy",
-      "category": "Kök sayısı",
       "question": "x² − 5x + 2 = 0 denkleminin kökleri x₁ ve x₂ olduğuna göre x₁² + x₂² kaçtır?",
       "options": [
         "17",
@@ -88,8 +78,6 @@
     },
     {
       "id": 6,
-      "difficulty": "easy",
-      "category": "Kök sayısı",
       "question": "x² − 8x + k = 0 denkleminin kökleri arasındaki fark 2 olduğuna göre k kaçtır?",
       "options": [
         "7",
@@ -104,8 +92,6 @@
     },
     {
       "id": 7,
-      "difficulty": "medium",
-      "category": "Kök formülü",
       "question": "Kökleri 3 ve −5 olan, başkatsayısı 1 olan ikinci dereceden denklem aşağıdakilerden hangisidir?",
       "options": [
         "x² − 2x − 15 = 0",
@@ -120,8 +106,6 @@
     },
     {
       "id": 8,
-      "difficulty": "medium",
-      "category": "Kökler toplamı",
       "question": "x² − (m + 1)x + 12 = 0 denkleminin bir kökü 3 olduğuna göre m kaçtır?",
       "options": [
         "6",
@@ -136,8 +120,6 @@
     },
     {
       "id": 9,
-      "difficulty": "medium",
-      "category": "Kökler çarpımı",
       "question": "Çevresi 26 metre, alanı 40 metrekare olan dikdörtgen biçimindeki bir bahçenin uzun kenarı kaç metredir?",
       "options": [
         "5",
@@ -152,8 +134,6 @@
     },
     {
       "id": 10,
-      "difficulty": "hard",
-      "category": "Kök-katsayı ilişkisi",
       "question": "(x² − 2x)² − 11(x² − 2x) + 24 = 0 denkleminin pozitif köklerinin toplamı kaçtır?",
       "options": [
         "1",
@@ -168,8 +148,6 @@
     },
     {
       "id": 11,
-      "difficulty": "medium",
-      "category": "Parametre",
       "question": "x − 5√x + 6 = 0 denkleminin köklerinin toplamı kaçtır?",
       "options": [
         "2",
@@ -184,8 +162,6 @@
     },
     {
       "id": 12,
-      "difficulty": "hard",
-      "category": "Pozitif kökler",
       "question": "x² + 6x + a = 0 denkleminin köklerinden biri diğerinin 2 katı olduğuna göre a kaçtır?",
       "options": [
         "2",
@@ -200,8 +176,6 @@
     },
     {
       "id": 13,
-      "difficulty": "medium",
-      "category": "İşaret incelemesi",
       "question": "x² − 3x − 1 = 0 denkleminin kökleri x₁ ve x₂'dir.\nKökleri x₁ + 2 ve x₂ + 2 olan ikinci dereceden denklem aşağıdakilerden hangisidir?",
       "options": [
         "x² − 5x + 9 = 0",
@@ -216,8 +190,6 @@
     },
     {
       "id": 14,
-      "difficulty": "hard",
-      "category": "Köklerin tersi",
       "question": "I. x² + x + 1 = 0\nII. x² − 4x + 4 = 0\nIII. 2x² + 3x + 5 = 0\nBu denklemlerden hangilerinin gerçel kökü yoktur?",
       "options": [
         "Yalnız I",
@@ -232,8 +204,6 @@
     },
     {
       "id": 15,
-      "difficulty": "medium",
-      "category": "Tam kare",
       "question": "x² + (m − 4)x − 9 = 0 denkleminin gerçel kökleri birbirinin toplama işlemine göre tersidir.\nBuna göre m ile denklemin pozitif kökünün toplamı kaçtır?",
       "options": [
         "1",
@@ -248,8 +218,6 @@
     },
     {
       "id": 16,
-      "difficulty": "hard",
-      "category": "Parametre ve kök",
       "question": "6/x − 6/(x + 1) = 1 denkleminin pozitif kökü kaçtır?",
       "options": [
         "2",
@@ -264,8 +232,6 @@
     },
     {
       "id": 17,
-      "difficulty": "medium",
-      "category": "Köklerin işareti",
       "question": "Bir araç 240 km'lik yolu sabit hızla gitmektedir. Hızı saatte 20 km daha fazla olsaydı yolu 1 saat daha kısa sürede alacaktı.\nAracın hızı saatte kaç kilometredir?",
       "options": [
         "40",
@@ -280,8 +246,6 @@
     },
     {
       "id": 18,
-      "difficulty": "hard",
-      "category": "Grafik-kök ilişkisi",
       "question": "a ve b sıfırdan farklı gerçel sayılar olmak üzere, x² + ax + b = 0 denkleminin kökleri a ve b'dir.\nBuna göre a − b farkı kaçtır?",
       "options": [
         "1",
@@ -296,8 +260,6 @@
     },
     {
       "id": 19,
-      "difficulty": "medium",
-      "category": "Denklem kurma",
       "question": "x² − 2x − 4 = 0 denkleminin kökleri x₁ ve x₂'dir.\nBuna göre (x₁² − 2x₁ + 1)·(x₂² − 2x₂ + 3) çarpımı kaçtır?",
       "options": [
         "12",
@@ -312,8 +274,6 @@
     },
     {
       "id": 20,
-      "difficulty": "hard",
-      "category": "Kökler toplamı-çarpımı",
       "question": "x² − 5x + 6 = 0 ile x² − mx + 8 = 0 denklemlerinin birer kökü ortaktır.\nm bir tam sayı olduğuna göre m kaçtır?",
       "options": [
         "6",

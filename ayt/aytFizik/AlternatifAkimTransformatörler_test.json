@@ -8,8 +8,6 @@
   "questions": [
     {
       "id": 1,
-      "difficulty": "easy",
-      "category": "Alternatif akım",
       "question": "Bir alternatif gerilim kaynağının en büyük (maksimum) gerilimi 220√2 V'tur.\nBu kaynağın etkin gerilimi kaç V'tur?",
       "options": [
         "110",
@@ -24,8 +22,6 @@
     },
     {
       "id": 2,
-      "difficulty": "easy",
-      "category": "Periyot-frekans",
       "question": "Bir devreden geçen alternatif akımın zamana bağlı denklemi i = 8√2·sin(100πt) amperdir.\nDevredeki ampermetre kaç A gösterir?",
       "options": [
         "4",
@@ -40,8 +36,6 @@
     },
     {
       "id": 3,
-      "difficulty": "medium",
-      "category": "Etkin değer",
       "question": "Etkin gerilimi 100 V olan alternatif gerilim kaynağına yalnızca 20 Ω'luk direnç bağlanıyor.\nDirencin harcadığı ortalama güç kaç W'tır?",
       "options": [
         "100",
@@ -56,8 +50,6 @@
     },
     {
       "id": 4,
-      "difficulty": "medium",
-      "category": "Etkin gerilim",
       "question": "Öz indüksiyon katsayısı 0,1 H olan bobin, frekansı 50 Hz olan alternatif akım devresine bağlanıyor.\nBobinin indüktansı kaç Ω'dur? (π = 3)",
       "options": [
         "3",
@@ -72,8 +64,6 @@
     },
     {
       "id": 5,
-      "difficulty": "easy",
-      "category": "Dirençli devre",
       "question": "Sığası 1/6000 F olan sığaç, frekansı 50 Hz olan alternatif akım devresine bağlanıyor.\nSığacın kapasitansı kaç Ω'dur? (π = 3)",
       "options": [
         "10",
@@ -88,8 +78,6 @@
     },
     {
       "id": 6,
-      "difficulty": "medium",
-      "category": "Bobinli devre",
       "question": "Bir alternatif akım devresinde yalnızca akımın frekansı 2 katına çıkarılıyor.\nBobinin indüktansı (XL) ve sığacın kapasitansı (XC) nasıl değişir?",
       "options": [
         "XL 2 katına çıkar, XC yarıya iner.",
@@ -104,8 +92,6 @@
     },
     {
       "id": 7,
-      "difficulty": "medium",
-      "category": "Kondansatörlü devre",
       "question": "6 Ω'luk direnç ile indüktansı 8 Ω olan bobin seri bağlanarak alternatif akım devresi oluşturuluyor.\nDevrenin empedansı kaç Ω'dur?",
       "options": [
         "10",
@@ -120,8 +106,6 @@
     },
     {
       "id": 8,
-      "difficulty": "hard",
-      "category": "Endüktif reaktans",
       "question": "Seri bağlı bir alternatif akım devresinde R = 12 Ω, XL = 15 Ω ve XC = 10 Ω'dur.\nDevrenin empedansı kaç Ω'dur?",
       "options": [
         "5",
@@ -138,8 +122,6 @@
     },
     {
       "id": 9,
-      "difficulty": "hard",
-      "category": "Kapasitif reaktans",
       "question": "Etkin gerilimi 100 V olan kaynağa seri bağlı R = 20 Ω, XL = 30 Ω ve XC = 30 Ω'luk devrede etkin akım kaç A'dir?",
       "options": [
         "1,25",
@@ -154,8 +136,6 @@
     },
     {
       "id": 10,
-      "difficulty": "medium",
-      "category": "Rezonans",
       "question": "Seri RLC devresi rezonans durumundadır.\nBuna göre,\nI. İndüktans ile kapasitans eşittir.\nII. Empedans en küçük değerindedir.\nIII. Etkin akım en küçük değerindedir.\nyargılarından hangileri doğrudur?",
       "options": [
         "Yalnız I",
@@ -170,8 +150,6 @@
     },
     {
       "id": 11,
-      "difficulty": "easy",
-      "category": "Transformatör",
       "question": "Birincil sarım sayısı 1000, ikincil sarım sayısı 50 olan ideal transformatörün girişine 220 V alternatif gerilim uygulanıyor.\nÇıkış gerilimi kaç V olur?",
       "options": [
         "11",
@@ -186,8 +164,6 @@
     },
     {
       "id": 12,
-      "difficulty": "medium",
-      "category": "Transformatör oranı",
       "question": "İdeal bir transformatörün girişinde gerilim 220 V, akım 2 A; çıkışında gerilim 44 V'tur.\nÇıkış akımı kaç A'dir?",
       "options": [
         "0,4",
@@ -202,8 +178,6 @@
     },
     {
       "id": 13,
-      "difficulty": "medium",
-      "category": "Yükseltici transformatör",
       "question": "Bir transformatörün girişinde gerilim 200 V ve akım 5 A, çıkışında gerilim 50 V ve akım 16 A'dir.\nTransformatörün verimi yüzde kaçtır?",
       "options": [
         "%25",
@@ -218,8 +192,6 @@
     },
     {
       "id": 14,
-      "difficulty": "medium",
-      "category": "Düşürücü transformatör",
       "question": "Bir transformatörün birincil sargısına 12 V'luk akü bağlanıyor. Birincil sarım sayısı 100, ikincil sarım sayısı 1000'dir.\nAkım kararlı hâle geldikten sonra ikincil sargının uçları arasındaki gerilim kaç V'tur?",
       "options": [
         "0",
@@ -234,8 +206,6 @@
     },
     {
       "id": 15,
-      "difficulty": "hard",
-      "category": "Transformatör akımı",
       "question": "İdeal bir yükseltici transformatörle ilgili,\nI. Çıkış geriliminin frekansı giriş gerilimininkine eşittir.\nII. Çıkış akımı giriş akımından küçüktür.\nIII. Çıkış gücü giriş gücünden büyüktür.\nyargılarından hangileri doğrudur?",
       "options": [
         "Yalnız I",
@@ -250,8 +220,6 @@
     },
     {
       "id": 16,
-      "difficulty": "hard",
-      "category": "Güç aktarımı",
       "question": "Elektrik enerjisinin uzak mesafelere yüksek gerilimle iletilmesinin temel nedeni aşağıdakilerden hangisidir?",
       "options": [
         "Akımı büyültüp iletimi hızlandırmak",
@@ -266,8 +234,6 @@
     },
     {
       "id": 17,
-      "difficulty": "medium",
-      "category": "Ortalama güç",
       "question": "Bir alternatif gerilimin tam bir devri 0,02 saniyede tamamlanmaktadır.\nBu gerilimin frekansı kaç Hz'dir?",
       "options": [
         "10",
@@ -284,8 +250,6 @@
     },
     {
       "id": 18,
-      "difficulty": "hard",
-      "category": "Güç faktörü",
       "question": "Seri bağlı 10 Ω'luk direnç ve bobinden oluşan alternatif akım devresinde etkin akım 2 A'dir. Bobinin iç direnci önemsizdir.\nDevrede harcanan ortalama güç kaç W'tır?",
       "options": [
         "20",
@@ -300,8 +264,6 @@
     },
     {
       "id": 19,
-      "difficulty": "medium",
-      "category": "Frekans",
       "question": "Alternatif akım devresine bağlanan ampermetre ve voltmetre aşağıdakilerden hangisini gösterir?",
       "options": [
         "Akımın ve gerilimin maksimum değerlerini",
@@ -316,8 +278,6 @@
     },
     {
       "id": 20,
-      "difficulty": "hard",
-      "category": "RLC devre analizi",
       "question": "Birincil ve ikincil sarım sayıları 200 ve 1000 olan ideal transformatörün çıkışı, sarım sayıları 400 ve 200 olan ikinci bir ideal transformatörün girişine bağlanıyor.\nBirinci transformatörün girişine 100 V alternatif gerilim uygulanırsa ikinci transformatörün çıkış gerilimi kaç V olur?",
       "options": [
         "50",
