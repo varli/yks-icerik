@@ -52,7 +52,7 @@
     <h3>C) &Delta; &lt; 0 Durumu (Reel Kök Yok)</h3>
     <p>Fonksiyonu sıfır yapan hiçbir x reel sayısı yoktur. Bu yüzden işaret tablosuna kök yazılmaz. Tablonun her yeri, tüm reel sayı aralığı boyunca tamamen <b>"a başkatsayısının işareti"</b> ile kaplanır.</p>
 
-    <h2>2. ÇARPIYOR VEYA BÖLÜNÜYOR DURUMDAKİ EŞİTSİZLİKLER (RASYONEL İFADELER)</h2>
+    <h2>2. ÇARPIM VEYA BÖLÜM DURUMUNDAKİ EŞİTSİZLİKLER (RASYONEL İFADELER)</h2>
     <p>Birden fazla ifadenin çarpımı veya bölümü şeklindeki karmaşık eşitsizliklerde şu metodoloji izlenir:</p>
     <ul>
         <li><b>Tüm Köklerin Bulunması:</b> Pay ve paydadaki her bir çarpan ayrı ayrı sıfıra eşitlenerek tüm kökler listelenir.</li>
@@ -141,7 +141,7 @@
     </div>
 
     <div class="question-block">
-        <div class="question-title"><b>Soru 4:</b> her x reel sayısı için x<sup>2</sup> - 2mx + m + 12 &gt; 0 eşitsizliği daima doğru olduğuna göre, m'nin alabileceği tam sayı değerleri kaç tanedir?</div>
+        <div class="question-title"><b>Soru 4:</b> Her x reel sayısı için x<sup>2</sup> - 2mx + m + 12 &gt; 0 eşitsizliği daima doğru olduğuna göre, m'nin alabileceği tam sayı değerleri kaç tanedir?</div>
         <ul class="options-list">
             <li>A) 5</li>
             <li>B) 6</li>
@@ -150,7 +150,7 @@
             <li>E) 9</li>
         </ul>
         <div class="solution-box">
-            <div class="solution-title">✓ Doğru Cevap: C</div>
+            <div class="solution-title">✓ Doğru Cevap: B</div>
             <b>Geniş Çözüm Analizi:</b> 
             <br>• Bir ikinci derece ifadenin daima pozitif (&gt; 0) olması için grafiğin (parabolün) x eksenini kesmemesi ve kollarının yukarı bakması gerekir.
             <br>• Kollar yukarı bakıyor çünkü x<sup>2</sup>'nin katsayısı 1'dir (1 &gt; 0).
@@ -159,7 +159,7 @@
             <br>&nbsp;&nbsp;&nbsp;&nbsp; 4m<sup>2</sup> - 4m - 48 &lt; 0  (Her tarafı 4'e bölelim)
             <br>&nbsp;&nbsp;&nbsp;&nbsp; m<sup>2</sup> - m - 12 &lt; 0 &rarr; (m - 4).(m + 3) &lt; 0
             <br>• Köklerimiz m = -3 ve m = 4 olur. En sağdan (+) ile başlarsak kökler arası (-) olacaktır.
-            <br>• m'nin aralığı (-3, 4) açık aralığıdır. Bu aralıktaki tam sayılar: -2, -1, 0, 1, 2, 3'tür. Toplamda 7 tane tam sayı değeri vardır.
+            <br>• m'nin aralığı (-3, 4) açık aralığıdır. Bu aralıktaki tam sayılar: -2, -1, 0, 1, 2, 3'tür. Toplamda 6 tane tam sayı değeri vardır.
         </div>
     </div>
 

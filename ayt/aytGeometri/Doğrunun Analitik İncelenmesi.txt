@@ -40,7 +40,7 @@
     </div>
 
     <h2>1. NOKTANIN ANALİTİK İNCELENMESİ VE TEMEL BAĞINTILAR</h2>
-    <p>Dik koordinat düzleminde bir noktanın yeri sıralı ikililerle A(x, y) şeklinde gösterilir. Burada x apsis ekseni (x ekseni), y ise ordinat ekseni (y ekseni) üzerindeki izdüşümdür. Analitik geometri soru çözümlerinde sıkça kullanılan iki temel nokta bağıntısı Pitagor teoremine dayanır:</p>
+    <p>Dik koordinat düzleminde bir noktanın yeri sıralı ikililerle A(x, y) şeklinde gösterilir. Burada x apsis ekseni (x ekseni), y ise ordinat ekseni (y ekseni) üzerindeki izdüşümdür. Analitik geometri soru çözümlerinde sıkça kullanılan iki temel nokta bağıntısı Pisagor teoremine dayanır:</p>
     <ul>
         <li><b>İki Nokta Arası Uzaklık:</b> A(x<sub>1</sub>, y<sub>1</sub>) ve B(x<sub>2</sub>, y<sub>2</sub>) noktaları arasındaki mesafe, eksenlerdeki değişimlerin kareleri toplamının kareköküdür:
         <br><b>|AB| = &radic;[ (x<sub>2</sub> - x<sub>1</sub>)<sup>2</sup> + (y<sub>2</sub> - y<sub>1</sub>)<sup>2</sup> ]</b></li>
@@ -100,7 +100,7 @@
     <h2>4. DOĞRULARIN BİRBİRİNE GÖRE DURUMLARI VE UZAKLIK FORMÜLLERİ</h2>
     <p>d<sub>1</sub>: A<sub>1</sub>x + B<sub>1</sub>y + C<sub>1</sub> = 0 (eğimi m<sub>1</sub>) ve d<sub>2</sub>: A<sub>2</sub>x + B<sub>2</sub>y + C<sub>2</sub> = 0 (eğimi m<sub>2</sub>) olsun:</p>
     <ul>
-        <li><b></b><b>Paralel Doğrular:</b> İki doğru birbirine paralel ise eğimleri eşittir: m1 = m2 (ikisi de y eksenine paralelse eğimleri tanımsızdır). Katsayılar oranı olarak: A<sub>1</sub>/A<sub>2</sub> = B<sub>1</sub>/B<sub>2</sub> &ne; C<sub>1</sub>/C<sub>2</sub>.</li>
+        <li><b>Paralel Doğrular:</b> İki doğru birbirine paralel ise eğimleri eşittir: m1 = m2 (ikisi de y eksenine paralelse eğimleri tanımsızdır). Katsayılar oranı olarak: A<sub>1</sub>/A<sub>2</sub> = B<sub>1</sub>/B<sub>2</sub> &ne; C<sub>1</sub>/C<sub>2</sub>.</li>
         <li><b>Dik Doğrular:</b> İki doğru birbirine dik ise eğimleri çarpımı -1'e eşittir: <b>m<sub>1</sub> . m<sub>2</sub> = -1</b> (Eğimi sıfır veya tanımsız olan eksen doğruları hariç).</li>
         <li><b>Kesişen Doğrular:</b> Eğimleri farklı olan doğrular tek bir noktada kesişir. Kesişim noktasının koordinatları, iki doğru denkleminin ortak (ortak yok etme yöntemiyle) çözülmesiyle bulunur.</li>
     </ul>

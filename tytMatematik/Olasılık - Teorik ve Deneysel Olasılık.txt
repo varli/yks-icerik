@@ -163,14 +163,19 @@
         <p>Ünite 29: Olasılık (Teorik ve Deneysel Olasılık)</p>
     </div>
 
-    <p>Bir deneyde elde edilebilecek tüm sonuçların kümesine <strong>örnek uzay (<span class="math">E</span>)</strong>, bu örnek uzayın her bir alt kümesine ise <strong>olay (<span class="math">A</span>)</strong> denir. Olasılık, bir olayın gerçekleşme olasılığını sayısal olarak ifade eder.</p>
+    <p>Bir deneyde elde edilebilecek tüm sonuçların kümesine <strong>örnek uzay (<span class="math">E</span>)</strong>, bu örnek uzayın her bir alt kümesine ise <strong>olay (<span class="math">A</span>)</strong> denir. Olasılık, bir olayın gerçekleşme şansını 0 ile 1 arasında bir sayıyla ifade eder.</p>
 
     <h2>1. Teorik Olasılık Hesabı</h2>
-    <p>Eş olumlu bir örnek uzayda, bir <span class="math">A</span> olamasının gerçekleşme olasılığı <span class="math">P(A)</span> ile gösterilir ve şu evrensel formülle bulunur:</p>
+    <p>Eş olumlu bir örnek uzayda, bir <span class="math">A</span> olayının gerçekleşme olasılığı <span class="math">P(A)</span> ile gösterilir ve şu evrensel formülle bulunur:</p>
 
     <div class="math-block">
         <span class="math">P(A) = \frac{\text{İstenen Durumların Sayısı}}{\text{Tüm Durumların Sayısı}} = \frac{s(A)}{s(E)}</span>
     </div>
+
+    <h3>Deneysel Olasılık</h3>
+    <p>Bir deney gerçekten yapılıp sonuçlar sayıldığında bulunan orana <strong>deneysel olasılık</strong> denir:</p>
+    <div class="math-block"><span class="math">\text{Deneysel Olasılık} = \frac{\text{Olayın Gerçekleşme Sayısı}}{\text{Toplam Deneme Sayısı}}</span></div>
+    <p>Örneğin bir para 50 kez atılmış ve 28 kez tura gelmişse turanın deneysel olasılığı <span class="math">28/50 = 14/25</span>, teorik olasılığı ise <span class="math">1/2</span>'dir. Deneme sayısı arttıkça deneysel olasılık teorik olasılığa yaklaşma eğilimi gösterir.</p>
 
     <h2>2. Olasılığın Altın Kuralları</h2>
     <p>Hata yapmamak için olasılık değerlerinin sınırlarını ve temel işlem mantığını iyi bilmek gerekir:</p>

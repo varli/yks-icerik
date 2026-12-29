@@ -180,7 +180,7 @@
             <tr>
                 <td><strong>3 - 4 - 5 Üçgeni</strong></td>
                 <td>6-8-10, 9-12-15, 12-16-20, 15-20-25</td>
-                <td>En yüksek freanslı özel üçgendir. Katlarına çok dikkat edilmelidir.</td>
+                <td>En sık kullanılan özel üçgendir. Katlarına çok dikkat edilmelidir.</td>
             </tr>
             <tr>
                 <td><strong>5 - 12 - 13 Üçgeni</strong></td>
@@ -203,7 +203,7 @@
     <h2>2. Öklid Bağıntıları (Dikten Dik İnme)</h2>
     <p>Bir dik üçgende, dik açının bulunduğu köşeden hipotenüse bir dikme (yükseklik) indirilirse <strong>Öklid bağıntıları</strong> doğar. Yükseklik <span class="math">h</span>, hipotenüste ayrılan parçalar <span class="math">p</span> ve <span class="math">k</span>, dik kenarlar ise <span class="math">b</span> ve <span class="math">c</span> olsun:</p>
     <ul>
-        <li><strong>Yükseklik Bağıntısı (Hhamburger Ppiresinin Kkaresi):</strong> <span class="math">h^2 = p \cdot k</span></li>
+        <li><strong>Yükseklik Bağıntısı:</strong> <span class="math">h^2 = p \cdot k</span></li>
         <li><strong>Dik Kenar Bağıntıları:</strong> <span class="math">c^2 = p \cdot (p + k)</span> ve <span class="math">b^2 = k \cdot (p + k)</span></li>
         <li><strong>Alan Bağıntısı:</strong> <span class="math">b \cdot c = a \cdot h</span> (Dik kenarların çarpımı, hipotenüs ile yüksekliğin çarpımına eşittir.)</li>
     </ul>

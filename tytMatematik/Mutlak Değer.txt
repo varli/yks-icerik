@@ -165,7 +165,7 @@
 
     <p>Bir gerçek sayının sayı doğrusu üzerindeki başlangıç noktasına (orijine) olan uzaklığına o sayının <strong>mutlak değeri</strong> denir ve <span class="math">|x|</span> ile gösterilir. Uzaklık hiçbir zaman negatif olamayacağı için bir sayının mutlak değeri daima sıfıra eşit veya sıfırdan büyüktür (<span class="math">|x| &ge; 0</span>).</p>
 
-    <h2>1. Mutlak Değerin Kök Dışına Çıkarılması</h2>
+    <h2>1. İfadelerin Mutlak Değer Dışına Çıkarılması</h2>
     <p>İfadeleri mutlak değer dışına çıkarırken ezbere "her şey artı çıkar" mantığı yerine <u>içinin işaret kontrolü</u> yapılmalıdır:</p>
     
     <div class="math-block">
@@ -175,7 +175,7 @@
     </div>
 
     <div class="tip-box">
-        <strong>⚠️ Kritik Hatayı Önleme:</strong> <span class="math">x &lt; 0</span> olduğunda dışarı <span class="math">-x</span> olarak çıkması sayının negatif olduğu anlamına gelmez. <span class="math">x</span>'in kendisi zaten negatif bir sayı olduğundan (örn: -5), önüne aldğı <span class="math">-</span> işareti onu pozitif yapar (<span class="math">-(-5) = +5</span>).
+        <strong>⚠️ Kritik Hatayı Önleme:</strong> <span class="math">x &lt; 0</span> olduğunda dışarı <span class="math">-x</span> olarak çıkması sonucun negatif olduğu anlamına gelmez. <span class="math">x</span>'in kendisi zaten negatif bir sayı olduğundan (örn: -5), önüne aldığı <span class="math">-</span> işareti onu pozitif yapar (<span class="math">-(-5) = +5</span>).
     </div>
 
     <h2>2. Mutlak Değerin Temel Özellikleri</h2>

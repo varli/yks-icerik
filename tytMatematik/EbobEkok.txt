@@ -166,7 +166,7 @@
     <p>EBOB ve EKOK kavramları, birden fazla sayının çarpan yapılarını inceleyerek ortak sınırlarını belirlememizi sağlar. TYT'de formül sorularından ziyade; tarlaların etrafına ağaç dikme, parçaları birleştirerek zemin kaplama veya nöbet/sinyal gibi periyodik tekrar eden gerçek hayat problemlerinin kurguları sorulur.</p>
 
     <h2>1. Tanım ve Algoritma Yöntemi</h2>
-    <p>En az biri sıfırdan farklı olan iki veya daha fazla tam sayının ortak bölenlerinin en büyüğüne <strong>EBOB</strong>, ortak katlarının en küçüğüne ise <strong>EKOK</strong> denir. Sayılar yan yana yazılarak asal çarpan algoritması ile hesaplanır.</p>
+    <p>İki veya daha fazla pozitif tam sayının ortak bölenlerinin en büyüğüne <strong>EBOB</strong>, pozitif ortak katlarının en küçüğüne ise <strong>EKOK</strong> denir. Sayılar yan yana yazılarak asal çarpan algoritması ile hesaplanır.</p>
     
     <ul>
         <li><strong>EBOB Hesaplama:</strong> Sayıların her ikisini de aynı anda bölen asal sayılar işaretlenir ve bu işaretli sayıların çarpımı EBOB'u verir.</li>
@@ -194,11 +194,11 @@
             </tr>
             <tr>
                 <td><strong>Ardışık Sayılar</strong></td>
-                <td>Ardışık tam sayılar (<span class="math">n</span> ile <span class="math">n+1</span>) daima aralarında asaldır. <br/>Dolayısıyla EBOB'ları 1, EKOK'ları ise çarpımlarıdır.</td>
+                <td>Ardışık pozitif tam sayılar (<span class="math">n</span> ile <span class="math">n+1</span>) daima aralarında asaldır. <br/>Dolayısıyla EBOB'ları 1, EKOK'ları ise çarpımlarıdır.</td>
             </tr>
             <tr>
                 <td><strong>Sıralama Özelliği</strong></td>
-                <td>Pozitif iki sayı için sıralama daima şu şekildedir: <br/><div class="math-block"><span class="math">EBOB(a,b) &le; a &le; b &le; EKOK(a,b)</span></div> Sayılar birbirine eşit değilse EBOB sayılardan küçük, EKOK büyüktür.</td>
+                <td>a &le; b olan iki pozitif tam sayı için sıralama daima şu şekildedir: <br/><div class="math-block"><span class="math">EBOB(a,b) &le; a &le; b &le; EKOK(a,b)</span></div> Sayılardan biri diğerinin katı ise EBOB küçük sayıya, EKOK büyük sayıya eşittir (Örn: 4 ve 8 için EBOB = 4, EKOK = 8).</td>
             </tr>
         </tbody>
     </table>
@@ -226,9 +226,9 @@
             <br/>Aralık mesafesi = <span class="math">EBOB(45, 60)</span> olmalıdır.
             <br/><span class="math">45</span> ve <span class="math">60</span> sayılarının en büyük ortak böleni <span class="math">15</span>'tir. Demek ki her <span class="math">15</span> metrede bir ağaç dikilmelidir.
             <br/><br/>Dikdörtgen çevre sorularında ağaç sayısı pratik olarak şöyle bulunur:
-            <div class="math-block"><span class="math">Ağaç Sayısı = Çevre / EBOB</span></div>
-            <div class="math-block"><span class="math">Çevre = 2 &times; (45 + 60) = 2 &times; 105 = 210 \text{ metre}</span></div>
-            <div class="math-block"><span class="math">Ağaç Sayısı = 210 / 15 = 14</span></div>
+            <div class="math-block"><span class="math">\text{Ağaç Sayısı} = \text{Çevre} / \text{EBOB}</span></div>
+            <div class="math-block"><span class="math">\text{Çevre} = 2 &times; (45 + 60) = 2 &times; 105 = 210 \text{ metre}</span></div>
+            <div class="math-block"><span class="math">\text{Ağaç Sayısı} = 210 / 15 = 14</span></div>
             Bu iş için en az <strong>14 ağaç</strong> gereklidir.
         </div>
     </div>

@@ -45,7 +45,7 @@
     <p style="text-align: center; font-size: 13pt; font-weight: bold; margin: 18px 0;">
         &int; f'(x) dx = f(x) + c
     </p>
-    <p>Buradaki <b>c</b> sayısına <b>integral sabit sayı birimi</b> denir. Sabit sayıların türevi sıfır olduğundan, türevi f'(x) olan sonsuz sayıda fonksiyon ailesini temsil etmek amacıyla sona daima "+ c" eklenir.</p>
+    <p>Buradaki <b>c</b> sayısına <b>integral sabiti</b> denir. Sabit sayıların türevi sıfır olduğundan, türevi f'(x) olan sonsuz sayıda fonksiyon ailesini temsil etmek amacıyla sona daima "+ c" eklenir.</p>
 
     <h2>2. TEMEL İNTEGRAL ALMA KURALLARI</h2>
     <p>Türev kurallarının tam tersi işletilerek elde edilen temel integral formülleri:</p>
@@ -100,7 +100,7 @@
             <br>&nbsp;&nbsp;&nbsp;&nbsp; &int; 3x<sup>2</sup> dx = 3 . (x<sup>3</sup> / 3) = x<sup>3</sup>
             <br>&nbsp;&nbsp;&nbsp;&nbsp; &int; -4x dx = -4 . (x<sup>2</sup> / 2) = -2x<sup>2</sup>
             <br>&nbsp;&nbsp;&nbsp;&nbsp; &int; 5 dx = 5x
-            <br>• Bulduğumuz parçaları birleştirelim ve belirsiz integralin olmazsa olmazı olan sabit integral çarpanını (+ c) sonuna ekleyelim:
+            <br>• Bulduğumuz parçaları birleştirelim ve belirsiz integralin olmazsa olmazı olan integral sabitini (+ c) sonuna ekleyelim:
             <br>&nbsp;&nbsp;&nbsp;&nbsp; Sonuç = <b>x<sup>3</sup> - 2x<sup>2</sup> + 5x + c</b> olarak elde edilir.
         </div>
     </div>
@@ -111,7 +111,7 @@
             <li>A) &int; u<sup>4</sup> du</li>
             <li>B) 2 . &int; u<sup>4</sup> du</li>
             <li>C) (1/2) . &int; u<sup>4</sup> du</li>
-            <li>D) &int; (1/2)u<sup>4</sup> du</li>
+            <li>D) 4 . &int; u<sup>4</sup> du</li>
             <li>E) (1/4) . &int; u<sup>4</sup> du</li>
         </ul>
         <div class="solution-box">

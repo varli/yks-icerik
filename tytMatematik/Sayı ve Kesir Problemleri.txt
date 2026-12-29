@@ -165,7 +165,7 @@
 
     <p>Sayı ve kesir problemlerinin temel amacı, sözel olarak verilen bir kurguyu veya günlük hayat senaryosunu matematiksel ifadelere dökerek denklem kurmaktır. Bu ünitede başarı, formül ezberlemekten ziyade soruyu doğru okuyup en az bilinmeyenle sistemi kurabilmekten geçer.</p>
 
-    <h2>1. Sözel İfadeleri Matematiksel Dile Çevirme Klavuzu</h2>
+    <h2>1. Sözel İfadeleri Matematiksel Dile Çevirme Kılavuzu</h2>
     <p>Bir <span class="math">x</span> sayısı esas alınarak kurulan en temel modellemeler tablodaki gibidir:</p>
 
     <table>
@@ -210,7 +210,7 @@
     <div class="tip-box">
         <strong>⚠️ TYT Sınav İpucu (Kuyruk, Merdiven ve Tel Soruları):</strong>
         <ul>
-            <li><strong>Kuyruk Soruları:</strong> Baştan <span class="math">n</span>. sırada, sondan <span class="math">m</span>. sırada olan birinin kuyruktaki toplam kişi sayısı hesaplanırken; <span class="math">\text{Toplam} = \text{Baştan} + \text{Sondan} - 1 - (\text{Eğer aralarında birileri varsa ve duruma göre})</span> mantığı işletilir.</li>
+            <li><strong>Kuyruk Soruları:</strong> Baştan <span class="math">n</span>. sırada, sondan <span class="math">m</span>. sırada olan aynı kişi ise kuyrukta <span class="math">n + m - 1</span> kişi vardır; çünkü bu kişi iki kez sayılmıştır. Baştan <span class="math">n</span>. ve sondan <span class="math">m</span>. sıradakiler farklı kişilerse aralarındaki <span class="math">k</span> kişiye bakılır: baştan sayılan öndeyse toplam <span class="math">n + m + k</span>, arkadaysa <span class="math">n + m - k - 2</span> olur.</li>
             <li><strong>Tel Kesme Soruları:</strong> Bir telin bir ucundan <span class="math">x</span> kadar kesilirse, telin orta noktası kesilen miktarın yarısı (<span class="math">x/2</span>) kadar zıt yöne kayar.</li>
         </ul>
     </div>

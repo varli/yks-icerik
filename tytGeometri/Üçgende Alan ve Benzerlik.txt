@@ -27,7 +27,7 @@
     <h2>1. Üçgende Alan Hesaplama Yöntemleri</h2>
     <p>Üçgenin alanı, üç farklı yaklaşımla hesaplanabilir:</p>
     <ul>
-        <li><strong>Klasik Formül:</strong> <span class="math">A = \frac{Taban \cdot Yükseklik}{2}</span></li>
+        <li><strong>Klasik Formül:</strong> <span class="math">A = \frac{\text{Taban} \cdot \text{Yükseklik}}{2}</span></li>
         <li><strong>Sinüs Alan Formülü:</strong> Bir açısı ve o açının kolları biliniyorsa; <span class="math">A = \frac{1}{2} \cdot b \cdot c \cdot \sin(A)</span></li>
         <li><strong>Taban Paylaşımı:</strong> Aynı köşeden çıkan ve tabanları doğrusal olan üçgenlerde alanlar, taban uzunlukları ile doğru orantılıdır.</li>
     </ul>

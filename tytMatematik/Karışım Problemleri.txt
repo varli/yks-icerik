@@ -163,7 +163,7 @@
         <p>Ünite 18: Karışım Problemleri</p>
     </div>
 
-    <p>Birden fazla maddenin bir araya gelerek oluşturduğu homojen yapılara karışım denir. Karışım problemlerinde temel amaç, son durumda elde edilen yeni karışımın <strong>saf madde oranını (yüzdesini)</strong> bulmaktır. Çözüm kümesinin ana formülü şu şekildedir:</p>
+    <p>Birden fazla maddenin bir araya gelerek oluşturduğu yapılara karışım denir. Problemlerdeki karışımlar (tuzlu su, şekerli su gibi) homojen, yani her yerinde aynı özellikte kabul edilir. Karışım problemlerinde temel amaç, son durumda elde edilen yeni karışımın <strong>saf madde oranını (yüzdesini)</strong> bulmaktır. Çözümün ana formülü şu şekildedir:</p>
 
     <div class="math-block">
         <span class="math">\text{Karışım Oranı} = \frac{\text{Saf Madde Miktarı}}{\text{Toplam Karışım Miktarı}}</span>
@@ -183,7 +183,7 @@
         <tbody>
             <tr>
                 <td><strong>İki Karışımı Birleştirme</strong></td>
-                <td><span class="math">A \cdot \%x + B \cdot \%y = (A + B) \cdot \%son</span></td>
+                <td><span class="math">A \cdot \%x + B \cdot \%y = (A + B) \cdot \%\text{son}</span></td>
                 <td><span class="math">A</span> ve <span class="math">B</span> karışım miktarları; <span class="math">x</span> ve <span class="math">y</span> ise saf madde yüzdeleridir.</td>
             </tr>
             <tr>
@@ -194,7 +194,7 @@
             <tr>
                 <td><strong>Saf Su Ekleme / Buharlaştırma</strong></td>
                 <td>Eklemede suyun yüzdesi <strong>%0</strong> alınır. Buharlaştırmada araya <strong>eksi (-)</strong> konur.</td>
-                <td>Su eklemek saf madde (tuz/şeker vb.) miktarını değiştirmez, sadece toplam hacmi artırır. Bu yüzden yüzdesi sıfırdır.</td>
+                <td>Su eklemek saf madde (tuz/şeker vb.) miktarını değiştirmez, sadece toplam miktarı artırır. Bu yüzden yüzdesi sıfırdır.</td>
             </tr>
         </tbody>
     </table>
@@ -242,7 +242,7 @@
                 <li>İlk durum: <span class="math">200 \cdot 30</span></li>
                 <li>40 gram saf şeker ekleniyor (Şeker yüzdesi %100 alınır): <span class="math">+ 40 \cdot 100</span></li>
                 <li>60 gram saf su ekleniyor (Şeker yüzdesi %0 alınır): <span class="math">+ 60 \cdot 0</span></li>
-                <li>Son durumdaki toplam hacim: <span class="math">200 + 40 + 60 = 300</span> gram</li>
+                <li>Son durumdaki toplam miktar: <span class="math">200 + 40 + 60 = 300</span> gram</li>
             </ul>
             Formülü kuralım:
             <div class="math-block"><span class="math">200 \cdot 30 + 40 \cdot 100 + 60 \cdot 0 = 300 \cdot x_{son}</span></div>
