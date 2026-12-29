@@ -11,321 +11,333 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Atmosfer ve İklim",
-      "question": "Atmosferde oranı en fazla olan gaz hangisidir?",
+      "question": "Yağış, rüzgâr, sis gibi hava olaylarının yalnızca troposferde görülmesinin temel nedeni aşağıdakilerden hangisidir?",
       "options": [
-        "Argon",
-        "Su buharı",
-        "Azot",
-        "Oksijen",
-        "Karbondioksit"
+        "Su buharının neredeyse tamamının burada bulunması",
+        "Ozon gazının en yoğun olduğu katman olması",
+        "Güneş'e en yakın katman olması",
+        "Radyo dalgalarını yansıtması",
+        "Yükseldikçe sıcaklığın sürekli artması"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Atmosferin yaklaşık %78'i azottan oluşur."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Hava olayları için su buharı gerekir; su buharının neredeyse tamamı troposferdedir."
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Atmosfer ve İklim",
-      "question": "Hava olaylarının büyük bölümü atmosferin hangi katmanında gerçekleşir?",
+      "question": "Aralarındaki uzaklık eşit olan beş merkez çiftinin basınç değerleri (mb) şöyledir:\nI: 1012 – 1008\nII: 1024 – 1002\nIII: 1015 – 1010\nIV: 1020 – 1008\nV: 1006 – 1000\nBuna göre rüzgâr hangi çift arasında en hızlı eser?",
       "options": [
-        "Troposfer",
-        "Stratosfer",
-        "Mezosfer",
-        "Termosfer",
-        "Ekzosfer"
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Su buharının büyük bölümü troposferde bulunduğu için hava olayları burada gerçekleşir."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Uzaklık eşitse rüzgârın hızını basınç farkı belirler. En büyük fark 22 mb ile II. çifttedir.",
+      "image": "gorseller/tytCografya/iklim-02.png",
+      "imageQuestion": "Tabloda, aralarındaki uzaklık eşit olan merkez çiftlerinin basınç değerleri verilmiştir. Rüzgâr hangi çift arasında en hızlı eser?"
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Atmosfer ve İklim",
-      "question": "Yükselti arttıkça troposferde sıcaklık genel olarak nasıl değişir?",
+      "question": "Aynı enlemde ve aynı yükseltide bulunan iki kentten deniz kıyısındakinde kışlar ılık, denizden uzak olanında kışlar soğuk geçmektedir.\nBu farkın temel nedeni aşağıdakilerden hangisidir?",
       "options": [
-        "Değişmez",
-        "Önce artar sonra azalır",
-        "Sürekli 0 °C kalır",
-        "Azalır",
-        "Artar"
+        "Güneş ışınlarının farklı açılarla gelmesi",
+        "Yükseltinin sıcaklığı azaltması",
+        "Gündüz sürelerinin farklı olması",
+        "Çizgisel hızın değişmesi",
+        "Denizlerin karalardan daha yavaş ısınıp soğuması"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Troposferde yükseldikçe sıcaklık genel olarak azalır."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Enlem ve yükselti aynıdır. Deniz geç soğuduğu için kıyıda kışlar ılık geçer."
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "Atmosfer ve İklim",
-      "question": "Bir yerde kısa süre içinde değişebilen atmosfer koşullarına ne denir?",
+      "question": "Bir merkezde ocak ayı ortalama sıcaklığı 9 °C, temmuz ayı ortalama sıcaklığı 28 °C'dir. Yağışların çoğu kışın düşmekte, yazlar kurak geçmektedir.\nBu merkezde hangi iklim görülür?",
       "options": [
-        "Jeolojik yapı",
-        "Hava durumu",
-        "İklim",
-        "Bitki örtüsü",
-        "Basınç kuşağı"
+        "Muson iklimi",
+        "Ekvatoral iklim",
+        "Sert karasal iklim",
+        "Akdeniz iklimi",
+        "Okyanusal iklim"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Hava durumu dar alanlarda ve kısa sürelerde etkili atmosfer koşullarıdır."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Kışların ılık ve yağışlı, yazların sıcak ve kurak geçmesi Akdeniz ikliminin özelliğidir.",
+      "image": "gorseller/tytCografya/iklim-04.png",
+      "imageQuestion": "Sıcaklık ve yağış grafiği verilen merkezde hangi iklim görülür?"
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "Atmosfer ve İklim",
-      "question": "Geniş bir alanda uzun yıllar boyunca gözlenen ortalama hava koşullarına ne denir?",
+      "question": "Doğu Karadeniz'de denizden gelen nemli hava, kıyıya paralel dağların yamacı boyunca yükselir, soğur ve yağış bırakır.\nBu yağış türü aşağıdakilerden hangisidir?",
       "options": [
-        "Hava durumu",
-        "Nem",
-        "Cephe",
-        "Rüzgâr",
-        "İklim"
+        "Konveksiyonel (yükselim) yağış",
+        "Orografik (yamaç) yağış",
+        "Cephesel (frontal) yağış",
+        "Çiy",
+        "Kırağı"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "İklim uzun yılların ortalama atmosfer koşullarını ifade eder."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Nemli havanın dağ yamacında yükselmesiyle oluşan yağışa orografik yağış denir."
     },
     {
       "id": 6,
       "difficulty": "easy",
       "category": "Atmosfer ve İklim",
-      "question": "Rüzgârın temel oluşum nedeni nedir?",
+      "question": "Sıcaklık her 200 metrede yaklaşık 1 °C azalmaktadır.\n200 metre yükseltideki K kentinde sıcaklık 20 °C ise yalnızca yükseltinin etkisi dikkate alındığında 1800 metredeki L kentinde sıcaklık kaç °C olur?",
       "options": [
-        "Nüfus yoğunluğu",
-        "Bitki türü",
-        "Basınç farkı",
-        "Boylam farkı",
-        "Toprak türü"
+        "4",
+        "8",
+        "12",
+        "16",
+        "28"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Hava yüksek basınçtan alçak basınca hareket eder; bu hareket rüzgârı oluşturur."
+      "solution": "Yükselti farkı 1600 m'dir: 1600 ÷ 200 = 8 °C azalır. 20 − 8 = 12."
     },
     {
       "id": 7,
       "difficulty": "medium",
       "category": "Atmosfer ve İklim",
-      "question": "Denizden karaya doğru esen gündüz melteminin oluşmasında hangisi etkilidir?",
+      "question": "Kapalı bir odada havadaki su buharı miktarı değişmeden sıcaklık 15 °C'den 25 °C'ye çıkarılmıştır.\nOdanın havasıyla ilgili aşağıdakilerden hangisi doğrudur?",
       "options": [
-        "Kara ve denizin farklı ısınması",
-        "Dünya'nın yıllık hareketi",
-        "Gelgit",
-        "Levha hareketleri",
-        "Akarsu aşındırması"
+        "Mutlak nem artmıştır.",
+        "Hava doymuş hâle gelmiştir.",
+        "Maksimum nem azalmıştır.",
+        "Yoğunlaşma başlamıştır.",
+        "Bağıl nem azalmıştır."
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Karalar gündüz denizlerden daha hızlı ısındığı için yerel basınç farkı oluşur."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Isınan hava daha çok nem taşıyabilir (maksimum nem artar). Su buharı aynı kaldığı için bağıl nem azalır."
     },
     {
       "id": 8,
       "difficulty": "medium",
       "category": "Atmosfer ve İklim",
-      "question": "Bağıl nem %100'e ulaştığında aşağıdakilerden hangisi gerçekleşebilir?",
+      "question": "Bir bölgede havanın mutlak nemi 12 g/m³, aynı sıcaklıkta taşıyabileceği en fazla nem 30 g/m³'tür.\nBu havanın bağıl nemi yüzde kaçtır?",
       "options": [
-        "Basıncın sıfırlanması",
-        "Rüzgârın tamamen durması",
-        "Güneş ışınlarının dikleşmesi",
-        "Yoğuşma",
-        "Buharlaşmanın sınırsız artması"
+        "%18",
+        "%25",
+        "%36",
+        "%40",
+        "%60"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Hava doyma noktasına ulaştığında yoğuşma başlayabilir."
+      "solution": "Bağıl nem = 12 ÷ 30 × 100 = %40."
     },
     {
       "id": 9,
       "difficulty": "medium",
       "category": "Atmosfer ve İklim",
-      "question": "Ekvator çevresinde yıl boyunca sıcaklığın yüksek olmasının temel nedeni nedir?",
+      "question": "Nemli bir hava kütlesi, deniz seviyesindeki K noktasında 20 °C iken 2000 metrelik bir dağı aşıp öbür yamaçta yine deniz seviyesindeki L noktasına inmektedir. Hava yükselirken her 100 metrede 0,5 °C soğumakta, alçalırken her 100 metrede 1 °C ısınmaktadır.\nL noktasında havanın sıcaklığı kaç °C olur?",
       "options": [
-        "Gece süresinin sürekli uzun olması",
-        "Güneş ışınlarının büyük açılarla gelmesi",
-        "Yükseltinin fazla olması",
-        "Kutup rüzgârları",
-        "Denizlerin az olması"
+        "10",
+        "20",
+        "30",
+        "35",
+        "40"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Ekvator çevresi yıl boyunca Güneş ışınlarını büyük açılarla alır."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Zirvede 20 − 20 × 0,5 = 10 °C olur. İnerken 20 × 1 = 20 °C ısınır: 10 + 20 = 30 °C. Bu sıcak ve kuru rüzgâr föndür.",
+      "image": "gorseller/tytCografya/iklim-09.png",
+      "imageQuestion": "Şekilde K'den L'ye doğru dağı aşan bir hava kütlesi gösterilmiştir. L noktasında havanın sıcaklığı kaç °C olur?"
     },
     {
       "id": 10,
       "difficulty": "medium",
       "category": "Atmosfer ve İklim",
-      "question": "Karasal iklimlerde yıllık sıcaklık farkının fazla olmasının temel nedeni nedir?",
+      "question": "Gece meltemi karadan denize doğru eser.\nBuna göre gece meltemi eserken,\nI. kara, denizden daha çok soğumuştur,\nII. yüksek basınç kara üzerindedir,\nIII. deniz yüzeyi karadan daha soğuktur\nifadelerinden hangileri doğrudur?",
       "options": [
-        "Ekvatora yakınlık",
-        "Sürekli bulutluluk",
-        "Akarsu fazlalığı",
-        "Bitki örtüsünün gür olması",
-        "Deniz etkisinden uzaklık"
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Denizlerin sıcaklığı dengeleme etkisinden uzak alanlarda sıcaklık farkları büyür."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Gece kara hızla soğur ve yüksek basınç alanı olur. Rüzgâr, daha sıcak kalan denizdeki alçak basınca doğru eser.",
+      "image": "gorseller/tytCografya/iklim-10.png",
+      "imageQuestion": "Şekildeki meltem eserken,\nI. kara, denizden daha çok soğumuştur,\nII. yüksek basınç kara üzerindedir,\nIII. deniz yüzeyi karadan daha soğuktur\nifadelerinden hangileri doğrudur?"
     },
     {
       "id": 11,
       "difficulty": "medium",
       "category": "Atmosfer ve İklim",
-      "question": "Atmosferin yaklaşık %78'i azottan oluşur. Bu bilgi dikkate alındığında doğru kavram/sonuç hangisidir?",
+      "question": "Güney ve Güneydoğu Asya'da yazlar çok yağışlı, kışlar kurak geçer.\nBu yağış düzenini oluşturan rüzgârların temel nedeni aşağıdakilerden hangisidir?",
       "options": [
-        "Argon",
-        "Su buharı",
-        "Azot",
-        "Oksijen",
-        "Karbondioksit"
+        "Kara ile denizin mevsimlere göre farklı ısınması",
+        "Dünya'nın yörüngesinin elips olması",
+        "Dağların kıyıya dik uzanması",
+        "Okyanus akıntılarının yön değiştirmemesi",
+        "Gündüz ile gece arasındaki basınç farkı"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Atmosferin yaklaşık %78'i azottan oluşur."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Yazın ısınan kara alçak basınç alanı olur, okyanustan nemli muson rüzgârı eser. Kışın durum tersine döner."
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Atmosfer ve İklim",
-      "question": "Su buharının büyük bölümü troposferde bulunduğu için hava olayları burada gerçekleşir. Verilen açıklamanın karşılığı aşağıdakilerden hangisidir?",
+      "question": "Yaklaşık aynı enlemde yer alan Iğdır ile Erzurum'dan Iğdır'da yazlar daha sıcak, kışlar daha ılımandır; Iğdır'da pamuk bile yetiştirilebilir.\nBu farkın temel nedeni aşağıdakilerden hangisidir?",
       "options": [
-        "Troposfer",
-        "Stratosfer",
-        "Mezosfer",
-        "Termosfer",
-        "Ekzosfer"
+        "Yükselti",
+        "Boylam",
+        "Günlük hareket",
+        "Okyanus akıntıları",
+        "Gündüz süresi"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Su buharının büyük bölümü troposferde bulunduğu için hava olayları burada gerçekleşir."
+      "solution": "Iğdır Ovası yaklaşık 850 m, Erzurum yaklaşık 1900 m yükseltidedir. Yükselti az olduğu için Iğdır daha sıcaktır."
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Atmosfer ve İklim",
-      "question": "Troposferde yükseldikçe sıcaklık genel olarak azalır. Bu bilgi dikkate alındığında doğru kavram/sonuç hangisidir?",
+      "question": "Bir merkezin ocak ayı ortalama sıcaklığı −9 °C, temmuz ayı ortalama sıcaklığı 20 °C'dir. En çok yağış mayıs ayında düşmekte, yıllık toplam yağış 450 mm dolayında kalmaktadır.\nBu merkez için aşağıdakilerden hangisi söylenemez?",
       "options": [
-        "Değişmez",
-        "Önce artar sonra azalır",
-        "Sürekli 0 °C kalır",
-        "Azalır",
-        "Artar"
+        "Kışları kar yağışı görülür.",
+        "Yıllık sıcaklık farkı fazladır.",
+        "En yağışlı mevsim ilkbahardır.",
+        "Deniz etkisi belirgindir.",
+        "Yıllık yağış miktarı azdır."
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Troposferde yükseldikçe sıcaklık genel olarak azalır."
+      "solution": "Yıllık sıcaklık farkı 29 °C'dir; bu, denizden uzak karasal bir merkezi gösterir.",
+      "image": "gorseller/tytCografya/iklim-13.png",
+      "imageQuestion": "Sıcaklık ve yağış grafiği verilen merkez için aşağıdakilerden hangisi söylenemez?"
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Atmosfer ve İklim",
-      "question": "Hava durumu dar alanlarda ve kısa sürelerde etkili atmosfer koşullarıdır. Verilen açıklamanın karşılığı aşağıdakilerden hangisidir?",
+      "question": "Ekvatoral iklim bölgesiyle ilgili,\nI. Yıllık sıcaklık farkı azdır.\nII. Yağışlar genellikle yükselim (konveksiyonel) türündedir.\nIII. Doğal bitki örtüsü geniş yapraklı yağmur ormanlarıdır.\nyargılarından hangileri doğrudur?",
       "options": [
-        "Jeolojik yapı",
-        "Hava durumu",
-        "İklim",
-        "Bitki örtüsü",
-        "Basınç kuşağı"
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Hava durumu dar alanlarda ve kısa sürelerde etkili atmosfer koşullarıdır."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Güneş ışınları yıl boyunca dik ve dike yakın gelir: sıcaklık değişmez, ısınan hava yükselip yağış bırakır, yağmur ormanları yetişir."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Atmosfer ve İklim",
-      "question": "İklim uzun yılların ortalama atmosfer koşullarını ifade eder. Bu bilgi dikkate alındığında doğru kavram/sonuç hangisidir?",
+      "question": "1600 metre yükseltideki bir kentin gerçek sıcaklık ortalaması 10 °C'dir. Sıcaklık her 200 metrede 1 °C değişmektedir.\nBu kentin deniz seviyesine indirgenmiş sıcaklığı kaç °C'dir?",
       "options": [
-        "Hava durumu",
-        "Nem",
-        "Cephe",
-        "Rüzgâr",
-        "İklim"
+        "2",
+        "6",
+        "14",
+        "18",
+        "26"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "İklim uzun yılların ortalama atmosfer koşullarını ifade eder."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "1600 ÷ 200 = 8 °C eklenir: 10 + 8 = 18 °C."
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Atmosfer ve İklim",
-      "question": "Hava yüksek basınçtan alçak basınca hareket eder; bu hareket rüzgârı oluşturur. Verilen açıklamanın karşılığı aşağıdakilerden hangisidir?",
+      "question": "Aynı gün K kentinde sıcaklık 18 °C ile 24 °C arasında, L kentinde ise 8 °C ile 30 °C arasında değişmiştir.\nYalnızca bu bilgiye göre L kenti için aşağıdakilerden hangisi beklenir?",
       "options": [
-        "Nüfus yoğunluğu",
-        "Bitki türü",
-        "Basınç farkı",
-        "Boylam farkı",
-        "Toprak türü"
+        "Deniz kıyısında yer alması",
+        "Havadaki nem miktarının az olması",
+        "Gökyüzünün gün boyu bulutlu olması",
+        "Bitki örtüsünün gür olması",
+        "Gece ile gündüzün eşit olması"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Hava yüksek basınçtan alçak basınca hareket eder; bu hareket rüzgârı oluşturur."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Nem, ısı kaybını yavaşlatır. Günlük sıcaklık farkının 22 °C olması L'nin havasının kuru olduğunu gösterir."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Atmosfer ve İklim",
-      "question": "Karalar gündüz denizlerden daha hızlı ısındığı için yerel basınç farkı oluşur. Bu bilgi dikkate alındığında doğru kavram/sonuç hangisidir?",
+      "question": "Üç merkezin ocak ve temmuz sıcaklık ortalamaları ile yıllık yağışları şöyledir:\nI: 26 °C – 27 °C – 2200 mm\nII: 10 °C – 28 °C – 900 mm\nIII: −28 °C – 6 °C – 220 mm\nBu merkezlerde görülen iklimler sırasıyla aşağıdakilerin hangisinde verilmiştir?",
       "options": [
-        "Kara ve denizin farklı ısınması",
-        "Dünya'nın yıllık hareketi",
-        "Gelgit",
-        "Levha hareketleri",
-        "Akarsu aşındırması"
+        "Ekvatoral – Akdeniz – Tundra",
+        "Muson – Karasal – Kutup",
+        "Çöl – Akdeniz – Karasal",
+        "Ekvatoral – Okyanusal – Çöl",
+        "Savan – Karasal – Tundra"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Karalar gündüz denizlerden daha hızlı ısındığı için yerel basınç farkı oluşur."
+      "solution": "I'de sıcaklık hep yüksek ve yağış bol (Ekvatoral), II'de kış ılık yaz sıcak (Akdeniz), III'te en sıcak ay 10 °C'nin altında (Tundra).",
+      "image": "gorseller/tytCografya/iklim-17.png",
+      "imageQuestion": "Tabloda değerleri verilen I, II ve III numaralı merkezlerde görülen iklimler sırasıyla hangisidir?"
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Atmosfer ve İklim",
-      "question": "Hava doyma noktasına ulaştığında yoğuşma başlayabilir. Verilen açıklamanın karşılığı aşağıdakilerden hangisidir?",
+      "question": "Toros Dağları'nın güneye bakan yamaçlarında ağaçların yetişebildiği en üst sınır, kuzeye bakan yamaçlardakinden daha yüksektir.\nBu farkı oluşturan etken aşağıdakilerden hangisidir?",
       "options": [
-        "Basıncın sıfırlanması",
-        "Rüzgârın tamamen durması",
-        "Güneş ışınlarının dikleşmesi",
-        "Yoğuşma",
-        "Buharlaşmanın sınırsız artması"
+        "Karasallık",
+        "Okyanus akıntısı",
+        "Boylam",
+        "Günlük basınç farkı",
+        "Bakı"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Hava doyma noktasına ulaştığında yoğuşma başlayabilir."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Bakı, yamacın Güneş'e göre konumudur. Kuzey Yarım Küre'de güneye bakan yamaçlar daha çok ısınır."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Atmosfer ve İklim",
-      "question": "Ekvator çevresi yıl boyunca Güneş ışınlarını büyük açılarla alır. Bu bilgi dikkate alındığında doğru kavram/sonuç hangisidir?",
+      "question": "Kuzey Yarım Küre'de 30° enlemlerindeki yüksek basınçtan 60° enlemlerindeki alçak basınca doğru esen sürekli rüzgârlar, Dünya'nın günlük hareketi nedeniyle sağa sapar.\nBu rüzgârlar hangi yönden eser?",
       "options": [
-        "Gece süresinin sürekli uzun olması",
-        "Güneş ışınlarının büyük açılarla gelmesi",
-        "Yükseltinin fazla olması",
-        "Kutup rüzgârları",
-        "Denizlerin az olması"
+        "Kuzeydoğu",
+        "Güneybatı",
+        "Güneydoğu",
+        "Kuzeybatı",
+        "Kuzey"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Ekvator çevresi yıl boyunca Güneş ışınlarını büyük açılarla alır."
+      "solution": "Güneyden kuzeye giden hava sağa (doğuya) sapınca güneybatıdan kuzeydoğuya eser. Bunlar batı rüzgârlarıdır."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Atmosfer ve İklim",
-      "question": "Denizlerin sıcaklığı dengeleme etkisinden uzak alanlarda sıcaklık farkları büyür. Verilen açıklamanın karşılığı aşağıdakilerden hangisidir?",
+      "question": "Deniz kıyısından yüksek bir dağın zirvesine tırmanan bir dağcı yükseldikçe,\nI. hava basıncının azaldığını,\nII. sıcaklığın genel olarak düştüğünü,\nIII. havadaki su buharının arttığını\nölçümlerinden hangilerini yapar?",
       "options": [
-        "Ekvatora yakınlık",
-        "Sürekli bulutluluk",
-        "Akarsu fazlalığı",
-        "Bitki örtüsünün gür olması",
-        "Deniz etkisinden uzaklık"
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Denizlerin sıcaklığı dengeleme etkisinden uzak alanlarda sıcaklık farkları büyür."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Yükseldikçe hava seyrekleşir ve basınç düşer, sıcaklık azalır. Su buharı ise alt katmanlarda toplandığı için azalır."
     }
   ]
 }

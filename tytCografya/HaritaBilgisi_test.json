@@ -11,321 +11,335 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Harita Bilgisi",
-      "question": "Yeryüzünün tamamının veya bir bölümünün kuş bakışı görünüşünün belirli oranda küçültülerek düzleme aktarılmasına ne denir?",
+      "question": "1/500 000 ölçekli bir haritada iki kent arasındaki kuş uçuşu uzaklık 6 cm'dir.\nBu iki kent arasındaki gerçek uzaklık kaç km'dir?",
       "options": [
-        "Fotoğraf",
-        "Grafik",
-        "Harita",
-        "Kroki",
-        "Profil"
+        "5",
+        "30",
+        "60",
+        "300",
+        "3000"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Harita kuş bakışı görünümün ölçekli olarak düzleme aktarılmasıdır."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "1 cm 5 km'yi gösterir: 6 × 5 = 30 km."
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Harita Bilgisi",
-      "question": "Haritalardaki küçültme oranına ne ad verilir?",
+      "question": "Gerçekte 45 km olan bir uzaklık, haritada 9 cm ile gösterilmiştir.\nBu haritanın ölçeği aşağıdakilerden hangisidir?",
       "options": [
-        "Ölçek",
-        "Lejant",
-        "İzohips",
-        "Projeksiyon",
-        "Koordinat"
+        "1/50 000",
+        "1/90 000",
+        "1/250 000",
+        "1/500 000",
+        "1/5 000 000"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Ölçek haritadaki uzunluğun gerçek uzunluğa oranını gösterir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "45 ÷ 9 = 5 km. 1 cm 5 km'yi gösterdiğine göre ölçek 1/500 000'dir."
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Harita Bilgisi",
-      "question": "1/100.000 ölçekli haritada 1 cm gerçekte kaç kilometredir?",
+      "question": "Kuzey Kutbu çevresindeki buz örtüsünü en az bozulmayla gösteren bir harita çizilmek istenmektedir.\nBu harita için en uygun projeksiyon hangisidir?",
       "options": [
-        "10 km",
-        "100 km",
-        "1000 km",
-        "1 km",
-        "100 m"
+        "Silindirik projeksiyon",
+        "Düzlem (ufki) projeksiyon",
+        "Konik projeksiyon",
+        "Kabartma yöntemi",
+        "Tarama yöntemi"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "100.000 cm = 1 km olduğundan haritada 1 cm gerçekte 1 km'dir."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Düzlem projeksiyon kutup noktasına değecek biçimde uygulanır; bozulma kutup çevresinde en azdır."
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "Harita Bilgisi",
-      "question": "1/500.000 ölçekli haritada 4 cm gösterilen uzaklık gerçekte kaç km'dir?",
+      "question": "Aşağıdaki alanların her biri aynı boyuttaki bir kâğıda, kâğıdı dolduracak biçimde çizilecektir.\nBuna göre hangisinin haritası en büyük ölçekli olur?",
       "options": [
-        "200 km",
-        "20 km",
-        "2 km",
-        "5 km",
-        "10 km"
+        "Bir mahalle",
+        "Marmara Bölgesi",
+        "Türkiye",
+        "Avrupa",
+        "Dünya"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "1 cm 5 km'yi gösterir; 4 cm = 20 km."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Gösterilen alan ne kadar küçükse küçültme oranı o kadar az, ölçek o kadar büyüktür."
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "Harita Bilgisi",
-      "question": "Büyük ölçekli haritaların özelliği hangisidir?",
+      "question": "Aşağıdakilerden hangisi izohipslerin (eş yükselti eğrilerinin) özelliklerinden biri değildir?",
       "options": [
-        "Geniş alan göstermeleri",
-        "Paydalarının büyük olması",
-        "Bozulmanın fazla olması",
-        "Ayrıntının az olması",
-        "Ayrıntıyı fazla göstermeleri"
+        "Aynı eğri üzerindeki noktaların yükseltisi eşittir.",
+        "Farklı yükseltideki eğriler birbirini keser.",
+        "Eğimin arttığı yerde eğriler sıklaşır.",
+        "Kıyı çizgisi 0 metre eğrisidir.",
+        "İç içe kapalı eğrilerden oluşurlar."
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Büyük ölçekli haritalar dar alanı daha ayrıntılı gösterir."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Bir nokta iki farklı yükseltide olamaz; bu nedenle izohipsler birbirini kesmez."
     },
     {
       "id": 6,
       "difficulty": "easy",
       "category": "Harita Bilgisi",
-      "question": "Haritada kullanılan işaret ve renklerin açıklandığı bölüme ne denir?",
+      "question": "Bir izohips haritasında K ve L tepeleri yan yanadır. İki tepenin arasında, tepelerden alçak, çevresindeki yamaçlardan yüksek bir M noktası bulunmaktadır.\nM noktasındaki yer şekli aşağıdakilerden hangisidir?",
       "options": [
-        "Profil",
-        "Meridyen",
-        "Lejant",
-        "Ölçek",
-        "Koordinat"
+        "Boyun",
+        "Sırt",
+        "Vadi",
+        "Delta",
+        "Çanak"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Lejant haritadaki sembollerin anlamlarını açıklar."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "İki tepe arasındaki alçak geçit alanına boyun denir.",
+      "image": "gorseller/tytCografya/harita-06.png",
+      "imageQuestion": "Şekildeki izohips haritasında K ve L birer tepedir. M ile gösterilen yer şekli aşağıdakilerden hangisidir?"
     },
     {
       "id": 7,
       "difficulty": "medium",
       "category": "Harita Bilgisi",
-      "question": "Eş yükselti eğrilerine ne ad verilir?",
+      "question": "Bir tepenin izohips haritasında eğriler arası uzaklık batıda 2 mm, kuzeyde ve güneyde 4 mm, doğuda 9 mm'dir.\nZirveye en az eğimli yoldan çıkmak isteyen bir dağcı hangi yönden tırmanmalıdır?",
       "options": [
-        "İzohips",
-        "İzobar",
-        "İzoterm",
-        "İzobat",
-        "İzohyet"
+        "Doğu",
+        "Batı",
+        "Kuzey",
+        "Güney",
+        "Kuzeybatı"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "İzohipsler deniz seviyesine göre aynı yükseltideki noktaları birleştirir."
+      "solution": "Eğrilerin seyrekleştiği yönde eğim azdır; en seyrek eğriler doğudadır.",
+      "image": "gorseller/tytCografya/harita-07.png",
+      "imageQuestion": "Şekilde bir tepenin izohips haritası verilmiştir (▲ zirve). Zirveye en az eğimli yoldan çıkmak isteyen bir dağcı hangi yönden tırmanmalıdır?"
     },
     {
       "id": 8,
       "difficulty": "medium",
       "category": "Harita Bilgisi",
-      "question": "İzohipslerin sık geçtiği bir yerde eğim nasıldır?",
+      "question": "Eş yükselti aralığı 50 metre olan bir ada haritasında kıyı çizgisinden sonraki 5. eğri üzerinde K, 2. eğri üzerinde L noktası bulunmaktadır.\nK ile L arasındaki yükselti farkı kaç metredir?",
       "options": [
-        "Sıfırdır",
-        "Her zaman negatiftir",
-        "Belirlenemez",
-        "Fazladır",
-        "Azdır"
+        "50",
+        "100",
+        "150",
+        "200",
+        "250"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Kısa yatay mesafede büyük yükselti değişimi olduğundan eğim fazladır."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "K'nin yükseltisi 5 × 50 = 250 m, L'nin yükseltisi 2 × 50 = 100 m'dir. Fark 150 m'dir.",
+      "image": "gorseller/tytCografya/harita-08.png",
+      "imageQuestion": "Şekildeki ada haritasında eş yükselti aralığı 50 metredir. K ile L arasındaki yükselti farkı kaç metredir?"
     },
     {
       "id": 9,
       "difficulty": "medium",
       "category": "Harita Bilgisi",
-      "question": "Bir haritanın ölçeğinin paydası küçüldükçe ölçek nasıl değişir?",
+      "question": "Beş yörenin gerçek alanı ve iz düşüm alanı km² olarak şöyledir:\nI: 1200 – 1150\nII: 900 – 780\nIII: 2400 – 2300\nIV: 650 – 640\nV: 3000 – 2850\nBuna göre hangi yöre en engebelidir?",
       "options": [
-        "Önce küçülür sonra büyür",
-        "Büyür",
-        "Küçülür",
-        "Değişmez",
-        "Sıfır olur"
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Kesir ölçekte payda küçüldükçe harita ölçeği büyür."
+      "solution": "Gerçek alanın iz düşüm alanına oranı en büyük olan yöre en engebelidir: 900/780 ≈ 1,15. Diğerlerinde bu oran 1,06'yı geçmez.",
+      "image": "gorseller/tytCografya/harita-09.png",
+      "imageQuestion": "Tabloda beş yörenin gerçek alanı ve iz düşüm alanı verilmiştir. Hangi yöre en engebelidir?"
     },
     {
       "id": 10,
       "difficulty": "medium",
       "category": "Harita Bilgisi",
-      "question": "Haritalarda Dünya'nın küresel yüzeyini düzleme aktarırken oluşan bozulmaları azaltmak için kullanılan yöntemlere ne denir?",
+      "question": "Aynı büyüklükteki kâğıtlara çizilen iki haritadan birinin ölçeği 1/100 000, diğerinin 1/2 000 000'dur.\n1/100 000 ölçekli harita için,\nI. ayrıntısı daha fazladır,\nII. bozulma daha azdır,\nIII. gösterdiği gerçek alan daha dardır\nifadelerinden hangileri doğrudur?",
       "options": [
-        "Lejant",
-        "Ölçek",
-        "İzohips",
-        "Tarama",
-        "Projeksiyon"
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Projeksiyon yöntemleri küresel yüzeyin düzleme aktarılmasındaki bozulmaları yönetmek için kullanılır."
+      "solution": "Paydası küçük olan harita büyük ölçeklidir: ayrıntı fazla, bozulma az, gösterilen alan dardır."
     },
     {
       "id": 11,
       "difficulty": "medium",
       "category": "Harita Bilgisi",
-      "question": "Harita kuş bakışı görünümün ölçekli olarak düzleme aktarılmasıdır. Bu bilgi dikkate alındığında doğru kavram/sonuç hangisidir?",
+      "question": "İzohipsler akarsu vadilerinden geçerken V harfine benzer girintiler yapar ve bu girintilerin sivri ucu yükseltinin arttığı yönü gösterir.\nBir haritada akarsu boyunca bu sivri uçlar kuzeyi gösterdiğine göre akarsu hangi yöne doğru akmaktadır?",
       "options": [
-        "Fotoğraf",
-        "Grafik",
-        "Harita",
-        "Kroki",
-        "Profil"
+        "Güney",
+        "Kuzey",
+        "Doğu",
+        "Batı",
+        "Kuzeydoğu"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Harita kuş bakışı görünümün ölçekli olarak düzleme aktarılmasıdır."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Sivri uçlar yüksek tarafı, yani kaynağı gösterir. Kaynak kuzeyde olduğuna göre akarsu güneye akar.",
+      "image": "gorseller/tytCografya/harita-11.png",
+      "imageQuestion": "Şekilde bir akarsu vadisinden geçen izohipsler verilmiştir. Buna göre akarsu hangi yöne doğru akmaktadır?"
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Harita Bilgisi",
-      "question": "Ölçek haritadaki uzunluğun gerçek uzunluğa oranını gösterir. Verilen açıklamanın karşılığı aşağıdakilerden hangisidir?",
+      "question": "Bir izohips haritasında iç içe kapalı eğrilerin en içteki bölümünde, P noktasına yönelmiş içe dönük oklar bulunmaktadır.\nBu oklar P çevresinde hangi yer şeklinin bulunduğunu gösterir?",
       "options": [
-        "Ölçek",
-        "Lejant",
-        "İzohips",
-        "Projeksiyon",
-        "Koordinat"
+        "Doruk",
+        "Boyun",
+        "Sırt",
+        "Yalıyar",
+        "Çukurluk"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Ölçek haritadaki uzunluğun gerçek uzunluğa oranını gösterir."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "İzohipslerde içe dönük oklar, çevresine göre alçakta kalan çukur alanı gösterir.",
+      "image": "gorseller/tytCografya/harita-12.png",
+      "imageQuestion": "Şekildeki izohips haritasında P noktasına yönelmiş oklar hangi yer şeklini gösterir?"
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Harita Bilgisi",
-      "question": "100.000 cm = 1 km olduğundan haritada 1 cm gerçekte 1 km'dir. Bu bilgi dikkate alındığında doğru kavram/sonuç hangisidir?",
+      "question": "Bir kıyı haritasında izohipsler deniz kenarında birbirine çok yaklaşmış, eş derinlik eğrileri de kıyıya yakın yerde sıklaşmıştır.\nBu kıyıyla ilgili,\nI. Yalıyar (falez) bulunabilir.\nII. Deniz kıyıdan itibaren hızla derinleşir.\nIII. Geniş bir delta ovası vardır.\nyargılarından hangilerine ulaşılabilir?",
       "options": [
-        "10 km",
-        "100 km",
-        "1000 km",
-        "1 km",
-        "100 m"
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "100.000 cm = 1 km olduğundan haritada 1 cm gerçekte 1 km'dir."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Eğrilerin sıklaşması karada dikliği, denizde hızlı derinleşmeyi gösterir. Delta ovası düz ve sığ kıyılarda oluşur."
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Harita Bilgisi",
-      "question": "1 cm 5 km'yi gösterir; 4 cm = 20 km. Verilen açıklamanın karşılığı aşağıdakilerden hangisidir?",
+      "question": "Aynı göl, 1/200 000 ve 1/800 000 ölçekli iki haritada gösterilmiştir.\nGölün büyük ölçekli haritada kapladığı alan, küçük ölçekli haritada kapladığı alanın kaç katıdır?",
       "options": [
-        "200 km",
-        "20 km",
-        "2 km",
-        "5 km",
-        "10 km"
+        "2",
+        "4",
+        "8",
+        "16",
+        "32"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "1 cm 5 km'yi gösterir; 4 cm = 20 km."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Uzunluklar 800 000 ÷ 200 000 = 4 kat, alanlar 4 × 4 = 16 kattır."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Harita Bilgisi",
-      "question": "Büyük ölçekli haritalar dar alanı daha ayrıntılı gösterir. Bu bilgi dikkate alındığında doğru kavram/sonuç hangisidir?",
+      "question": "1/400 000 ölçekli bir haritada 5 cm² yer kaplayan ormanın gerçek iz düşüm alanı kaç km²'dir?",
       "options": [
-        "Geniş alan göstermeleri",
-        "Paydalarının büyük olması",
-        "Bozulmanın fazla olması",
-        "Ayrıntının az olması",
-        "Ayrıntıyı fazla göstermeleri"
+        "20",
+        "40",
+        "80",
+        "160",
+        "800"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Büyük ölçekli haritalar dar alanı daha ayrıntılı gösterir."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "1 cm 4 km'yi, 1 cm² 16 km²'yi gösterir: 5 × 16 = 80 km²."
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Harita Bilgisi",
-      "question": "Lejant haritadaki sembollerin anlamlarını açıklar. Verilen açıklamanın karşılığı aşağıdakilerden hangisidir?",
+      "question": "İki kent arasındaki uzaklık 1/300 000 ölçekli haritada 8 cm, başka bir haritada ise 6 cm'dir.\nİkinci haritanın ölçeği aşağıdakilerden hangisidir?",
       "options": [
-        "Profil",
-        "Meridyen",
-        "Lejant",
-        "Ölçek",
-        "Koordinat"
+        "1/225 000",
+        "1/250 000",
+        "1/350 000",
+        "1/400 000",
+        "1/600 000"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Lejant haritadaki sembollerin anlamlarını açıklar."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Gerçek uzaklık 8 × 3 = 24 km'dir. 24 ÷ 6 = 4 km olduğundan ölçek 1/400 000'dir."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Harita Bilgisi",
-      "question": "İzohipsler deniz seviyesine göre aynı yükseltideki noktaları birleştirir. Bu bilgi dikkate alındığında doğru kavram/sonuç hangisidir?",
+      "question": "Bir haritanın çizgi ölçeğinde her bölme 2 cm uzunluğundadır ve 10 km'yi göstermektedir.\nBu haritanın kesir ölçeği aşağıdakilerden hangisidir?",
       "options": [
-        "İzohips",
-        "İzobar",
-        "İzoterm",
-        "İzobat",
-        "İzohyet"
+        "1/100 000",
+        "1/200 000",
+        "1/500 000",
+        "1/1 000 000",
+        "1/2 000 000"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "İzohipsler deniz seviyesine göre aynı yükseltideki noktaları birleştirir."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "2 cm 10 km'yi gösterirse 1 cm 5 km'yi gösterir: 1/500 000.",
+      "image": "gorseller/tytCografya/harita-17.png",
+      "imageQuestion": "Şekildeki çizgi ölçeğin kesir ölçek karşılığı aşağıdakilerden hangisidir?"
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Harita Bilgisi",
-      "question": "Kısa yatay mesafede büyük yükselti değişimi olduğundan eğim fazladır. Verilen açıklamanın karşılığı aşağıdakilerden hangisidir?",
+      "question": "1/50 000 ölçekli bir haritada K ile L noktaları arası 3 cm, yükselti farkı ise 300 metredir.\nBu iki nokta arasındaki eğim yüzde kaçtır?",
       "options": [
-        "Sıfırdır",
-        "Her zaman negatiftir",
-        "Belirlenemez",
-        "Fazladır",
-        "Azdır"
+        "%5",
+        "%10",
+        "%15",
+        "%20",
+        "%30"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Kısa yatay mesafede büyük yükselti değişimi olduğundan eğim fazladır."
+      "solution": "Yatay uzaklık 3 × 500 = 1500 m'dir. Eğim = 300 ÷ 1500 × 100 = %20."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Harita Bilgisi",
-      "question": "Kesir ölçekte payda küçüldükçe harita ölçeği büyür. Bu bilgi dikkate alındığında doğru kavram/sonuç hangisidir?",
+      "question": "Bir haritadaki tüm uzunluklar fotokopiyle iki katına çıkarılmıştır.\nYeni harita için,\nI. kesir ölçeğinin paydası büyümüştür,\nII. iki kent arasındaki harita uzunluğu artmıştır,\nIII. gösterilen gerçek alan değişmemiştir\nifadelerinden hangileri doğrudur?",
       "options": [
-        "Önce küçülür sonra büyür",
-        "Büyür",
-        "Küçülür",
-        "Değişmez",
-        "Sıfır olur"
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "II ve III"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Kesir ölçekte payda küçüldükçe harita ölçeği büyür."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Büyütülen haritanın ölçeği büyür, yani paydası küçülür. Harita uzunluğu iki katına çıkar, gösterilen yer ise aynıdır."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Harita Bilgisi",
-      "question": "Projeksiyon yöntemleri küresel yüzeyin düzleme aktarılmasındaki bozulmaları yönetmek için kullanılır. Verilen açıklamanın karşılığı aşağıdakilerden hangisidir?",
+      "question": "Silindirik projeksiyonla çizilmiş bazı dünya haritalarında Grönland, Afrika kadar büyük görünür. Oysa Afrika, Grönland'ın yaklaşık 14 katıdır.\nBu yanılgının nedeni aşağıdakilerden hangisidir?",
       "options": [
-        "Lejant",
-        "Ölçek",
-        "İzohips",
-        "Tarama",
-        "Projeksiyon"
+        "Grönland'ın buzullarla kaplı olması",
+        "Afrika'nın iki yarım kürede yer alması",
+        "Haritanın büyük ölçekli çizilmiş olması",
+        "Meridyenlerin kutuplarda birleşmesinin gösterilmesi",
+        "Bozulmanın Ekvator'dan kutuplara doğru artması"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Projeksiyon yöntemleri küresel yüzeyin düzleme aktarılmasındaki bozulmaları yönetmek için kullanılır."
+      "solution": "Silindirik projeksiyonda alanlar kutuplara doğru olduğundan büyük görünür."
     }
   ]
 }
