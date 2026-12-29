@@ -11,295 +11,119 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar",
-      "question": "Kapalı bir sistemde kimyasal tepkime sırasında toplam kütlenin değişmemesi hangi kanundur?",
+      "question": "Kapalı bir kapta 12 g karbon ile 32 g oksijen artansız tepkimeye girerek yalnızca CO₂ oluşturuyor.\nOluşan CO₂ kaç gramdır?",
       "options": [
-        "Boyle yasası",
-        "Kütlenin korunumu kanunu",
-        "Sabit oranlar kanunu",
-        "Katlı oranlar kanunu",
-        "Avogadro yasası"
+        "20",
+        "28",
+        "32",
+        "38",
+        "44"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Lavoisier'in kütlenin korunumu kanununa göre toplam kütle korunur."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Kütlenin korunumuna göre ürünün kütlesi girenlerin toplamıdır: 12 + 32 = 44 g."
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar",
-      "question": "Bir bileşiği oluşturan elementlerin kütlece sabit bir oranda birleşmesi hangi kanundur?",
+      "question": "MgO bileşiğinde kütlece birleşme oranı mMg/mO = 3/2'dir.\n12 g magnezyum ile en çok kaç gram oksijen birleşir?",
       "options": [
-        "Katlı oranlar",
-        "Gazların birleşen hacimleri",
-        "Avogadro yasası",
-        "Sabit oranlar kanunu",
-        "Kütlenin korunumu"
+        "4",
+        "6",
+        "8",
+        "18",
+        "20"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Proust'un sabit oranlar kanununa göre saf bileşiğin element oranı sabittir."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "12/mO = 3/2 ise mO = 8 g'dır."
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar",
-      "question": "İki element birden fazla bileşik oluşturduğunda, birinin sabit miktarıyla birleşen diğer element miktarları arasındaki basit tam sayılı ilişki hangi kanundur?",
+      "question": "X ve Y elementlerinden oluşan bir bileşikte kütlece birleşme oranı mX/mY = 7/3'tür.\n28 g X ile 15 g Y tepkimeye sokulduğunda en çok kaç gram bileşik oluşur?",
       "options": [
-        "Katlı oranlar kanunu",
-        "Sabit oranlar",
-        "Kütlenin korunumu",
-        "Charles yasası",
-        "Boyle yasası"
+        "30",
+        "35",
+        "40",
+        "43",
+        "50"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Dalton'un katlı oranlar kanunu birden fazla bileşikte basit tam sayılı kütle oranlarını açıklar."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "28 g X için 12 g Y gerekir. Y'nin 3 g'ı artar, 28 + 12 = 40 g bileşik oluşur."
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar",
-      "question": "Mol kavramı neyi ifade eder?",
+      "question": "Aşağıdaki bileşik çiftlerinden hangisi katlı oranlar yasasına uyar?",
       "options": [
-        "Hacmi",
-        "Yoğunluğu",
-        "Madde miktarını",
-        "Sıcaklığı",
-        "Basıncı"
+        "NO₂ – N₂O₄",
+        "H₂O – NaCl",
+        "CH₄ – C₂H₅OH",
+        "SO₂ – CO₂",
+        "CO – CO₂"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Mol SI'da madde miktarı birimidir."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Yasa, aynı iki elementten oluşan ve basit formülleri farklı bileşikler için geçerlidir. NO₂ ile N₂O₄'ün basit formülü aynıdır."
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar",
-      "question": "1 mol tanecik yaklaşık kaç tane tanecik içerir?",
+      "question": "X₂Y₃ ve XY bileşiklerinde aynı miktar Y ile birleşen X'in kütleleri arasındaki katlı oran (birincinin ikinciye oranı) kaçtır?",
       "options": [
-        "6,02×10²",
-        "3,01×10²³",
-        "1,00×10⁶",
-        "9,81×10²³",
-        "6,02×10²³"
+        "2/3",
+        "1/3",
+        "1/2",
+        "3/4",
+        "3/2"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Avogadro sayısı yaklaşık 6,02×10²³ mol⁻¹'dir."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Aynı miktar (3) Y için birincide 2 X, ikincide 3 X vardır: 2/3."
     },
     {
       "id": 6,
       "difficulty": "easy",
       "category": "Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar",
-      "question": "Mol sayısı n, kütle m ve mol kütlesi M arasındaki ilişki hangisidir?",
+      "question": "Avogadro sayısı kadar tanecik içeren madde miktarına 1 mol denir.\n3,01·10²³ tane su molekülü kaç moldür? (NA = 6,02·10²³)",
       "options": [
-        "n=m−M",
-        "n=m/M",
-        "n=mM",
-        "n=M/m",
-        "n=m+M"
+        "0,25",
+        "0,5",
+        "1",
+        "2",
+        "3"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Mol sayısı kütlenin mol kütlesine bölünmesiyle bulunur."
+      "solution": "n = 3,01·10²³ / 6,02·10²³ = 0,5 mol."
     },
     {
       "id": 7,
       "difficulty": "medium",
       "category": "Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar",
-      "question": "Mol kütlesi 18 g/mol olan H₂O'nun 36 gramı kaç moldür?",
+      "question": "CaCO₃ bileşiğinin mol kütlesi kaç g/mol'dür? (Ca: 40, C: 12, O: 16)",
       "options": [
-        "1",
-        "18",
-        "36",
-        "2",
-        "0.5"
+        "68",
+        "84",
+        "92",
+        "100",
+        "116"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "n=36/18=2 moldür."
+      "solution": "40 + 12 + 3 × 16 = 100 g/mol."
     },
     {
       "id": 8,
       "difficulty": "medium",
       "category": "Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar",
-      "question": "Kimyasal denklem denkleştirilirken temel olarak hangi büyüklük korunur?",
-      "options": [
-        "Her elementin atom sayısı",
-        "Molekül sayısı mutlaka",
-        "Mol sayısı mutlaka",
-        "Hacim mutlaka",
-        "Basınç mutlaka"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Denklemin iki tarafında her elementin atom sayısı eşit olmalıdır."
-    },
-    {
-      "id": 9,
-      "difficulty": "medium",
-      "category": "Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar",
-      "question": "2H₂ + O₂ → 2H₂O denkleminde H₂'nin katsayısı kaçtır?",
-      "options": [
-        "4",
-        "6",
-        "2",
-        "1",
-        "3"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Denkleştirilmiş tepkimede H₂'nin katsayısı 2'dir."
-    },
-    {
-      "id": 10,
-      "difficulty": "medium",
-      "category": "Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar",
-      "question": "Bir tepkimede 10 g A ile 15 g B tamamen tepkimeye girip tek ürün oluşturuyorsa ürünün kütlesi kaç g olur?",
-      "options": [
-        "5",
-        "10",
-        "15",
-        "150",
-        "25"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Kütlenin korunumu gereği ürün kütlesi 10+15=25 g'dır."
-    },
-    {
-      "id": 11,
-      "difficulty": "medium",
-      "category": "Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar",
-      "question": "10 g kalsiyum karbonat tamamen ayrışınca 5,6 g CaO kalıyor. Açığa çıkan CO₂ kaç gramdır?",
-      "options": [
-        "5,6",
-        "4,4",
-        "15,6",
-        "10",
-        "1,8"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Toplam kütle korunur: 10 − 5,6 = 4,4 g."
-    },
-    {
-      "id": 12,
-      "difficulty": "medium",
-      "category": "Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar",
-      "question": "Suda hidrojenin oksijene kütlece oranı 1/8'dir. 4 g hidrojen kaç g oksijenle birleşir?",
-      "options": [
-        "8",
-        "16",
-        "36",
-        "32",
-        "2"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Oran sabittir: 4×8 = 32 g oksijen gerekir."
-    },
-    {
-      "id": 13,
-      "difficulty": "medium",
-      "category": "Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar",
-      "question": "NO ve NO₂ bileşiklerinde aynı miktar azotla birleşen oksijen kütleleri arasındaki oran hangisidir?",
-      "options": [
-        "1/2",
-        "1/3",
-        "2/3",
-        "3/4",
-        "1/4"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Aynı sayıda N atomuna birinci bileşikte 1, ikincide 2 O atomu düşer."
-    },
-    {
-      "id": 14,
-      "difficulty": "medium",
-      "category": "Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar",
-      "question": "0,5 mol su molekülünde kaç mol atom bulunur?",
-      "options": [
-        "0,5",
-        "3",
-        "1,5",
-        "1",
-        "6"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Bir su molekülünde 3 atom vardır: 0,5×3 = 1,5 mol."
-    },
-    {
-      "id": 15,
-      "difficulty": "hard",
-      "category": "Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar",
-      "question": "3,01×10²³ tane CO₂ molekülü kaç moldür? (Avogadro sayısı: 6,02×10²³)",
-      "options": [
-        "1",
-        "2",
-        "3",
-        "0,25",
-        "0,5"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "n = 3,01×10²³ / 6,02×10²³ = 0,5 mol."
-    },
-    {
-      "id": 16,
-      "difficulty": "hard",
-      "category": "Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar",
-      "question": "CaCO₃ bileşiğinin mol kütlesi kaç g/mol'dür? (Ca: 40, C: 12, O: 16)",
-      "options": [
-        "68",
-        "100",
-        "84",
-        "120",
-        "56"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "40 + 12 + 3×16 = 100 g/mol."
-    },
-    {
-      "id": 17,
-      "difficulty": "hard",
-      "category": "Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar",
-      "question": "0,25 mol NaOH kaç gramdır? (Na: 23, O: 16, H: 1)",
-      "options": [
-        "40",
-        "4",
-        "25",
-        "10",
-        "160"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Mol kütlesi 40 g/mol'dür: 0,25×40 = 10 g."
-    },
-    {
-      "id": 18,
-      "difficulty": "hard",
-      "category": "Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar",
-      "question": "C₃H₈ + x O₂ → 3 CO₂ + 4 H₂O denkleminde x kaçtır?",
-      "options": [
-        "5",
-        "3",
-        "4",
-        "7",
-        "10"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Ürünlerde 3×2 + 4×1 = 10 O atomu vardır; 10/2 = 5 O₂ gerekir."
-    },
-    {
-      "id": 19,
-      "difficulty": "hard",
-      "category": "Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar",
-      "question": "N₂ + 3H₂ → 2NH₃ tepkimesinde 6 mol H₂ yeterli N₂ ile tamamen tepkimeye girerse kaç mol NH₃ oluşur?",
+      "question": "36 g su kaç moldür? (H: 1, O: 16)",
       "options": [
         "2",
         "3",
@@ -307,25 +131,203 @@
         "6",
         "9"
       ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Suyun mol kütlesi 18 g/mol'dür: 36/18 = 2 mol."
+    },
+    {
+      "id": 9,
+      "difficulty": "medium",
+      "category": "Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar",
+      "question": "0,25 mol CO₂ kaç gramdır? (C: 12, O: 16)",
+      "options": [
+        "7",
+        "11",
+        "22",
+        "28",
+        "44"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "CO₂'nin mol kütlesi 44 g/mol'dür: 0,25 × 44 = 11 g."
+    },
+    {
+      "id": 10,
+      "difficulty": "medium",
+      "category": "Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar",
+      "question": "Normal koşullarda 11,2 L hacim kaplayan O₂ gazı kaç moldür? (Normal koşullarda 1 mol gaz 22,4 L'dir.)",
+      "options": [
+        "0,25",
+        "0,5",
+        "1",
+        "1,5",
+        "2"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "11,2/22,4 = 0,5 mol."
+    },
+    {
+      "id": 11,
+      "difficulty": "medium",
+      "category": "Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar",
+      "question": "2 mol NH₃ kaç mol hidrojen atomu içerir?",
+      "options": [
+        "2",
+        "3",
+        "5",
+        "6",
+        "8"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Her NH₃ molekülünde 3 H atomu vardır: 2 × 3 = 6 mol."
+    },
+    {
+      "id": 12,
+      "difficulty": "medium",
+      "category": "Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar",
+      "question": "aFe + bO₂ → cFe₂O₃ tepkimesi en küçük tam sayılarla denkleştirildiğinde a + b + c toplamı kaç olur?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "4Fe + 3O₂ → 2Fe₂O₃: 4 + 3 + 2 = 9."
+    },
+    {
+      "id": 13,
+      "difficulty": "medium",
+      "category": "Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar",
+      "question": "C₃H₈ + 5O₂ → 3CO₂ + xH₂O denkleminde x kaçtır?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "8",
+        "10"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Solda 8 H atomu vardır; 8/2 = 4 H₂O. O sayısı da 10 = 6 + 4 olarak eşitlenir."
+    },
+    {
+      "id": 14,
+      "difficulty": "medium",
+      "category": "Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar",
+      "question": "N₂ + 3H₂ → 2NH₃ tepkimesine göre 6 mol H₂'nin yeterli N₂ ile tam verimle tepkimesinden kaç mol NH₃ oluşur?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6",
+        "12"
+      ],
       "answer": 2,
       "answerLetter": "C",
       "solution": "3 mol H₂'den 2 mol NH₃ oluşur; 6 mol H₂'den 4 mol oluşur."
     },
     {
-      "id": 20,
+      "id": 15,
+      "difficulty": "hard",
+      "category": "Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar",
+      "question": "2H₂ + O₂ → 2H₂O tepkimesinde 4 mol H₂ ile 4 mol O₂ alınıyor. Tepkime tam verimle gerçekleştiğinde hangi maddeden kaç mol artar?",
+      "options": [
+        "O₂'den 2 mol",
+        "H₂'den 2 mol",
+        "O₂'den 1 mol",
+        "H₂'den 1 mol",
+        "O₂'den 3 mol"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "4 mol H₂ için 2 mol O₂ gerekir. Sınırlayıcı H₂'dir, 2 mol O₂ artar."
+    },
+    {
+      "id": 16,
+      "difficulty": "hard",
+      "category": "Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar",
+      "question": "CaCO₃ → CaO + CO₂ tepkimesine göre 50 g CaCO₃ tümüyle ayrıştığında kaç gram CO₂ oluşur? (Ca: 40, C: 12, O: 16)",
+      "options": [
+        "11",
+        "22",
+        "28",
+        "44",
+        "50"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "50 g CaCO₃ 0,5 moldür; 0,5 mol CO₂ = 22 g oluşur."
+    },
+    {
+      "id": 17,
       "difficulty": "hard",
       "category": "Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar",
       "question": "Aşağıdaki tepkimelerden hangisi yanma tepkimesidir?",
       "options": [
         "HCl + NaOH → NaCl + H₂O",
         "CaCO₃ → CaO + CO₂",
-        "N₂ + 3H₂ → 2NH₃",
         "AgNO₃ + NaCl → AgCl + NaNO₃",
+        "2H₂O → 2H₂ + O₂",
         "CH₄ + 2O₂ → CO₂ + 2H₂O"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Maddenin oksijenle tepkimesi yanmadır; diğerleri sırasıyla asit-baz, analiz, sentez ve çökelmedir."
+      "solution": "Maddenin oksijenle tepkimesi yanmadır. Diğerleri sırasıyla nötrleşme, ayrışma, çökelme ve ayrışmadır."
+    },
+    {
+      "id": 18,
+      "difficulty": "hard",
+      "category": "Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar",
+      "question": "AgNO₃(suda) + NaCl(suda) → AgCl(k) + NaNO₃(suda)\nBu tepkimenin türü aşağıdakilerden hangisidir?",
+      "options": [
+        "Yanma",
+        "Asit – baz",
+        "Ayrışma",
+        "Sentez",
+        "Çözünme – çökelme"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "İki çözeltinin karıştırılmasıyla suda az çözünen AgCl katısı çökelmiştir."
+    },
+    {
+      "id": 19,
+      "difficulty": "hard",
+      "category": "Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar",
+      "question": "Kimyasal tepkimelerde,\nI. atom sayısı,\nII. toplam kütle,\nIII. molekül sayısı\nniceliklerinden hangileri her zaman korunur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Atomların türü ve sayısı ile toplam kütle korunur. Molekül sayısı değişebilir; örneğin N₂ + 3H₂ → 2NH₃'te 4 molekülden 2 molekül oluşur."
+    },
+    {
+      "id": 20,
+      "difficulty": "hard",
+      "category": "Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar",
+      "question": "X ve Y elementlerinden oluşan bir bileşikte X'in kütlesine karşı Y'nin kütlesinin değişimi, orijinden geçen bir doğrudur. 8 g X ile 6 g Y birleşmektedir.\n35 g bileşikte kaç gram X vardır?",
+      "options": [
+        "12",
+        "15",
+        "16",
+        "20",
+        "24"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Birleşme oranı mX/mY = 8/6 = 4/3'tür. 35 g'ın 4/7'si X'tir: 20 g.",
+      "image": "gorseller/tytKimya/kanun-20.png",
+      "imageQuestion": "X ve Y'nin birleşen kütleleri arasındaki ilişki verilmiştir. Bu elementlerden oluşan 35 g bileşikte kaç gram X vardır?"
     }
   ]
 }
