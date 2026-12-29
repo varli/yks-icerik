@@ -6,25 +6,285 @@
   "questionCount": 20,
   "version": 1,
   "questions": [
-    {"id":1,"difficulty":"orta","category":"Tarih bilimi","question":"Tarih biliminin temel konusu aşağıdakilerden hangisidir?","options":["Geçmişte yaşamış insan topluluklarının faaliyetleri","Gelecekteki hava olayları","Canlıların biyolojik yapısı","Maddenin kimyasal özellikleri","Sayıların özellikleri"],"answer":0,"answerLetter":"A","solution":"Tarih, geçmişte yaşayan insan topluluklarının faaliyetlerini yer ve zaman göstererek inceler."},
-    {"id":2,"difficulty":"orta","category":"Tarih yöntemi","question":"Tarih araştırmasında olayların gerçekleştiği zamanı ve yeri belirtmek hangi özelliği sağlar?","options":["Olayı doğru bağlamda değerlendirmeyi","Geleceği kesin bilmeyi","Deney yapmayı","Kişisel yorumu kaldırmayı","Coğrafyayı önemsizleştirmeyi"],"answer":0,"answerLetter":"A","solution":"Yer ve zaman bilgisi olayların bağlamını ve neden-sonuç ilişkilerini anlamayı sağlar."},
-    {"id":3,"difficulty":"orta","category":"Kaynaklar","question":"Tarihî olayları araştırırken kullanılan yazılı belge aşağıdakilerden hangisidir?","options":["Kitabe","İklim","Kayaç","Bitki örtüsü","Nehir"],"answer":0,"answerLetter":"A","solution":"Kitabeler, geçmiş toplumlar hakkında bilgi veren yazılı tarihî kaynaklardır."},
-    {"id":4,"difficulty":"orta","category":"Takvim","question":"Türklerin kullandığı takvimlerden biri aşağıdakilerden hangisidir?","options":["On İki Hayvanlı Türk Takvimi","Miladi takvim yalnızca","Roma takvimi","Maya takvimi","Jülyen takvimi"],"answer":0,"answerLetter":"A","solution":"On İki Hayvanlı Türk Takvimi, eski Türk topluluklarının kullandığı takvimlerden biridir."},
-    {"id":5,"difficulty":"orta","category":"Tarih öncesi","question":"Yazının kullanılmasından önceki dönemlere genel olarak ne ad verilir?","options":["Tarih öncesi devirler","İlk Çağ","Orta Çağ","Yeni Çağ","Yakın Çağ"],"answer":0,"answerLetter":"A","solution":"Yazının icadından önceki dönemler tarih öncesi devirler olarak adlandırılır."},
-    {"id":6,"difficulty":"orta","category":"İlk Çağ","question":"Tarih çağlarının başlangıcı kabul edilen gelişme hangisidir?","options":["Yazının icadı","Ateşin bulunması","Tarımın başlaması","Tekerleğin icadı","Devletlerin kurulması"],"answer":0,"answerLetter":"A","solution":"Yazının icadıyla tarih çağları başlar; öncesi tarih öncesi dönemdir."},
-    {"id":7,"difficulty":"orta","category":"Mezopotamya","question":"Mezopotamya’da yazıyı icat eden uygarlık hangisidir?","options":["Sümerler","Hititler","Frigler","Lidyalılar","Urartular"],"answer":0,"answerLetter":"A","solution":"Çivi yazısını ilk kullanan uygarlık Sümerlerdir."},
-    {"id":8,"difficulty":"orta","category":"Mezopotamya","question":"Sümerlerin şehir devletlerine verdiği ad aşağıdakilerden hangisidir?","options":["Site","Polis","Nom","Satraplık","Kabile"],"answer":0,"answerLetter":"A","solution":"Sümer şehir devletleri site olarak adlandırılmıştır."},
-    {"id":9,"difficulty":"orta","category":"Babil","question":"Hammurabi Kanunları hangi uygarlığa aittir?","options":["Babilliler","Sümerler","Mısırlılar","Persler","İyonlar"],"answer":0,"answerLetter":"A","solution":"Hammurabi Kanunları, Babil kralı Hammurabi tarafından hazırlanmıştır."},
-    {"id":10,"difficulty":"orta","category":"Mısır","question":"Mısır’da tarımın gelişmesinde en etkili doğal unsur hangisidir?","options":["Nil Nehri","Fırat Nehri","Sarı Irmak","Tuna Nehri","İndus Nehri"],"answer":0,"answerLetter":"A","solution":"Nil Nehri’nin taşması Mısır topraklarını verimli hâle getirerek tarımı geliştirmiştir."},
-    {"id":11,"difficulty":"orta","category":"Mısır","question":"Mısırlıların ölülerini mumyalamasında etkili olan inanç hangisidir?","options":["Ahiret hayatına inanma","Tek tanrılı devlet anlayışı","Ticari rekabet","Demokrasi","Göçebe yaşam"],"answer":0,"answerLetter":"A","solution":"Mısırlılar ölümden sonra yaşamın devam ettiğine inandıkları için ölülerini mumyalamıştır."},
-    {"id":12,"difficulty":"orta","category":"Anadolu medeniyetleri","question":"Anadolu’da ilk siyasi birliklerden birini kuran uygarlık hangisidir?","options":["Hititler","Sümerler","Makedonlar","Romalılar","Fenikeliler"],"answer":0,"answerLetter":"A","solution":"Hititler, Anadolu’da güçlü bir devlet ve siyasi birlik kurmuştur."},
-    {"id":13,"difficulty":"orta","category":"Hititler","question":"Hititlerde kralın yanında yönetimde etkili olan meclis hangisidir?","options":["Pankuş","Senato","Duma","Şura-yı Devlet","Gerusia"],"answer":0,"answerLetter":"A","solution":"Pankuş meclisi Hititlerde kralın yetkilerini denetleyen soylular meclisiydi."},
-    {"id":14,"difficulty":"orta","category":"Frigler","question":"Friglerin başlıca geçim kaynağı aşağıdakilerden hangisidir?","options":["Tarım ve hayvancılık","Deniz ticareti","Balıkçılık","Köle ticareti","Madencilik yalnızca"],"answer":0,"answerLetter":"A","solution":"Frig ekonomisinin temelinde tarım ve hayvancılık bulunur; tarıma önem vermişlerdir."},
-    {"id":15,"difficulty":"orta","category":"Lidyalılar","question":"Lidyalıların dünya tarihine en önemli katkısı hangisidir?","options":["Parayı kullanmaları","Yazıyı bulmaları","Demokrasiyi kurmaları","Mumyalama","Çivi yazısı"],"answer":0,"answerLetter":"A","solution":"Lidyalılar, ticareti kolaylaştıran madeni parayı kullanan ilk uygarlıklardan biridir."},
-    {"id":16,"difficulty":"orta","category":"İyonlar","question":"İyonlarda bilim ve felsefenin gelişmesinde hangi özellik etkili olmuştur?","options":["Özgür düşünce ortamı","Katı kast sistemi","Göçebe yaşam","Kapalı ekonomi","Teokratik yönetim"],"answer":0,"answerLetter":"A","solution":"İyon şehirlerinde özgür düşünce ve deniz ticareti bilimsel düşüncenin gelişmesini desteklemiştir."},
-    {"id":17,"difficulty":"orta","category":"Fenikeliler","question":"Fenikelilerin dünya medeniyetine katkısı aşağıdakilerden hangisidir?","options":["Alfabe ve deniz ticareti","On İki Hayvanlı Takvim","Hammurabi Kanunları","Demokrasinin doğrudan uygulanması","Mumyalama"],"answer":0,"answerLetter":"A","solution":"Fenikeliler deniz ticaretinde gelişmiş ve alfabetik yazının yayılmasına katkı sağlamıştır."},
-    {"id":18,"difficulty":"orta","category":"Persler","question":"Pers İmparatorluğu’nda ülke yönetim birimlerine ne ad verilirdi?","options":["Satraplık","Site","Polis","Nom","Feodalite"],"answer":0,"answerLetter":"A","solution":"Persler geniş ülkelerini satraplık adı verilen eyaletlere ayırmıştır."},
-    {"id":19,"difficulty":"orta","category":"Yunan medeniyeti","question":"Antik Yunan’da şehir devletlerine verilen ad hangisidir?","options":["Polis","Site","Satraplık","Nom","Kabile"],"answer":0,"answerLetter":"A","solution":"Antik Yunan şehir devletleri polis olarak adlandırılır."},
-    {"id":20,"difficulty":"zor","category":"İlk Çağ medeniyetleri","question":"Aşağıdaki eşleştirmelerden hangisi yanlıştır?","options":["Sümerler – Yazı","Lidyalılar – Para","Hititler – Pankuş","Fenikeliler – Alfabe","Frigler – Demokrasi"],"answer":4,"answerLetter":"E","solution":"Demokrasi Antik Yunan şehir devletleriyle ilişkilidir; Friglerin temel özelliği tarım ve hayvancılıktır."}
+    {
+      "id": 1,
+      "question": "Bir tarihçi araştırmasında sırasıyla şu işlemleri yapmıştır: Konuyla ilgili kaynakları aramış, topladığı bilgileri sınıflandırmış, bunları çözümlemiş, güvenilirliğini sorgulamış ve sonunda bütün bilgileri birleştirerek eserini yazmıştır.\n\nBu işlemlerin tarih yöntemindeki adları aşağıdakilerin hangisinde doğru sırayla verilmiştir?",
+      "options": [
+        "Tarama - tahlil - tasnif - terkip - tenkit",
+        "Tasnif - tarama - tenkit - tahlil - terkip",
+        "Tenkit - tarama - tasnif - terkip - tahlil",
+        "Tarama - tasnif - tahlil - tenkit - terkip",
+        "Tarama - tenkit - terkip - tasnif - tahlil"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Kaynak arama tarama, sınıflandırma tasnif, çözümleme tahlil, eleştiri tenkit, birleştirme (sentez) ise terkiptir."
+    },
+    {
+      "id": 2,
+      "question": "Bir araştırmacı, 13. yüzyılda yazılmış bir vakfiyenin mürekkep ve kâğıt türünü inceleyerek belgenin gerçekten o döneme ait olup olmadığını belirlemeye çalışmaktadır.\n\nAraştırmacının yaptığı bu işlem aşağıdakilerden hangisidir?",
+      "options": [
+        "İç tenkit",
+        "Terkip",
+        "Dış tenkit",
+        "Tasnif",
+        "Tarama"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Belgenin kâğıdı, mürekkebi, yazıldığı yer ve tarih gibi biçimsel yönlerinin incelenmesi dış tenkittir. İçindeki bilginin doğruluğunun sorgulanması ise iç tenkittir."
+    },
+    {
+      "id": 3,
+      "question": "Aynı savaşı anlatan iki devletin resmî kayıtlarında asker sayıları, savaşın nedeni ve sonucu birbirinden farklı verilmiştir.\n\nBu durumda tarihçinin yapması gereken aşağıdakilerden hangisidir?",
+      "options": [
+        "Farklı kaynakları karşılaştırarak değerlendirmek",
+        "Kendi ülkesinin kaydını doğru kabul etmek",
+        "Yalnızca daha uzun olan metni kullanmak",
+        "İki kaydı da araştırma dışında bırakmak",
+        "Sayıların ortalamasını alıp kesin bilgi saymak"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Resmî kayıtlar taraflı olabilir. Nesnelliğe yaklaşmak için farklı kaynaklar karşılaştırılmalı ve eleştiri süzgecinden geçirilmelidir."
+    },
+    {
+      "id": 4,
+      "question": "Olaylardan ders çıkarmayı, millî ve ahlaki duyguları güçlendirmeyi amaçlayan tarih yazıcılığıdır. Olaylar anlatılırken okura öğüt verilir. İlk temsilcisi Thukydides kabul edilir.\n\nBu parçada sözü edilen tarih yazım türü aşağıdakilerden hangisidir?",
+      "options": [
+        "Hikâyeci (rivayetçi) tarih",
+        "Araştırmacı (bilimsel) tarih",
+        "Kronik tarih",
+        "Sosyal tarih",
+        "Öğretici (pragmatik) tarih"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Ders ve öğüt verme amacı öğretici (pragmatik) tarihin özelliğidir. Hikâyeci tarihin öncüsü ise Herodot'tur."
+    },
+    {
+      "id": 5,
+      "question": "Aşağıdaki sorulardan hangileri coğrafya biliminin tarihe sağladığı katkıyla yanıtlanabilir?\n\nI. Mısır uygarlığının özgün kalmasında çöllerin payı nedir?\nII. İyonya şehirlerinin deniz ticaretinde gelişmesinin nedeni nedir?\nIII. Bir kitabedeki yazı hangi alfabeyle yazılmıştır?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "I ve II'de yer şekillerinin ve konumun tarihî gelişmelere etkisi sorulmaktadır. Yazıların okunması ise epigrafi ve paleografyanın alanıdır."
+    },
+    {
+      "id": 6,
+      "question": "Bir müzede sergilenen Bizans imparatorluk mührünü ve bir Osmanlı fermanını inceleyecek tarihçi, öncelikle aşağıdaki bilim dallarının hangilerinden yararlanır?",
+      "options": [
+        "Sigilografi - diplomatik",
+        "Nümizmatik - onomastik",
+        "Antropoloji - heraldik",
+        "Etnografya - kronoloji",
+        "Arkeoloji - toponomi"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Mühürleri sigilografi, ferman ve antlaşma gibi resmî belgeleri diplomatik inceler. Nümizmatik paraların, onomastik özel adların bilimidir."
+    },
+    {
+      "id": 7,
+      "question": "Rumi takvim ile Miladi takvim arasındaki 13 günlük fark 1917'de giderilmiş, 1926'da ise Miladi takvime geçilmiştir. Osmanlı'da 31 Mart 1325'te başlayan olayın Miladi takvimdeki karşılığı 13 Nisan 1909'dur.\n\nBu bilgiye göre aşağıdakilerden hangisi söylenebilir?",
+      "options": [
+        "Rumi takvim, Ay yılını esas aldığı için kısadır.",
+        "Miladi takvimin başlangıcı Hicret olayıdır.",
+        "İki takvimin başlangıç yılı birbirinin aynıdır.",
+        "Osmanlı'da hiçbir zaman Güneş yılı kullanılmamıştır.",
+        "Aynı olayın tarihi, kullanılan takvime göre değişebilir."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "31 Mart 1325 ile 13 Nisan 1909 aynı gündür. Gün ve yıl farkı takvimlerin farklı düzenlenmesinden kaynaklanır. Rumi takvim Güneş yılı esaslıdır."
+    },
+    {
+      "id": 8,
+      "question": "MÖ 753 yılıyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "MÖ 7. yüzyılın ilk yarısındadır.",
+        "MÖ 8. yüzyılın son çeyreğindedir.",
+        "MÖ 7. yüzyılın ikinci yarısındadır.",
+        "MÖ 8. yüzyılın ilk yarısındadır.",
+        "MÖ 8. yüzyılın üçüncü çeyreğindedir."
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "MÖ 8. yüzyıl 800'den 701'e doğru ilerler. Milattan önce yıllar küçülerek ilerlediği için 800-751 arası yüzyılın ilk yarısıdır. 753 bu aralıkta, ikinci çeyrektedir."
+    },
+    {
+      "id": 9,
+      "question": "Diyarbakır yakınlarındaki Çayönü'nde tahıl tarımının ve hayvan evcilleştirmenin ilk izlerine, dörtgen planlı evlere ve bakır işleme denemelerine rastlanmıştır.\n\nBu bulgulara göre Çayönü için aşağıdakilerden hangisi söylenebilir?",
+      "options": [
+        "Üretime ve yerleşik yaşama geçişin izlerini taşır.",
+        "Yazılı belgelerin ilk kullanıldığı yerdir.",
+        "Halkı yalnızca avcılık ve toplayıcılıkla geçinmiştir.",
+        "Şehir devletlerinin yönetim merkezi olmuştur.",
+        "Demirin en yaygın işlendiği maden merkezidir."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Tarım, hayvan evcilleştirme ve kalıcı evler üretici ve yerleşik yaşama geçildiğini gösterir. Yazı ve şehir devletleri çok sonra ortaya çıkmıştır."
+    },
+    {
+      "id": 10,
+      "question": "Sümerlerde her şehir kendi tanrısına, kendi yöneticisine ve kendi ordusuna sahipti. Bu şehirler tarım alanları ve sulama kanalları yüzünden sık sık savaşırdı.\n\nBu bilgiler Sümerlerle ilgili aşağıdakilerden hangisini gösterir?",
+      "options": [
+        "Tek tanrılı inancın benimsendiğini",
+        "Siyasi birliğin sürekli sağlanamadığını",
+        "Ekonominin deniz ticaretine dayandığını",
+        "Yönetimde halk meclisinin egemen olduğunu",
+        "Merkezî bir imparatorluk kurulduğunu"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Her şehrin ayrı yönetici ve ordusunun bulunması, Sümerlerin site adı verilen bağımsız şehir devletleri hâlinde yaşadığını gösterir."
+    },
+    {
+      "id": 11,
+      "question": "- Yöneticinin tanrı adına yetki kullanması\n- Yıllıklarda kralın yenilgilerinin de yazılması\n- Tavananna adı verilen kraliçenin yönetimde söz sahibi olması\n\nBu özelliklerin tümünün görüldüğü uygarlık aşağıdakilerden hangisidir?",
+      "options": [
+        "Lidyalılar",
+        "Urartular",
+        "Frigler",
+        "Fenikeliler",
+        "Hititler"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Tanrılara hesap verme amacıyla yazılan ve yenilgileri de içeren anallar ile Tavananna, Hititlere özgüdür."
+    },
+    {
+      "id": 12,
+      "question": "Urartuların baraj ve sulama kanalları yapması, sarp kayalıklara kaleler kurması ve madencilikte ilerlemesi öncelikle aşağıdakilerden hangisiyle açıklanabilir?",
+      "options": [
+        "Deniz kolonileri kurmalarıyla",
+        "Tek tanrılı inancı benimsemeleriyle",
+        "Paralı askerlerden ordu kurmalarıyla",
+        "Yunan düşüncesinden etkilenmeleriyle",
+        "Yaşadıkları coğrafyanın özellikleriyle"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Doğu Anadolu'nun dağlık yapısı, su gereksinimi ve maden zenginliği Urartuların bu alanlarda gelişmesinde belirleyici olmuştur."
+    },
+    {
+      "id": 13,
+      "question": "Persler geniş ülkelerini satraplıklara ayırmış; satrapları 'şahın gözü ve kulağı' denen görevlilerle denetlemiş, hızlı haberleşme için posta örgütü kurmuştur.\n\nPerslerin bu uygulamalarla ulaşmak istediği temel amaç aşağıdakilerden hangisidir?",
+      "options": [
+        "Halkı yönetime ortak etmek",
+        "Merkezî otoriteyi güçlendirmek",
+        "Fethedilen halkların dilini yasaklamak",
+        "Deniz ticaretinde tekel oluşturmak",
+        "Soyluların toprak mülkiyetini artırmak"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Eyaletlerin denetlenmesi ve haberleşmenin hızlanması, geniş ülkenin merkezden yönetilmesini kolaylaştırmıştır."
+    },
+    {
+      "id": 14,
+      "question": "Eski Yunan'da şehir devletleri siyasi bakımdan ayrı oldukları hâlde aynı dili konuşuyor, ortak tanrılara inanıyor ve olimpiyatlarda bir araya geliyorlardı. Olimpiyatlar süresince savaşlara ara veriliyordu.\n\nBu bilgilerden aşağıdakilerin hangisine ulaşılabilir?",
+      "options": [
+        "Polislerin tek bir kral tarafından yönetildiğine",
+        "Siyasi birlik olmadan da kültürel birlik kurulabileceğine",
+        "Yunan şehirlerinin hiçbir zaman savaşmadığına",
+        "Olimpiyatların yalnızca ekonomik amaç taşıdığına",
+        "Bütün polislerde demokrasinin uygulandığına"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Şehir devletleri siyasi olarak ayrıdır; ancak dil, din ve ortak oyunlar kültürel birliği göstermektedir."
+    },
+    {
+      "id": 15,
+      "question": "Büyük İskender'in Asya Seferi'nden sonra Yunan kültürü ile doğu kültürlerinin kaynaşması sonucunda ortaya çıkan ve Bergama, İskenderiye gibi merkezlerde gelişen uygarlık aşağıdakilerden hangisidir?",
+      "options": [
+        "Miken uygarlığı",
+        "Girit uygarlığı",
+        "Helenistik uygarlık",
+        "İyon uygarlığı",
+        "Etrüsk uygarlığı"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Doğu ve batı kültürlerinin kaynaşmasıyla oluşan uygarlığa Helenistik uygarlık denir."
+    },
+    {
+      "id": 16,
+      "question": "Mısır'ın Bergama'ya papirüs satışını durdurması üzerine Bergamalılar, hayvan derisinden yazı malzemesi üretmeye yönelmiştir.\n\nBu gelişmenin sonucu aşağıdakilerden hangisidir?",
+      "options": [
+        "Çivi yazısının ortaya çıkması",
+        "Parşömen kullanımının yaygınlaşması",
+        "Matbaanın Anadolu'da kurulması",
+        "Hiyeroglif yazısının geliştirilmesi",
+        "Kâğıdın Çin'de icat edilmesi"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Hayvan derisinden hazırlanan yazı malzemesine parşömen denir; adı da Bergama'dan (Pergamon) gelir."
+    },
+    {
+      "id": 17,
+      "question": "Roma İmparatorluğu'yla ilgili,\n\nI. 313'te Milano Fermanı'yla Hristiyanlığa serbestlik tanınması,\nII. 380'de Hristiyanlığın resmî din yapılması,\nIII. 395'te imparatorluğun ikiye ayrılması\n\ngelişmelerinden hangileri din politikasındaki değişimi doğrudan gösterir?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Milano Fermanı ve Hristiyanlığın resmî din oluşu doğrudan din politikasıyla ilgilidir. İkiye ayrılma siyasi ve yönetsel bir gelişmedir."
+    },
+    {
+      "id": 18,
+      "question": "Hint toplumunda insanların Brahmanlar, Kşatriyalar, Vaysiyalar ve Sudralar olarak doğuştan sınıflara ayrılması ve sınıflar arasında geçişin yasak olması aşağıdakilerden hangisini zorlaştırmıştır?",
+      "options": [
+        "Toplumsal bütünleşmeyi",
+        "Tarımsal üretimi",
+        "Dinî törenlerin yapılmasını",
+        "Meslek gruplarının oluşmasını",
+        "Baharat ticaretini"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Kast sistemi insanları kesin çizgilerle ayırdığı için ulusal birliğin ve toplumsal kaynaşmanın sağlanmasını güçleştirmiştir."
+    },
+    {
+      "id": 19,
+      "question": "Aşağıdaki uygarlık - yerleşim merkezi eşleştirmelerinden hangisi yanlıştır?",
+      "options": [
+        "Hititler - Hattuşaş",
+        "Lidyalılar - Sardes",
+        "Asurlular - Ninova",
+        "Urartular - Gordion",
+        "İyonlar - Milet"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Gordion, Friglerin başkentidir. Urartuların başkenti Van'daki Tuşpa'dır."
+    },
+    {
+      "id": 20,
+      "question": "Mezopotamya'da yapıların kerpiç ve tuğladan, Mısır'da ise taştan yapılması nedeniyle Mısır eserleri günümüze daha sağlam ulaşmıştır.\n\nBu bilgiden çıkarılabilecek sonuç aşağıdakilerden hangisidir?",
+      "options": [
+        "Mezopotamya'da mimariye önem verilmediği",
+        "Mısırlıların taşı Mezopotamya'dan aldığı",
+        "Dinî inancın mimaride yer bulmadığı",
+        "Doğal çevrenin mimariyi etkilediği",
+        "Mezopotamya'da şehirleşmenin görülmediği"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Yapı malzemesi, bölgede kolay bulunan kaynaklara göre seçilmiştir. Bu durum doğal çevrenin mimariye etkisini gösterir."
+    }
   ]
 }
