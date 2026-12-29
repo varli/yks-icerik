@@ -276,10 +276,10 @@
     <p>Belirli bir kurala göre art arda gelen sayı dizilerine ardışık sayılar denir.</p>
     
     <div class="math-block">
-        <strong>Terim Sayısı (TS)</strong> = <span class="math">(Son Terim - İlk Terim) / Artış Miktarı + 1</span>
+        <strong>Terim Sayısı (TS)</strong> = <span class="math">(\text{Son Terim} - \text{İlk Terim}) / \text{Artış Miktarı} + 1</span>
     </div>
     <div class="math-block">
-        <strong>Terim Toplamı</strong> = <span class="math">[(Son Terim + İlk Terim) / 2] &times; Terim Sayısı</span>
+        <strong>Terim Toplamı</strong> = <span class="math">[(\text{Son Terim} + \text{İlk Terim}) / 2] &times; \text{Terim Sayısı}</span>
     </div>
 
     <div class="example-box">
@@ -288,7 +288,7 @@
         <div class="solution-content">
             <div class="solution-title">Çözüm:</div>
             <strong>Pratik Yol:</strong> Ardışık sayı dizilerinde terim sayısı tek ise toplamı terim sayısına bölerek tam ortadaki sayıyı (ortancayı) bulabiliriz.
-            <div class="math-block"><span class="math">Ortanca Sayı = 105 / 7 = 15</span></div>
+            <div class="math-block"><span class="math">\text{Ortanca Sayı} = 105 / 7 = 15</span></div>
             7 sayının tam ortasındaki sayı 4. terimdir. Sayılar ikişer ikişer artarak ilerlediği için en büyük sayıya (7. terim) ulaşmak için 3 kez 2 ekleriz: <span class="math">15 + (3 &times; 2) = 21</span>.
         </div>
     </div>

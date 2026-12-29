@@ -226,9 +226,9 @@
             <br/>Aralık mesafesi = <span class="math">EBOB(45, 60)</span> olmalıdır.
             <br/><span class="math">45</span> ve <span class="math">60</span> sayılarının en büyük ortak böleni <span class="math">15</span>'tir. Demek ki her <span class="math">15</span> metrede bir ağaç dikilmelidir.
             <br/><br/>Dikdörtgen çevre sorularında ağaç sayısı pratik olarak şöyle bulunur:
-            <div class="math-block"><span class="math">Ağaç Sayısı = Çevre / EBOB</span></div>
-            <div class="math-block"><span class="math">Çevre = 2 &times; (45 + 60) = 2 &times; 105 = 210 \text{ metre}</span></div>
-            <div class="math-block"><span class="math">Ağaç Sayısı = 210 / 15 = 14</span></div>
+            <div class="math-block"><span class="math">\text{Ağaç Sayısı} = \text{Çevre} / \text{EBOB}</span></div>
+            <div class="math-block"><span class="math">\text{Çevre} = 2 &times; (45 + 60) = 2 &times; 105 = 210 \text{ metre}</span></div>
+            <div class="math-block"><span class="math">\text{Ağaç Sayısı} = 210 / 15 = 14</span></div>
             Bu iş için en az <strong>14 ağaç</strong> gereklidir.
         </div>
     </div>

@@ -89,7 +89,7 @@
     <p>Bir tablonun satır sayısı, içerdiği farklı basit önerme sayısına ($n$) göre $2^n$ formülüyle belirlenir. (2 farklı önerme varsa $2^2=4$ satır oluşur). Tabloda üç kavram önemlidir:</p>
     <ul>
         <li><b>Tutarlılık:</b> Bir önermenin doğruluk tablosundaki sonuç sütununda <strong>en az bir tane Doğru (D)</strong> değerinin bulunması o önermenin tutarlı olduğunu kanıtlar. Hepsi Y ise tutarsızdır.</li>
-        <li><b>Geçerlilik:</b> Bir önermenin sonuç sütunundaki tüm değerlerin <strong></strong>istisnasız Doğru (D) olması durumudur (Totoloji). Tek bir Y varsa önerme geçersizdir. Her geçerli önerme tutarlıdır; her tutarlı önerme geçerli değildir.</li>
+        <li><b>Geçerlilik:</b> Bir önermenin sonuç sütunundaki tüm değerlerin istisnasız Doğru (D) olması durumudur (Totoloji). Tek bir Y varsa önerme geçersizdir. Her geçerli önerme tutarlıdır; her tutarlı önerme geçerli değildir.</li>
         <li><b>Eş Değerlilik:</b> İki ayrı önermenin aynı satırlarda <strong>tıpatıp aynı doğruluk değerlerine</strong> (aynı D ve Y dizilimine) sahip olması durumudur.</li>
     </ul>
 
