@@ -171,161 +171,161 @@
       "id": 11,
       "difficulty": "medium",
       "category": "Madde ve Özellikleri",
-      "question": "Kütlenin SI birimi kilogramdır. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Dünya'da kütlesi 60 kg olan bir astronotun Ay'daki kütlesi kaç kg'dır?",
       "options": [
-        "Pascal",
-        "Kilogram",
-        "Newton",
-        "Metre",
-        "Litre"
+        "10",
+        "60",
+        "360",
+        "600",
+        "0"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Kütlenin SI birimi kilogramdır."
+      "solution": "Kütle madde miktarıdır ve bulunulan yere göre değişmez; değişen ağırlıktır."
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Madde ve Özellikleri",
-      "question": "Özkütle d=m/V bağıntısıyla tanımlanır. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Kütlesi 540 g, özkütlesi 2,7 g/cm³ olan alüminyum parçanın hacmi kaç cm³'tür?",
       "options": [
-        "Ağırlık",
-        "Enerji",
-        "Sıcaklık",
-        "Özkütle",
-        "Basınç"
+        "100",
+        "1458",
+        "270",
+        "200",
+        "54"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Özkütle d=m/V bağıntısıyla tanımlanır."
+      "solution": "V = m/d = 540/2,7 = 200 cm³."
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Madde ve Özellikleri",
-      "question": "Özkütle kütlenin hacme oranıdır. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Sabit sıcaklıkta aynı maddeden yapılmış iki cisimden birinin hacmi diğerinin 3 katıysa kütleleri için hangisi doğrudur?",
       "options": [
-        "d=m/V",
-        "d=mV",
-        "d=V/m",
-        "d=m+V",
-        "d=m−V"
+        "Büyük olanın kütlesi 3 katıdır",
+        "Kütleleri eşittir",
+        "Büyük olanın kütlesi üçte biridir",
+        "Büyük olanın kütlesi 9 katıdır",
+        "Karşılaştırılamaz"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Özkütle kütlenin hacme oranıdır."
+      "solution": "Özkütle aynı olduğundan m = d·V gereği kütle hacimle doğru orantılıdır."
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Madde ve Özellikleri",
-      "question": "d=200/100=2 g/cm³. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Kütlesi 80 g olan boş bir kap su ile dolunca 280 g geliyor. Kabın hacmi kaç cm³'tür? (d_su = 1 g/cm³)",
       "options": [
-        "20",
+        "280",
+        "80",
         "200",
-        "2",
-        "0.5",
-        "1"
+        "360",
+        "140"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "d=200/100=2 g/cm³."
+      "solution": "Suyun kütlesi 280−80 = 200 g, hacmi 200/1 = 200 cm³'tür."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Madde ve Özellikleri",
-      "question": "Katılarda tanecikler birbirine yakın ve etkileşimleri güçlüdür. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Suyun ince cam boruda yükselmesi hangi olayla açıklanır?",
       "options": [
-        "Taneciklerinin olmaması",
-        "Kütlelerinin sıfır olması",
-        "Her zaman sıcak olmaları",
-        "Basınç oluşturmamaları",
-        "Tanecikler arası etkileşimin güçlü olması"
+        "Genleşme",
+        "Buharlaşma",
+        "Kaldırma kuvveti",
+        "Süblimleşme",
+        "Kılcallık"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Katılarda tanecikler birbirine yakın ve etkileşimleri güçlüdür."
+      "solution": "Suyun cama yapışması (adezyon) kohezyondan büyük olduğundan su kılcal boruda yükselir."
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Madde ve Özellikleri",
-      "question": "Sıvılar hacimlerini büyük ölçüde korur fakat bulundukları kabın şeklini alır. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Bazı böceklerin su yüzeyinde batmadan durabilmesini sağlayan özellik hangisidir?",
       "options": [
-        "Tanecikleri tamamen hareketsizdir",
-        "Belirli hacimleri vardır, kabın şeklini alırlar",
-        "Belirli şekilleri vardır",
-        "Hacimleri yoktur",
-        "Sıkıştırılmaları çok kolaydır"
+        "Suyun saydamlığı",
+        "Yüzey gerilimi",
+        "Suyun iletkenliği",
+        "Yer çekiminin yokluğu",
+        "Suyun kokusuzluğu"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Sıvılar hacimlerini büyük ölçüde korur fakat bulundukları kabın şeklini alır."
+      "solution": "Su moleküllerinin birbirini çekmesi yüzeyi gergin bir zar gibi davranmaya zorlar."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Madde ve Özellikleri",
-      "question": "Gazlar bulundukları kabın hacmini doldurur. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Floresan lambanın içinde ışık yayan, iyonlaşmış gazın bulunduğu madde hâli hangisidir?",
       "options": [
-        "Belirli hacimlerinin olması",
-        "Taneciklerinin sabit olması",
-        "Sıkıştırılamamaları",
-        "Bulundukları kabı doldurmaları",
-        "Belirli şekillerinin olması"
+        "Katı",
+        "Sıvı",
+        "Kristal",
+        "Plazma",
+        "Amorf"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Gazlar bulundukları kabın hacmini doldurur."
+      "solution": "İyon ve serbest elektronlardan oluşan, elektriği iletebilen hâl plazmadır."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Madde ve Özellikleri",
-      "question": "Kütle cismin madde miktarının ölçüsüdür. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Bir cismin tüm boyutları 2 katına çıkarılırsa kesit alanı ve hacmi nasıl değişir?",
       "options": [
-        "Kütle",
-        "Ağırlık",
-        "Özkütle",
-        "Basınç",
-        "Hacim"
+        "Alan 4 kat, hacim 8 kat olur",
+        "Alan 2 kat, hacim 2 kat olur",
+        "Alan 2 kat, hacim 4 kat olur",
+        "Alan 8 kat, hacim 4 kat olur",
+        "Alan 4 kat, hacim 4 kat olur"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Kütle cismin madde miktarının ölçüsüdür."
+      "solution": "Alan uzunluğun karesiyle (2²=4), hacim küpüyle (2³=8) artar."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Madde ve Özellikleri",
-      "question": "Ağırlık cisme etki eden kütle çekim kuvvetidir. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Yer çekimi ivmesinin 10 m/s² olduğu yerde 5 kg kütleli cismin ağırlığı kaç N'dur?",
       "options": [
-        "Elektriksel kuvvet",
-        "Esneklik",
-        "Yer çekimi",
-        "Sürtünme",
-        "Manyetik kuvvet"
+        "5",
+        "2",
+        "50",
+        "15",
+        "500"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Ağırlık cisme etki eden kütle çekim kuvvetidir."
+      "solution": "G = m·g = 5×10 = 50 N."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Madde ve Özellikleri",
-      "question": "Sabit sıcaklık ve basınçta özkütle saf madde için ayırt edici bir özelliktir. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Bir taş, 120 cm³ su bulunan dereceli kaba bütünüyle batırılınca seviye 170 cm³ oluyor. Taşın kütlesi 150 g ise özkütlesi kaç g/cm³'tür?",
       "options": [
-        "Kütlesi büyük olanın daha fazladır",
-        "Hacmi küçük olanın sıfırdır",
-        "Her zaman farklıdır",
-        "Şekle bağlıdır",
-        "Aynıdır"
+        "1,25",
+        "2",
+        "0,3",
+        "5",
+        "3"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Sabit sıcaklık ve basınçta özkütle saf madde için ayırt edici bir özelliktir."
+      "solution": "Taşın hacmi 170−120 = 50 cm³; d = 150/50 = 3 g/cm³."
     }
   ]
 }

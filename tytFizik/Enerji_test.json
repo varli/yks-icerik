@@ -171,161 +171,161 @@
       "id": 11,
       "difficulty": "medium",
       "category": "Enerji",
-      "question": "Enerji iş yapabilme yeteneğidir. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Bir kişi elindeki çantayla yatay yolda sabit hızla yürüyor. Çantayı taşıyan düşey kuvvetin yaptığı iş için hangisi doğrudur?",
       "options": [
-        "Momentum",
-        "Enerji",
-        "Kuvvet",
-        "Basınç",
-        "İvme"
+        "Çantanın ağırlığına eşittir",
+        "Sıfırdır",
+        "Yolun uzunluğuna eşittir",
+        "Kinetik enerjiye eşittir",
+        "Sürekli artar"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Enerji iş yapabilme yeteneğidir."
+      "solution": "Kuvvet düşey, yer değiştirme yataydır; birbirine dik olduklarından bu kuvvet fiziksel anlamda iş yapmaz."
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Enerji",
-      "question": "Enerjinin SI birimi joule'dür. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Bir cisme yatay doğrultuda uygulanan 20 N'luk kuvvet, cismi kuvvet yönünde 6 m hareket ettiriyor. Yapılan iş kaç J'dür?",
       "options": [
-        "Watt",
-        "Pascal",
-        "Amper",
-        "Joule",
-        "Newton"
+        "26",
+        "14",
+        "60",
+        "120",
+        "3,3"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Enerjinin SI birimi joule'dür."
+      "solution": "W = F·x = 20×6 = 120 J."
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Enerji",
-      "question": "Hareketten kaynaklanan enerji kinetik enerjidir. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Bir cismin sürati 3 katına çıkarsa kinetik enerjisi kaç katına çıkar?",
       "options": [
-        "Kinetik enerji",
-        "Potansiyel enerji",
-        "Isı",
-        "Kimyasal bağ enerjisi",
-        "Nükleer enerji"
+        "9",
+        "3",
+        "6",
+        "27",
+        "1,5"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Hareketten kaynaklanan enerji kinetik enerjidir."
+      "solution": "Kinetik enerji süratin karesiyle orantılıdır: 3² = 9."
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Enerji",
-      "question": "Kinetik enerji Ek=mv²/2'dir. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Kütlesi 2 kg, sürati 10 m/s olan cismin kinetik enerjisi kaç J'dür?",
       "options": [
-        "Fv",
-        "mg/v",
-        "mv²/2",
-        "mgh",
-        "mv"
+        "20",
+        "200",
+        "100",
+        "50",
+        "40"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Kinetik enerji Ek=mv²/2'dir."
+      "solution": "E = ½·m·v² = ½×2×100 = 100 J."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Enerji",
-      "question": "Yükseklik nedeniyle depolanan enerji çekim potansiyel enerjisidir. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Aşağıdakilerin hangisinde esneklik potansiyel enerjisi depolanmıştır?",
       "options": [
-        "Kinetik enerji",
-        "Elektrik akımı",
-        "Momentum",
-        "Basınç enerjisi",
-        "Çekim potansiyel enerjisi"
+        "Yatay yolda giden otomobil",
+        "Durgun suyun yüzeyi",
+        "Yerde duran taş",
+        "Yanan mum",
+        "Gerilmiş yay"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Yükseklik nedeniyle depolanan enerji çekim potansiyel enerjisidir."
+      "solution": "Gerilen veya sıkıştırılan esnek cisimlerde esneklik potansiyel enerjisi birikir."
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Enerji",
-      "question": "Yer yüzeyine yakın bölgede Ep=mgh'dir. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "3 kg kütleli cisim yerden 4 m yüksekliğe çıkarılıyor. Yere göre potansiyel enerjisi kaç J olur? (g = 10 m/s²)",
       "options": [
-        "mv",
-        "mgh",
-        "mv²/2",
-        "F/t",
-        "P/V"
+        "12",
+        "120",
+        "70",
+        "30",
+        "40"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Yer yüzeyine yakın bölgede Ep=mgh'dir."
+      "solution": "E = m·g·h = 3×10×4 = 120 J."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Enerji",
-      "question": "Sürtünmesiz sistemlerde toplam mekanik enerji korunur. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Sürtünmesiz ortamda serbest bırakılan cisim düşerken enerjisi nasıl değişir?",
       "options": [
-        "Sürekli azalır",
-        "Sıfırdır",
-        "Kütleye bağlı değildir",
-        "Korunur",
-        "Sürekli artar"
+        "Potansiyel enerji artar, kinetik enerji azalır",
+        "İkisi de artar",
+        "İkisi de azalır",
+        "Potansiyel enerji azalır, kinetik enerji artar",
+        "Toplam mekanik enerji azalır"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Sürtünmesiz sistemlerde toplam mekanik enerji korunur."
+      "solution": "Azalan potansiyel enerji kinetik enerjiye dönüşür; toplamları sabit kalır."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Enerji",
-      "question": "Güç yapılan işin zamana oranıdır. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Aynı yükü aynı yüksekliğe A vinci 10 s'de, B vinci 20 s'de çıkarıyor. Yükler sabit hızla kaldırıldığına göre hangisi doğrudur?",
       "options": [
-        "Birim zamanda yapılan iş",
-        "Kuvvet ile zamanın çarpımı",
-        "Enerjinin karesi",
-        "Kütlenin hıza oranı",
-        "Basıncın hacme oranı"
+        "İşler eşit, A'nın gücü B'nin 2 katıdır",
+        "İşler eşit, B'nin gücü A'nın 2 katıdır",
+        "A'nın işi ve gücü daha büyüktür",
+        "B'nin işi daha büyüktür",
+        "Hem işler hem güçler eşittir"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Güç yapılan işin zamana oranıdır."
+      "solution": "Yapılan iş aynıdır; güç işin zamana oranı olduğundan yarı sürede yapan iki kat güçlüdür."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Enerji",
-      "question": "Gücün birimi watt'tır. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Verimi %40 olan bir motora 500 J enerji veriliyor. Motorun yaptığı yararlı iş kaç J'dür?",
       "options": [
-        "Pascal",
-        "Metre",
-        "Watt",
-        "Joule",
-        "Newton"
+        "40",
+        "300",
+        "200",
+        "460",
+        "540"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Gücün birimi watt'tır."
+      "solution": "Yararlı iş = 500×0,40 = 200 J; kalanı çoğunlukla ısıya dönüşür."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Enerji",
-      "question": "P=W/t=100/5=20 W. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Aşağıdaki enerji kaynaklarından hangisi yenilenebilir değildir?",
       "options": [
-        "5",
-        "10",
-        "50",
-        "500",
-        "20"
+        "Jeotermal",
+        "Rüzgâr",
+        "Güneş",
+        "Biyokütle",
+        "Doğal gaz"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "P=W/t=100/5=20 W."
+      "solution": "Doğal gaz fosil yakıttır; oluşumu milyonlarca yıl sürer ve kullanıldıkça tükenir."
     }
   ]
 }

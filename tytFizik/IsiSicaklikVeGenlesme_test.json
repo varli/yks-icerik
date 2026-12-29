@@ -171,161 +171,161 @@
       "id": 11,
       "difficulty": "medium",
       "category": "Isı, Sıcaklık ve Genleşme",
-      "question": "Isı, sıcaklık farkı nedeniyle aktarılan enerjidir. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Bir bardak kaynar su ile bir kova ılık su için aşağıdakilerden hangisi kesinlikle doğrudur?",
       "options": [
-        "Hacim",
-        "Isı",
-        "Sıcaklık",
-        "Kütle",
-        "Basınç"
+        "Kovadaki suyun sıcaklığı daha yüksektir",
+        "Bardaktaki suyun sıcaklığı daha yüksektir",
+        "İkisinin iç enerjisi eşittir",
+        "Bardaktaki suyun kütlesi daha büyüktür",
+        "İkisi arasında ısı aktarımı olamaz"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Isı, sıcaklık farkı nedeniyle aktarılan enerjidir."
+      "solution": "Sıcaklık madde miktarına bağlı değildir; toplam iç enerji ise kütleye de bağlıdır."
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Isı, Sıcaklık ve Genleşme",
-      "question": "Isı bir enerji olduğundan SI birimi joule'dür. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "1 kalori yaklaşık 4 J kabul edilirse 50 kalorilik ısı yaklaşık kaç J'dür?",
       "options": [
-        "Celsius",
-        "Watt",
-        "Newton",
-        "Joule",
-        "Kelvin"
+        "12,5",
+        "54",
+        "50",
+        "200",
+        "400"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Isı bir enerji olduğundan SI birimi joule'dür."
+      "solution": "50×4 = 200 J."
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Isı, Sıcaklık ve Genleşme",
-      "question": "SI sıcaklık birimi kelvindir. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "27 °C sıcaklık kaç kelvindir?",
       "options": [
-        "Kelvin",
-        "Joule",
-        "Celsius",
-        "Watt",
-        "Pascal"
+        "300",
+        "246",
+        "270",
+        "327",
+        "80"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "SI sıcaklık birimi kelvindir."
+      "solution": "K = °C + 273 = 27 + 273 = 300 K."
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Isı, Sıcaklık ve Genleşme",
-      "question": "Net ısı aktarımı yüksek sıcaklıktan düşük sıcaklığa doğrudur. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "20 °C'deki su ile 80 °C'deki eşit kütleli su ısıca yalıtılmış kapta karıştırılıyor. Denge sıcaklığı kaç °C olur?",
       "options": [
-        "Hacmi küçük olandan büyüğe",
-        "Her zaman aşağıya",
-        "Sıcak maddeden soğuk maddeye",
-        "Soğuktan sıcağa",
-        "Kütlesi az olandan çoğa"
+        "60",
+        "40",
+        "50",
+        "100",
+        "30"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Net ısı aktarımı yüksek sıcaklıktan düşük sıcaklığa doğrudur."
+      "solution": "Kütle ve öz ısılar eşit olduğundan denge sıcaklığı ortalamadır: (20+80)/2 = 50 °C."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Isı, Sıcaklık ve Genleşme",
-      "question": "Öz ısı maddenin sıcaklık değişimine karşı termal tepkisini ifade eder. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Eşit kütleli su ve demire eşit ısı verildiğinde demirin sıcaklığının daha çok artmasının nedeni hangisidir?",
       "options": [
-        "Toplam kütleyi",
-        "Erime sıcaklığını",
-        "Yoğunluğu",
-        "Hacmi",
-        "Bir maddenin birim kütlesinin sıcaklığını 1 derece değiştirmek için gereken ısıyı"
+        "Demirin özkütlesinin daha büyük olması",
+        "Demirin daha parlak olması",
+        "Suyun akışkan olması",
+        "Demirin erime noktasının yüksek olması",
+        "Demirin öz ısısının daha küçük olması"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Öz ısı maddenin sıcaklık değişimine karşı termal tepkisini ifade eder."
+      "solution": "ΔT = Q/(m·c); öz ısısı küçük olan maddenin sıcaklığı daha çok değişir."
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Isı, Sıcaklık ve Genleşme",
-      "question": "c maddenin öz ısısıdır. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Öz ısısı 4 J/g·°C olan 100 g suyun sıcaklığını 10 °C artırmak için kaç J ısı gerekir?",
       "options": [
-        "Hacim",
-        "Öz ısı",
-        "Kütle",
-        "Sıcaklık",
-        "Isı"
+        "400",
+        "4000",
+        "1000",
+        "40",
+        "250"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "c maddenin öz ısısıdır."
+      "solution": "Q = m·c·ΔT = 100×4×10 = 4000 J."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Isı, Sıcaklık ve Genleşme",
-      "question": "Sıcaklık artışı birçok maddede genleşmeye yol açar. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Tren rayları arasında boşluk bırakılmasının nedeni hangisidir?",
       "options": [
-        "Yoğuşma",
-        "Donma",
-        "Süblimleşme",
-        "Genleşme",
-        "Büzülme"
+        "Rayların ağırlığını azaltmak",
+        "Trenin daha hızlı gitmesi",
+        "Yağmur suyunun akması",
+        "Rayların ısınınca uzaması",
+        "Sesin azalması"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Sıcaklık artışı birçok maddede genleşmeye yol açar."
+      "solution": "Boşluk olmazsa sıcakta genleşen raylar birbirini iterek eğilir."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Isı, Sıcaklık ve Genleşme",
-      "question": "Sıcaklık azalınca çoğu madde büzülür. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Isıtılınca bükülen bir metal çiftinde şerit hangi metalin üzerine doğru bükülür?",
       "options": [
-        "Büzülme",
-        "Genleşme",
-        "Erime",
-        "Kaynama",
-        "Buharlaşma"
+        "Genleşme katsayısı küçük olana",
+        "Genleşme katsayısı büyük olana",
+        "Her zaman üstte olana",
+        "Öz kütlesi büyük olana",
+        "Hiç bükülmez"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Sıcaklık azalınca çoğu madde büzülür."
+      "solution": "Katsayısı büyük olan metal daha çok uzar ve dışta kalır; şerit az uzayana doğru bükülür."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Isı, Sıcaklık ve Genleşme",
-      "question": "Hal değişimi sırasında alınan/verilen enerji bağları değiştirmeye harcanır; sıcaklık sabit kalır. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "0 °C'deki buza ısı verilerek 0 °C'de su elde ediliyor. Bu sırada verilen ısı neye harcanır?",
       "options": [
-        "İki katına çıkar",
-        "Sıfır olur",
-        "Sabit kalır",
-        "Sürekli artar",
-        "Sürekli azalır"
+        "Sıcaklığı artırmaya",
+        "Kütleyi artırmaya",
+        "Tanecikler arasındaki bağları zayıflatmaya",
+        "Taneciklerin sayısını artırmaya",
+        "Özkütleyi sıfırlamaya"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Hal değişimi sırasında alınan/verilen enerji bağları değiştirmeye harcanır; sıcaklık sabit kalır."
+      "solution": "Erime sırasında sıcaklık değişmez; ısı, taneciklerin potansiyel enerjisini artırır."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Isı, Sıcaklık ve Genleşme",
-      "question": "Termometre sıcaklığı ölçer. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Güneş'ten Dünya'ya ısı hangi yolla ulaşır?",
       "options": [
-        "Isı",
-        "Enerji",
-        "Basınç",
-        "Güç",
-        "Sıcaklık"
+        "İletim",
+        "Konveksiyon",
+        "Buharlaşma",
+        "Genleşme",
+        "Işıma"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Termometre sıcaklığı ölçer."
+      "solution": "Uzay boşluğunda madde bulunmadığından ısı elektromanyetik dalgalarla, yani ışımayla yayılır."
     }
   ]
 }

@@ -171,161 +171,161 @@
       "id": 11,
       "difficulty": "medium",
       "category": "Hareket ve Kuvvet",
-      "question": "Konumun zamana göre değişmesi harekettir. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Yan yana, aynı yönde ve eşit hızla giden iki otobüsten birindeki yolcu diğerini nasıl görür?",
       "options": [
-        "Isı",
-        "Hareket",
-        "Enerji",
-        "Basınç",
-        "Denge"
+        "İleri gidiyor gibi",
+        "Duruyor gibi",
+        "Geri gidiyor gibi",
+        "Hızlanıyor gibi",
+        "Yukarı çıkıyor gibi"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Konumun zamana göre değişmesi harekettir."
+      "solution": "Hareket görelidir; hızları eşit olduğundan aralarındaki uzaklık değişmez."
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Hareket ve Kuvvet",
-      "question": "Ortalama sürat toplam yol/toplam zaman ile bulunur. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Bir araç 3 saatte 240 km yol alıyor. Ortalama sürati kaç km/sa'tir?",
       "options": [
-        "Kuvvet",
-        "Yer değiştirme",
-        "Momentum",
-        "Sürat",
-        "İvme"
+        "60",
+        "120",
+        "720",
+        "80",
+        "90"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Ortalama sürat toplam yol/toplam zaman ile bulunur."
+      "solution": "Ortalama sürat = yol/zaman = 240/3 = 80 km/sa."
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Hareket ve Kuvvet",
-      "question": "Ortalama hız yer değiştirme/zaman oranıdır. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Çevresi 400 m olan pistte bir tam tur atan koşucunun yer değiştirmesi kaç metredir?",
       "options": [
-        "Hız",
-        "Sürat",
-        "İvme",
-        "Kütle",
-        "Enerji"
+        "0",
+        "400",
+        "200",
+        "800",
+        "100"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Ortalama hız yer değiştirme/zaman oranıdır."
+      "solution": "Koşucu başladığı noktaya döndüğünden yer değiştirmesi sıfır, aldığı yol 400 m'dir."
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Hareket ve Kuvvet",
-      "question": "İvme hız değişiminin zamana oranıdır. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Durgun bir otomobil 5 saniyede 20 m/s hıza ulaşıyor. Ortalama ivmesi kaç m/s²'dir?",
       "options": [
-        "Enerji",
-        "İş",
-        "İvme",
-        "Sürat",
-        "Kuvvet"
+        "100",
+        "25",
+        "4",
+        "15",
+        "0,25"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "İvme hız değişiminin zamana oranıdır."
+      "solution": "a = Δv/Δt = 20/5 = 4 m/s²."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Hareket ve Kuvvet",
-      "question": "Kuvvetin SI birimi newtondur. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Sürtünme kuvvetinin büyüklüğü aşağıdakilerden hangisine bağlı değildir?",
       "options": [
-        "Joule",
-        "Watt",
-        "Pascal",
-        "Kilogram",
-        "Newton"
+        "Yüzeylerin cinsine",
+        "Yüzeyin cisme uyguladığı tepki kuvvetine",
+        "Sürtünme katsayısına",
+        "Yüzeylerin pürüzlülüğüne",
+        "Sürtünen yüzeyin alanına"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Kuvvetin SI birimi newtondur."
+      "solution": "Kuru sürtünme kuvveti f = k·N'dir; temas alanının büyüklüğüne bağlı değildir."
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Hareket ve Kuvvet",
-      "question": "Net kuvvet kütle ile ivmenin çarpımına eşittir. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Sürtünmesiz yatay düzlemde 4 kg kütleli cisme aynı yönde 12 N ve 8 N kuvvet uygulanıyor. İvmesi kaç m/s² olur?",
       "options": [
-        "F=mg²",
-        "F=ma",
-        "F=mv",
-        "F=m/a",
-        "F=a/m"
+        "1",
+        "5",
+        "3",
+        "2",
+        "20"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Net kuvvet kütle ile ivmenin çarpımına eşittir."
+      "solution": "Net kuvvet 12+8 = 20 N; a = 20/4 = 5 m/s²."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Hareket ve Kuvvet",
-      "question": "a=F/m=6/2=3 m/s². Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Cisme uygulanan net kuvvet 2 katına, kütlesi de 2 katına çıkarılırsa ivmesi nasıl değişir?",
       "options": [
-        "4",
-        "8",
-        "12",
-        "3",
-        "2"
+        "2 katına çıkar",
+        "4 katına çıkar",
+        "Yarıya iner",
+        "Değişmez",
+        "Dörtte birine iner"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "a=F/m=6/2=3 m/s²."
+      "solution": "a = F/m bağıntısında pay ve payda aynı oranda arttığından ivme aynı kalır."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Hareket ve Kuvvet",
-      "question": "Net kuvvet sıfırsa ivme sıfırdır; cisim durabilir veya sabit hızla hareket edebilir. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Masada duran bir kitaba etki eden kuvvetler için hangisi doğrudur?",
       "options": [
-        "Sabit hızla hareket etmek",
-        "Mutlaka hızlanmak",
-        "Mutlaka yavaşlamak",
-        "İvmesinin artması",
-        "Yalnız düşey hareket yapmak"
+        "Ağırlık ile masanın tepki kuvveti dengelenmiştir",
+        "Kitaba hiçbir kuvvet etki etmez",
+        "Yalnızca ağırlık etki eder",
+        "Tepki kuvveti ağırlıktan büyüktür",
+        "Net kuvvet aşağı yönlüdür"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Net kuvvet sıfırsa ivme sıfırdır; cisim durabilir veya sabit hızla hareket edebilir."
+      "solution": "Kitap durduğuna göre net kuvvet sıfırdır; iki kuvvet birbirini dengeler."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Hareket ve Kuvvet",
-      "question": "Newton'un üçüncü yasası kuvvetlerin karşılıklı çiftler hâlinde oluştuğunu söyler. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Roketin gazı aşağı doğru püskürterek yukarı hareket etmesi hangi ilkeyle açıklanır?",
       "options": [
-        "Kütle çekim yasası",
-        "Enerji yasası",
-        "Üçüncü yasa",
-        "Birinci yasa",
-        "İkinci yasa"
+        "Eylemsizlik",
+        "Kütlenin korunumu",
+        "Etki – tepki",
+        "Kaldırma kuvveti",
+        "Kılcallık"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Newton'un üçüncü yasası kuvvetlerin karşılıklı çiftler hâlinde oluştuğunu söyler."
+      "solution": "Roket gaza aşağı yönde kuvvet uygular, gaz da rokete eşit ve zıt yönlü kuvvet uygular."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Hareket ve Kuvvet",
-      "question": "Eylemsizlik cismin mevcut hareket durumunu koruma eğilimidir. Buna göre aşağıdakilerden hangisi doğru cevaptır?",
+      "question": "Ani fren yapan otobüste ayakta duran yolcuların öne savrulması hangi özellikle açıklanır?",
       "options": [
-        "İvme",
-        "Enerji",
-        "İş",
-        "Basınç",
+        "Sürtünme",
+        "Yer çekimi",
+        "Esneklik",
+        "Kaldırma kuvveti",
         "Eylemsizlik"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Eylemsizlik cismin mevcut hareket durumunu koruma eğilimidir."
+      "solution": "Yolcuların vücudu, fren anındaki hareketini sürdürme eğilimindedir."
     }
   ]
 }
