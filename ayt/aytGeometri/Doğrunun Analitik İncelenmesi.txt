@@ -100,7 +100,7 @@
     <h2>4. DOĞRULARIN BİRBİRİNE GÖRE DURUMLARI VE UZAKLIK FORMÜLLERİ</h2>
     <p>d<sub>1</sub>: A<sub>1</sub>x + B<sub>1</sub>y + C<sub>1</sub> = 0 (eğimi m<sub>1</sub>) ve d<sub>2</sub>: A<sub>2</sub>x + B<sub>2</sub>y + C<sub>2</sub> = 0 (eğimi m<sub>2</sub>) olsun:</p>
     <ul>
-        <li><b>Paralel Doğrular:</b> İki doğru birbirine paralel ise eğim açıları ve dolayısıyla eğimleri birbirine eşittir: <b>m<sub>1</sub> = m<sub>2</sub></b>. Katsayılar oranı olarak: A<sub>1</sub>/A<sub>2</sub> = B<sub>1</sub>/B<sub>2</sub> &ne; C<sub>1</sub>/C<sub>2</sub>.</li>
+        <li><b></b><b>Paralel Doğrular:</b> İki doğru birbirine paralel ise eğimleri eşittir: m1 = m2 (ikisi de y eksenine paralelse eğimleri tanımsızdır). Katsayılar oranı olarak: A<sub>1</sub>/A<sub>2</sub> = B<sub>1</sub>/B<sub>2</sub> &ne; C<sub>1</sub>/C<sub>2</sub>.</li>
         <li><b>Dik Doğrular:</b> İki doğru birbirine dik ise eğimleri çarpımı -1'e eşittir: <b>m<sub>1</sub> . m<sub>2</sub> = -1</b> (Eğimi sıfır veya tanımsız olan eksen doğruları hariç).</li>
         <li><b>Kesişen Doğrular:</b> Eğimleri farklı olan doğrular tek bir noktada kesişir. Kesişim noktasının koordinatları, iki doğru denkleminin ortak (ortak yok etme yöntemiyle) çözülmesiyle bulunur.</li>
     </ul>
@@ -112,7 +112,28 @@
         </p>
     </div>
 
-    <h2>5. ÜNİTE PEKİŞTİRME SORULARI (DETAYLI AKADEMİK ÇÖZÜMLÜ)</h2>
+    <h2>5. BÖLEN NOKTA, AĞIRLIK MERKEZİ, ALAN VE DİĞER KURALLAR</h2>
+    <h3>İçten bölen nokta</h3>
+    <p>C noktası [AB] üzerinde ve |AC| / |CB| = m / n ise A'dan B'ye giderken yolun m/(m + n) kadarı alınmıştır: x<sub>C</sub> = x<sub>A</sub> + (x<sub>B</sub> - x<sub>A</sub>) · m/(m + n). Ordinat da aynı yolla bulunur.</p>
+    <p><b>Örnek:</b> A(-3, 1), B(7, 6) ve |AC| / |CB| = 2/3 ise C = (-3 + 10 · 2/5, 1 + 5 · 2/5) = (1, 3).</p>
+    <h3>Üçgende ağırlık merkezi ve alan</h3>
+    <ul>
+        <li><b>Ağırlık merkezi:</b> Köşelerin apsislerinin ve ordinatlarının ortalamasıdır: G((x₁ + x₂ + x₃)/3, (y₁ + y₂ + y₃)/3)</li>
+        <li><b>Alan:</b> Köşeleri O(0, 0), A(x₁, y₁), B(x₂, y₂) olan üçgenin alanı |x₁y₂ - x₂y₁| / 2'dir. Köşelerden hiçbiri orijinde değilse üçgen önce ötelenir.</li>
+    </ul>
+    <h3>Paralelkenarda dördüncü köşe</h3>
+    <p>Köşegenler birbirini ortaladığından ABCD paralelkenarında A + C = B + D olur; apsisler ve ordinatlar için ayrı ayrı yazılır.</p>
+    <h3>Doğrularla ilgili kurallar</h3>
+    <ul>
+        <li><b>Doğrusal üç nokta:</b> A, B, C aynı doğru üzerindeyse AB ile BC'nin eğimleri eşittir.</li>
+        <li><b>Çakışık doğrular:</b> A₁/A₂ = B₁/B₂ = C₁/C₂</li>
+        <li><b>Paralel iki doğru arası uzaklık:</b> x ve y'nin katsayıları eşitlendikten sonra |C₁ - C₂| / √(A² + B²)</li>
+        <li><b>Eksenlerle oluşan üçgen:</b> Doğru eksenleri (a, 0) ve (0, b)'de kesiyorsa alan |a · b| / 2'dir.</li>
+        <li><b>Orta dikme:</b> Bir doğru parçasının orta noktasından geçen ve ona dik olan doğrudur; üzerindeki her nokta iki uca eşit uzaklıktadır.</li>
+        <li><b>Sabit noktadan geçen doğrular:</b> Denklem k'ye göre düzenlenir; k'nin katsayısı ve kalan kısım ayrı ayrı 0'a eşitlenir.</li>
+    </ul>
+
+    <h2>6. ÜNİTE PEKİŞTİRME SORULARI (DETAYLI AKADEMİK ÇÖZÜMLÜ)</h2>
 
     <div class="question-block">
         <div class="question-title"><b>Soru 1:</b> A(2, -3) ve B(-4, 5) noktaları veriliyor. Buna göre, AB doğru parçasının orta noktasının orijine olan uzaklığı kaç birimdir?</div>

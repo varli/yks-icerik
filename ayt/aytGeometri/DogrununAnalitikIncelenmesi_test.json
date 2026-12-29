@@ -6,25 +6,299 @@
   "questionCount": 20,
   "version": 1,
   "questions": [
-    {"id":1,"difficulty":"orta","category":"Eğim","question":"A(1,2) ve B(4,8) noktalarından geçen doğrunun eğimi kaçtır?","options":["2","3","1/2","6","-2"],"answer":0,"answerLetter":"A","solution":"Eğim (8-2)/(4-1)=6/3=2’dir."},
-    {"id":2,"difficulty":"orta","category":"Doğru denklemi","question":"Eğimi 3 ve y eksenini 2’de kesen doğrunun denklemi hangisidir?","options":["y=3x+2","y=2x+3","y=3x-2","y=-3x+2","3y=x+2"],"answer":0,"answerLetter":"A","solution":"Doğrunun eğim-kesim formu y=mx+n’dir. m=3 ve n=2 olduğundan y=3x+2 olur."},
-    {"id":3,"difficulty":"orta","category":"Doğru denklemi","question":"(2,5) noktasından geçen ve eğimi -1 olan doğrunun denklemi hangisidir?","options":["y=-x+7","y=x+3","y=-x+3","y=2x+1","y=-2x+5"],"answer":0,"answerLetter":"A","solution":"y-5=-1(x-2) eşitliğinden y=-x+7 elde edilir."},
-    {"id":4,"difficulty":"orta","category":"Eksen kesişimleri","question":"2x+3y=6 doğrusunun x eksenini kestiği noktanın apsisi kaçtır?","options":["3","2","6","-3","1"],"answer":0,"answerLetter":"A","solution":"x ekseninde y=0’dır. 2x=6 ve x=3 bulunur."},
-    {"id":5,"difficulty":"orta","category":"Eksen kesişimleri","question":"2x+3y=6 doğrusunun y eksenini kestiği noktanın ordinatı kaçtır?","options":["2","3","6","-2","1"],"answer":0,"answerLetter":"A","solution":"y ekseninde x=0’dır. 3y=6 ve y=2 bulunur."},
-    {"id":6,"difficulty":"orta","category":"Paralel doğrular","question":"y=2x+5 doğrusuna paralel ve (1,4) noktasından geçen doğrunun denklemi hangisidir?","options":["y=2x+2","y=-2x+6","y=2x+5","y=x+3","y=1/2x+4"],"answer":0,"answerLetter":"A","solution":"Paralel doğruların eğimleri eşittir. y=2x+n ve (1,4) için 4=2+n, n=2 olur."},
-    {"id":7,"difficulty":"orta","category":"Dik doğrular","question":"Eğimi 3 olan doğruya dik bir doğrunun eğimi kaçtır?","options":["-1/3","3","-3","1/3","0"],"answer":0,"answerLetter":"A","solution":"Dik doğruların eğimleri çarpımı -1’dir. 3·m=-1 olduğundan m=-1/3’tür."},
-    {"id":8,"difficulty":"orta","category":"Doğru denklemi","question":"3x-2y+6=0 doğrusunun eğimi kaçtır?","options":["3/2","-3/2","2/3","-2/3","3"],"answer":0,"answerLetter":"A","solution":"-2y=-3x-6 ve y=3/2x+3 olur. Eğimi 3/2’dir."},
-    {"id":9,"difficulty":"orta","category":"Noktanın doğruya uzaklığı","question":"(3,4) noktasının x eksenine uzaklığı kaçtır?","options":["4","3","5","7","1"],"answer":0,"answerLetter":"A","solution":"x eksenine uzaklık noktanın ordinatının mutlak değeridir: |4|=4."},
-    {"id":10,"difficulty":"orta","category":"Noktanın doğruya uzaklığı","question":"(2,3) noktasının x=5 doğrusuna uzaklığı kaçtır?","options":["3","2","5","8","1"],"answer":0,"answerLetter":"A","solution":"Dikey x=5 doğrusuna uzaklık apsis farkıdır: |2-5|=3."},
-    {"id":11,"difficulty":"orta","category":"İki doğru arasındaki açı","question":"Eğimleri 1 ve -1 olan iki doğru arasındaki dar açı kaç derecedir?","options":["90","45","30","60","180"],"answer":0,"answerLetter":"A","solution":"Eğimlerin çarpımı -1 olduğundan doğrular diktir; açı 90 derecedir."},
-    {"id":12,"difficulty":"orta","category":"Doğru parçası","question":"A(-2,1) ve B(4,9) noktaları arasındaki uzaklık kaçtır?","options":["10","8","12","6","14"],"answer":0,"answerLetter":"A","solution":"Uzaklık √((4+2)^2+(9-1)^2)=√(36+64)=10’dur."},
-    {"id":13,"difficulty":"orta","category":"Orta nokta","question":"A(-3,5) ve B(7,-1) noktalarını birleştiren doğru parçasının orta noktası nedir?","options":["(2,2)","(4,4)","(-5,6)","(5,-2)","(1,3)"],"answer":0,"answerLetter":"A","solution":"Orta nokta ((-3+7)/2,(5-1)/2)=(2,2) olur."},
-    {"id":14,"difficulty":"orta","category":"Doğru denklemi","question":"x eksenine paralel ve (2,-4) noktasından geçen doğrunun denklemi hangisidir?","options":["y=-4","x=2","y=2","x=-4","y=x-4"],"answer":0,"answerLetter":"A","solution":"x eksenine paralel doğrular yataydır ve y sabittir. Noktanın ordinatı -4 olduğundan y=-4’tür."},
-    {"id":15,"difficulty":"orta","category":"Doğru denklemi","question":"y eksenine paralel ve (-3,5) noktasından geçen doğrunun denklemi hangisidir?","options":["x=-3","y=5","x=3","y=-3","y=x+8"],"answer":0,"answerLetter":"A","solution":"y eksenine paralel doğruların apsisi sabittir. Bu nedenle x=-3’tür."},
-    {"id":16,"difficulty":"orta","category":"Kesişim noktası","question":"y=2x+1 ve y=-x+7 doğrularının kesişim noktasının apsisi kaçtır?","options":["2","1","3","4","6"],"answer":0,"answerLetter":"A","solution":"2x+1=-x+7 olduğundan 3x=6 ve x=2 bulunur."},
-    {"id":17,"difficulty":"orta","category":"Parametre","question":"y=ax+4 doğrusu (2,10) noktasından geçiyorsa a kaçtır?","options":["3","2","4","5","1"],"answer":0,"answerLetter":"A","solution":"10=2a+4, 2a=6 ve a=3’tür."},
-    {"id":18,"difficulty":"orta","category":"Alan","question":"Koordinat düzleminde A(0,0), B(4,0), C(0,3) üçgeninin alanı kaçtır?","options":["6","12","7","5","3"],"answer":0,"answerLetter":"A","solution":"Dik üçgen alanı 1/2·4·3=6’dır."},
-    {"id":19,"difficulty":"orta","category":"Doğru ve çember","question":"Bir doğrunun çemberle kesişim sayısını belirlemede hangi uzaklık karşılaştırılır?","options":["Merkezden doğruya uzaklık ile yarıçap","Doğrunun eğimi ile çap","Merkez koordinatları ile apsis","Çevre ile alan","Kiriş ile yay"],"answer":0,"answerLetter":"A","solution":"Merkezden doğruya uzaklık yarıçaptan küçükse iki, eşitse bir, büyükse sıfır kesişim vardır."},
-    {"id":20,"difficulty":"zor","category":"Doğru yorumu","question":"Aşağıdaki ifadelerden hangisi yanlıştır?","options":["Paralel doğruların eğimleri çarpımı -1’dir","Dik doğruların eğimleri çarpımı -1’dir","Yatay doğrunun eğimi 0’dır","Dikey doğrunun eğimi tanımsızdır","Bir doğrunun eğimi yön değişimini gösterir"],"answer":0,"answerLetter":"A","solution":"Yanlış ifade A’dır. Paralel doğruların eğimleri eşittir; eğimlerinin çarpımı -1 olan doğrular diktir."}
+    {
+      "id": 1,
+      "question": "ABCD paralelkenarında A(1, 2), B(5, 3) ve C(7, 8)'dir.\n\nBuna göre D köşesinin koordinatları aşağıdakilerden hangisidir?",
+      "options": [
+        "(2, 7)",
+        "(3, 6)",
+        "(4, 7)",
+        "(3, 7)",
+        "(11, 9)"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Köşegenler birbirini ortalar: A + C = B + D. D = (1 + 7 − 5, 2 + 8 − 3) = (3, 7).",
+      "image": "gorseller/ayt/aytGeometri/dogru-01.png",
+      "imageQuestion": "Şekilde ABCD paralelkenardır. D'nin koordinatları hangisidir?"
+    },
+    {
+      "id": 2,
+      "question": "Eğim açısı 135° olan d doğrusu A(3, 4) noktasından geçmektedir.\n\nBuna göre d doğrusu y eksenini hangi ordinatta keser?",
+      "options": [
+        "1",
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Eğim tan135° = −1'dir. y − 4 = −(x − 3), y = −x + 7. x = 0 için y = 7."
+    },
+    {
+      "id": 3,
+      "question": "A(−3, 1) ve B(7, 6) noktaları veriliyor. [AB] üzerindeki C noktası için |AC| / |CB| = 2/3'tür.\n\nBuna göre C noktasının koordinatları toplamı kaçtır?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "A'dan B'ye yolun 2/5'i alınır: C = (−3 + 10·2/5, 1 + 5·2/5) = (1, 3). Toplam 4."
+    },
+    {
+      "id": 4,
+      "question": "(k + 1)x + (k − 2)y − 5k + 4 = 0 denklemi, k'nin her gerçek değeri için aynı noktadan geçen doğruları göstermektedir.\n\nBu nokta aşağıdakilerden hangisidir?",
+      "options": [
+        "(2, 3)",
+        "(3, 2)",
+        "(1, 4)",
+        "(4, 1)",
+        "(−2, 3)"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "k'ye göre düzenlenirse k(x + y − 5) + (x − 2y + 4) = 0 olur. x + y = 5 ve x − 2y = −4 birlikte çözülünce (2, 3) bulunur."
+    },
+    {
+      "id": 5,
+      "question": "Tekerlekli sandalye için yapılan bir rampanın eğimi %8'dir. Rampanın yatay uzunluğu 5 metredir.\n\nBuna göre rampanın ulaştığı yükseklik kaç santimetredir?",
+      "options": [
+        "30",
+        "40",
+        "50",
+        "60",
+        "80"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Eğim = dikey / yatay. 0,08 = h / 500 ise h = 40 cm."
+    },
+    {
+      "id": 6,
+      "question": "Ağırlık merkezi G(1, 2) olan ABC üçgeninde A(2, 5) ve B(−4, 1)'dir.\n\nBuna göre C köşesi aşağıdakilerden hangisidir?",
+      "options": [
+        "(5, 0)",
+        "(3, 0)",
+        "(5, 1)",
+        "(0, 5)",
+        "(−1, 8)"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Köşelerin toplamı 3G'dir: x = 3 − 2 + 4 = 5, y = 6 − 5 − 1 = 0."
+    },
+    {
+      "id": 7,
+      "question": "Bir taksinin ücreti, gidilen yola göre doğrusal artmaktadır. Yolculuğun başında taksimetre 40 TL, 5 kilometre sonunda 140 TL göstermektedir.\n\nBuna göre 12 kilometrelik bir yolculuğun ücreti kaç TL'dir?",
+      "options": [
+        "240",
+        "260",
+        "280",
+        "300",
+        "340"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Doğrunun eğimi (140 − 40)/5 = 20 TL/km'dir. y = 20x + 40; x = 12 için y = 280.",
+      "image": "gorseller/ayt/aytGeometri/dogru-07.png",
+      "imageQuestion": "Grafik, taksi ücretinin (y, TL) yola (x, km) göre değişimini gösterir. 12 km'lik yolculuk kaç TL'dir?"
+    },
+    {
+      "id": 8,
+      "question": "ABCD karesinin A köşesi (0, 3), B köşesi (4, 0) noktasındadır. C ve D köşeleri birinci bölgededir.\n\nBuna göre C noktasının koordinatları toplamı kaçtır?",
+      "options": [
+        "7",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "C'den x eksenine dikme inilirse AOB üçgenine eş bir üçgen oluşur: C = (4 + 3, 4) = (7, 4). Toplam 11.",
+      "image": "gorseller/ayt/aytGeometri/dogru-08.png",
+      "imageQuestion": "Şekilde ABCD karedir. C'nin koordinatları toplamı kaçtır?"
+    },
+    {
+      "id": 9,
+      "question": "I. x = 3 doğrusunun eğimi sıfırdır.\nII. y = −2 doğrusu x eksenine paraleldir.\nIII. x + y = 0 doğrusu ikinci bölgeden geçer.\n\nBu ifadelerden hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "II ve III"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "x = 3 doğrusu x eksenine diktir, eğimi tanımsızdır. y = −2 yataydır. x + y = 0 doğrusu (−1, 1) gibi noktalardan, yani ikinci bölgeden geçer."
+    },
+    {
+      "id": 10,
+      "question": "3x + 4y − 24 = 0 doğrusunun koordinat eksenleriyle oluşturduğu üçgenin alanı kaç birimkaredir?",
+      "options": [
+        "24",
+        "36",
+        "48",
+        "58",
+        "70"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "y = 0 için x = 8, x = 0 için y = 6. Alan = 8·6/2 = 24.",
+      "image": "gorseller/ayt/aytGeometri/dogru-10.png",
+      "imageQuestion": "Şekilde 3x + 4y − 24 = 0 doğrusu verilmiştir. Boyalı üçgenin alanı kaç birimkaredir?"
+    },
+    {
+      "id": 11,
+      "question": "(a − 1)x + 2y − 5 = 0 ve 3x + y + 4 = 0 doğruları birbirine paraleldir.\n\nBuna göre a kaçtır?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "9"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Eğimler eşittir: −(a − 1)/2 = −3. a − 1 = 6, a = 7."
+    },
+    {
+      "id": 12,
+      "question": "Doğrusal bir boru hattı 5x − 12y + 13 = 0 doğrusuyla gösterilmiştir. A(3, −2) noktasındaki bir ev bu hatta en kısa boruyla bağlanacaktır.\n\nBuna göre kullanılacak borunun uzunluğu kaç birimdir?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "En kısa uzaklık dik uzaklıktır: |15 + 24 + 13| / √(25 + 144) = 52/13 = 4."
+    },
+    {
+      "id": 13,
+      "question": "Bir karenin karşılıklı iki kenarı 3x + 4y − 6 = 0 ve 6x + 8y + 18 = 0 doğruları üzerindedir.\n\nBuna göre karenin alanı kaç birimkaredir?",
+      "options": [
+        "4",
+        "9",
+        "16",
+        "25",
+        "36"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "İkinci denklem 3x + 4y + 9 = 0 biçimine getirilir. Uzaklık |−6 − 9|/5 = 3 birimdir; karenin alanı 9'dur."
+    },
+    {
+      "id": 14,
+      "question": "Köşeleri O(0, 0), A(6, 2) ve B(2, 8) olan üçgen biçimindeki bir tarlanın alanı kaç birimkaredir?",
+      "options": [
+        "18",
+        "20",
+        "22",
+        "24",
+        "26"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Alan = |6·8 − 2·2| / 2 = 44/2 = 22.",
+      "image": "gorseller/ayt/aytGeometri/dogru-14.png",
+      "imageQuestion": "Şekildeki OAB üçgeninin alanı kaç birimkaredir?"
+    },
+    {
+      "id": 15,
+      "question": "A(2, 1) ve B(6, 3) noktalarına eşit uzaklıkta bulunan noktaların oluşturduğu doğrunun denklemi aşağıdakilerden hangisidir?",
+      "options": [
+        "y = 2x − 6",
+        "y = −2x + 8",
+        "y = x/2",
+        "y = −x/2 + 4",
+        "y = −2x + 10"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "İstenen, [AB]'nin orta dikmesidir. Orta nokta (4, 2); AB'nin eğimi 1/2, dikmenin eğimi −2'dir. y − 2 = −2(x − 4), y = −2x + 10."
+    },
+    {
+      "id": 16,
+      "question": "Bir kasabanın krokisi, birimi 100 metre olan dik koordinat düzleminde çizilmiştir. Okul A(−2, 3), kütüphane B(4, −5) noktasındadır.\n\nOkul ile kütüphane arasındaki kuş uçuşu uzaklık kaç metredir?",
+      "options": [
+        "1000",
+        "1200",
+        "1400",
+        "1600",
+        "2100"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "|AB| = √(6² + 8²) = 10 birimdir. 1 birim 100 m olduğundan uzaklık 1000 m'dir.",
+      "image": "gorseller/ayt/aytGeometri/dogru-16.png",
+      "imageQuestion": "Şekilde birim 100 metredir. A ile B arasındaki uzaklık kaç metredir?"
+    },
+    {
+      "id": 17,
+      "question": "x + y = 7 ve 2x − y = 2 doğruları A noktasında kesişmektedir.\n\nBuna göre A noktasının orijine uzaklığı kaç birimdir?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Taraf tarafa toplanırsa 3x = 9, x = 3, y = 4. Uzaklık √(9 + 16) = 5."
+    },
+    {
+      "id": 18,
+      "question": "d₁, d₂ ve d₃ doğrularının eğim açıları sırasıyla 70°, 30° ve 120°'dir. Eğimleri m₁, m₂ ve m₃ ile gösterilmektedir.\n\nBuna göre doğru sıralama aşağıdakilerden hangisidir?",
+      "options": [
+        "m₁ < m₂ < m₃",
+        "m₂ < m₁ < m₃",
+        "m₃ < m₁ < m₂",
+        "m₂ < m₃ < m₁",
+        "m₃ < m₂ < m₁"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Geniş açının tanjantı negatiftir, m₃ en küçüktür. Dar açılarda açı büyüdükçe tanjant büyür: m₂ < m₁.",
+      "image": "gorseller/ayt/aytGeometri/dogru-18.png",
+      "imageQuestion": "Şekildeki doğruların eğimleri m₁, m₂ ve m₃'tür. Doğru sıralama hangisidir?"
+    },
+    {
+      "id": 19,
+      "question": "A(1, 3) ve B(5, 1) noktalarında iki köy vardır. x ekseniyle gösterilen yol üzerinde, iki köye eşit uzaklıkta bir durak yapılacaktır.\n\nDurağın apsisi kaç olmalıdır?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "P(p, 0) için (1 − p)² + 9 = (5 − p)² + 1. 10 − 2p = 26 − 10p, p = 2."
+    },
+    {
+      "id": 20,
+      "question": "A(1, k), B(3, 7) ve C(6, 13) noktaları aynı doğru üzerindedir.\n\nBuna göre k kaçtır?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "BC'nin eğimi 6/3 = 2'dir. AB'nin eğimi de 2 olmalıdır: (7 − k)/2 = 2, k = 3."
+    }
   ]
 }
