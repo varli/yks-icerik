@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8"/>
+    <title>TYT Coğrafya - Ünite 7: Nüfus, Bölge ve Doğal Afetler</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 20mm 15mm 20mm 15mm;
+            background-color: #faf8f5;
+        }
+        *, *::before, *::after { box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: #2c251e; line-height: 1.6; font-size: 11pt; margin: 0; padding: 0; }
+        .header-banner { background-color: #2b4c59; color: #ffffff; padding: 30px 20px; margin-bottom: 25px; border-radius: 4px; text-align: center; }
+        .header-banner h1 { margin: 0; font-size: 22pt; font-weight: bold; }
+        .header-banner p { margin: 5px 0 0 0; font-size: 11pt; color: #d1e0e6; }
+        h2 { color: #2b4c59; font-size: 15pt; border-left: 5px solid #d97d56; padding-left: 12px; margin-top: 35px; margin-bottom: 15px; page-break-after: avoid; }
+        h3 { color: #3d6a7d; font-size: 12.5pt; margin-top: 25px; margin-bottom: 12px; page-break-after: avoid; }
+        p { margin-top: 0; margin-bottom: 14px; text-align: justify; text-indent: 20px; }
+        .highlight-box { background-color: #f4f0ea; border-left: 4px solid #b5a895; padding: 15px; margin: 18px 0; border-radius: 0 4px 4px 0; }
+        .tip-box { background-color: #e6f0f3; border: 1px solid #bcd1d8; padding: 15px; margin: 18px 0; border-radius: 4px; }
+        .question-block { background-color: #ffffff; border: 1px solid #dcd7cd; padding: 18px; margin: 25px 0; border-radius: 6px; page-break-inside: avoid; }
+        .question-title { font-weight: bold; color: #2b4c59; margin-bottom: 12px; text-indent: 0; }
+        .options-list { list-style-type: none; padding-left: 5px; margin-bottom: 15px; }
+        .options-list li { margin-bottom: 6px; }
+        .solution-box { background-color: #edf7ed; border-left: 4px solid #4caf50; padding: 12px 15px; font-size: 10.5pt; color: #1e4620; margin-top: 10px; }
+        .solution-title { font-weight: bold; margin-bottom: 5px; }
+        table { width: 100%; border-collapse: collapse; margin: 22px 0; page-break-inside: avoid; }
+        th { background-color: #3d6a7d; color: #ffffff; font-weight: bold; text-align: left; padding: 10px 14px; font-size: 10.5pt; border: 1px solid #3d6a7d; }
+        td { padding: 10px 14px; border: 1px solid #dcd7cd; font-size: 10.5pt; background-color: #ffffff; }
+        ul, ol { margin-top: 0; margin-bottom: 14px; padding-left: 24px; }
+        li { margin-bottom: 8px; }
+    </style>
+</head>
+<body>
+
+    <div class="header-banner">
+        <h1>TYT COĞRAFYA - MODÜL 7: NÜFUS, BÖLGE VE DOĞAL AFETLER</h1>
+        <p>Nüfusun Artışı, Dağılışı ve Yapısı, Göç, Bölge Türleri ve Afetlerden Korunma</p>
+    </div>
+
+    <h2>1. NÜFUS VE NÜFUS ARTIŞI</h2>
+    <p>Sınırları belirli bir alanda, belirli bir zamanda yaşayan insan sayısına <strong>nüfus</strong> denir. Nüfusun miktarı ve özellikleri <strong>nüfus sayımı</strong> ile belirlenir. Türkiye Cumhuriyeti'nde ilk nüfus sayımı 1927'de yapılmış ve nüfus yaklaşık 13,6 milyon bulunmuştur. 2007'den beri <strong>Adrese Dayalı Nüfus Kayıt Sistemi (ADNKS)</strong> kullanılmaktadır.</p>
+    <ul>
+        <li><strong>Doğal nüfus artışı:</strong> Doğumlar ile ölümler arasındaki farktır. Göçler hesaba katılmaz.</li>
+        <li><strong>Gerçek nüfus artışı:</strong> Doğal artışa göçle gelenler eklenip gidenler çıkarılarak bulunur.</li>
+        <li><strong>Nüfus artış hızı:</strong> Bir yılda her 1000 kişiye karşılık nüfusun kaç kişi arttığıdır ve binde (‰) ile gösterilir.</li>
+    </ul>
+
+    <div class="tip-box">
+        <strong>⚠️ KARIŞTIRMA!</strong>
+        <br>• Nüfus <strong>artış hızının düşmesi</strong>, nüfusun azaldığı anlamına gelmez. Hız sıfırın üzerinde olduğu sürece nüfus artmaya devam eder, yalnızca daha yavaş artar.
+        <br>• Bir ilin nüfusu doğal artıştan çok daha hızlı büyüyorsa o il <strong>göç alıyordur.</strong>
+    </div>
+
+    <h3>Hızlı ve Yavaş Nüfus Artışının Sonuçları</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Hızlı nüfus artışı</th>
+                <th>Yavaş nüfus artışı</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Genç ve dinamik iş gücü oluşur.</td>
+                <td>Nüfus yaşlanır, iş gücü açığı doğar.</td>
+            </tr>
+            <tr>
+                <td>İşsizlik ve konut sorunu artabilir.</td>
+                <td>Kişi başına düşen gelir artabilir.</td>
+            </tr>
+            <tr>
+                <td>Eğitim ve sağlık yatırımlarına ihtiyaç artar.</td>
+                <td>Emeklilik ve yaşlı bakımı harcamaları artar.</td>
+            </tr>
+            <tr>
+                <td>Doğal kaynakların tüketimi hızlanır.</td>
+                <td>Ülke dışından iş gücü almak gerekebilir.</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>2. NÜFUSUN DAĞILIŞI VE YOĞUNLUĞU</h2>
+    <p>Nüfus yeryüzüne eşit dağılmamıştır. Bazı alanlar sık, bazı alanlar seyrek nüfusludur. Bu dağılışı doğal ve beşerî etkenler birlikte belirler.</p>
+    <ul>
+        <li><strong>Doğal etkenler:</strong> İklim, yer şekilleri, yükselti, su kaynakları, toprak ve bitki örtüsü.</li>
+        <li><strong>Beşerî etkenler:</strong> Tarım, sanayi, ticaret, ulaşım, madencilik, turizm, tarihî ve siyasi olaylar.</li>
+    </ul>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Alan</th>
+                <th>Nüfus</th>
+                <th>Temel neden</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Güney ve Güneydoğu Asya</td>
+                <td><strong>Sık</strong></td>
+                <td>Muson yağışları ve verimli ovalar</td>
+            </tr>
+            <tr>
+                <td>Batı Avrupa</td>
+                <td><strong>Sık</strong></td>
+                <td>Sanayi, ticaret ve ılıman iklim</td>
+            </tr>
+            <tr>
+                <td>Büyük Sahra</td>
+                <td><strong>Seyrek</strong></td>
+                <td>Kuraklık</td>
+            </tr>
+            <tr>
+                <td>Sibirya, Kanada'nın kuzeyi</td>
+                <td><strong>Seyrek</strong></td>
+                <td>Aşırı soğuk</td>
+            </tr>
+            <tr>
+                <td>Amazon Havzası</td>
+                <td><strong>Seyrek</strong></td>
+                <td>Sık ormanlar, aşırı sıcak ve nem</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>Türkiye'de Nüfusun Dağılışı</h3>
+    <ul>
+        <li><strong>Sık nüfuslu yerler:</strong> Çatalca-Kocaeli çevresi, Kıyı Ege ovaları, Çukurova ve Doğu Karadeniz kıyısı.</li>
+        <li><strong>Seyrek nüfuslu yerler:</strong> Tuz Gölü çevresi (kuraklık), Teke ve Taşeli platoları (karstik ve engebeli arazi), Menteşe Yöresi (engebe), Yıldız Dağları (engebe ve orman), Hakkâri Yöresi (yükselti ve engebe).</li>
+    </ul>
+
+    <h3>Nüfus Yoğunluğu Türleri</h3>
+    <div class="highlight-box">
+        <strong>Aritmetik yoğunluk</strong> = Toplam nüfus ÷ Yüz ölçümü
+        <br><strong>Fizyolojik yoğunluk</strong> = Toplam nüfus ÷ Tarım alanı
+        <br><strong>Tarımsal yoğunluk</strong> = Tarımda çalışan nüfus ÷ Tarım alanı
+    </div>
+    <p>Aritmetik yoğunluğu eşit olan iki ilden fizyolojik yoğunluğu yüksek olanın <strong>tarım alanı daha dardır</strong>; yani bu il genellikle daha engebelidir.</p>
+
+    <h2>3. NÜFUSUN YAPISI VE NÜFUS PİRAMİTLERİ</h2>
+    <p>Nüfusun yaşa ve cinsiyete göre dağılımını gösteren grafiğe <strong>nüfus piramidi</strong> denir. Piramidin tabanı doğum oranı, yukarı doğru daralması ölüm oranı ve yaşam süresi hakkında bilgi verir.</p>
+    <table>
+        <thead>
+            <tr>
+                <th>Piramidin görünümü</th>
+                <th>Anlamı</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Taban geniş, hızla daralıyor</td>
+                <td>Doğum oranı yüksek, yaşam süresi kısa: <strong>az gelişmiş ülke</strong></td>
+            </tr>
+            <tr>
+                <td>Taban daralmaya başlamış, orta bölüm geniş</td>
+                <td>Doğum oranı düşüyor: <strong>gelişmekte olan ülke</strong></td>
+            </tr>
+            <tr>
+                <td>Taban dar, üst bölüm geniş</td>
+                <td>Doğum oranı düşük, yaşam süresi uzun: <strong>gelişmiş ülke</strong></td>
+            </tr>
+            <tr>
+                <td>Yalnızca 20-24 yaş erkek nüfusu belirgin fazla</td>
+                <td>Askerî birlik gibi genç erkek nüfusu çeken bir etken</td>
+            </tr>
+        </tbody>
+    </table>
+    <ul>
+        <li><strong>Çalışma çağındaki (faal) nüfus:</strong> 15-64 yaş arasıdır.</li>
+        <li><strong>Bağımlı nüfus:</strong> 0-14 yaş ile 65 yaş ve üzeridir.</li>
+        <li><strong>Çalışanların sektörlere dağılışı:</strong> Ülke geliştikçe tarımda çalışanların oranı azalır, <strong>hizmet sektöründe çalışanların oranı artar.</strong></li>
+    </ul>
+
+    <h2>4. GÖÇLER</h2>
+    <p>İnsanların yaşadıkları yeri geçici ya da kalıcı olarak değiştirmesine göç denir. Göçün nedenleri ikiye ayrılır:</p>
+    <ul>
+        <li><strong>İtici nedenler (göç veren yerde):</strong> İşsizlik, toprağın miras yoluyla parçalanması, tarımda makineleşme, savaş, doğal afet.</li>
+        <li><strong>Çekici nedenler (göç alan yerde):</strong> İş olanakları, sanayi, eğitim ve sağlık hizmetleri, güvenlik.</li>
+    </ul>
+    <table>
+        <thead>
+            <tr>
+                <th>Göç türü</th>
+                <th>Örnek</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Mevsimlik göç</strong></td>
+                <td>Pamuk ve fındık toplamaya, yaylaya ya da turizm işine gidilmesi</td>
+            </tr>
+            <tr>
+                <td><strong>Sürekli göç</strong></td>
+                <td>Köyden kente yerleşilmesi</td>
+            </tr>
+            <tr>
+                <td><strong>Zorunlu göç</strong></td>
+                <td>Savaş ya da afet nedeniyle yer değiştirilmesi</td>
+            </tr>
+            <tr>
+                <td><strong>Mübadele</strong></td>
+                <td>1923 anlaşmasıyla Türkiye ve Yunanistan arasında yapılan karşılıklı nüfus değişimi</td>
+            </tr>
+            <tr>
+                <td><strong>İş gücü göçü</strong></td>
+                <td>1961'den sonra Türkiye'den Almanya'ya işçi gitmesi</td>
+            </tr>
+            <tr>
+                <td><strong>Beyin göçü</strong></td>
+                <td>İyi eğitimli kişilerin başka ülkeye yerleşmesi</td>
+            </tr>
+        </tbody>
+    </table>
+    <p>Hızlı ve plansız göç, göç alan kentlerde <strong>çarpık kentleşme</strong>, trafik, işsizlik ve altyapı sorunlarına yol açar. Göç veren yerlerde ise nüfus yaşlanır, tarım alanları boş kalır ve yatırımlar verimsizleşir.</p>
+
+    <h2>5. BÖLGE KAVRAMI</h2>
+    <p>Belirli özellikleri bakımından kendi içinde benzerlik gösteren, çevresinden ise ayrılan alanlara <strong>bölge</strong> denir. Bölgeler seçilen ölçüte göre belirlenir; bu nedenle aynı yer birden çok bölgenin içinde yer alabilir.</p>
+    <ul>
+        <li><strong>Şekilsel (homojen) bölge:</strong> Bir özelliğin alanın her yerinde benzer olduğu bölgedir. Doğal ölçütlerle (iklim, yer şekilleri, bitki örtüsü) ya da beşerî ölçütlerle (nüfus, tarım, sanayi) belirlenebilir. <u>Örnek:</u> Akdeniz iklim bölgesi, pamuk tarımı bölgesi.</li>
+        <li><strong>İşlevsel (fonksiyonel) bölge:</strong> Bir merkez ile onun hizmet verdiği çevreden oluşur. <u>Örnek:</u> Bir hastanenin, limanın ya da belediyenin hizmet alanı.</li>
+    </ul>
+    <div class="tip-box">
+        <strong>⚠️ BÖLGE SINIRLARI DEĞİŞİR Mİ?</strong>
+        <br>Evet. Bölge sınırları <strong>kesin ve değişmez değildir.</strong> Sanayi, nüfus, tarım ve turizm bölgelerinin sınırları kısa sürede değişebilir. Yer şekillerine göre belirlenen bölgelerin sınırları ise çok yavaş değişir.
+    </div>
+    <p>Türkiye'nin <strong>yedi coğrafi bölgesi</strong>, 1941'de toplanan Birinci Coğrafya Kongresi'nde doğal, beşerî ve ekonomik özellikler birlikte değerlendirilerek belirlenmiştir. Bu bölgeler yönetim birimi değildir.</p>
+
+    <h2>6. DOĞAL AFETLER</h2>
+    <p>Can ve mal kaybına yol açan doğa olaylarına <strong>doğal afet</strong> denir. Bir doğa olayının afete dönüşmesinde insanın yanlış yer seçimi, dayanıksız yapılaşma ve doğayı tahrip etmesi önemli rol oynar.</p>
+    <table>
+        <thead>
+            <tr>
+                <th>Kökenine göre</th>
+                <th>Afetler</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Jeolojik ve jeomorfolojik</strong></td>
+                <td>Deprem, volkanik patlama, tsunami, heyelan, kaya düşmesi</td>
+            </tr>
+            <tr>
+                <td><strong>İklimsel ve meteorolojik</strong></td>
+                <td>Sel, kuraklık, fırtına, hortum, dolu, don, çığ</td>
+            </tr>
+            <tr>
+                <td><strong>Biyolojik</strong></td>
+                <td>Salgın hastalıklar, çekirge istilası</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>Türkiye'de Görülen Başlıca Afetler</h3>
+    <ul>
+        <li><strong>Deprem:</strong> Kuzey Anadolu, Doğu Anadolu ve Batı Anadolu fay kuşaklarında etkilidir. Karaman çevresi riskin en az olduğu yerlerdendir. 1999 Gölcük ve 2023 Kahramanmaraş depremleri büyük can kaybına yol açmıştır.</li>
+        <li><strong>Heyelan:</strong> En çok <strong>Doğu Karadeniz'de</strong> görülür. Nedenleri eğimin fazla, yağışın bol, toprağın killi olması ve yamaçların yol yapımı gibi nedenlerle kazılmasıdır.</li>
+        <li><strong>Sel:</strong> Kısa sürede düşen yoğun yağış ve ani kar erimeleriyle oluşur. Bitki örtüsünün yok edilmesi ve dere yataklarına yapılaşma zararı artırır.</li>
+        <li><strong>Çığ:</strong> Eğimli ve çok kar alan yamaçlarda, en çok <strong>Doğu Anadolu ve Doğu Karadeniz'in</strong> dağlık kesimlerinde görülür.</li>
+        <li><strong>Kuraklık:</strong> Yavaş gelişir. En çok İç Anadolu ve Güneydoğu Anadolu'yu etkiler.</li>
+        <li><strong>Erozyon:</strong> Toprağın su ve rüzgârla taşınmasıdır. Bitki örtüsünün seyrek, arazinin eğimli olduğu yerlerde şiddetlidir. Yavaş ilerlediği için etkisi geç fark edilir.</li>
+    </ul>
+
+    <h3>Afetlerin Zararını Azaltmak İçin</h3>
+    <ul>
+        <li><strong>Afetten önce:</strong> Riskli yerler yerleşime açılmaz, yapılar sağlam zemine ve yönetmeliğe uygun yapılır, yamaçlar ağaçlandırılır, afet çantası hazırlanır.</li>
+        <li><strong>Deprem anında:</strong> Sağlam bir eşyanın yanında <strong>çök - kapan - tutun</strong> hareketi yapılır; asansör ve merdiven kullanılmaz.</li>
+        <li><strong>Afetten sonra:</strong> Doğal gaz, su ve elektrik kapatılır, toplanma alanına gidilir. Yardım için <strong>112</strong> aranır, hatlar gereksiz yere meşgul edilmez.</li>
+    </ul>
+
+    <h2>7. ÜNİTE PEKİŞTİRME SORULARI (AYRINTILI ÇÖZÜMLÜ)</h2>
+
+    <div class="question-block">
+        <div class="question-title"><strong>Soru 1:</strong> Bir ülkede nüfus artış hızı 2000 yılında ‰18 iken 2020 yılında ‰6'ya düşmüştür. <br><br>
+        Buna göre, bu ülke ile ilgili aşağıdakilerden hangisi <u>kesinlikle</u> söylenebilir?</div>
+        <ul class="options-list">
+            <li>A) 2020'de toplam nüfus azalmıştır.</li>
+            <li>B) 2020'de nüfus artmaya devam etmektedir.</li>
+            <li>C) Ülke dışarıya göç vermektedir.</li>
+            <li>D) Ölüm oranları yükselmiştir.</li>
+            <li>E) Tarım alanları daralmıştır.</li>
+        </ul>
+        <div class="solution-box">
+            <div class="solution-title">✓ Doğru Cevap: B</div>
+            <strong>Çözüm:</strong> Artış hızı ‰6'dır, yani sıfırdan büyüktür. Nüfus artmaya devam etmekte, yalnızca eskisinden yavaş artmaktadır. Hızdaki düşüşün nedeni (doğum, ölüm ya da göç) soruda verilmediği için C ve D kesin değildir.
+        </div>
+    </div>
+
+    <div class="question-block">
+        <div class="question-title"><strong>Soru 2:</strong> K ilinin nüfusu 600.000, yüz ölçümü 10.000 km², tarım alanı 2.000 km²'dir. L ilinin nüfusu 600.000, yüz ölçümü 10.000 km², tarım alanı 6.000 km²'dir. <br><br>
+        Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</div>
+        <ul class="options-list">
+            <li>A) İki ilin aritmetik yoğunluğu eşittir.</li>
+            <li>B) K'nin fizyolojik yoğunluğu 300 kişi/km²'dir.</li>
+            <li>C) L'nin fizyolojik yoğunluğu 100 kişi/km²'dir.</li>
+            <li>D) K'de tarım alanlarının oranı daha düşüktür.</li>
+            <li>E) L'nin aritmetik yoğunluğu 100 kişi/km²'dir.</li>
+        </ul>
+        <div class="solution-box">
+            <div class="solution-title">✓ Doğru Cevap: E</div>
+            <strong>Çözüm:</strong> Aritmetik yoğunluk iki ilde de 600.000 ÷ 10.000 = 60 kişi/km²'dir. Fizyolojik yoğunluk K'de 600.000 ÷ 2.000 = 300, L'de 600.000 ÷ 6.000 = 100'dür. L'nin aritmetik yoğunluğu 100 değil 60 olduğu için E yanlıştır.
+        </div>
+    </div>
+
+    <div class="question-block">
+        <div class="question-title"><strong>Soru 3:</strong> I. Akdeniz ikliminin görüldüğü alan <br>II. Bir limanın hizmet verdiği alan <br>III. Ayçiçeği tarımının yaygın olduğu alan <br><br>
+        Yukarıdakilerden hangileri <u>işlevsel</u> bölgeye örnektir?</div>
+        <ul class="options-list">
+            <li>A) Yalnız I</li>
+            <li>B) Yalnız II</li>
+            <li>C) I ve II</li>
+            <li>D) I ve III</li>
+            <li>E) II ve III</li>
+        </ul>
+        <div class="solution-box">
+            <div class="solution-title">✓ Doğru Cevap: B</div>
+            <strong>Çözüm:</strong> İşlevsel bölgede bir merkez ile onun hizmet verdiği çevre vardır; liman buna örnektir. I ve III'te ise bir özelliğin alanın her yerinde benzer görülmesi söz konusudur; bunlar şekilsel bölgedir.
+        </div>
+    </div>
+
+    <div class="question-block">
+        <div class="question-title"><strong>Soru 4:</strong> Türkiye'de Tuz Gölü çevresi ile Hakkâri Yöresi seyrek nüfusludur. <br><br>
+        Bu iki yerde nüfusun seyrek olmasında etkili olan başlıca doğal etkenler sırasıyla aşağıdakilerin hangisinde verilmiştir?</div>
+        <ul class="options-list">
+            <li>A) Kuraklık - Engebeli arazi</li>
+            <li>B) Engebeli arazi - Kuraklık</li>
+            <li>C) Sık ormanlar - Bataklıklar</li>
+            <li>D) Karstik arazi - Volkanik arazi</li>
+            <li>E) Aşırı nem - Aşırı sıcaklık</li>
+        </ul>
+        <div class="solution-box">
+            <div class="solution-title">✓ Doğru Cevap: A</div>
+            <strong>Çözüm:</strong> Tuz Gölü çevresi Türkiye'nin en az yağış alan yerlerindendir ve arazisi düzdür. Hakkâri Yöresi'nde ise yükselti fazla, arazi çok engebelidir.
+        </div>
+    </div>
+
+    <div class="question-block">
+        <div class="question-title"><strong>Soru 5:</strong> Bir kasabada, dere yatağına yapılan evler yoğun yağıştan sonra sular altında kalmış; aynı yağışı alan komşu kasabada ise can ve mal kaybı yaşanmamıştır. <br><br>
+        Bu durumdan aşağıdakilerin hangisi çıkarılabilir?</div>
+        <ul class="options-list">
+            <li>A) Doğa olayları tümüyle önlenebilir.</li>
+            <li>B) Yağış miktarı arttıkça zarar her yerde aynı ölçüde artar.</li>
+            <li>C) Sel yalnızca kurak bölgelerde görülür.</li>
+            <li>D) Bir doğa olayının afete dönüşmesinde yer seçimi etkilidir.</li>
+            <li>E) Seller yalnızca kar erimesiyle oluşur.</li>
+        </ul>
+        <div class="solution-box">
+            <div class="solution-title">✓ Doğru Cevap: D</div>
+            <strong>Çözüm:</strong> Yağış aynı olduğu hâlde zarar yalnızca dere yatağına yerleşilen kasabada yaşanmıştır. Zararı belirleyen, insanın yanlış yer seçimidir.
+        </div>
+    </div>
+
+</body>
+</html>
