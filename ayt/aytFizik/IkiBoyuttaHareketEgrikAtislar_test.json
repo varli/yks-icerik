@@ -1,22 +1,332 @@
-{"id":"ayt-fizik-iki-boyutta-hareket-egrik-atislar-test-1","title":"İki Boyutta Hareket ve Eğik Atışlar Testi","lesson":"AYT Fizik","description":"Vektörler, yatay atış ve eğik atış hareketi konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Vektör bileşenleri","question":"Bir vektörün yatay ve düşey bileşenleri hangi yöntemle bulunur?","options":["Trigonometrik bağıntılarla","Yalnızca toplanarak","Kütle ölçülerek","Sıcaklıkla","Potansiyel farkla"],"answer":0,"answerLetter":"A","solution":"Vektör bileşenleri sinüs ve kosinüs bağıntılarıyla ayrıştırılır."},
-{"id":2,"difficulty":"medium","category":"Yatay atış","question":"Yatay atışta cismin yatay doğrultudaki hareketi nasıldır?","options":["Sabit hızlıdır","Sabit ivmelidir ve hız sürekli artar","Durgundur","Daireseldir","Rastgeledir"],"answer":0,"answerLetter":"A","solution":"Hava direnci yoksa yatay doğrultuda kuvvet ve ivme yoktur; hız sabittir."},
-{"id":3,"difficulty":"easy","category":"Yatay atış","question":"Yatay atılan cismin düşey hareketi hangi harekete benzer?","options":["Serbest düşmeye","Sabit hızlı harekete","Düzgün çembersel harekete","Basit harmonik harekete","Durgunluğa"],"answer":0,"answerLetter":"A","solution":"Düşey doğrultuda yalnızca yer çekimi bulunduğundan serbest düşme yapar."},
-{"id":4,"difficulty":"medium","category":"Yatay atış süresi","question":"Aynı yükseklikten yatay hızları farklı iki cisim bırakılırsa yere düşme süreleri için hangisi doğrudur?","options":["Hava direnci yoksa eşittir","Hızlı olan daha geç düşer","Yavaş olan daha geç düşer","Yatay hıza eşittir","İkisi de düşmez"],"answer":0,"answerLetter":"A","solution":"Düşme süresi yalnızca düşey harekete ve yüksekliğe bağlıdır."},
-{"id":5,"difficulty":"medium","category":"Yatay menzil","question":"Yatay atışta menzil hangi iki niceliğe bağlıdır?","options":["Yatay hız ve uçuş süresine","Yalnızca kütleye","Yalnızca düşey hıza","Sadece sıcaklığa","Yalnızca zamana değil"],"answer":0,"answerLetter":"A","solution":"Menzil x=v_x t bağıntısıyla yatay hız ve uçuş süresine bağlıdır."},
-{"id":6,"difficulty":"easy","category":"Eğik atış","question":"Eğik atış hareketi hangi iki hareketin bileşimidir?","options":["Yatay sabit hızlı ve düşey ivmeli hareketin","İki sabit hızlı hareketin","İki dairesel hareketin","Yalnızca düşmenin","Basit harmonik hareketin"],"answer":0,"answerLetter":"A","solution":"Yatay bileşen sabit hızlı, düşey bileşen yer çekimi ivmeli harekettir."},
-{"id":7,"difficulty":"medium","category":"Eğik atış bileşenleri","question":"İlk hız v0 ve atış açısı θ olan cismin yatay hız bileşeni nedir?","options":["v0 cosθ","v0 sinθ","v0 tanθ","v0/θ","v0θ"],"answer":0,"answerLetter":"A","solution":"Yatay bileşen v0x=v0 cosθ’dir."},
-{"id":8,"difficulty":"medium","category":"Eğik atış bileşenleri","question":"İlk hız v0 ve atış açısı θ olan cismin düşey hız bileşeni nedir?","options":["v0 sinθ","v0 cosθ","v0/ sinθ","v0+θ","v0 tanθ"],"answer":0,"answerLetter":"A","solution":"Düşey bileşen v0y=v0 sinθ’dir."},
-{"id":9,"difficulty":"hard","category":"Maksimum yükseklik","question":"Eğik atışta cisim en yüksek noktaya çıktığında düşey hız bileşeni kaçtır?","options":["0","Maksimumdur","v0’dır","-g’dir","Yatay hıza eşittir"],"answer":0,"answerLetter":"A","solution":"En yüksek noktada düşey hız anlık olarak sıfırdır."},
-{"id":10,"difficulty":"hard","category":"Menzil","question":"Aynı seviyeden yapılan eğik atışta menzili maksimum yapan açı kaç derecedir?","options":["45°","30°","60°","90°","0°"],"answer":0,"answerLetter":"A","solution":"Hava direnci yoksa aynı seviyede R=v0²sin2θ/g; sin2θ maksimumken θ=45° olur."},
-{"id":11,"difficulty":"medium","category":"Simetri","question":"Aynı seviyeden yapılan ideal eğik atışta çıkış ve iniş süreleri için hangisi doğrudur?","options":["Eşittir","İniş süresi sıfırdır","Çıkış süresi daha uzundur","Yalnızca açıya bağlı değildir","Kütleye göre değişir"],"answer":0,"answerLetter":"A","solution":"Düşey hareket simetrik olduğundan çıkış ve iniş süreleri eşittir."},
-{"id":12,"difficulty":"hard","category":"Maksimum yükseklik","question":"Eğik atışta maksimum yükseklik hangi bileşene bağlıdır?","options":["İlk hızın düşey bileşenine","Yalnızca yatay bileşene","Kütleye","Yatay menzile yalnızca","Sıcaklığa"],"answer":0,"answerLetter":"A","solution":"H_max=v0y²/(2g) olduğundan maksimum yükseklik düşey bileşene bağlıdır."},
-{"id":13,"difficulty":"medium","category":"Yörünge","question":"Hava direnci ihmal edilen eğik atışın yörüngesi nasıldır?","options":["Paraboliktir","Çemberseldir","Doğrusaldır","Elipstir","Sinüzoidaldir"],"answer":0,"answerLetter":"A","solution":"x doğrusal, y ikinci dereceden olduğundan yörünge paraboldür."},
-{"id":14,"difficulty":"hard","category":"Hız büyüklüğü","question":"Eğik atışta en yüksek noktada hızın büyüklüğü hangi bileşene eşittir?","options":["Yatay hız bileşenine","Düşey ilk hız bileşenine","İlk hızın tamamına","Sıfıra","Yer çekimi ivmesine"],"answer":0,"answerLetter":"A","solution":"En yüksek noktada düşey bileşen sıfır kaldığı için hız yatay bileşene eşittir."},
-{"id":15,"difficulty":"medium","category":"Bağıl hareket","question":"Bir nehirde teknenin yere göre hızı nasıl bulunur?","options":["Teknenin suya göre hızı ile suyun yere göre hızının vektörel toplamıyla","Hızların farkının karesiyle","Yalnızca tekne hızıyla","Kütleyle","Akıntı hızını yok sayarak"],"answer":0,"answerLetter":"A","solution":"Bağıl hızlarda v_tekne/yer=v_tekne/su+v_su/yer olur."},
-{"id":16,"difficulty":"hard","category":"Nehir geçişi","question":"Akıntılı nehirde karşı kıyıya tam dik geçmek isteyen tekne nasıl yönelmelidir?","options":["Akıntıya karşı açı yapmalıdır","Tam akıntı yönünde gitmelidir","Akıntıyla aynı yönde açı yapmalıdır","Hareketsiz kalmalıdır","Dikey hızı sıfır olmalıdır"],"answer":0,"answerLetter":"A","solution":"Teknenin akıntıya karşı bileşeni akıntıyı dengelemelidir."},
-{"id":17,"difficulty":"medium","category":"İki boyutlu ivme","question":"İki boyutta hareket eden cismin ivmesi nasıl analiz edilir?","options":["Yatay ve düşey bileşenleri ayrı ayrı incelenir","Yalnızca hız büyüklüğüyle","Kütle yok sayılarak her zaman","Sadece düşey bileşenle","Yalnızca açıyla"],"answer":0,"answerLetter":"A","solution":"Vektörler bileşenlerine ayrılarak her eksendeki hareket ayrı incelenir."},
-{"id":18,"difficulty":"hard","category":"Tamamlayıcı açılar","question":"Aynı hızla ve aynı seviyeden atılan tamamlayıcı açılı iki cismin menzilleri için hangisi doğrudur?","options":["Eşittir","Biri daima sıfırdır","Büyük açıdaki daima daha uzundur","Kütlelerine bağlıdır","İlişkileri yoktur"],"answer":0,"answerLetter":"A","solution":"θ ve 90°−θ için sin2θ değerleri aynı olduğundan menziller eşittir."},
-{"id":19,"difficulty":"medium","category":"Serbest düşme karşılaştırması","question":"Aynı anda aynı yükseklikten biri yatay atılan, diğeri serbest bırakılan iki cisim için hangisi doğrudur?","options":["Hava direnci yoksa aynı anda yere ulaşırlar","Yatay atılan daha geç ulaşır","Serbest bırakılan daha geç ulaşır","Yatay atılan havada kalır","Kütleye göre kesin değişir"],"answer":0,"answerLetter":"A","solution":"Düşey başlangıç hızları aynı, yani sıfır olduğundan düşme süreleri eşittir."},
-{"id":20,"difficulty":"hard","category":"Genel analiz","question":"İdeal eğik atışta yatay ivme ve düşey ivme için hangisi doğrudur?","options":["Yatay ivme sıfır, düşey ivme -g’dir","İkisi de sıfırdır","Yatay ivme g, düşey sıfırdır","İkisi de g’dir","Yatay ivme hızla değişir"],"answer":0,"answerLetter":"A","solution":"Hava direnci yoksa yatayda ivme yoktur, düşeyde yer çekimi ivmesi vardır."
-}]}
+{
+  "id": "ayt-fizik-iki-boyutta-hareket-egrik-atislar-test-1",
+  "title": "İki Boyutta Hareket ve Eğik Atışlar Testi",
+  "lesson": "AYT Fizik",
+  "description": "Vektörler, yatay atış ve eğik atış hareketi konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "easy",
+      "category": "Vektör bileşenleri",
+      "question": "45 m yükseklikten yatay doğrultuda 20 m/s hızla atılan cismin yatayda aldığı yol kaç m'dir? (g = 10 m/s², hava direnci önemsizdir.)",
+      "options": [
+        "40",
+        "60",
+        "80",
+        "90",
+        "100"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Düşme süresi √(2·45/10) = 3 s, yatay yol 20·3 = 60 m'dir."
+    },
+    {
+      "id": 2,
+      "difficulty": "medium",
+      "category": "Yatay atış",
+      "question": "Yüksek bir noktadan yatay 15 m/s hızla atılan cismin 2 saniye sonraki hızının büyüklüğü kaç m/s'dir? (g = 10 m/s², hava direnci önemsizdir; cisim havadadır.)",
+      "options": [
+        "8",
+        "10",
+        "15",
+        "20",
+        "25"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Yatay hız 15 m/s, düşey hız 20 m/s'dir: √(225 + 400) = 25 m/s."
+    },
+    {
+      "id": 3,
+      "difficulty": "easy",
+      "category": "Yatay atış",
+      "question": "20 m yükseklikten yatay 20 m/s hızla atılan cismin yere çarptığı andaki hız vektörü yatayla kaç derecelik açı yapar? (g = 10 m/s², hava direnci önemsizdir.)",
+      "options": [
+        "25",
+        "30",
+        "37",
+        "45",
+        "53"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Düşme süresi 2 s, düşey hız 20 m/s'dir. Yatay ve düşey hızlar eşit olduğundan açı 45°'dir."
+    },
+    {
+      "id": 4,
+      "difficulty": "medium",
+      "category": "Yatay atış süresi",
+      "question": "Yatayla 37° açı yapacak biçimde 50 m/s hızla atılan cismin çıkabileceği en büyük yükseklik kaç m'dir? (g = 10 m/s², sin37° = 0,6; hava direnci önemsizdir.)",
+      "options": [
+        "30",
+        "45",
+        "60",
+        "80",
+        "90"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Düşey hız 30 m/s'dir. h = 900/20 = 45 m olur."
+    },
+    {
+      "id": 5,
+      "difficulty": "medium",
+      "category": "Yatay menzil",
+      "question": "Yatay düzlemden, yatayla 53° açı yapacak biçimde 50 m/s hızla atılan cisim kaç saniye havada kalır? (g = 10 m/s², sin53° = 0,8; hava direnci önemsizdir.)",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "8",
+        "10"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Düşey hız 40 m/s'dir. Uçuş süresi 2·40/10 = 8 s olur."
+    },
+    {
+      "id": 6,
+      "difficulty": "easy",
+      "category": "Eğik atış",
+      "question": "Yatay düzlemden, yatayla 37° açı yapacak biçimde 50 m/s hızla atılan cismin menzili kaç m'dir? (g = 10 m/s², sin37° = 0,6; cos37° = 0,8; hava direnci önemsizdir.)",
+      "options": [
+        "120",
+        "180",
+        "240",
+        "250",
+        "300"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Yatay hız 40 m/s, uçuş süresi 2·30/10 = 6 s'dir. Menzil 240 m olur."
+    },
+    {
+      "id": 7,
+      "difficulty": "medium",
+      "category": "Eğik atış bileşenleri",
+      "question": "Yatay düzlemde aynı süratle atılan iki cisimden biri yatayla 25° açı yapacak biçimde atılmıştır.\nMenzillerin eşit olması için diğer cisim yatayla kaç derecelik açıyla atılmalıdır? (Açılar farklıdır, hava direnci önemsizdir.)",
+      "options": [
+        "35",
+        "45",
+        "50",
+        "65",
+        "75"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Aynı süratle atılan cisimlerin menzilleri, atış açılarının toplamı 90° ise eşittir."
+    },
+    {
+      "id": 8,
+      "difficulty": "medium",
+      "category": "Eğik atış bileşenleri",
+      "question": "Yatayla 60° açı yapacak biçimde 20 m/s hızla atılan cismin tepe noktasındaki hızı kaç m/s'dir? (cos60° = 0,5; hava direnci önemsizdir.)",
+      "options": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "25"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Tepe noktasında düşey hız sıfırdır, yalnızca yatay hız vardır: 20·0,5 = 10 m/s."
+    },
+    {
+      "id": 9,
+      "difficulty": "hard",
+      "category": "Maksimum yükseklik",
+      "question": "Eğik atılan bir cisim yörüngesinin tepe noktasından geçerken,\nI. Hızının düşey bileşeni sıfırdır.\nII. İvmesi sıfırdır.\nIII. Kinetik enerjisi hareket boyunca aldığı en küçük değerdedir.\nyargılarından hangileri doğrudur? (Hava direnci önemsizdir.)",
+      "options": [
+        "Yalnız I",
+        "Yalnız III",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Yer çekimi her noktada etki ettiğinden ivme tepe noktasında da g'dir. Yalnızca yatay hız kaldığı için kinetik enerji en küçüktür."
+    },
+    {
+      "id": 10,
+      "difficulty": "hard",
+      "category": "Menzil",
+      "question": "Aynı yükseklikten yatay doğrultuda K cismi v, L cismi 2v hızıyla atılıyor.\nHava direnci önemsenmediğine göre,\nI. Yere düşme süreleri eşittir.\nII. L'nin yatayda aldığı yol K'ninkinin 2 katıdır.\nIII. L'nin yere çarpma hızı K'ninkinin 2 katıdır.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Süre yalnızca yüksekliğe bağlıdır. Çarpma anındaki düşey hızlar eşit olduğundan toplam hızların oranı 2 olmaz."
+    },
+    {
+      "id": 11,
+      "difficulty": "medium",
+      "category": "Simetri",
+      "question": "500 m yükseklikte 100 m/s yatay sabit hızla uçan bir uçaktan paket bırakılıyor.\nPaketin yerdeki hedefe düşmesi için hedeften yatayda kaç m önce bırakılması gerekir? (g = 10 m/s², hava direnci önemsizdir.)",
+      "options": [
+        "300",
+        "400",
+        "500",
+        "800",
+        "1000"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Düşme süresi √(2·500/10) = 10 s'dir. Yatay yol 100·10 = 1000 m olur."
+    },
+    {
+      "id": 12,
+      "difficulty": "hard",
+      "category": "Maksimum yükseklik",
+      "question": "Yatay düzlemden eğik atılan bir cisim en fazla 20 m yükseliyor ve atıldığı noktadan 80 m uzağa düşüyor.\nCismin ilk hızının büyüklüğü kaç m/s'dir? (g = 10 m/s², hava direnci önemsizdir.)",
+      "options": [
+        "10√2",
+        "20",
+        "40",
+        "40√2",
+        "20√2"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Düşey hız √(2·10·20) = 20 m/s, uçuş süresi 4 s, yatay hız 80/4 = 20 m/s'dir. v₀ = 20√2 m/s olur."
+    },
+    {
+      "id": 13,
+      "difficulty": "medium",
+      "category": "Yörünge",
+      "question": "Yatayla 30° açı yapacak biçimde 40 m/s hızla atılan cismin 1 saniye sonraki hızının düşey bileşeni kaç m/s'dir? (g = 10 m/s², sin30° = 0,5; hava direnci önemsizdir.)",
+      "options": [
+        "10",
+        "15",
+        "20",
+        "25",
+        "30"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "İlk düşey hız 20 m/s'dir. 1 s sonra 20 − 10 = 10 m/s olur."
+    },
+    {
+      "id": 14,
+      "difficulty": "hard",
+      "category": "Hız büyüklüğü",
+      "question": "Yerden 25 m yükseklikteki bir noktadan, yatayla yukarı doğru 53° açı yapacak biçimde 25 m/s hızla atılan cisim yatayda kaç m yol alarak yere düşer? (g = 10 m/s², sin53° = 0,8; cos53° = 0,6; hava direnci önemsizdir.)",
+      "options": [
+        "75",
+        "90",
+        "100",
+        "120",
+        "145"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Düşey hız 20 m/s'dir: −25 = 20t − 5t², t = 5 s. Yatay hız 15 m/s olduğundan yol 75 m'dir."
+    },
+    {
+      "id": 15,
+      "difficulty": "medium",
+      "category": "Bağıl hareket",
+      "question": "30 m yükseklikteki bir noktadan eğik olarak aşağı atılan cismin ilk hızının yatay bileşeni 12 m/s, düşey bileşeni 5 m/s'dir.\nCisim yatayda kaç m yol alarak yere düşer? (g = 10 m/s², hava direnci önemsizdir.)",
+      "options": [
+        "12",
+        "18",
+        "24",
+        "36",
+        "48"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "30 = 5t + 5t² ise t = 2 s'dir. Yatay yol 12·2 = 24 m olur."
+    },
+    {
+      "id": 16,
+      "difficulty": "hard",
+      "category": "Nehir geçişi",
+      "question": "Yatay düzlemde aynı noktadan atılan K, L ve M cisimleri eşit en büyük yüksekliklere çıkıyor. Cisimlerin menzilleri arasında K < L < M ilişkisi vardır.\nCisimlerin havada kalma süreleri arasındaki ilişki aşağıdakilerden hangisidir? (Hava direnci önemsizdir.)",
+      "options": [
+        "K = L = M",
+        "K < L < M",
+        "M < L < K",
+        "K < L = M",
+        "K = L < M"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Havada kalma süresi en büyük yüksekliğe bağlıdır. Yükseklikler eşit olduğundan süreler de eşittir.",
+      "image": "gorseller/ayt/aytFizik/atis-16.png",
+      "imageQuestion": "Yörüngeleri verilen K, L ve M cisimlerinin havada kalma süreleri arasındaki ilişki nedir? (Hava direnci önemsizdir.)"
+    },
+    {
+      "id": 17,
+      "difficulty": "medium",
+      "category": "İki boyutlu ivme",
+      "question": "Dünya'da belirli bir hız ve açıyla atılan cismin menzili X'tir.\nAynı cisim, çekim ivmesi Dünya'dakinin 1/6'sı olan Ay'da aynı hız ve açıyla atılırsa menzili kaç X olur? (Hava direnci önemsizdir.)",
+      "options": [
+        "3",
+        "6",
+        "12",
+        "36",
+        "44"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Uçuş süresi g ile ters orantılıdır. Yatay hız değişmediğinden menzil 6 katına çıkar."
+    },
+    {
+      "id": 18,
+      "difficulty": "hard",
+      "category": "Tamamlayıcı açılar",
+      "question": "Yerdeki bir noktadan, yatayda 40 m uzaklıkta ve 30 m yükseklikte asılı duran hedefe doğru 50 m/s hızla bir cisim atılıyor. Cismin atıldığı anda hedef serbest bırakılıyor.\nCisim hedefe yerden kaç m yükseklikte çarpar? (g = 10 m/s², hava direnci önemsizdir.)",
+      "options": [
+        "15",
+        "20",
+        "25",
+        "28",
+        "30"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Hedefe uzaklık 50 m, yatay hız 40 m/s'dir; çarpma 1 s sonra olur. Hedef bu sürede 5 m düşer: 30 − 5 = 25 m."
+    },
+    {
+      "id": 19,
+      "difficulty": "medium",
+      "category": "Serbest düşme karşılaştırması",
+      "question": "10 m/s sabit hızla yatay yolda giden bir arabadan, arabaya göre düşey yukarı 20 m/s hızla bir top atılıyor.\nTop atıldığı düzeye dönene kadar yere göre yatayda kaç m yol alır? (g = 10 m/s², hava direnci önemsizdir.)",
+      "options": [
+        "40",
+        "60",
+        "80",
+        "100",
+        "120"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Uçuş süresi 2·20/10 = 4 s'dir. Top arabanın yatay hızını koruduğundan 40 m yol alır ve arabaya geri düşer."
+    },
+    {
+      "id": 20,
+      "difficulty": "hard",
+      "category": "Genel analiz",
+      "question": "Yüksek bir noktadan yatay atılan cismin hızı, 3 saniye sonra yatayla 45° açı yapıyor.\nCismin ilk hızı kaç m/s'dir? (g = 10 m/s², hava direnci önemsizdir; cisim havadadır.)",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "15",
+        "30"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "45° açıda yatay ve düşey hızlar eşittir. Düşey hız 10·3 = 30 m/s olduğundan ilk hız 30 m/s'dir."
+    }
+  ]
+}

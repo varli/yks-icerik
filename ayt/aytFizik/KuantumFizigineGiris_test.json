@@ -1,22 +1,332 @@
-{"id":"ayt-fizik-kuantum-fizigine-giris-test-1","title":"Kuantum Fiziğine Giriş Testi","lesson":"AYT Fizik","description":"Kuantum fiziğinin temel kavramları, fotonlar, dalga-parçacık ikiliği ve belirsizlik ilkesi konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Kuantum fikri","question":"Kuantum fiziği temel olarak hangi ölçekteki olayları inceler?","options":["Atomik ve atom altı ölçekteki olayları","Yalnızca gezegen hareketlerini","Makroskobik araçları","Sadece akışkanları","Klasik makineleri"],"answer":0,"answerLetter":"A","solution":"Kuantum fiziği atom, elektron, foton ve atom altı parçacıkların davranışını inceler."},
-{"id":2,"difficulty":"easy","category":"Planck hipotezi","question":"Planck’a göre elektromanyetik enerji nasıl yayılır veya soğurulur?","options":["Kesikli enerji paketleri halinde","Her zaman sürekli olarak","Kütle halinde","Yalnızca ses olarak","Enerjisiz olarak"],"answer":0,"answerLetter":"A","solution":"Planck enerjinin kuanta adı verilen kesikli paketler halinde alışverişini öne sürmüştür."},
-{"id":3,"difficulty":"medium","category":"Foton","question":"Bir fotonun enerjisi hangi bağıntıyla ifade edilir?","options":["E=hf","E=h/f","E=mc²/f","E=mv","E=F/q"],"answer":0,"answerLetter":"A","solution":"Foton enerjisi Planck bağıntısı E=hf ile verilir."},
-{"id":4,"difficulty":"medium","category":"Dalga-parçacık ikiliği","question":"De Broglie hipotezine göre hareketli parçacıkların hangi özelliği vardır?","options":["Dalga boyları bulunur","Hiçbir zaman momentumları yoktur","Yalnızca ses yayarlar","Kütlesizdirler","Enerjileri sıfırdır"],"answer":0,"answerLetter":"A","solution":"De Broglie’ye göre parçacıkların λ=h/p dalga boyu vardır."},
-{"id":5,"difficulty":"medium","category":"De Broglie dalga boyu","question":"Bir parçacığın momentumu artırılırsa de Broglie dalga boyu nasıl değişir?","options":["Azalır","Artar","Değişmez","Sıfır olur her zaman","Kütleye eşit olur"],"answer":0,"answerLetter":"A","solution":"λ=h/p olduğundan momentum arttıkça dalga boyu azalır."},
-{"id":6,"difficulty":"easy","category":"Belirsizlik ilkesi","question":"Heisenberg belirsizlik ilkesine göre hangi iki nicelik aynı anda sınırsız kesinlikle bilinemez?","options":["Konum ve momentum","Kütle ve yük","Sıcaklık ve renk","Enerji ve yük her zaman","Zaman ve kütle"],"answer":0,"answerLetter":"A","solution":"Konum ve momentum belirsizlikleri arasında ΔxΔp≥h/4π ilişkisi vardır."},
-{"id":7,"difficulty":"hard","category":"Belirsizlik ilkesi","question":"Bir parçacığın konumu daha kesin belirlenirse momentum belirsizliği nasıl değişir?","options":["Artar","Azalır","Değişmez","Sıfır olur","Momentum yok olur"],"answer":0,"answerLetter":"A","solution":"Belirsizlik ilkesi gereği konum belirsizliği azalırken momentum belirsizliği artar."},
-{"id":8,"difficulty":"medium","category":"Atom modeli","question":"Bohr atom modelinde elektronların enerji seviyeleri için hangisi doğrudur?","options":["Kesikli enerji seviyeleri vardır","Elektron her enerjide bulunabilir","Enerji seviyeleri yoktur","Elektron çekirdekte durur","Enerji yalnızca sürekli değişir"],"answer":0,"answerLetter":"A","solution":"Bohr modelinde elektronlar belirli, kesikli enerji düzeylerinde bulunur."},
-{"id":9,"difficulty":"medium","category":"Enerji geçişi","question":"Elektron yüksek enerji seviyesinden düşük seviyeye geçerken ne olur?","options":["Foton yayar","Foton soğurur her zaman","Kütlesi yok olur","Çekirdek parçalanır","Elektrik alan oluşmaz"],"answer":0,"answerLetter":"A","solution":"Enerji farkı foton olarak yayımlanır: hf=E_yüksek−E_düşük."},
-{"id":10,"difficulty":"hard","category":"Spektrum","question":"Atomun yaydığı çizgi spektrumunun nedeni nedir?","options":["Enerji seviyelerinin kesikli olması","Elektronların sürekli hızlanması","Çekirdeğin hareketsiz olması","Işığın kütleli olması","Sıcaklığın sıfır olması"],"answer":0,"answerLetter":"A","solution":"Kesikli enerji düzeyleri arasındaki geçişler belirli frekanslarda foton üretir."},
-{"id":11,"difficulty":"easy","category":"Kuantum olasılık","question":"Kuantum mekaniğinde parçacığın konumu çoğunlukla nasıl ifade edilir?","options":["Olasılık dağılımıyla","Kesin klasik yörüngeyle","Yalnızca hızla","Sıcaklıkla","Kütleyle"],"answer":0,"answerLetter":"A","solution":"Kuantum durumları parçacığın bulunma olasılığıyla tanımlanır."},
-{"id":12,"difficulty":"medium","category":"Dalga fonksiyonu","question":"Kuantum mekaniğinde dalga fonksiyonunun mutlak karesinin fiziksel yorumu nedir?","options":["Olasılık yoğunluğudur","Enerjinin kendisidir","Momentumun karesidir","Elektrik alanın büyüklüğüdür","Kütledir"],"answer":0,"answerLetter":"A","solution":"|ψ|², parçacığın belirli bölgede bulunma olasılık yoğunluğunu verir."},
-{"id":13,"difficulty":"hard","category":"Tünelleme","question":"Kuantum tünelleme olayında parçacık ne yapabilir?","options":["Klasik olarak aşamayacağı enerji bariyerini aşabilir","Kütlesini tamamen kaybeder","Işık hızını geçer","Enerjisini sıfırlar","Yalnızca boşlukta durur"],"answer":0,"answerLetter":"A","solution":"Kuantum olasılığı nedeniyle parçacık enerji bariyerinin diğer tarafında bulunabilir."},
-{"id":14,"difficulty":"medium","category":"Kuantum dolanıklık","question":"Kuantum dolanıklık için hangisi doğrudur?","options":["Parçacıkların ölçüm sonuçları arasında güçlü korelasyon bulunabilir","Parçacıklar mutlaka aynı yerde olur","Kütleleri yok olur","Işık hızı aşılır","Yalnızca klasik sistemlerde görülür"],"answer":0,"answerLetter":"A","solution":"Dolanık sistemlerde parçacıkların kuantum durumları ortak ve korelasyonludur."},
-{"id":15,"difficulty":"medium","category":"Kuantum sayıları","question":"Bir atomdaki elektronun enerji durumunu belirlemede hangi kavramlar kullanılır?","options":["Kuantum sayıları","Yalnızca sıcaklık","Kütle merkezi","Ses şiddeti","Manyetik akı yalnızca"],"answer":0,"answerLetter":"A","solution":"Elektron durumları baş, açısal momentum, manyetik ve spin kuantum sayılarıyla tanımlanır."},
-{"id":16,"difficulty":"hard","category":"Spin","question":"Elektronun spin özelliği için hangisi doğrudur?","options":["Parçacığın içsel açısal momentumudur","Elektronun uzayda dönmesiyle tamamen aynıdır","Kütlesidir","Elektrik yüküdür","Dalga boyudur"],"answer":0,"answerLetter":"A","solution":"Spin, elektronun klasik dönme olarak düşünülmemesi gereken içsel açısal momentumudur."},
-{"id":17,"difficulty":"medium","category":"Kuantum ölçüm","question":"Kuantum sisteminde ölçüm yapıldığında ne olabilir?","options":["Sistem belirli bir özdeğere karşılık gelen duruma geçebilir","Hiçbir değişiklik olamaz","Parçacık kesinlikle yok olur","Enerji her zaman sıfırlanır","Ölçüm imkânsızdır"],"answer":0,"answerLetter":"A","solution":"Ölçüm, olası sonuçlardan birini seçerek kuantum durumunu etkileyebilir."},
-{"id":18,"difficulty":"hard","category":"Klasik-kuantum sınırı","question":"Kuantum etkileri hangi durumda makroskobik olarak daha az belirginleşir?","options":["Büyük kütleli ve çok parçacıklı sistemlerde","Tek fotonda","Elektronda","Atom altı parçacıkta","Çok küçük ölçeklerde"],"answer":0,"answerLetter":"A","solution":"Büyük sistemlerde kuantum dalga boyları çok küçük olduğundan klasik davranış baskın görünür."},
-{"id":19,"difficulty":"medium","category":"Kuantum teknoloji","question":"Kuantum bilgisayarların temel işlem birimine ne ad verilir?","options":["Kübit","Bit yalnızca","Fotonometre","Transistör","Volt"],"answer":0,"answerLetter":"A","solution":"Kuantum bilgisayarlarda klasik bit yerine kuantum bit, yani kübit kullanılır."},
-{"id":20,"difficulty":"hard","category":"Genel kuantum","question":"Kuantum fiziğinde bir sistemin enerjisi için hangisi söylenebilir?","options":["Bazı sistemlerde yalnızca belirli kesikli değerleri alabilir","Her zaman sürekli değişir","Daima sıfırdır","Kütleye eşit olmak zorundadır","Frekansa bağlı olamaz"],"answer":0,"answerLetter":"A","solution":"Bağlı kuantum sistemlerinde enerji seviyeleri kesiklidir."
-}]}
+{
+  "id": "ayt-fizik-kuantum-fizigine-giris-test-1",
+  "title": "Kuantum Fiziğine Giriş Testi",
+  "lesson": "AYT Fizik",
+  "description": "Kuantum fiziğinin temel kavramları, fotonlar, dalga-parçacık ikiliği ve belirsizlik ilkesi konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "easy",
+      "category": "Kuantum fikri",
+      "question": "Dalga boyu 3100 Å olan bir fotonun enerjisi kaç eV'tur? (h·c = 12400 eV·Å)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "E = hc/λ = 12400/3100 = 4 eV'tur."
+    },
+    {
+      "id": 2,
+      "difficulty": "easy",
+      "category": "Planck hipotezi",
+      "question": "Bağlanma (eşik) enerjisi 2 eV olan metale 5 eV enerjili fotonlar düşürülüyor.\nSökülen elektronların en büyük kinetik enerjisi kaç eV'tur?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Kinetik enerji = foton enerjisi − eşik enerjisi = 5 − 2 = 3 eV'tur."
+    },
+    {
+      "id": 3,
+      "difficulty": "medium",
+      "category": "Foton",
+      "question": "Eşik enerjisi 4 eV olan metale 7 eV enerjili fotonlar gönderiliyor.\nFotoelektrik akımı sıfırlayan kesme potansiyelinin büyüklüğü kaç V'tur?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "7",
+        "11"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "En büyük kinetik enerji 3 eV'tur. e·V = 3 eV olduğundan kesme potansiyeli 3 V'tur."
+    },
+    {
+      "id": 4,
+      "difficulty": "medium",
+      "category": "Dalga-parçacık ikiliği",
+      "question": "Elektron sökebilen tek renkli ışığın rengi değiştirilmeden yalnızca şiddeti artırılıyor.\nBu durumda aşağıdakilerden hangisi gerçekleşir?",
+      "options": [
+        "Elektronların en büyük kinetik enerjisi artar.",
+        "Kesme potansiyelinin büyüklüğü artar.",
+        "Metalin eşik enerjisi azalır.",
+        "Birim zamanda sökülen elektron sayısı artar.",
+        "Gelen fotonların her birinin enerjisi artar."
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Şiddet artınca foton sayısı artar; foton enerjisi değişmediğinden kinetik enerji ve kesme potansiyeli aynı kalır."
+    },
+    {
+      "id": 5,
+      "difficulty": "medium",
+      "category": "De Broglie dalga boyu",
+      "question": "Bir fotoselde kullanılan ışığın frekansı artırılıyor.\nBuna göre,\nI. Fotonların enerjisi artar.\nII. Sökülen elektronların en büyük kinetik enerjisi artar.\nIII. Metalin eşik enerjisi artar.\nyargılarından hangileri doğrudur? (İlk durumda da elektron sökülmektedir.)",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Eşik enerjisi yalnızca metalin cinsine bağlıdır, ışıkla değişmez."
+    },
+    {
+      "id": 6,
+      "difficulty": "easy",
+      "category": "Belirsizlik ilkesi",
+      "question": "Eşik enerjisi 2 eV olan bir metalden elektron sökebilecek en büyük dalga boyu kaç Å'dur? (h·c = 12400 eV·Å)",
+      "options": [
+        "3100",
+        "4000",
+        "6200",
+        "8000",
+        "12400"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "λ₀ = hc/E₀ = 12400/2 = 6200 Å'dur."
+    },
+    {
+      "id": 7,
+      "difficulty": "hard",
+      "category": "Belirsizlik ilkesi",
+      "question": "Compton saçılmasında saçılan fotonun, gelen fotona göre dalga boyu, frekansı ve hızı nasıldır?",
+      "options": [
+        "Dalga boyu büyük, frekansı küçük, hızı aynıdır.",
+        "Dalga boyu küçük, frekansı büyük, hızı aynıdır.",
+        "Dalga boyu büyük, frekansı küçük, hızı küçüktür.",
+        "Dalga boyu aynı, frekansı aynı, hızı küçüktür.",
+        "Dalga boyu büyük, frekansı aynı, hızı büyüktür."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Foton enerjisinin bir kısmını elektrona verir. Enerji azalınca frekans azalır, dalga boyu artar; hız c'dir."
+    },
+    {
+      "id": 8,
+      "difficulty": "medium",
+      "category": "Atom modeli",
+      "question": "Enerjisi 50 keV olan bir foton durgun elektrona çarparak 40 keV enerjiyle saçılıyor.\nElektronun kazandığı kinetik enerji kaç keV'tur?",
+      "options": [
+        "10",
+        "20",
+        "40",
+        "45",
+        "90"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Compton saçılmasında enerji korunur: 50 − 40 = 10 keV."
+    },
+    {
+      "id": 9,
+      "difficulty": "medium",
+      "category": "Enerji geçişi",
+      "question": "Bir parçacığın momentumu 2 katına çıkarılırsa parçacığa eşlik eden de Broglie dalga boyu kaç katına çıkar?",
+      "options": [
+        "1/4",
+        "1",
+        "2",
+        "1/2",
+        "4"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "λ = h/p olduğundan dalga boyu momentumla ters orantılıdır."
+    },
+    {
+      "id": 10,
+      "difficulty": "hard",
+      "category": "Spektrum",
+      "question": "0,1 kg kütleli bir top 6,6 m/s hızla hareket ediyor.\nTopa eşlik eden de Broglie dalga boyu kaç m'dir? (h = 6,6·10⁻³⁴ J·s)",
+      "options": [
+        "10⁻³⁵",
+        "10⁻³³",
+        "10⁻³⁴",
+        "10⁻³²",
+        "6,6·10⁻³³"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "λ = h/(mv) = 6,6·10⁻³⁴/0,66 = 10⁻³³ m'dir. Bu değer ölçülemeyecek kadar küçüktür."
+    },
+    {
+      "id": 11,
+      "difficulty": "easy",
+      "category": "Kuantum olasılık",
+      "question": "Siyah cismin sıcaklığı artırıldığında ışıma şiddetinin en büyük olduğu dalga boyu ve toplam ışıma şiddeti nasıl değişir?",
+      "options": [
+        "Dalga boyu büyür, toplam şiddet artar.",
+        "Dalga boyu küçülür, toplam şiddet artar.",
+        "Dalga boyu küçülür, toplam şiddet azalır.",
+        "Dalga boyu değişmez, toplam şiddet artar.",
+        "Dalga boyu büyür, toplam şiddet azalır."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Sıcaklık yükseldikçe ışıma eğrisinin tepe noktası küçük dalga boylarına kayar ve eğrinin altındaki alan büyür."
+    },
+    {
+      "id": 12,
+      "difficulty": "medium",
+      "category": "Dalga fonksiyonu",
+      "question": "Planck'ın siyah cisim ışımasını açıklarken ortaya koyduğu düşünce aşağıdakilerden hangisidir?",
+      "options": [
+        "Enerji kesikli paketler hâlinde yayılır.",
+        "Enerji her değerde sürekli olarak yayılır.",
+        "Işık yalnızca dalga özelliği gösterir.",
+        "Işığın boşluktaki hızı kaynağa bağlıdır.",
+        "Elektronların yükü kesirli değerler alır."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Planck'a göre enerji E = hf büyüklüğündeki kuantumlar hâlinde alınıp verilir."
+    },
+    {
+      "id": 13,
+      "difficulty": "hard",
+      "category": "Tünelleme",
+      "question": "Klasik fiziğin siyah cisim ışımasında, dalga boyu küçüldükçe ışıma şiddetinin sonsuza gideceğini öngörmesi hangi adla bilinir?",
+      "options": [
+        "Compton olayı",
+        "Fotoelektrik olay",
+        "Doppler olayı",
+        "Meissner etkisi",
+        "Morötesi felaketi"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Deneyler küçük dalga boylarında şiddetin sıfıra gittiğini göstermiş, bu çelişki kuantum varsayımıyla çözülmüştür."
+    },
+    {
+      "id": 14,
+      "difficulty": "medium",
+      "category": "Kuantum dolanıklık",
+      "question": "Fotoelektrik olayla ilgili,\nI. Eşik enerjisi metalin cinsine bağlıdır.\nII. Bir foton, enerjisini tek bir elektrona aktarır.\nIII. Eşik frekansından küçük frekanslı ışığın şiddeti yeterince artırılırsa elektron sökülür.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Foton enerjisi eşik enerjisinden küçükse, foton sayısı ne kadar artırılırsa artırılsın elektron sökülmez."
+    },
+    {
+      "id": 15,
+      "difficulty": "medium",
+      "category": "Kuantum sayıları",
+      "question": "Bir metalden sökülen elektronların en büyük kinetik enerjisinin ışığın frekansına bağlı grafiği doğrusaldır. Doğrunun uzantısı enerji eksenini −2 eV'ta, frekans eksenini f₀'da kesmektedir.\nBu metale 3f₀ frekanslı ışık düşürülürse elektronların en büyük kinetik enerjisi kaç eV olur?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6",
+        "8"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Eşik enerjisi h·f₀ = 2 eV'tur. 3f₀ için foton enerjisi 6 eV, kinetik enerji 6 − 2 = 4 eV olur.",
+      "image": "gorseller/ayt/aytFizik/kuantum-15.png",
+      "imageQuestion": "Bir metal için elektronların en büyük kinetik enerjisinin frekansa bağlı grafiği verilmiştir. Frekans 3f₀ olursa kinetik enerji kaç eV olur?"
+    },
+    {
+      "id": 16,
+      "difficulty": "hard",
+      "category": "Spin",
+      "question": "Aşağıdaki olaylardan hangisi ışığın dalga modeliyle açıklanır?",
+      "options": [
+        "Fotoelektrik olay",
+        "Compton saçılması",
+        "Siyah cisim ışıması",
+        "Çift yarıkta girişim",
+        "Fotoselin akım üretmesi"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Girişim ve kırınım dalga modeliyle; fotoelektrik olay ve Compton saçılması tanecik modeliyle açıklanır."
+    },
+    {
+      "id": 17,
+      "difficulty": "medium",
+      "category": "Kuantum ölçüm",
+      "question": "Bir fotonun dalga boyu yarıya indirilirse momentumu kaç katına çıkar?",
+      "options": [
+        "1/2",
+        "√2",
+        "4",
+        "8",
+        "2"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "p = h/λ olduğundan momentum 2 katına çıkar."
+    },
+    {
+      "id": 18,
+      "difficulty": "hard",
+      "category": "Klasik-kuantum sınırı",
+      "question": "Yeşil ışık bir metalden elektron sökebilmektedir.\nAynı metale tek başına düşürüldüğünde aşağıdaki ışıklardan hangisi kesinlikle elektron söker?",
+      "options": [
+        "Sarı",
+        "Turuncu",
+        "Kırmızı",
+        "Kızılötesi",
+        "Mavi"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Mavi ışığın frekansı ve foton enerjisi yeşilinkinden büyüktür. Diğerlerininki daha küçük olduğundan kesinlik yoktur."
+    },
+    {
+      "id": 19,
+      "difficulty": "medium",
+      "category": "Kuantum teknoloji",
+      "question": "Elektron mikroskoplarının ışık mikroskoplarından daha küçük ayrıntıları gösterebilmesi aşağıdakilerden hangisiyle açıklanır?",
+      "options": [
+        "Elektronlara eşlik eden dalga boyunun çok küçük olmasıyla",
+        "Elektronların görünür ışıktan hızlı hareket etmesiyle",
+        "Elektronların kütlesinin sıfır olmasıyla",
+        "Elektronların pozitif yüklü olmasıyla",
+        "Elektronların yalnızca tanecik özelliği göstermesiyle"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Hızlandırılmış elektronların de Broglie dalga boyu, görünür ışığınkinden binlerce kat küçüktür."
+    },
+    {
+      "id": 20,
+      "difficulty": "hard",
+      "category": "Genel kuantum",
+      "question": "Bir metale 4 eV enerjili fotonlar düşürüldüğünde sökülen elektronların en büyük kinetik enerjisi 1 eV oluyor.\nAynı metale 7 eV enerjili fotonlar düşürülürse en büyük kinetik enerji kaç eV olur?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Eşik enerjisi 4 − 1 = 3 eV'tur. Yeni kinetik enerji 7 − 3 = 4 eV olur."
+    }
+  ]
+}

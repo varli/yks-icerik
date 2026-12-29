@@ -1,22 +1,336 @@
-{"id":"ayt-fizik-tork-denge-kutle-merkezi-test-1","title":"Tork, Denge ve Kütle Merkezi Testi","lesson":"AYT Fizik","description":"Tork, denge, kütle merkezi ve basit statik sistemler konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Tork","question":"Bir kuvvetin bir noktaya göre torkunun büyüklüğü hangi bağıntıyla bulunur?","options":["F·d·sinθ","F/d","mgh","F·t","mv"],"answer":0,"answerLetter":"A","solution":"Tork τ=F·d·sinθ bağıntısıyla bulunur; d kuvvet koludur."},
-{"id":2,"difficulty":"easy","category":"Tork yönü","question":"Kuvvet dönme noktasından geçiyorsa bu noktaya göre torku kaçtır?","options":["0","F","F·d","Sonsuz","mg"],"answer":0,"answerLetter":"A","solution":"Kuvvet kolu sıfır olduğundan tork sıfırdır."},
-{"id":3,"difficulty":"medium","category":"Tork hesabı","question":"20 N büyüklüğündeki kuvvet, dönme eksenine dik ve 0,5 m uzaklıktan uygulanıyor. Tork kaç N·m’dir?","options":["10","40","20,5","0,025","0"],"answer":0,"answerLetter":"A","solution":"τ=Fd=20·0,5=10 N·m."},
-{"id":4,"difficulty":"medium","category":"Kuvvet kolu","question":"Bir kuvvetin torkunu artırmak için aşağıdakilerden hangisi yapılabilir?","options":["Kuvvet kolu artırılabilir","Kuvvet dönme noktasına yaklaştırılır","Kuvvet sıfırlanır","Kuvvet doğrultusu eksenden geçirilir","Kütle azaltılır"],"answer":0,"answerLetter":"A","solution":"Tork kuvvet koluyla doğru orantılıdır."},
-{"id":5,"difficulty":"easy","category":"Denge koşulu","question":"Dengede olan bir cismin öteleme dengesi için hangi koşul gerekir?","options":["Net kuvvet sıfır olmalıdır","Net tork sonsuz olmalıdır","Hızı mutlaka sıfır olmalıdır","Kütlesi sıfır olmalıdır","Tek kuvvet etkili olmalıdır"],"answer":0,"answerLetter":"A","solution":"Öteleme dengesi için toplam kuvvet sıfır olmalıdır."},
-{"id":6,"difficulty":"medium","category":"Denge koşulu","question":"Bir cismin hem öteleme hem dönme dengesi için hangi koşullar sağlanmalıdır?","options":["ΣF=0 ve Στ=0","ΣF=mg ve Στ=F","Hız ve ivme maksimum","Yalnızca Στ=0","Yalnızca ΣF=0"],"answer":0,"answerLetter":"A","solution":"Tam statik denge için net kuvvet ve net tork birlikte sıfır olmalıdır."},
-{"id":7,"difficulty":"hard","category":"Kaldıraç","question":"Dengede olan kaldıraçta yük ve kuvvet için hangi ilişki geçerlidir?","options":["Kuvvetlerin torkları eşit büyüklüktedir","Büyük kuvvet her zaman uzun koldadır","Toplam kuvvet sıfır olamaz","Yük mutlaka eksendedir","Kolların uzunluğu önemsizdir"],"answer":0,"answerLetter":"A","solution":"Denge durumunda zıt yönlü torkların büyüklükleri eşittir."},
-{"id":8,"difficulty":"medium","category":"Kütle merkezi","question":"İki noktasal cismin kütle merkezi hangi niceliğe göre ağırlıklı ortalamadır?","options":["Kütlelere","Hızlara yalnızca","Sıcaklıklara","Kuvvet yönlerine","Zamanlara"],"answer":0,"answerLetter":"A","solution":"Kütle merkezi konumu kütlelerle ağırlıklandırılmış konum ortalamasıdır."},
-{"id":9,"difficulty":"easy","category":"Kütle merkezi","question":"Eşit kütleli iki cismin kütle merkezi nerede bulunur?","options":["Aralarındaki doğru parçasının orta noktasında","Büyük cismin üzerinde","Küçük cismin dışında kesinlikle","Dünyanın merkezinde","Her zaman başlangıç noktasında"],"answer":0,"answerLetter":"A","solution":"Eşit kütlelerde kütle merkezi iki cismin orta noktasıdır."},
-{"id":10,"difficulty":"hard","category":"Kütle merkezi hesabı","question":"2 kg kütle x=0 m’de, 1 kg kütle x=6 m’dedir. Sistemin kütle merkezi kaç metredir?","options":["2","3","4","6","1"],"answer":0,"answerLetter":"A","solution":"x_cm=(2·0+1·6)/(2+1)=2 m."},
-{"id":11,"difficulty":"medium","category":"Ağırlık merkezi","question":"Düzgün ve homojen bir çubuğun ağırlık merkezi nerede bulunur?","options":["Geometrik merkezinde","Her zaman ucunda","Kütlesi olmayan noktada","Dış yüzeyinde","Rastgele bir noktada"],"answer":0,"answerLetter":"A","solution":"Homojen ve simetrik çubuğun kütle merkezi geometrik merkezidir."},
-{"id":12,"difficulty":"hard","category":"Devrilme","question":"Bir cismin devrilmemesi için ağırlık merkezinden geçen düşey doğrultu neyin içinde kalmalıdır?","options":["Destek tabanının içinde","Cismin dış yüzeyinin dışında","Yalnızca en yüksek noktada","Dönme ekseninin dışında","Havanın içinde"],"answer":0,"answerLetter":"A","solution":"Ağırlık doğrultusu destek tabanının dışına çıkarsa cisim devrilmeye başlar."},
-{"id":13,"difficulty":"medium","category":"Dönme dengesi","question":"Bir çubuğun iki ucuna zıt yönlü ve eşit büyüklükte kuvvetler uygulanırsa, kuvvetlerin doğrultuları farklı noktalardan geçiyorsa ne oluşur?","options":["Net tork oluşturan kuvvet çifti","Kesinlikle dengelenmiş sistem","Yalnızca öteleme","Sıfır kuvvet ve sıfır tork","Kütle merkezi kaybı"],"answer":0,"answerLetter":"A","solution":"Eşit-zıt paralel kuvvetler net kuvveti sıfır, torku sıfırdan farklı bir kuvvet çifti oluşturur."},
-{"id":14,"difficulty":"hard","category":"Tork yönü","question":"Saat yönünde döndürme eğilimi veren tork ile saat yönünün tersindeki torkun yönleri için hangisi doğrudur?","options":["Zıt yönlüdürler","Aynı yönlüdürler","İkisi de her zaman sıfırdır","Yalnızca büyüklükleri farklıdır","Yönleri tanımsızdır"],"answer":0,"answerLetter":"A","solution":"Saat yönü ve saat yönünün tersi tork yönleri birbirine zıttır."},
-{"id":15,"difficulty":"medium","category":"Merdiven dengesi","question":"Duvara dayalı merdivenin kaymaması için zemin ile merdiven arasındaki sürtünme kuvveti hangi yönde olmalıdır?","options":["Merdivenin zeminde kayma eğilimine zıt yönde","Her zaman yukarı","Duvara doğru zorunlu olarak","Ağırlık yönünde","Sıfır yönde"],"answer":0,"answerLetter":"A","solution":"Statik sürtünme, temas noktasındaki olası kayma eğilimine karşı koyar."},
-{"id":16,"difficulty":"hard","category":"Atalet momenti","question":"Bir cismin dönme hareketindeki eylemsizliğinin ölçüsü hangi niceliktir?","options":["Atalet momenti","Kütle merkezi","Tork kolu","Açısal hızın tersi","Güç"],"answer":0,"answerLetter":"A","solution":"Atalet momenti, kütlenin dönme eksenine dağılımına bağlı dönme eylemsizliğidir."},
-{"id":17,"difficulty":"medium","category":"Açısal dinamik","question":"Net tork ile açısal ivme arasındaki ilişki hangisidir?","options":["τ=Iα","τ=I/α","τ=α/I","τ=mv","τ=Fd²"],"answer":0,"answerLetter":"A","solution":"Dönme hareketinde Newton’un ikinci yasası τ=Iα biçimindedir."},
-{"id":18,"difficulty":"hard","category":"Kütle merkezi hareketi","question":"Dış kuvvetlerin toplamı sıfır olan bir sistemin kütle merkezi nasıl hareket eder?","options":["Sabit hızla hareket eder veya durur","Kesinlikle hızlanır","Dairesel hareket yapar","Her zaman düşer","Rastgele yön değiştirir"],"answer":0,"answerLetter":"A","solution":"Dış kuvvet sıfırsa kütle merkezinin ivmesi sıfırdır."},
-{"id":19,"difficulty":"medium","category":"Denge torku","question":"Bir cismin dönme dengesinde saat yönündeki torkların toplamı için hangisi doğrudur?","options":["Saat yönünün tersindeki torkların toplamına eşittir","Her zaman sıfırdan büyüktür","Net torka eşittir","Kütleye eşittir","Kuvvetlerin toplamından bağımsızdır"],"answer":0,"answerLetter":"A","solution":"Net tork sıfır olduğundan zıt yönlü tork toplamları eşit olmalıdır."},
-{"id":20,"difficulty":"hard","category":"Denge analizi","question":"Bir cismin denge durumunu incelerken ilk olarak hangi işlem yapılmalıdır?","options":["Cisme etki eden tüm kuvvetler ve kuvvet kolları belirlenmelidir","Kütle sıfır alınmalıdır","Tüm sürtünmeler yok sayılmalıdır","Hız mutlaka ölçülmelidir","Torklar rastgele toplanmalıdır"],"answer":0,"answerLetter":"A","solution":"Doğru serbest cisim diyagramı ve kuvvet kolları belirlenmeden denge analizi yapılamaz."}
-]}
+{
+  "id": "ayt-fizik-tork-denge-kutle-merkezi-test-1",
+  "title": "Tork, Denge ve Kütle Merkezi Testi",
+  "lesson": "AYT Fizik",
+  "description": "Tork, denge, kütle merkezi ve basit statik sistemler konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "easy",
+      "category": "Tork",
+      "question": "Bir kapıya, menteşelerden 0,5 m uzakta ve kapı yüzeyine dik olarak 20 N'lik kuvvet uygulanıyor.\nKuvvetin dönme eksenine göre torku kaç N·m'dir?",
+      "options": [
+        "10",
+        "15",
+        "20",
+        "40",
+        "50"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "τ = F·d = 20·0,5 = 10 N·m'dir."
+    },
+    {
+      "id": 2,
+      "difficulty": "easy",
+      "category": "Tork yönü",
+      "question": "2 m uzunluğundaki çubuğun bir ucu sabit eksene bağlıdır. Diğer ucuna, çubukla 37° açı yapan 50 N'lik kuvvet uygulanıyor.\nKuvvetin eksene göre torku kaç N·m'dir? (sin37° = 0,6; cos37° = 0,8)",
+      "options": [
+        "20",
+        "30",
+        "50",
+        "60",
+        "80"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "τ = F·d·sin37° = 50·2·0,6 = 60 N·m'dir."
+    },
+    {
+      "id": 3,
+      "difficulty": "medium",
+      "category": "Tork hesabı",
+      "question": "4 m uzunluğunda ve 100 N ağırlığındaki homojen kalas, K ve L uçlarından desteklenerek yatay dengededir. K'den 1 m uzağa 60 N ağırlığında bir yük konuyor.\nK desteğinin tepki kuvveti kaç N'dir?",
+      "options": [
+        "65",
+        "80",
+        "95",
+        "110",
+        "125"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "L'ye göre tork: Nₖ·4 = 100·2 + 60·3 = 380 olduğundan Nₖ = 95 N'dir."
+    },
+    {
+      "id": 4,
+      "difficulty": "medium",
+      "category": "Kuvvet kolu",
+      "question": "6 m uzunluğunda ve 30 N ağırlığındaki homojen çubuk, K ucundan 2 m uzaktaki bir destek üzerinde duruyor.\nÇubuğun yatay dengede kalması için K ucuna kaç N ağırlığında bir yük asılmalıdır?",
+      "options": [
+        "15",
+        "20",
+        "30",
+        "60",
+        "70"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Çubuğun ağırlığı ortadan, yani desteğin 1 m sağından etki eder. P·2 = 30·1 ise P = 15 N'dir.",
+      "image": "gorseller/ayt/aytFizik/tork-04.png",
+      "imageQuestion": "30 N ağırlığındaki homojen çubuk yatay dengededir. K ucuna asılan P yükü kaç N'dir?"
+    },
+    {
+      "id": 5,
+      "difficulty": "easy",
+      "category": "Denge koşulu",
+      "question": "160 N ağırlığındaki homojen merdiven, sürtünmesiz düşey duvara dayalı ve yatayla 53° açı yapacak biçimde dengededir.\nDuvarın merdivene uyguladığı kuvvet kaç N'dir? (sin53° = 0,8; cos53° = 0,6)",
+      "options": [
+        "60",
+        "80",
+        "100",
+        "120",
+        "140"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Alt uca göre tork: N·L·sin53° = 160·(L/2)·cos53° ise 0,8N = 48, N = 60 N olur."
+    },
+    {
+      "id": 6,
+      "difficulty": "medium",
+      "category": "Denge koşulu",
+      "question": "Sayfa düzlemindeki bir çubuğu saat yönünde döndürmeye çalışan kuvvetin tork vektörünün yönü aşağıdakilerden hangisidir?",
+      "options": [
+        "Sayfa düzleminden dışarı",
+        "Çubuk boyunca sağa doğru",
+        "Kuvvetle aynı yönde",
+        "Kuvvete zıt yönde",
+        "Sayfa düzleminden içeri"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Sağ elin dört parmağı saat yönünde bükülürse başparmak sayfanın içini gösterir."
+    },
+    {
+      "id": 7,
+      "difficulty": "hard",
+      "category": "Kaldıraç",
+      "question": "Bir cismin hem öteleme hem de dönme dengesinde olmasıyla ilgili,\nI. Cisme etki eden net kuvvet sıfırdır.\nII. Cisme etki eden net tork sıfırdır.\nIII. Cisim kesinlikle durmaktadır.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Net kuvveti ve torku sıfır olan cisim durabilir, sabit hızla ilerleyebilir veya sabit açısal hızla dönebilir."
+    },
+    {
+      "id": 8,
+      "difficulty": "medium",
+      "category": "Kütle merkezi",
+      "question": "x ekseni üzerinde 2 kg kütleli cisim x = 0 noktasında, 6 kg kütleli cisim x = 8 m noktasındadır.\nBu iki cismin kütle merkezi x eksenini kaçıncı metrede keser?",
+      "options": [
+        "2",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "x = (2·0 + 6·8)/8 = 6 m'dir."
+    },
+    {
+      "id": 9,
+      "difficulty": "easy",
+      "category": "Kütle merkezi",
+      "question": "Her birinin uzunluğu 4 cm olan iki homojen ve özdeş tel, birer uçlarından birbirine dik olarak eklenmiştir.\nSistemin kütle merkezinin birleşme noktasına uzaklığı kaç cm'dir?",
+      "options": [
+        "√2",
+        "1",
+        "2",
+        "2√2",
+        "4"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Tellerin merkezleri (2, 0) ve (0, 2)'dir. Kütle merkezi (1, 1) noktasıdır; uzaklık √2 cm olur."
+    },
+    {
+      "id": 10,
+      "difficulty": "hard",
+      "category": "Kütle merkezi hesabı",
+      "question": "Köşeleri (0, 0), (12, 0), (12, 12), (0, 12) olan homojen kare levhanın (6, 6) ile (12, 12) köşeleri arasındaki 6x6'lık kare parçası kesilip atılıyor.\nKalan parçanın kütle merkezinin x koordinatı kaçtır?",
+      "options": [
+        "4",
+        "4,5",
+        "5",
+        "5,5",
+        "6"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Tam levhanın kütlesi 4m, kesilen parçanın kütlesi m olsun. x = (4·6 − 1·9)/3 = 5'tir.",
+      "image": "gorseller/ayt/aytFizik/tork-10.png",
+      "imageQuestion": "Kare levhadan taralı bölge kesilip atılıyor. Kalan parçanın kütle merkezinin x koordinatı kaçtır?"
+    },
+    {
+      "id": 11,
+      "difficulty": "medium",
+      "category": "Ağırlık merkezi",
+      "question": "Yarıçapı 6 cm olan homojen dairesel levhadan, merkezi levhanın merkezinden 3 cm uzakta olan 3 cm yarıçaplı daire kesilip atılıyor.\nKütle merkezi kaç cm yer değiştirir?",
+      "options": [
+        "0,5",
+        "1",
+        "1,5",
+        "2",
+        "3"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Alanlar 36π ve 9π'dir. Kayma (9·3)/(36 − 9) = 1 cm olur."
+    },
+    {
+      "id": 12,
+      "difficulty": "hard",
+      "category": "Devrilme",
+      "question": "Yüksekliği 12 cm olan homojen üçgen levhanın kütle merkezi tabandan kaç cm yukarıdadır?",
+      "options": [
+        "3",
+        "4",
+        "6",
+        "8",
+        "9"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Kütle merkezi kenarortayların kesim noktasıdır ve tabana yüksekliğin 1/3'ü kadar uzaktır: 4 cm."
+    },
+    {
+      "id": 13,
+      "difficulty": "medium",
+      "category": "Dönme dengesi",
+      "question": "Kapı kollarının menteşelerden uzak kenara takılmasının nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Kapının ağırlığını azaltmak",
+        "Aynı torku daha büyük kuvvetle sağlamak",
+        "Menteşelerdeki sürtünmeyi yok etmek",
+        "Aynı kuvvetle daha büyük tork elde etmek",
+        "Kapının kütle merkezini kaydırmak"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "τ = F·d olduğundan dönme eksenine uzaklık büyüdükçe aynı kuvvetin döndürme etkisi artar."
+    },
+    {
+      "id": 14,
+      "difficulty": "hard",
+      "category": "Tork yönü",
+      "question": "Ortasından desteklenen homojen bir tahterevallide 30 kg kütleli çocuk desteğin 2 m solunda oturuyor.\nDenge için 40 kg kütleli çocuk desteğin kaç m sağına oturmalıdır?",
+      "options": [
+        "1",
+        "1,5",
+        "2",
+        "2,5",
+        "3"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "30·2 = 40·x eşitliğinden x = 1,5 m bulunur."
+    },
+    {
+      "id": 15,
+      "difficulty": "medium",
+      "category": "Merdiven dengesi",
+      "question": "Çok yüksek ve homojen bir gökdelenin kütle merkezi ile ağırlık merkezi için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Kütle merkezi biraz daha aşağıdadır.",
+        "İkisi her zaman aynı noktadadır.",
+        "Ağırlık merkezi binanın en üstündedir.",
+        "Kütle merkezi binanın tabanındadır.",
+        "Ağırlık merkezi biraz daha aşağıdadır."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Çekim ivmesi yükseklikle azaldığından alt bölümlerin ağırlığı biraz daha büyüktür; ağırlık merkezi aşağı kayar."
+    },
+    {
+      "id": 16,
+      "difficulty": "hard",
+      "category": "Atalet momenti",
+      "question": "100 N ağırlığındaki homojen çubuk bir ucundan duvara menteşelidir. Diğer ucuna bağlı ip, çubukla 30° açı yaparak çubuğu yatay dengede tutuyor.\nİpteki gerilme kuvveti kaç N'dir? (sin30° = 0,5)",
+      "options": [
+        "15",
+        "20",
+        "25",
+        "50",
+        "100"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Menteşeye göre tork: T·L·sin30° = 100·L/2 ise T = 100 N'dir.",
+      "image": "gorseller/ayt/aytFizik/tork-16.png",
+      "imageQuestion": "100 N ağırlığındaki homojen çubuk yatay dengededir. İpteki gerilme kuvveti kaç N'dir? (sin30° = 0,5)"
+    },
+    {
+      "id": 17,
+      "difficulty": "medium",
+      "category": "Açısal dinamik",
+      "question": "Taban kenarı 30 cm, yüksekliği 40 cm olan homojen dikdörtgenler prizması biçimindeki kutu, kaymanın olmadığı bir düzlem üzerindedir. Düzlemin eğimi yavaşça artırılıyor.\nKutu, eğim açısı kaç dereceyi geçtiğinde devrilir? (tan37° = 3/4)",
+      "options": [
+        "30",
+        "37",
+        "45",
+        "53",
+        "60"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Devrilme sınırında ağırlığın doğrultusu taban kenarından geçer: tanα = 15/20 = 3/4, α = 37°."
+    },
+    {
+      "id": 18,
+      "difficulty": "hard",
+      "category": "Kütle merkezi hareketi",
+      "question": "Bir direksiyona, aralarındaki dik uzaklık 0,6 m olan zıt yönlü ve 10'ar N büyüklüğünde iki paralel kuvvet uygulanıyor.\nBu kuvvetlerin toplam torku kaç N·m'dir?",
+      "options": [
+        "0",
+        "3",
+        "6",
+        "9",
+        "12"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Kuvvetler direksiyonu aynı yönde döndürür: τ = 10·0,3 + 10·0,3 = 6 N·m."
+    },
+    {
+      "id": 19,
+      "difficulty": "medium",
+      "category": "Denge torku",
+      "question": "Taban kenarı 60 cm, yüksekliği 80 cm olan 160 N ağırlığındaki homojen kutuya, üst kenarından yatay F kuvveti uygulanıyor. Kutu kaymamaktadır.\nKutuyu devirmeye başlayacak en küçük F kaç N'dir?",
+      "options": [
+        "20",
+        "30",
+        "40",
+        "60",
+        "80"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Devrilme kenarına göre F·80 = 160·30 olmalıdır. F = 60 N'dir."
+    },
+    {
+      "id": 20,
+      "difficulty": "hard",
+      "category": "Denge analizi",
+      "question": "Kütle ve ağırlık merkeziyle ilgili,\nI. Bir cismin kütle merkezi, cismin maddesinin dışında olabilir.\nII. Homojen bir kürenin kütle merkezi geometrik merkezidir.\nIII. Ağırlık merkezinden geçen bir eksene asılan cisme ağırlığının uyguladığı tork sıfırdır.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Halkanın kütle merkezi boşluktadır. Ağırlık, dönme ekseninden geçtiğinde kuvvet kolu sıfır olur."
+    }
+  ]
+}

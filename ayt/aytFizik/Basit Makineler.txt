@@ -86,9 +86,14 @@
                 <td>Tur sayıları <b>kesinlikle eşittir (n<sub>1</sub> = n<sub>2</sub>)</b>.</td>
             </tr>
             <tr>
-                <td><b>Düz (Dıştan) Bağlı / Temaslı</b></td>
+                <td><b>Birbirine Temas Eden Dişliler / Silindirler</b></td>
                 <td>Dönme yönleri <b>birbirine zıttır</b>.</td>
                 <td>Tur sayısı yarıçapla ters orantılıdır: <b>n<sub>1</sub> . r<sub>1</sub> = n<sub>2</sub> . r<sub>2</sub></b></td>
+            </tr>
+            <tr>
+                <td><b>Düz Bağlı Kasnaklar</b></td>
+                <td>Dönme yönleri <b>aynıdır</b>.</td>
+                <td>Kayışın her noktasının sürati eşittir: <b>n<sub>1</sub> . r<sub>1</sub> = n<sub>2</sub> . r<sub>2</sub></b></td>
             </tr>
             <tr>
                 <td><b>Çapraz Bağlı Kasnaklar</b></td>
@@ -155,7 +160,7 @@
         <div class="solution-box">
             <div class="solution-title">✓ Doğru Cevap: B</div>
             <b>Geniş Çözüm Analizi:</b> 
-            <br>• Birbirine dıştan temas eden dişli çarklar veya düz bağlı kasnaklar temas noktalarında birbirini ittiği için daima <b>zıt yönlerde</b> dönerler. K çarkı pozitif yönde dönüyorsa, L çarkı kesinlikle <b>zıt (negatif) yönde</b> dönecektir.
+            <br>• Birbirine dıştan temas eden dişli çarklar temas noktalarında birbirini ittiği için daima <b>zıt yönlerde</b> dönerler. K çarkı pozitif yönde dönüyorsa, L çarkı kesinlikle <b>zıt (negatif) yönde</b> dönecektir.
             <br>• Tur sayıları ile yarıçaplar arasındaki ters orantı denklemini kuralım:
             <br>&nbsp;&nbsp;&nbsp;&nbsp; n<sub>K</sub> . r<sub>K</sub> = n<sub>L</sub> . r<sub>L</sub>
             <br>• Verilen n<sub>K</sub> = 2 tur ve yarıçap değerlerini yerlerine yazalım:

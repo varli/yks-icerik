@@ -1,22 +1,332 @@
-{"id":"ayt-fizik-dalga-mekanigi-test-1","title":"Dalga Mekaniği Testi","lesson":"AYT Fizik","description":"Dalgaların temel özellikleri, girişim, kırınım ve Doppler olayı konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Dalga tanımı","question":"Bir dalganın birim zamanda aldığı yol aşağıdakilerden hangisidir?","options":["Dalganın yayılma hızı","Genliği","Frekansı","Dalga boyu","Periyodu"],"answer":0,"answerLetter":"A","solution":"Dalganın yayılma hızı, dalga üzerindeki bozuntunun ortamda ilerleme hızıdır."},
-{"id":2,"difficulty":"easy","category":"Dalga boyu","question":"Dalga boyu neyi ifade eder?","options":["Aynı fazdaki ardışık iki nokta arasındaki uzaklığı","Bir saniyedeki titreşim sayısını","Maksimum uzanımı","Bir tam tur süresini","Dalganın enerjisini"],"answer":0,"answerLetter":"A","solution":"Dalga boyu aynı fazda titreşen en yakın iki nokta arasındaki uzaklıktır."},
-{"id":3,"difficulty":"medium","category":"Dalga bağıntısı","question":"Dalga hızı, frekans ve dalga boyu arasındaki ilişki hangisidir?","options":["v=fλ","v=f/λ","v=λ/f","v=f+λ","v=fλ²"],"answer":0,"answerLetter":"A","solution":"Dalga temel bağıntısı v=fλ’dir."},
-{"id":4,"difficulty":"easy","category":"Frekans","question":"Bir dalga kaynağı 2 saniyede 10 titreşim yapıyor. Frekansı kaç Hz’dir?","options":["5","20","0,2","10","2"],"answer":0,"answerLetter":"A","solution":"f=N/t=10/2=5 Hz."},
-{"id":5,"difficulty":"medium","category":"Ortam değişimi","question":"Bir dalga başka bir ortama geçtiğinde frekansı için hangisi doğrudur?","options":["Kaynağın frekansı değişmediği sürece sabit kalır","Kesinlikle artar","Kesinlikle azalır","Sıfır olur","Dalga boyuna eşit olur"],"answer":0,"answerLetter":"A","solution":"Frekansı kaynak belirler; ortam değişiminde hız ve dalga boyu değişebilir."},
-{"id":6,"difficulty":"medium","category":"Yansıma","question":"Bir dalganın yansımasında gelme açısı ile yansıma açısı arasındaki ilişki nedir?","options":["Birbirine eşittir","Yansıma açısı daima sıfırdır","Gelme açısının iki katıdır","Toplamları 90°’dir","İlişkileri yoktur"],"answer":0,"answerLetter":"A","solution":"Yansıma yasasına göre gelme açısı yansıma açısına eşittir."},
-{"id":7,"difficulty":"medium","category":"Kırılma","question":"Dalga daha derin bir ortama geçtiğinde dalga hızı nasıl değişir?","options":["Artar","Azalır","Değişmez","Sıfır olur","Frekansa eşit olur"],"answer":0,"answerLetter":"A","solution":"Su dalgalarında derinlik arttıkça dalganın yayılma hızı artar."},
-{"id":8,"difficulty":"hard","category":"Kırınım","question":"Kırınım olayı hangi durumda daha belirgin gözlenir?","options":["Engel veya açıklık boyutu dalga boyuna yakın olduğunda","Açıklık çok büyük olduğunda","Dalga boyu sıfır olduğunda","Frekans sonsuz olduğunda","Dalga kaynağı durduğunda"],"answer":0,"answerLetter":"A","solution":"Kırınım, açıklık veya engel boyutu dalga boyu mertebesinde olduğunda belirginleşir."},
-{"id":9,"difficulty":"hard","category":"Girişim","question":"Yapıcı girişim için iki dalganın karşılaşma anındaki faz farkı hangi değerlerden biri olmalıdır?","options":["2nπ","(2n+1)π","π/2 daima","0 olmayan her değer","3π/2 daima"],"answer":0,"answerLetter":"A","solution":"Faz farkı 2nπ olduğunda dalgalar aynı fazda ve yapıcı girişim yapar."},
-{"id":10,"difficulty":"hard","category":"Girişim","question":"Yıkıcı girişim için yol farkı hangi koşulu sağlamalıdır?","options":["(2n+1)λ/2","nλ","2nλ","λ/4","0"],"answer":0,"answerLetter":"A","solution":"Yol farkı tek sayılı yarım dalga boyu ise yıkıcı girişim oluşur."},
-{"id":11,"difficulty":"medium","category":"Duran dalga","question":"Duran dalgada titreşimin olmadığı noktalara ne ad verilir?","options":["Düğüm noktası","Karın noktası","Kaynak noktası","Yansıma noktası","Dalga tepesi"],"answer":0,"answerLetter":"A","solution":"Duran dalgada genliğin sıfır olduğu noktalar düğüm noktalarıdır."},
-{"id":12,"difficulty":"medium","category":"Duran dalga","question":"Duran dalgada genliğin maksimum olduğu noktalara ne ad verilir?","options":["Karın noktası","Düğüm noktası","Odak noktası","Kırılma noktası","Kaynak"],"answer":0,"answerLetter":"A","solution":"Genliğin maksimum olduğu noktalar karın noktalarıdır."},
-{"id":13,"difficulty":"hard","category":"Doppler olayı","question":"Ses kaynağı gözlemciye yaklaşıyorsa gözlenen frekans nasıl değişir?","options":["Artar","Azalır","Değişmez","Sıfır olur","Dalga boyuna eşit olur"],"answer":0,"answerLetter":"A","solution":"Yaklaşma durumunda gözlemci birim zamanda daha fazla dalga tepesi alır."},
-{"id":14,"difficulty":"hard","category":"Doppler olayı","question":"Ses kaynağı gözlemciden uzaklaşıyorsa gözlenen sesin periyodu nasıl değişir?","options":["Artar","Azalır","Değişmez","Sıfır olur","Frekansına eşit olur"],"answer":0,"answerLetter":"A","solution":"Uzaklaşmada frekans azalır; periyot frekansın tersi olduğundan artar."},
-{"id":15,"difficulty":"easy","category":"Ses dalgası","question":"Ses dalgaları hangi tür dalgalardır?","options":["Mekanik ve boyuna dalgalardır","Elektromanyetik ve enine dalgalardır","Yalnızca enine dalgalardır","Mekanik olmayan dalgalardır","Madde dalgalarıdır"],"answer":0,"answerLetter":"A","solution":"Sesin yayılması için ortam gerekir ve hava içinde tanecikler boyuna titreşir."},
-{"id":16,"difficulty":"medium","category":"Dalga enerjisi","question":"Bir dalganın genliği artırılırsa taşınan enerji genel olarak nasıl değişir?","options":["Artar","Azalır","Değişmez","Sıfır olur","Yalnızca frekansa dönüşür"],"answer":0,"answerLetter":"A","solution":"Dalga enerjisi genliğin karesiyle orantılı olarak artar."},
-{"id":17,"difficulty":"medium","category":"Polarizasyon","question":"Polarizasyon olayı hangi dalgaların enine olduğuna kanıt oluşturur?","options":["Işık gibi enine dalgaların","Ses gibi boyuna dalgaların","Tüm mekanik dalgaların","Yalnızca suyun derinlik dalgalarının","Basınç dalgalarının"],"answer":0,"answerLetter":"A","solution":"Polarizasyon yalnızca titreşim yönü yayılma yönüne dik olan enine dalgalarda görülür."},
-{"id":18,"difficulty":"hard","category":"Hız-frekans","question":"Bir ortamda dalga hızı sabitken frekans iki katına çıkarılırsa dalga boyu nasıl değişir?","options":["Yarıya iner","2 katına çıkar","Değişmez","4 katına çıkar","Sıfır olur"],"answer":0,"answerLetter":"A","solution":"λ=v/f olduğundan hız sabitken frekans iki katına çıkarsa dalga boyu yarıya iner."},
-{"id":19,"difficulty":"hard","category":"Girişim saçakları","question":"Çift yarık deneyinde yarıklar arası uzaklık artırılırsa saçak aralığı nasıl değişir?","options":["Azalır","Artar","Değişmez","Sıfır olur","Dalga boyuna eşit olur"],"answer":0,"answerLetter":"A","solution":"Saçak aralığı Δx=λL/d olduğundan d artarsa saçak aralığı azalır."},
-{"id":20,"difficulty":"medium","category":"Dalga taşınımı","question":"İdeal bir dalga hareketinde dalga ortamda ilerlerken temel olarak ne taşınır?","options":["Enerji","Ortamın tamamı","Madde kalıcı olarak","Yalnızca kütle","Sıcaklık kesinlikle"],"answer":0,"answerLetter":"A","solution":"Dalga, maddeyi kalıcı olarak taşımadan enerjiyi ortamda iletir."
-}]}
+{
+  "id": "ayt-fizik-dalga-mekanigi-test-1",
+  "title": "Dalga Mekaniği Testi",
+  "lesson": "AYT Fizik",
+  "description": "Dalgaların temel özellikleri, girişim, kırınım ve Doppler olayı konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "easy",
+      "category": "Dalga tanımı",
+      "question": "Çift yarıkla yapılan girişim deneyinde yarıklar arası uzaklık 0,3 mm, yarık düzlemi ile perde arası uzaklık 2 m, ışığın dalga boyu 600 nm'dir.\nSaçak aralığı kaç mm'dir? (Ortam havadır.)",
+      "options": [
+        "4",
+        "6",
+        "9",
+        "11",
+        "13"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Δx = L·λ/d = 2·6·10⁻⁷/(3·10⁻⁴) = 4·10⁻³ m = 4 mm'dir."
+    },
+    {
+      "id": 2,
+      "difficulty": "easy",
+      "category": "Dalga boyu",
+      "question": "Çift yarıkla yapılan girişim deneyinde saçak aralığını artırmak için,\nI. Perdeyi yarık düzleminden uzaklaştırmak,\nII. Dalga boyu daha büyük ışık kullanmak,\nIII. Yarıklar arası uzaklığı artırmak\nişlemlerinden hangileri tek başına yapılabilir?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Δx = Lλ/(dn) bağıntısına göre yarıklar arası uzaklık (d) artarsa saçak aralığı azalır."
+    },
+    {
+      "id": 3,
+      "difficulty": "medium",
+      "category": "Dalga bağıntısı",
+      "question": "Havada yapılan çift yarık deneyinde saçak aralığı 8 mm'dir.\nYarık düzlemi ile perde arası, kırıcılık indisi 4/3 olan suyla doldurulursa saçak aralığı kaç mm olur?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Saçak aralığı kırıcılık indisiyle ters orantılıdır: 8/(4/3) = 6 mm."
+    },
+    {
+      "id": 4,
+      "difficulty": "easy",
+      "category": "Frekans",
+      "question": "Çift yarık deneyinde 500 nm dalga boylu ışık kullanılıyor.\nMerkezî aydınlık saçaktan sonraki 3. aydınlık saçağın yarıklara olan yol farkı kaç nm'dir?",
+      "options": [
+        "500",
+        "750",
+        "1000",
+        "1250",
+        "1500"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Aydınlık saçaklarda yol farkı n·λ'dır: 3·500 = 1500 nm."
+    },
+    {
+      "id": 5,
+      "difficulty": "medium",
+      "category": "Ortam değişimi",
+      "question": "Çift yarık deneyinde 600 nm dalga boylu ışık kullanılıyor.\n2. karanlık saçağın yarıklara olan yol farkı kaç nm'dir?",
+      "options": [
+        "300",
+        "600",
+        "900",
+        "1200",
+        "1500"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Karanlık saçaklarda yol farkı (n − 1/2)λ'dır: 1,5·600 = 900 nm."
+    },
+    {
+      "id": 6,
+      "difficulty": "medium",
+      "category": "Yansıma",
+      "question": "Tek yarıkla yapılan kırınım deneyinde merkezî aydınlık saçağın dışındaki aydınlık saçakların genişliği 3 mm'dir.\nMerkezî aydınlık saçağın genişliği kaç mm'dir?",
+      "options": [
+        "1,5",
+        "3",
+        "6",
+        "9",
+        "12"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Tek yarıkta merkezî aydınlık saçak diğerlerinin 2 katı genişliktedir: 6 mm."
+    },
+    {
+      "id": 7,
+      "difficulty": "medium",
+      "category": "Kırılma",
+      "question": "Tek yarıkla yapılan kırınım deneyinde yalnızca yarığın genişliği azaltılıyor.\nPerdedeki desen için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Saçaklar daralır.",
+        "Saçak genişliği değişmez.",
+        "Merkezî saçak karanlık olur.",
+        "Saçaklar genişler.",
+        "Saçaklar tamamen kaybolur."
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Δx = Lλ/(wn) olduğundan yarık genişliği (w) azaldıkça saçaklar genişler."
+    },
+    {
+      "id": 8,
+      "difficulty": "hard",
+      "category": "Kırınım",
+      "question": "Bir dalga leğeninde frekansı 3 Hz olan dalgalar 12 cm/s hızla yayılıyor.\nBu dalgaların dalga boyu kaç cm'dir?",
+      "options": [
+        "3",
+        "4",
+        "6",
+        "9",
+        "36"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "λ = v/f = 12/3 = 4 cm'dir."
+    },
+    {
+      "id": 9,
+      "difficulty": "hard",
+      "category": "Girişim",
+      "question": "Aynı fazda çalışan özdeş iki dalga kaynağı, dalga boyu 4 cm olan su dalgaları üretiyor. P noktasının kaynaklara uzaklıkları 18 cm ve 12 cm'dir.\nP noktası için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "2. düğüm çizgisi üzerindedir.",
+        "1. düğüm çizgisi üzerindedir.",
+        "1. dalga katarı üzerindedir.",
+        "2. dalga katarı üzerindedir.",
+        "3. düğüm çizgisi üzerindedir."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Yol farkı 6 cm = 1,5λ'dır. (n − 1/2)λ = 1,5λ ise n = 2 olur."
+    },
+    {
+      "id": 10,
+      "difficulty": "hard",
+      "category": "Girişim",
+      "question": "Aynı fazda çalışan özdeş iki dalga kaynağı, dalga boyu 3 cm olan su dalgaları üretiyor. Bir noktanın kaynaklara olan yol farkı 9 cm'dir.\nBu nokta kaçıncı dalga katarı (maksimum çizgisi) üzerindedir?",
+      "options": [
+        "3",
+        "4",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Yol farkı n·λ = 9 ise n = 3'tür."
+    },
+    {
+      "id": 11,
+      "difficulty": "medium",
+      "category": "Duran dalga",
+      "question": "Sireni çalan bir ambulans, duran bir gözlemciye yaklaşıyor.\nGözlemcinin algıladığı sesin frekansı ve dalga boyu, kaynağınkine göre nasıldır?",
+      "options": [
+        "Frekansı küçük, dalga boyu büyüktür.",
+        "Frekansı ve dalga boyu büyüktür.",
+        "Frekansı büyük, dalga boyu aynıdır.",
+        "Frekansı büyük, dalga boyu küçüktür.",
+        "Frekansı ve dalga boyu küçüktür."
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Kaynak yaklaşırken dalgalar öne doğru sıkışır. Dalga boyu küçülür, algılanan frekans artar."
+    },
+    {
+      "id": 12,
+      "difficulty": "medium",
+      "category": "Duran dalga",
+      "question": "Uzak galaksilerden gelen ışığın tayf çizgilerinin kırmızıya kayması aşağıdakilerden hangisini gösterir?",
+      "options": [
+        "Galaksilerin bize yaklaştığını",
+        "Galaksilerin bizden uzaklaştığını",
+        "Galaksilerin sıcaklığının azaldığını",
+        "Işığın boşlukta yavaşladığını",
+        "Galaksilerin hareketsiz olduğunu"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Dalga boyunun büyümesi, kaynak ile gözlemci arasındaki uzaklığın arttığını gösterir."
+    },
+    {
+      "id": 13,
+      "difficulty": "hard",
+      "category": "Doppler olayı",
+      "question": "Frekansı 600 Hz olan bir siren, duran gözlemciye 40 m/s hızla yaklaşıyor. Sesin havadaki hızı 340 m/s'dir.\nGözlemcinin algıladığı frekans kaç Hz'dir?",
+      "options": [
+        "540",
+        "560",
+        "640",
+        "680",
+        "720"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "f' = f·v/(v − vₖ) = 600·340/300 = 680 Hz'dir."
+    },
+    {
+      "id": 14,
+      "difficulty": "hard",
+      "category": "Doppler olayı",
+      "question": "Çift yarık deneyinde kırmızı ışık yerine mavi ışık kullanılıyor, başka bir şey değiştirilmiyor.\nPerdedeki saçaklar için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Saçak aralığı azalır.",
+        "Saçak aralığı artar.",
+        "Saçak aralığı değişmez.",
+        "Merkezî saçak karanlık olur.",
+        "Merkezî saçağın yeri kayar."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Mavi ışığın dalga boyu kırmızınınkinden küçüktür. Δx dalga boyuyla doğru orantılıdır."
+    },
+    {
+      "id": 15,
+      "difficulty": "easy",
+      "category": "Ses dalgası",
+      "question": "Çift yarık deneyi beyaz ışıkla yapılıyor.\nPerdede oluşan desen için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Bütün saçaklar beyaz renklidir.",
+        "Merkezî saçak beyaz, yanındakiler renklidir.",
+        "Merkezî saçak renkli, yanındakiler beyazdır.",
+        "Perdede yalnızca kırmızı saçaklar oluşur.",
+        "Merkezî saçak karanlık, yanındakiler beyazdır."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Merkezde bütün renkler için yol farkı sıfır olduğundan renkler birleşip beyaz görünür. Yanlarda her rengin saçağı farklı yerdedir."
+    },
+    {
+      "id": 16,
+      "difficulty": "medium",
+      "category": "Dalga enerjisi",
+      "question": "Işığın kutuplanabilmesi (polarize olması) aşağıdakilerden hangisini gösterir?",
+      "options": [
+        "Boyuna dalga olduğunu",
+        "Yüklü taneciklerden oluştuğunu",
+        "Boşlukta yayılamadığını",
+        "Kütlesinin olduğunu",
+        "Enine dalga olduğunu"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Yalnızca enine dalgalar kutuplanabilir. Boyuna olan ses dalgaları kutuplanamaz."
+    },
+    {
+      "id": 17,
+      "difficulty": "medium",
+      "category": "Polarizasyon",
+      "question": "Young'ın çift yarık deneyi, ışığın hangi özelliğini ortaya koymuştur?",
+      "options": [
+        "Tanecik özelliğini",
+        "Yüksüz oluşunu",
+        "Enerjisinin kesikli olduğunu",
+        "Boşluktaki hızının sabit olduğunu",
+        "Dalga özelliğini"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Girişim, dalgalara özgü bir olaydır. Aydınlık ve karanlık saçaklar ışığın dalga özelliğiyle açıklanır."
+    },
+    {
+      "id": 18,
+      "difficulty": "hard",
+      "category": "Hız-frekans",
+      "question": "Çift yarık deneyinde saçak aralığı 2 mm'dir.\nMerkezî aydınlık saçağın ortası ile 5. aydınlık saçağın ortası arasındaki uzaklık kaç mm'dir?",
+      "options": [
+        "5",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "5. aydınlık saçak merkezden 5Δx = 10 mm uzaktadır."
+    },
+    {
+      "id": 19,
+      "difficulty": "hard",
+      "category": "Girişim saçakları",
+      "question": "Çift yarık deneyinde 600 nm dalga boylu ışık kullanılıyor. Perdedeki P noktasının yarıklara olan yol farkı 2400 nm'dir.\nP noktasında kaçıncı aydınlık saçak oluşur?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "n·λ = 2400 nm ise n = 2400/600 = 4'tür.",
+      "image": "gorseller/ayt/aytFizik/dalga-19.png",
+      "imageQuestion": "600 nm dalga boylu ışıkla yapılan çift yarık deneyinde P noktasına gelen ışınların yol farkı 2400 nm'dir. P'de kaçıncı aydınlık saçak oluşur?"
+    },
+    {
+      "id": 20,
+      "difficulty": "medium",
+      "category": "Dalga taşınımı",
+      "question": "Doppler olayıyla ilgili,\nI. Hem ses hem ışık dalgalarında gözlenir.\nII. Kaynak ve gözlemci birbirine göre hareketsizse frekans değişmez.\nIII. Kaynak yaklaştıkça sesin havadaki yayılma hızı artar.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Sesin havadaki yayılma hızı ortama bağlıdır, kaynağın hareketiyle değişmez."
+    }
+  ]
+}

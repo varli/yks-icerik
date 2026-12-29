@@ -1,22 +1,332 @@
-{"id":"ayt-fizik-acisal-momentum-eylemsizlik-momenti-test-1","title":"Açısal Momentum ve Eylemsizlik Momenti Testi","lesson":"AYT Fizik","description":"Açısal momentum, tork ve dönme eylemsizliği konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Açısal momentum","question":"Dönen bir cismin açısal momentumu hangi bağıntıyla ifade edilir?","options":["L=Iω","L=I/ω","L=ω/I","L=mv","L=τt²"],"answer":0,"answerLetter":"A","solution":"Dönme hareketinde açısal momentum L=Iω’dır."},
-{"id":2,"difficulty":"easy","category":"Atalet momenti","question":"Atalet momenti neyin ölçüsüdür?","options":["Dönme hareketine karşı eylemsizliğin","Doğrusal hızın","Elektrik yükünün","Sıcaklığın","Potansiyel farkın"],"answer":0,"answerLetter":"A","solution":"Atalet momenti, kütlenin dönme eksenine dağılımına bağlı dönme eylemsizliğidir."},
-{"id":3,"difficulty":"medium","category":"Noktasal kütle","question":"m kütleli noktasal parçacığın r uzaklıktaki eksene göre atalet momenti nedir?","options":["mr²","m/r²","mr","m²r","r/m"],"answer":0,"answerLetter":"A","solution":"Noktasal kütle için I=mr²’dir."},
-{"id":4,"difficulty":"medium","category":"Açısal momentum korunumu","question":"Dış torkların toplamı sıfır olan sistemde hangi nicelik korunur?","options":["Toplam açısal momentum","Toplam kuvvet her zaman","Her cismin açısal hızı","Atalet momenti zorunlu olarak","Kinetik enerji her zaman"],"answer":0,"answerLetter":"A","solution":"Dış tork sıfırsa toplam açısal momentum sabittir."},
-{"id":5,"difficulty":"easy","category":"Tork ilişkisi","question":"Net tork ile açısal momentum arasındaki ilişki hangisidir?","options":["τ=dL/dt","τ=L/t²","τ=L²","τ=I/L","τ=L+I"],"answer":0,"answerLetter":"A","solution":"Net tork açısal momentumun zamana göre değişim hızıdır."},
-{"id":6,"difficulty":"medium","category":"Buz patencisi","question":"Kollarını içeri çeken buz patencisinin açısal hızı neden artar?","options":["Atalet momenti azalırken açısal momentum korunduğu için","Kütlesi arttığı için","Dış tork arttığı için","Enerjisi yok olduğu için","Yer çekimi değiştiği için"],"answer":0,"answerLetter":"A","solution":"L=Iω sabitken I azalırsa ω artar."},
-{"id":7,"difficulty":"medium","category":"Atalet momenti değişimi","question":"Bir cismin kütlesi dönme ekseninden uzaklaştırılırsa atalet momenti nasıl değişir?","options":["Artar","Azalır","Değişmez","Sıfır olur","Kütleye eşit olur"],"answer":0,"answerLetter":"A","solution":"I=Σmr² olduğundan kütle eksenden uzaklaştıkça atalet momenti artar."},
-{"id":8,"difficulty":"hard","category":"Dönme enerjisi","question":"Atalet momenti I ve açısal hızı ω olan cismin dönme kinetik enerjisi nedir?","options":["Iω²/2","Iω","I/ω²","I+ω","ω/I"],"answer":0,"answerLetter":"A","solution":"Dönme kinetik enerjisi E=½Iω²’dir."},
-{"id":9,"difficulty":"medium","category":"Açısal momentum hesabı","question":"Atalet momenti 4 kg·m² olan cisim 3 rad/s açısal hızla dönüyor. Açısal momentumu kaçtır?","options":["12","7","1,33","24","0,75"],"answer":0,"answerLetter":"A","solution":"L=Iω=4·3=12 kg·m²/s."},
-{"id":10,"difficulty":"hard","category":"Dönme dengesi","question":"Bir cismin açısal ivmesi sıfır fakat açısal hızı sabitse net torku nasıldır?","options":["Sıfırdır","Maksimumdur","Sonsuzdur","Açısal hıza eşittir","Atalet momentine eşittir"],"answer":0,"answerLetter":"A","solution":"τ=Iα olduğundan α=0 ise net tork sıfırdır."},
-{"id":11,"difficulty":"medium","category":"Paralel eksen","question":"Bir cismin dönme ekseni kütle merkezinden uzaklaştırılırsa atalet momenti için hangisi doğrudur?","options":["Genellikle artar","Azalır","Her zaman sıfır olur","Değişmez","Kütleye dönüşür"],"answer":0,"answerLetter":"A","solution":"Paralel eksen teoremine göre I=I_cm+Md² olduğundan artar."},
-{"id":12,"difficulty":"hard","category":"Yuvarlanma","question":"Kaymadan yuvarlanan cismin toplam açısal ve çizgisel hareketi için hangisi doğrudur?","options":["Öteleme ve dönme kinetik enerjileri birlikte bulunur","Yalnızca öteleme vardır","Yalnızca dönme vardır","Enerji sıfırdır","Açısal hız yoktur"],"answer":0,"answerLetter":"A","solution":"Yuvarlanma, kütle merkezinin ötelenmesi ve cismin dönmesinin birleşimidir."},
-{"id":13,"difficulty":"medium","category":"Açısal ivme","question":"Net tork sabit ve atalet momenti yarıya indirilirse açısal ivme nasıl değişir?","options":["2 katına çıkar","Yarıya iner","Değişmez","4 katına çıkar","Sıfır olur"],"answer":0,"answerLetter":"A","solution":"α=τ/I olduğundan I yarıya inerse α iki katına çıkar."},
-{"id":14,"difficulty":"hard","category":"Açısal momentum korunumu","question":"Dönen bir astronot kollarını açarsa dış tork yokken açısal hızı nasıl değişir?","options":["Azalır","Artar","Değişmez","Sıfır olur","Yönü kesin tersine döner"],"answer":0,"answerLetter":"A","solution":"Kollar açılınca I artar; L sabit olduğundan ω azalır."},
-{"id":15,"difficulty":"easy","category":"Birim","question":"Açısal momentumun SI birimi hangisidir?","options":["kg·m²/s","kg·m/s","N·m","J/s","rad/s"],"answer":0,"answerLetter":"A","solution":"L=Iω olduğundan birimi kg·m²/s’dir."},
-{"id":16,"difficulty":"medium","category":"Atalet momenti dağılımı","question":"Aynı kütle ve yarıçapa sahip halka ile diskten hangisinin merkez eksenine göre atalet momenti daha büyüktür?","options":["Halkanın","Diskin","İkisinin eşit","Kütlesi olmayanın","Yarıçapı olmayanın"],"answer":0,"answerLetter":"A","solution":"Halkada kütle eksenden daha uzakta toplandığı için atalet momenti daha büyüktür."},
-{"id":17,"difficulty":"hard","category":"Açısal impuls","question":"Bir torkun belirli zaman aralığındaki etkisine ne ad verilir?","options":["Açısal impuls","Doğrusal momentum","Güç","Potansiyel fark","Kütle kusuru"],"answer":0,"answerLetter":"A","solution":"Açısal impuls τΔt, açısal momentum değişimine eşittir."},
-{"id":18,"difficulty":"medium","category":"Dönme ve enerji","question":"Aynı açısal hızda atalet momenti büyük olan cismin dönme kinetik enerjisi nasıldır?","options":["Daha büyüktür","Daha küçüktür","Aynıdır","Sıfırdır","Açısal hıza eşittir"],"answer":0,"answerLetter":"A","solution":"E=½Iω² olduğundan aynı ω’da I büyükse enerji büyüktür."},
-{"id":19,"difficulty":"hard","category":"Tork ve momentum","question":"Bir sisteme dışarıdan net tork uygulanırsa açısal momentum için hangisi doğrudur?","options":["Zamanla değişir","Kesinlikle korunur","Sıfır olur","Kütleye dönüşür","Yalnızca yönü değişmez"],"answer":0,"answerLetter":"A","solution":"Dış net tork açısal momentumun değişmesine neden olur."},
-{"id":20,"difficulty":"hard","category":"Genel analiz","question":"Dönme hareketinde doğrusal kuvvetin karşılığı olan temel etki hangisidir?","options":["Tork","Kütle","Hız","Elektrik yükü","Basınç"],"answer":0,"answerLetter":"A","solution":"Dönme hareketinde tork, doğrusal hareketteki kuvvetin rolünü üstlenir."
-}]}
+{
+  "id": "ayt-fizik-acisal-momentum-eylemsizlik-momenti-test-1",
+  "title": "Açısal Momentum ve Eylemsizlik Momenti Testi",
+  "lesson": "AYT Fizik",
+  "description": "Açısal momentum, tork ve dönme eylemsizliği konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "easy",
+      "category": "Açısal momentum",
+      "question": "2 kg kütleli cisim, 4 m yarıçaplı çemberde 3 m/s süratle dolanıyor.\nCismin merkeze göre açısal momentumu kaç kg·m²/s'dir?",
+      "options": [
+        "6",
+        "12",
+        "18",
+        "24",
+        "72"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "L = m·v·r = 2·3·4 = 24 kg·m²/s'dir."
+    },
+    {
+      "id": 2,
+      "difficulty": "easy",
+      "category": "Atalet momenti",
+      "question": "3 kg kütleli noktasal bir cisim, dönme ekseninden 2 m uzaktadır.\nCismin bu eksene göre eylemsizlik momenti kaç kg·m²'dir?",
+      "options": [
+        "1,5",
+        "6",
+        "12",
+        "18",
+        "36"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "I = m·r² = 3·4 = 12 kg·m²'dir."
+    },
+    {
+      "id": 3,
+      "difficulty": "medium",
+      "category": "Noktasal kütle",
+      "question": "Eylemsizlik momenti 4 kg·m² olan bir tekerlek 5 rad/s açısal hızla dönüyor.\nTekerleğin dönme kinetik enerjisi kaç J'dür?",
+      "options": [
+        "10",
+        "20",
+        "40",
+        "50",
+        "100"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "E = ½Iω² = ½·4·25 = 50 J'dür."
+    },
+    {
+      "id": 4,
+      "difficulty": "medium",
+      "category": "Açısal momentum korunumu",
+      "question": "Eylemsizlik momenti 0,5 kg·m² olan disk 20 rad/s açısal hızla dönüyor.\nDiskin açısal momentumu kaç kg·m²/s'dir?",
+      "options": [
+        "5",
+        "10",
+        "20",
+        "40",
+        "100"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "L = I·ω = 0,5·20 = 10 kg·m²/s'dir."
+    },
+    {
+      "id": 5,
+      "difficulty": "easy",
+      "category": "Tork ilişkisi",
+      "question": "Eylemsizlik momenti 6 kg·m², açısal hızı 3 rad/s olan bir buz patencisi kollarını kapatınca eylemsizlik momenti 2 kg·m² oluyor.\nPatencinin yeni açısal hızı kaç rad/s'dir? (Sürtünme önemsizdir.)",
+      "options": [
+        "1",
+        "4,5",
+        "6",
+        "9",
+        "18"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Dış tork olmadığından I₁ω₁ = I₂ω₂: 6·3 = 2·ω, ω = 9 rad/s."
+    },
+    {
+      "id": 6,
+      "difficulty": "medium",
+      "category": "Buz patencisi",
+      "question": "Dış torkun sıfır olduğu bir ortamda dönen patenci kollarını kapatınca eylemsizlik momenti 1/3'üne iniyor.\nPatencinin dönme kinetik enerjisi kaç katına çıkar?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "6",
+        "9"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "E = L²/(2I) bağıntısında L sabittir. I üçte birine inince enerji 3 katına çıkar; fark kasların yaptığı iştir."
+    },
+    {
+      "id": 7,
+      "difficulty": "medium",
+      "category": "Atalet momenti değişimi",
+      "question": "Aralarında d uzaklığı bulunan iki kütle birbirini F kuvvetiyle çekiyor.\nUzaklık 3d yapılırsa çekim kuvveti kaç F olur?",
+      "options": [
+        "1/9",
+        "1/3",
+        "1/6",
+        "3",
+        "9"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Kütle çekim kuvveti uzaklığın karesiyle ters orantılıdır: 1/3² = 1/9."
+    },
+    {
+      "id": 8,
+      "difficulty": "hard",
+      "category": "Dönme enerjisi",
+      "question": "Bir gezegenin kütlesi Dünya'nınkinin 2 katı, yarıçapı da Dünya'nınkinin 2 katıdır.\nGezegenin yüzeyindeki çekim ivmesi, Dünya'nın yüzeyindeki çekim ivmesinin kaç katıdır?",
+      "options": [
+        "1/4",
+        "1",
+        "2",
+        "4",
+        "1/2"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "g = GM/R² olduğundan oran 2/2² = 1/2'dir."
+    },
+    {
+      "id": 9,
+      "difficulty": "medium",
+      "category": "Açısal momentum hesabı",
+      "question": "Aynı gezegen çevresinde dolanan K ve L uydularının yörünge yarıçapları R ve 4R'dir.\nL'nin dolanım periyodu K'ninkinin kaç katıdır?",
+      "options": [
+        "2",
+        "4",
+        "8",
+        "16",
+        "64"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "R³/T² sabit olduğundan T, R'nin 3/2 kuvvetiyle orantılıdır: √(4³) = 8."
+    },
+    {
+      "id": 10,
+      "difficulty": "hard",
+      "category": "Dönme dengesi",
+      "question": "Kepler yasalarına göre bir gezegenin hareketiyle ilgili,\nI. Yörüngesi, odaklarından birinde Güneş'in bulunduğu elipstir.\nII. Gezegeni Güneş'e bağlayan doğru parçası eşit sürelerde eşit alanlar tarar.\nIII. Gezegen Güneş'e yaklaştıkça yavaşlar.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Eşit alan taranması için gezegen Güneş'e yakınken daha hızlı olmalıdır."
+    },
+    {
+      "id": 11,
+      "difficulty": "medium",
+      "category": "Paralel eksen",
+      "question": "Bir gezegen çevresinde R yarıçaplı çembersel yörüngedeki uydunun çizgisel sürati v'dir.\nAynı gezegen çevresinde 4R yarıçaplı çembersel yörüngedeki uydunun sürati kaç v'dir?",
+      "options": [
+        "1/2",
+        "1/4",
+        "1",
+        "2",
+        "4"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "v = √(GM/r) olduğundan yarıçap 4 katına çıkınca sürat yarıya iner."
+    },
+    {
+      "id": 12,
+      "difficulty": "hard",
+      "category": "Yuvarlanma",
+      "question": "Eliptik yörüngedeki bir gezegenin Güneş'e en uzak konumunun uzaklığı, en yakın konumunun uzaklığının 3 katıdır. En uzak konumdaki sürati 10 km/s'dir.\nGezegenin en yakın konumdaki sürati kaç km/s'dir?",
+      "options": [
+        "8",
+        "10",
+        "15",
+        "20",
+        "30"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Bu iki konumda hız yarıçapa diktir: v₁r₁ = v₂r₂. 10·3r = v·r ise v = 30 km/s."
+    },
+    {
+      "id": 13,
+      "difficulty": "medium",
+      "category": "Açısal ivme",
+      "question": "Sabit bir eksen etrafında dönen cismin açısal momentumu 3 saniyede 4 kg·m²/s'den 16 kg·m²/s'ye çıkıyor.\nCisme etki eden ortalama net tork kaç N·m'dir?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "12"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "τ = ΔL/Δt = 12/3 = 4 N·m'dir."
+    },
+    {
+      "id": 14,
+      "difficulty": "hard",
+      "category": "Açısal momentum korunumu",
+      "question": "Eylemsizlik momenti 3 kg·m² olan yatay disk, sürtünmesiz düşey eksen etrafında 8 rad/s ile dönüyor. Diskin üzerine düşey olarak düşen macun yapışıyor. Macunun eksene göre eylemsizlik momenti 1 kg·m²'dir.\nSistemin son açısal hızı kaç rad/s olur?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "10",
+        "12"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "3·8 = (3 + 1)·ω eşitliğinden ω = 6 rad/s bulunur."
+    },
+    {
+      "id": 15,
+      "difficulty": "easy",
+      "category": "Birim",
+      "question": "Sayfa düzleminde, saat yönünün tersine düzgün dolanan cismin çemberin merkezine göre açısal momentumunun yönü aşağıdakilerden hangisidir?",
+      "options": [
+        "Sayfadan içeri",
+        "Sayfadan dışarı",
+        "Çemberin merkezine doğru",
+        "Yörüngeye teğet",
+        "Merkezden dışa doğru"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Sağ elin dört parmağı saat yönünün tersine bükülürse başparmak sayfadan dışarıyı gösterir."
+    },
+    {
+      "id": 16,
+      "difficulty": "medium",
+      "category": "Atalet momenti dağılımı",
+      "question": "Kütleleri ve yarıçapları eşit, homojen bir halka, bir disk ve bir dolu küre, eğik düzlemin aynı yüksekliğinden aynı anda serbest bırakılıyor. Cisimler kaymadan yuvarlanıyor.\nEğik düzlemin altına varma sırası aşağıdakilerden hangisidir?",
+      "options": [
+        "Halka, disk, küre",
+        "Disk, küre, halka",
+        "Küre, halka, disk",
+        "Halka, küre, disk",
+        "Küre, disk, halka"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Eylemsizlik momentleri küre (2/5 mr²), disk (1/2 mr²), halka (mr²) sırasıyla büyür. Küçük olanın enerjisinin daha büyük kısmı ötelemeye ayrılır."
+    },
+    {
+      "id": 17,
+      "difficulty": "hard",
+      "category": "Açısal impuls",
+      "question": "Eylemsizlik momenti 2 kg·m² olan bir diske 6 N·m büyüklüğünde net tork uygulanıyor.\nDiskin açısal ivmesi kaç rad/s²'dir?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "8",
+        "12"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "τ = I·α olduğundan α = 6/2 = 3 rad/s²'dir."
+    },
+    {
+      "id": 18,
+      "difficulty": "medium",
+      "category": "Dönme ve enerji",
+      "question": "Sürtünmesiz düşey eksen etrafında serbestçe dönen platformun kenarındaki çocuk, merkeze doğru yürüyor.\nSistemin açısal momentumu (L), açısal hızı (ω) ve dönme kinetik enerjisi (E) nasıl değişir?",
+      "options": [
+        "L artar, ω artar, E artar.",
+        "L değişmez, ω artar, E değişmez.",
+        "L azalır, ω değişmez, E azalır.",
+        "L değişmez, ω artar, E artar.",
+        "L değişmez, ω azalır, E azalır."
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Dış tork olmadığından L korunur. I azaldığı için ω artar. E = L²/(2I) de artar; artışı çocuğun yaptığı iş sağlar."
+    },
+    {
+      "id": 19,
+      "difficulty": "hard",
+      "category": "Tork ve momentum",
+      "question": "Dünya çevresinde çembersel yörüngede dolanan bir uydunun periyodu aşağıdakilerden hangisine bağlı değildir?",
+      "options": [
+        "Uydunun kütlesine",
+        "Yörünge yarıçapına",
+        "Dünya'nın kütlesine",
+        "Kütle çekim sabitine",
+        "Uydunun Dünya yüzeyinden yüksekliğine"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "GMm/r² = m·4π²r/T² eşitliğinde uydunun kütlesi sadeleşir."
+    },
+    {
+      "id": 20,
+      "difficulty": "hard",
+      "category": "Genel analiz",
+      "question": "Güneş çevresinde eliptik yörüngede dolanan bir gezegen, K konumunda Güneş'e en yakın, M konumunda en uzaktadır.\nGezegenin bu konumlardaki süratleri ve Güneş'e göre açısal momentumları için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Sürati M'de büyük, açısal momentumu eşittir.",
+        "Sürati eşit, açısal momentumu K'de büyüktür.",
+        "Sürati ve açısal momentumu K'de büyüktür.",
+        "Sürati ve açısal momentumu eşittir.",
+        "Sürati K'de büyük, açısal momentumu eşittir."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Çekim kuvvetinin Güneş'e göre torku sıfırdır; açısal momentum korunur. m·v·r sabit olduğundan yakın konumda sürat daha büyüktür.",
+      "image": "gorseller/ayt/aytFizik/acisal-20.png",
+      "imageQuestion": "Eliptik yörüngedeki gezegenin K ve M konumlarındaki süratleri ve Güneş'e göre açısal momentumları için hangisi doğrudur?"
+    }
+  ]
+}

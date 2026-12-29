@@ -1,22 +1,332 @@
-{"id":"ayt-fizik-duzgun-cembersel-hareket-donerek-ot eleme-test-1","title":"Düzgün Çembersel Hareket ve Dönerek Öteleme Testi","lesson":"AYT Fizik","description":"Düzgün çembersel hareket, merkezcil kuvvet, açısal hız ve yuvarlanma konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Periyot","question":"Düzgün çembersel harekette periyot neyi ifade eder?","options":["Bir tam tur için geçen süreyi","Birim zamanda alınan yolu","Merkezcil kuvveti","Yörüngenin yarıçapını","Açısal ivmeyi"],"answer":0,"answerLetter":"A","solution":"Periyot, cismin bir tam turunu tamamlama süresidir."},
-{"id":2,"difficulty":"easy","category":"Frekans","question":"Düzgün çembersel harekette frekans ile periyot arasındaki ilişki nedir?","options":["f=1/T","f=T","f=2T","f=T²","f=R/T"],"answer":0,"answerLetter":"A","solution":"Frekans birim zamandaki tur sayısıdır ve f=1/T’dir."},
-{"id":3,"difficulty":"medium","category":"Çizgisel hız","question":"Yarıçapı R olan çembersel yörüngede açısal hızı ω olan cismin çizgisel hızının büyüklüğü nedir?","options":["ωR","ω/R","R/ω","ωR²","2πω"],"answer":0,"answerLetter":"A","solution":"Çizgisel hız v=ωR bağıntısıyla bulunur."},
-{"id":4,"difficulty":"medium","category":"Merkezcil ivme","question":"Düzgün çembersel harekette merkezcil ivmenin büyüklüğü hangi bağıntıdır?","options":["v²/R","vR","R/v²","mv²/R","ω/R"],"answer":0,"answerLetter":"A","solution":"Merkezcil ivme a_c=v²/R=ω²R’dir."},
-{"id":5,"difficulty":"easy","category":"Merkezcil kuvvet","question":"Kütlesi m olan cismin yarıçapı R, hızı v ise merkezcil kuvvetin büyüklüğü nedir?","options":["mv²/R","mR/v²","mvR","v²/(mR)","mgR"],"answer":0,"answerLetter":"A","solution":"F_c=ma_c=mv²/R bağıntısıyla bulunur."},
-{"id":6,"difficulty":"medium","category":"Hız değişimi","question":"Düzgün çembersel harekette cismin sürati sabit olsa da hangi nicelik değişir?","options":["Hız vektörünün yönü","Kütlesi","Periyodu her an","Yarıçapı her an","Sürati"],"answer":0,"answerLetter":"A","solution":"Sürat sabit kalırken hızın yönü sürekli değiştiği için ivme vardır."},
-{"id":7,"difficulty":"hard","category":"Dönme periyodu","question":"Bir cismin açısal hızı iki katına çıkarılır ve yarıçap sabit tutulursa merkezcil ivmesi nasıl değişir?","options":["4 katına çıkar","2 katına çıkar","Yarıya iner","Değişmez","8 katına çıkar"],"answer":0,"answerLetter":"A","solution":"a_c=ω²R olduğundan açısal hız iki katına çıkarsa ivme dört katına çıkar."},
-{"id":8,"difficulty":"medium","category":"Düzgün çembersel hareket","question":"Düzgün çembersel harekette net kuvvetin yönü nereye doğrudur?","options":["Çemberin merkezine","Anlık hız yönüne","Merkezden dışarıya","Yörüngeye teğet dışarıya","Her an sıfıra"],"answer":0,"answerLetter":"A","solution":"Merkezcil kuvvet her an merkeze doğrudur."},
-{"id":9,"difficulty":"hard","category":"Dikey çember","question":"Dikey çemberin en üst noktasında ip gerilmesi sıfır olabiliyorsa merkezcil kuvveti hangi kuvvet sağlar?","options":["Yalnızca ağırlık","Yalnızca normal kuvvet","Sürtünme kuvveti","Yatay kuvvet","Kaldırma kuvveti"],"answer":0,"answerLetter":"A","solution":"İp gerilmesi sıfırsa üst noktada merkeze doğru olan ağırlık merkezcil kuvveti sağlar."},
-{"id":10,"difficulty":"medium","category":"Yatay viraj","question":"Yatay virajda aracın savrulmadan dönmesini sağlayan temel kuvvet hangisidir?","options":["Statik sürtünme kuvveti","Ağırlık","Normal kuvvetin yatay bileşeni","Motor kuvveti kesinlikle","Kaldırma kuvveti"],"answer":0,"answerLetter":"A","solution":"Yatay virajda merkezcil kuvveti statik sürtünme sağlar."},
-{"id":11,"difficulty":"easy","category":"Açısal hız","question":"Açısal hızın SI birimi aşağıdakilerden hangisidir?","options":["rad/s","m/s","N","J/s","Hz·m"],"answer":0,"answerLetter":"A","solution":"Açısal hızın birimi radyan/saniyedir."},
-{"id":12,"difficulty":"medium","category":"Açısal hız","question":"Bir cisim 4 saniyede 2 tam tur atıyor. Frekansı kaç Hz’dir?","options":["0,5","2","8","4","0,25"],"answer":0,"answerLetter":"A","solution":"f=tur sayısı/zaman=2/4=0,5 Hz."},
-{"id":13,"difficulty":"hard","category":"Yuvarlanma","question":"Kaymadan yuvarlanan tekerlek için çizgisel ve açısal hız arasındaki ilişki nedir?","options":["v=ωR","v=ω/R","v=R/ω","v=ωR²","v=0"],"answer":0,"answerLetter":"A","solution":"Kaymadan yuvarlanma koşulu v=ωR’dir."},
-{"id":14,"difficulty":"medium","category":"Yuvarlanma enerjisi","question":"Kaymadan yuvarlanan cismin toplam kinetik enerjisi hangi iki enerjinin toplamıdır?","options":["Öteleme ve dönme kinetik enerjilerinin","Yalnızca potansiyel enerjinin","Yalnızca öteleme enerjisinin","Yalnızca dönme enerjisinin","Isı ve kütle enerjisinin"],"answer":0,"answerLetter":"A","solution":"Yuvarlanan cisim hem kütle merkezi etrafında öteleme hem dönme yapar."},
-{"id":15,"difficulty":"hard","category":"Yuvarlanma ivmesi","question":"Aynı eğik düzlemde kaymadan yuvarlanan katı küre ile halka için hangisi doğrudur?","options":["Atalet momenti küçük olan daha büyük ivmeyle iner","Halka her zaman daha hızlı iner","Kütlesi büyük olan kesinlikle daha hızlıdır","İkisinin ivmesi her zaman eşittir","İvme yalnızca yarıçapa bağlıdır"],"answer":0,"answerLetter":"A","solution":"Dönme eylemsizliği küçük olan cisim enerjisini daha az dönmeye ayırır ve daha büyük ivmeyle iner."},
-{"id":16,"difficulty":"medium","category":"Merkezcil kuvvet işi","question":"Düzgün çembersel harekette merkezcil kuvvetin yaptığı iş neden sıfırdır?","options":["Kuvvet her an yer değiştirmeye diktir","Kuvvet yoktur","Cisim hareket etmez","Kuvvet sabit değildir","Kütle sıfırdır"],"answer":0,"answerLetter":"A","solution":"Merkezcil kuvvet yarıçap doğrultusunda, anlık yer değiştirme teğet doğrultudadır."},
-{"id":17,"difficulty":"hard","category":"Açısal momentum","question":"Merkezcil kuvvetin dönme merkezine göre torku kaçtır?","options":["0","F·R","mω²R²","ωR","Sonsuz"],"answer":0,"answerLetter":"A","solution":"Kuvvet doğrultusu merkezden geçtiği için kuvvet kolu sıfırdır."},
-{"id":18,"difficulty":"medium","category":"Dönme kinetik enerjisi","question":"Atalet momenti I ve açısal hızı ω olan cismin dönme kinetik enerjisi nedir?","options":["Iω²/2","Iω","I/ω²","mω²R","τ/ω"],"answer":0,"answerLetter":"A","solution":"Dönme kinetik enerjisi E_d=½Iω²’dir."},
-{"id":19,"difficulty":"hard","category":"Kaymadan yuvarlanma","question":"Kaymadan yuvarlanan tekerleğin yere temas eden noktasının o andaki hızı için hangisi doğrudur?","options":["Yere göre anlık hızı sıfırdır","En büyük hıza sahiptir","ωR’den büyüktür","Merkezle aynı hızdadır","Her zaman geriye doğrudur"],"answer":0,"answerLetter":"A","solution":"Öteleme ve dönme hızları temas noktasında zıt yönlü ve eşit olduğundan toplam hız sıfırdır."},
-{"id":20,"difficulty":"hard","category":"Çembersel hareket analizi","question":"Düzgün çembersel harekette merkezcil kuvvet ortadan kalkarsa cisim hangi yönde hareket eder?","options":["Yörüngeye teğet doğrultuda","Merkeze doğru","Dışarıya yarıçap doğrultusunda","Olduğu yerde kalır","Düşey yukarı"],"answer":0,"answerLetter":"A","solution":"Net merkezcil kuvvet kalkarsa cisim o andaki hız yönünde, yani teğet doğrultuda ilerler."
-}]}
+{
+  "id": "ayt-fizik-duzgun-cembersel-hareket-donerek-ot eleme-test-1",
+  "title": "Düzgün Çembersel Hareket ve Dönerek Öteleme Testi",
+  "lesson": "AYT Fizik",
+  "description": "Düzgün çembersel hareket, merkezcil kuvvet, açısal hız ve yuvarlanma konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "easy",
+      "category": "Periyot",
+      "question": "Düzgün çembersel hareket yapan bir cisim 10 saniyede 20 tur atıyor.\nCismin frekansı kaç Hz'dir?",
+      "options": [
+        "0,5",
+        "1",
+        "2",
+        "10",
+        "20"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "f = 20/10 = 2 Hz'dir."
+    },
+    {
+      "id": 2,
+      "difficulty": "easy",
+      "category": "Frekans",
+      "question": "Yarıçapı 2 m olan çemberde düzgün dolanan bir cismin periyodu 4 s'dir.\nCismin çizgisel sürati kaç m/s'dir? (π = 3)",
+      "options": [
+        "1,5",
+        "2",
+        "3",
+        "6",
+        "12"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "v = 2πr/T = 2·3·2/4 = 3 m/s'dir."
+    },
+    {
+      "id": 3,
+      "difficulty": "medium",
+      "category": "Çizgisel hız",
+      "question": "Saniyede 5 tur dönen bir pervanenin açısal hızı kaç rad/s'dir? (π = 3)",
+      "options": [
+        "15",
+        "30",
+        "45",
+        "60",
+        "70"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "ω = 2πf = 2·3·5 = 30 rad/s'dir."
+    },
+    {
+      "id": 4,
+      "difficulty": "medium",
+      "category": "Merkezcil ivme",
+      "question": "Yarıçapı 3 m olan çemberde 6 m/s süratle düzgün dolanan cismin merkezcil ivmesi kaç m/s²'dir?",
+      "options": [
+        "12",
+        "18",
+        "36",
+        "44",
+        "52"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "a = v²/r = 36/3 = 12 m/s²'dir."
+    },
+    {
+      "id": 5,
+      "difficulty": "easy",
+      "category": "Merkezcil kuvvet",
+      "question": "2 kg kütleli bir cisim, 2 m yarıçaplı çemberde 4 m/s süratle düzgün dolanıyor.\nCisme etki eden merkezcil kuvvet kaç N'dir?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "8",
+        "16"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "F = mv²/r = 2·16/2 = 16 N'dir."
+    },
+    {
+      "id": 6,
+      "difficulty": "medium",
+      "category": "Hız değişimi",
+      "question": "Yatay ve 80 m yarıçaplı bir virajda tekerleklerle yol arasındaki statik sürtünme katsayısı 0,5'tir.\nAraç virajı savrulmadan en çok kaç m/s süratle dönebilir? (g = 10 m/s²)",
+      "options": [
+        "20",
+        "25",
+        "40",
+        "50",
+        "60"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "v = √(k·g·r) = √(0,5·10·80) = 20 m/s'dir."
+    },
+    {
+      "id": 7,
+      "difficulty": "hard",
+      "category": "Dönme periyodu",
+      "question": "1 kg kütleli cisim, 2 m uzunluğundaki iple düşey düzlemde döndürülüyor. Cismin en üst noktadaki sürati 6 m/s'dir.\nBu noktada ipteki gerilme kaç N'dir? (g = 10 m/s²)",
+      "options": [
+        "8",
+        "10",
+        "18",
+        "24",
+        "28"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "T + mg = mv²/r olduğundan T = 36/2 − 10 = 8 N'dir."
+    },
+    {
+      "id": 8,
+      "difficulty": "medium",
+      "category": "Düzgün çembersel hareket",
+      "question": "2 kg kütleli cisim, 2,5 m uzunluğundaki iple düşey düzlemde döndürülüyor. Cismin en alt noktadaki sürati 5 m/s'dir.\nBu noktada ipteki gerilme kaç N'dir? (g = 10 m/s²)",
+      "options": [
+        "0",
+        "10",
+        "20",
+        "40",
+        "60"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "T − mg = mv²/r olduğundan T = 20 + 2·25/2,5 = 40 N'dir."
+    },
+    {
+      "id": 9,
+      "difficulty": "hard",
+      "category": "Dikey çember",
+      "question": "Bir cisim 1,6 m uzunluğundaki iple düşey düzlemde döndürülüyor.\nİpin en üst noktada gevşememesi için cismin bu noktadaki sürati en az kaç m/s olmalıdır? (g = 10 m/s²)",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Sınır durumda ip gerilmesi sıfırdır: mg = mv²/r, v = √(10·1,6) = 4 m/s."
+    },
+    {
+      "id": 10,
+      "difficulty": "medium",
+      "category": "Yatay viraj",
+      "question": "Sabit açısal hızla dönen bir disk üzerinde K noktası merkezden r, L noktası 3r uzaktadır.\nBuna göre,\nI. K ve L'nin açısal hızları eşittir.\nII. L'nin çizgisel sürati K'ninkinin 3 katıdır.\nIII. K ve L'nin merkezcil ivmeleri eşittir.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "a = ω²r olduğundan L'nin merkezcil ivmesi K'ninkinin 3 katıdır."
+    },
+    {
+      "id": 11,
+      "difficulty": "easy",
+      "category": "Açısal hız",
+      "question": "Yatay yolda kaymadan yuvarlanan tekerleğin merkezinin yere göre sürati v'dir.\nTekerleğin en üst noktasının yere göre sürati kaç v'dir?",
+      "options": [
+        "0",
+        "1/2",
+        "1",
+        "2",
+        "√2"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "En üst noktada öteleme ve dönme hızları aynı yönlüdür: v + v = 2v.",
+      "image": "gorseller/ayt/aytFizik/cember-11.png",
+      "imageQuestion": "Kaymadan yuvarlanan tekerleğin merkezinin sürati v'dir. K noktasının yere göre sürati kaç v'dir?"
+    },
+    {
+      "id": 12,
+      "difficulty": "medium",
+      "category": "Açısal hız",
+      "question": "Yatay yolda sabit v süratiyle kaymadan yuvarlanan bir tekerlek için,\nI. Yere değen noktasının yere göre anlık hızı sıfırdır.\nII. Merkezinin yere göre sürati v'dir.\nIII. Çevresindeki noktaların merkeze göre sürati v'dir.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Kaymadan yuvarlanmada dönme ve öteleme süratleri eşittir. Yere değen noktada bu hızlar birbirini yok eder."
+    },
+    {
+      "id": 13,
+      "difficulty": "hard",
+      "category": "Yuvarlanma",
+      "question": "Düzgün çembersel hareket yapan bir cismin çizgisel hız vektörü ile ivme vektörü arasındaki açı kaç derecedir?",
+      "options": [
+        "0",
+        "45",
+        "60",
+        "90",
+        "180"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Hız yörüngeye teğet, ivme merkeze doğrudur. Bu iki doğrultu birbirine diktir."
+    },
+    {
+      "id": 14,
+      "difficulty": "medium",
+      "category": "Yuvarlanma enerjisi",
+      "question": "Sürtünmesiz yatay düzlemde ipe bağlı bir cisim düzgün çembersel hareket yaparken ip kopuyor.\nCismin bundan sonraki hareketi aşağıdakilerden hangisidir?",
+      "options": [
+        "Merkezden dışa doğru yarıçap boyunca hızlanarak gider.",
+        "Kopma noktasındaki teğet boyunca sabit hızla gider.",
+        "Merkeze doğru sabit ivmeyle hızlanarak gider.",
+        "Aynı çember üzerinde yavaşlayarak ilerler.",
+        "Kopma noktasında aniden durur ve bekler."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "İp koptuğunda yatay net kuvvet sıfır olur. Cisim o andaki hızını korur; hız yörüngeye teğettir."
+    },
+    {
+      "id": 15,
+      "difficulty": "hard",
+      "category": "Yuvarlanma ivmesi",
+      "question": "Yarıçapı değişmeyen çemberde dolanan cismin sürati 2 katına çıkarılırsa merkezcil kuvvet kaç katına çıkar?",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "F = mv²/r olduğundan kuvvet süratin karesiyle orantılıdır: 4 katına çıkar."
+    },
+    {
+      "id": 16,
+      "difficulty": "medium",
+      "category": "Merkezcil kuvvet işi",
+      "question": "Tavana iple asılı bir cisim, ip düşeyle 37° açı yapacak biçimde yatay düzlemde 1,2 m yarıçaplı çember üzerinde düzgün dolanıyor.\nCismin sürati kaç m/s'dir? (g = 10 m/s², tan37° = 0,75)",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6",
+        "9"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "tan37° = v²/(gr) olduğundan v² = 10·1,2·0,75 = 9, v = 3 m/s'dir."
+    },
+    {
+      "id": 17,
+      "difficulty": "hard",
+      "category": "Açısal momentum",
+      "question": "Yarıçapı 30 m olan sürtünmesiz bir viraj, yatayla 37° açı yapacak biçimde eğimlendirilmiştir.\nAraç bu virajı kaymadan kaç m/s süratle dönebilir? (g = 10 m/s², tan37° = 0,75)",
+      "options": [
+        "10",
+        "15",
+        "20",
+        "25",
+        "30"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "tan37° = v²/(gr) ise v² = 10·30·0,75 = 225, v = 15 m/s olur."
+    },
+    {
+      "id": 18,
+      "difficulty": "medium",
+      "category": "Dönme kinetik enerjisi",
+      "question": "Aşağıdakilerin hangisinde merkezcil kuvveti sağlayan kuvvet doğru verilmiştir?",
+      "options": [
+        "Yatay virajı dönen otomobil: sürtünme kuvveti",
+        "Dünya çevresinde dolanan Ay: sürtünme kuvveti",
+        "İple döndürülen taş: hava direnci",
+        "Çekirdek çevresinde dolanan elektron: ip gerilmesi",
+        "Dünya çevresindeki uydu: manyetik kuvvet"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Yatay virajda merkeze doğru kuvvet tekerlek ile yol arasındaki statik sürtünmedir. Ay ve uyduda kütle çekimi etkilidir."
+    },
+    {
+      "id": 19,
+      "difficulty": "hard",
+      "category": "Kaymadan yuvarlanma",
+      "question": "Yarıçapı 0,4 m olan bir tekerlek yatay yolda kaymadan 5 tur dönüyor.\nTekerleğin merkezi kaç m yer değiştirir? (π = 3)",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "12",
+        "24"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Her turda çevre kadar yol alınır: 5·2·3·0,4 = 12 m."
+    },
+    {
+      "id": 20,
+      "difficulty": "hard",
+      "category": "Çembersel hareket analizi",
+      "question": "Birbirine düz kayışla bağlı K ve L kasnaklarının yarıçapları r ve 2r'dir. Kayış kaymamaktadır.\nK'nin açısal hızı, L'nin açısal hızının kaç katıdır?",
+      "options": [
+        "1/4",
+        "1/2",
+        "1",
+        "4",
+        "2"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Kayışa değen noktaların çizgisel süratleri eşittir: ωₖ·r = ωₗ·2r ise oran 2'dir."
+    }
+  ]
+}

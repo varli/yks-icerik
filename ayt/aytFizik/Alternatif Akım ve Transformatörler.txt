@@ -44,8 +44,8 @@
     
     <h3>Temel AC Parametreleri:</h3>
     <ul>
-        <li><b>Maksimum Değer (I<sub>maks</sub> , V<sub>maks</sub>):</b> Akım veya gerilimin dalga boyunda ulaşabildiği en tepe, en büyük sayısal değerdir.</li>
-        <li><b>Etkin Değer (I<sub>etk</sub> , V<sub>etk</sub>):</b> Alternatif akımın bir dirençte, aynı sürede ürettiği ısı miktarını doğru akımın (DC) kaç volta veya ampere karşılık ürettiğini gösteren ortalama değerdir. Ölçü aletlerinin (voltmetre, ampermetre) gösterdiği değer daima etkin değerdir:
+        <li><b>Maksimum Değer (I<sub>maks</sub> , V<sub>maks</sub>):</b> Akım veya gerilimin bir periyot içinde ulaşabildiği en büyük değerdir.</li>
+        <li><b>Etkin Değer (I<sub>etk</sub> , V<sub>etk</sub>):</b> Alternatif akımın bir dirençte ürettiği ısıyı, aynı dirençte ve aynı sürede üretecek doğru akımın (DC) değeridir. Bir periyottaki ortalama değer değildir; sinüs biçimli akımın bir periyottaki ortalaması sıfırdır. Ölçü aletlerinin (voltmetre, ampermetre) gösterdiği değer daima etkin değerdir:
         <br><b>I<sub>etk</sub> = I<sub>maks</sub> / &radic;2</b> &nbsp; ve &nbsp; <b>V<sub>etk</sub> = V<sub>maks</sub> / &radic;2</b></li>
     </ul>
 
@@ -70,7 +70,7 @@
     <p><b>Verim ve Güç İlişkisi:</b> Giriş gücü P<sub>giriş</sub> = V<sub>p</sub>.I<sub>p</sub> ve çıkış gücü P<sub>çıkış</sub> = V<sub>s</sub>.I<sub>s</sub> şeklindedir.</p>
     <ul>
         <li><b>İdeal Transformatör (%100 Verimli):</b> Enerji kaybı yoktur. Giriş gücü çıkış gücüne eşittir: V<sub>p</sub> . I<sub>p</sub> = V<sub>s</sub> . I<sub>s</sub>. Buradan gerilim ile akımın <b>ters orantılı</b> olduğu görülür.</li>
-        <li><b>İdeal Olmayan Transformatör:</b> Sürtünme ve ısı kayıpları vardır. Verim formülü: <b>Verim = P<sub>çıkış</sub> / P<sub>giriş</sub> = (V<sub>s</sub> . I<sub>s</sub>) / (V<sub>p</sub> . I<sub>p</sub>)</b> şeklinde hesaplanır.</li>
+        <li><b>İdeal Olmayan Transformatör:</b> Sargı tellerinin ısınması ve demir çekirdekte oluşan girdap akımları nedeniyle enerji kaybı vardır. Verim formülü: <b>Verim = P<sub>çıkış</sub> / P<sub>giriş</sub> = (V<sub>s</sub> . I<sub>s</sub>) / (V<sub>p</sub> . I<sub>p</sub>)</b> şeklinde hesaplanır.</li>
     </ul>
 
     <h2>4. ÜNİTE PEKİŞTİRME SORULARI (DETAYLI AKADEMİK ÇÖZÜMLÜ)</h2>

@@ -1,22 +1,330 @@
-{"id":"ayt-fizik-buyuk-patlama-parcacik-fizigi-test-1","title":"Büyük Patlama ve Parçacık Fiziği Testi","lesson":"AYT Fizik","description":"Evrenin oluşumu, temel parçacıklar ve temel kuvvetler konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Büyük Patlama","question":"Büyük Patlama modeli temel olarak neyi açıklar?","options":["Evrenin sıcak ve yoğun bir başlangıçtan genişlemesini","Dünya’nın oluşumunu yalnızca","Güneş’in günlük hareketini","Atomların kimyasal bağını","Sesin yayılmasını"],"answer":0,"answerLetter":"A","solution":"Büyük Patlama modeli evrenin çok sıcak ve yoğun bir başlangıçtan genişlediğini açıklar."},
-{"id":2,"difficulty":"easy","category":"Evrenin genişlemesi","question":"Uzak galaksilerin bizden uzaklaşması hangi gözlemle desteklenir?","options":["Kırmızıya kayma","Maviye kayma yalnızca","Ses yankısı","Elektrik akımı","Nötrleşme"],"answer":0,"answerLetter":"A","solution":"Galaksilerin ışığındaki kırmızıya kayma, uzaklaşma ve evrenin genişlemesiyle açıklanır."},
-{"id":3,"difficulty":"medium","category":"Hubble yasası","question":"Hubble yasasına göre bir galaksinin uzaklaşma hızı neyle doğru orantılıdır?","options":["Uzaklığıyla","Kütlesinin karesiyle her zaman","Sıcaklığıyla yalnızca","Elektrik yüküyle","Çapıyla ters orantılı"],"answer":0,"answerLetter":"A","solution":"Hubble yasası v=H0d biçimindedir; hız uzaklıkla doğru orantılıdır."},
-{"id":4,"difficulty":"medium","category":"Kozmik arka plan","question":"Kozmik mikrodalga arka plan ışınımı neyin önemli kanıtıdır?","options":["Büyük Patlama’nın sıcak başlangıcının","Dünya’nın düz olduğunun","Güneş’in soğuduğunun","Atom çekirdeğinin yok olduğunun","Ses dalgalarının"],"answer":0,"answerLetter":"A","solution":"Kozmik arka plan, erken evrenden kalan ısıl ışınımdır ve Büyük Patlama’yı destekler."},
-{"id":5,"difficulty":"easy","category":"Temel parçacık","question":"Proton ve nötronların yapıtaşı olan parçacıklara ne ad verilir?","options":["Kuark","Foton","Nötrino yalnızca","Elektron","Graviton"],"answer":0,"answerLetter":"A","solution":"Proton ve nötronlar kuarklardan oluşan hadronlardır."},
-{"id":6,"difficulty":"easy","category":"Leptonlar","question":"Aşağıdakilerden hangisi leptondur?","options":["Elektron","Proton","Nötron","Mezon","Gluon"],"answer":0,"answerLetter":"A","solution":"Elektron temel bir lepton parçacığıdır."},
-{"id":7,"difficulty":"medium","category":"Kuarklar","question":"Protonun kuark içeriği hangisidir?","options":["İki up ve bir down kuarkı","İki down ve bir up kuarkı","Üç elektron","Bir up ve iki nötrino","Üç gluon"],"answer":0,"answerLetter":"A","solution":"Proton uud, yani iki up ve bir down kuarkından oluşur."},
-{"id":8,"difficulty":"medium","category":"Nötron","question":"Nötronun kuark içeriği hangisidir?","options":["Bir up ve iki down kuarkı","İki up ve bir down kuarkı","Üç elektron","İki foton ve bir gluon","Yalnızca nötrino"],"answer":0,"answerLetter":"A","solution":"Nötron udd, yani bir up ve iki down kuarkından oluşur."},
-{"id":9,"difficulty":"medium","category":"Gluon","question":"Gluonlar hangi temel kuvvetin taşıyıcı parçacıklarıdır?","options":["Güçlü nükleer kuvvetin","Elektromanyetik kuvvetin","Kütle çekiminin kesin olarak","Zayıf kuvvetin yalnızca","Sürtünmenin"],"answer":0,"answerLetter":"A","solution":"Gluonlar kuarkları bir arada tutan güçlü etkileşimi taşır."},
-{"id":10,"difficulty":"medium","category":"Foton","question":"Foton hangi temel etkileşimin taşıyıcısıdır?","options":["Elektromanyetik etkileşimin","Güçlü nükleer etkileşimin","Zayıf etkileşimin yalnızca","Kütle çekiminin kanıtlanmış taşıyıcısı","Sürtünmenin"],"answer":0,"answerLetter":"A","solution":"Elektromanyetik etkileşimin taşıyıcı bozonu fotondur."},
-{"id":11,"difficulty":"hard","category":"W ve Z bozonları","question":"W ve Z bozonları hangi temel kuvvetle ilişkilidir?","options":["Zayıf nükleer kuvvetle","Güçlü kuvvetle","Elektromanyetik kuvvetle yalnızca foton olarak","Kütle çekimiyle kesin olarak","Sürtünmeyle"],"answer":0,"answerLetter":"A","solution":"W ve Z bozonları zayıf nükleer etkileşimin taşıyıcılarıdır."},
-{"id":12,"difficulty":"easy","category":"Temel kuvvetler","question":"Doğadaki temel kuvvetlerden biri değildir?","options":["Sürtünme kuvveti","Kütle çekim kuvveti","Elektromanyetik kuvvet","Güçlü nükleer kuvvet","Zayıf nükleer kuvvet"],"answer":0,"answerLetter":"A","solution":"Sürtünme temel değil, makroskobik bir etkileşim sonucudur."},
-{"id":13,"difficulty":"medium","category":"Nötrino","question":"Nötrinolar için hangisi genel olarak doğrudur?","options":["Yüksüz ve çok küçük kütleli parçacıklardır","Pozitif yüklüdürler","Protonlardan oluşurlar","Işık hızını aşarlar","Yalnızca katılarda bulunurlar"],"answer":0,"answerLetter":"A","solution":"Nötrinolar elektrikçe yüksüz, çok zayıf etkileşen temel parçacıklardır."},
-{"id":14,"difficulty":"hard","category":"Antimadde","question":"Bir parçacık ile karşı parçacığı karşılaştığında ne olabilir?","options":["Yok oluşup enerji açığa çıkarabilirler","Kütleleri iki katına çıkar","Her zaman birbirini iterler","Enerji tamamen yok olur","Hiçbir etkileşim olmaz"],"answer":0,"answerLetter":"A","solution":"Parçacık-karşı parçacık yok oluşunda kütle enerjisi foton ve diğer parçacık enerjilerine dönüşebilir."},
-{"id":15,"difficulty":"medium","category":"Parçacık hızlandırıcı","question":"Parçacık hızlandırıcılarının temel amacı nedir?","options":["Parçacıkları yüksek enerjilere çıkarıp çarpıştırmak","Parçacıkları soğutmak yalnızca","Atomları kimyasal bağlamak","Ses üretmek","Yer çekimini yok etmek"],"answer":0,"answerLetter":"A","solution":"Hızlandırıcılar yüksek enerjili çarpışmalarla parçacıkların yapısını araştırır."},
-{"id":16,"difficulty":"hard","category":"Standart Model","question":"Standart Model esas olarak neyi sınıflandırır?","options":["Temel parçacıkları ve elektromanyetik, zayıf, güçlü etkileşimleri","Gezegenlerin yörüngelerini","Tüm kütle çekim olaylarını eksiksiz","İklim sistemlerini","Kimyasal bağların tamamını"],"answer":0,"answerLetter":"A","solution":"Standart Model temel parçacıkları ve üç temel kuantum etkileşimi açıklar."},
-{"id":17,"difficulty":"medium","category":"Higgs bozonu","question":"Higgs alanı ve Higgs bozonu hangi kavramla ilişkilidir?","options":["Bazı parçacıkların kütle kazanmasıyla","Elektrik yükünün yok olmasıyla","Işığın yansımasıyla","Kütle çekiminin tamamen açıklanmasıyla","Ses hızının artmasıyla"],"answer":0,"answerLetter":"A","solution":"Higgs mekanizması temel parçacıkların kütle kazanmasını açıklar."},
-{"id":18,"difficulty":"hard","category":"Karanlık madde","question":"Karanlık maddenin varlığına ilişkin temel ipuçlarından biri nedir?","options":["Kütle çekim etkisinin görünen maddeden fazla olması","Işık yaymasının çok güçlü olması","Elektrik yükünün pozitif olması","Ses üretmesi","Sıcaklığının kesin bilinmesi"],"answer":0,"answerLetter":"A","solution":"Galaksi dönme eğrileri ve kütle çekim etkileri görünmeyen maddeye işaret eder."},
-{"id":19,"difficulty":"medium","category":"Evrenin geleceği","question":"Evrenin genişleme hızının davranışı hangi kozmolojik kavramlarla ilişkilidir?","options":["Madde, enerji yoğunluğu ve karanlık enerjiyle","Yalnızca Dünya’nın kütlesiyle","Ses frekansıyla","Atom yarıçapıyla","Sürtünme katsayısıyla"],"answer":0,"answerLetter":"A","solution":"Evrenin genişleme dinamiği madde, ışınım ve karanlık enerji yoğunluklarından etkilenir."},
-{"id":20,"difficulty":"hard","category":"Genel parçacık fiziği","question":"Parçacık fiziğinde korunum yasaları neden önemlidir?","options":["Bir tepkimenin mümkün olup olmadığını sınırlarlar","Her tepkimeyi zorunlu kılarlar","Parçacıkların kütlesini yok ederler","Yalnızca klasik cisimlerde geçerlidir","Enerjiyle ilgileri yoktur"],"answer":0,"answerLetter":"A","solution":"Enerji, momentum, yük ve bazı kuantum sayılarının korunumu olası tepkimeleri belirler."
-}]}
+{
+  "id": "ayt-fizik-buyuk-patlama-parcacik-fizigi-test-1",
+  "title": "Büyük Patlama ve Parçacık Fiziği Testi",
+  "lesson": "AYT Fizik",
+  "description": "Evrenin oluşumu, temel parçacıklar ve temel kuvvetler konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "easy",
+      "category": "Büyük Patlama",
+      "question": "Protonu oluşturan kuarklar aşağıdakilerden hangisidir? (u: yukarı, d: aşağı)",
+      "options": [
+        "u, d, d",
+        "u, u, u",
+        "d, d, d",
+        "u, u, d",
+        "u, d"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Yük toplamı 2/3 + 2/3 − 1/3 = +1 olmalıdır; bu da uud ile sağlanır."
+    },
+    {
+      "id": 2,
+      "difficulty": "easy",
+      "category": "Evrenin genişlemesi",
+      "question": "Yük toplamı sıfır olan nötronun kuark yapısı aşağıdakilerden hangisidir? (u: +2/3 e, d: −1/3 e)",
+      "options": [
+        "u, u, d",
+        "u, u, u",
+        "d, d, d",
+        "u, d",
+        "u, d, d"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "2/3 − 1/3 − 1/3 = 0 olduğundan nötron udd yapısındadır."
+    },
+    {
+      "id": 3,
+      "difficulty": "medium",
+      "category": "Hubble yasası",
+      "question": "Üç yukarı kuarktan (uuu) oluşan bir baryonun elektrik yükü kaç e'dir? (u kuarkın yükü +2/3 e'dir.)",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "3·(2/3) = 2 olduğundan yükü +2e'dir."
+    },
+    {
+      "id": 4,
+      "difficulty": "medium",
+      "category": "Kozmik arka plan",
+      "question": "Standart Model'e göre aşağıdakilerden hangisi temel parçacıktır?",
+      "options": [
+        "Proton",
+        "Elektron",
+        "Nötron",
+        "Pion",
+        "Helyum çekirdeği"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Elektron bir leptondur ve bilinen bir iç yapısı yoktur. Diğerleri kuarklardan oluşan bileşik yapılardır."
+    },
+    {
+      "id": 5,
+      "difficulty": "easy",
+      "category": "Temel parçacık",
+      "question": "Bir kuark ile bir antikuarktan oluşan parçacıklara ne ad verilir?",
+      "options": [
+        "Mezon",
+        "Baryon",
+        "Lepton",
+        "Glüon",
+        "Nötrino"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Mezonlar kuark-antikuark çiftinden, baryonlar üç kuarktan oluşur."
+    },
+    {
+      "id": 6,
+      "difficulty": "easy",
+      "category": "Leptonlar",
+      "question": "Kuarkları bir arada tutan güçlü nükleer kuvvetin aracı parçacığı aşağıdakilerden hangisidir?",
+      "options": [
+        "Foton",
+        "W bozonu",
+        "Z bozonu",
+        "Glüon",
+        "Higgs bozonu"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Güçlü etkileşimi glüonlar taşır. Foton elektromanyetik, W ve Z zayıf etkileşimin aracılarıdır."
+    },
+    {
+      "id": 7,
+      "difficulty": "medium",
+      "category": "Kuarklar",
+      "question": "Nötronun protona dönüştüğü beta bozunmasından sorumlu temel kuvvet aşağıdakilerden hangisidir?",
+      "options": [
+        "Zayıf nükleer kuvvet",
+        "Güçlü nükleer kuvvet",
+        "Elektromanyetik kuvvet",
+        "Kütle çekim kuvveti",
+        "Sürtünme kuvveti"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Beta bozunmasında kuark türü değişir. Bu dönüşüm zayıf nükleer kuvvetle gerçekleşir."
+    },
+    {
+      "id": 8,
+      "difficulty": "medium",
+      "category": "Nötron",
+      "question": "Aşağıdakilerden hangisi Büyük Patlama teorisini destekleyen gözlemlerden biridir?",
+      "options": [
+        "Her yönden gelen kozmik mikrodalga ışıması",
+        "Dünya'nın manyetik alanının bulunması",
+        "Gezegenlerin Güneş çevresinde dolanması",
+        "Atomların elektronlarının bulunması",
+        "Ay'ın evrelerinin düzenli değişmesi"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Yaklaşık 2,7 K sıcaklığa karşılık gelen bu ışıma, evrenin sıcak ve yoğun dönemindeki ışığın kalıntısıdır."
+    },
+    {
+      "id": 9,
+      "difficulty": "medium",
+      "category": "Gluon",
+      "question": "Hubble yasasına göre bizden uzaklığı d olan bir galaksi v hızıyla uzaklaşmaktadır.\nUzaklığı 3d olan bir galaksinin uzaklaşma hızı kaç v'dir?",
+      "options": [
+        "1/3",
+        "1",
+        "6",
+        "3",
+        "9"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Uzaklaşma hızı uzaklıkla doğru orantılıdır: v = H·d."
+    },
+    {
+      "id": 10,
+      "difficulty": "medium",
+      "category": "Foton",
+      "question": "Aşağıdakilerden hangisi lepton değildir?",
+      "options": [
+        "Müon",
+        "Tau",
+        "Elektron",
+        "Elektron nötrinosu",
+        "Kaon"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Kaon, kuark ile antikuarktan oluşan bir mezondur."
+    },
+    {
+      "id": 11,
+      "difficulty": "hard",
+      "category": "W ve Z bozonları",
+      "question": "Standart Model'le ilgili,\nI. Leptonlar güçlü nükleer kuvvetle etkileşmez.\nII. Kuarkların elektrik yükü, e'nin kesirli katlarıdır.\nIII. Proton temel bir parçacıktır.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Proton üç kuarktan oluşur, temel parçacık değildir."
+    },
+    {
+      "id": 12,
+      "difficulty": "easy",
+      "category": "Temel kuvvetler",
+      "question": "Standart Model'de Higgs alanının rolü aşağıdakilerden hangisidir?",
+      "options": [
+        "Elektronların yükünü oluşturmak",
+        "Temel parçacıklara kütle kazandırmak",
+        "Kuarkları bir arada tutmak",
+        "Yüklü parçacıklar arasında kuvvet taşımak",
+        "Kütle çekim kuvvetini iletmek"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "W, Z bozonları ile kuark ve yüklü lepton gibi temel parçacıklar kütlelerini Higgs alanıyla etkileşerek kazanır."
+    },
+    {
+      "id": 13,
+      "difficulty": "medium",
+      "category": "Nötrino",
+      "question": "Bir parçacık ile onun karşıt parçacığı (antiparçacığı) karşılaştırıldığında aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Kütleleri farklı, yükleri aynı işaretlidir.",
+        "Kütleleri ve yükleri aynıdır.",
+        "Kütleleri zıt işaretli, yükleri eşittir.",
+        "Kütleleri eşit, yükleri zıt işaretlidir.",
+        "Kütleleri farklı, yükleri zıt işaretlidir."
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Örneğin pozitron, elektronla aynı kütleye ve +e yüküne sahiptir."
+    },
+    {
+      "id": 14,
+      "difficulty": "hard",
+      "category": "Antimadde",
+      "question": "Durgun sayılabilecek bir elektron ile bir pozitron karşılaşıp yok oluyor.\nBu olayda genellikle aşağıdakilerden hangisi açığa çıkar?",
+      "options": [
+        "İki proton",
+        "İki gama fotonu",
+        "Bir nötron",
+        "Bir alfa parçacığı",
+        "Bir proton ve bir nötron"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Kütleleri enerjiye dönüşür. Momentumun korunması için zıt yönlerde en az iki foton yayılır."
+    },
+    {
+      "id": 15,
+      "difficulty": "medium",
+      "category": "Parçacık hızlandırıcı",
+      "question": "Doğadaki dört temel kuvvetten şiddeti en küçük olan aşağıdakilerden hangisidir?",
+      "options": [
+        "Kütle çekim kuvveti",
+        "Zayıf nükleer kuvvet",
+        "Güçlü nükleer kuvvet",
+        "Elektromanyetik kuvvet",
+        "Dördü de eşit şiddettedir"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Büyükten küçüğe: güçlü nükleer, elektromanyetik, zayıf nükleer, kütle çekim."
+    },
+    {
+      "id": 16,
+      "difficulty": "hard",
+      "category": "Standart Model",
+      "question": "Pozitif pion, bir u kuark ile bir d antikuarkından oluşur.\nBu parçacığın yükü kaç e'dir? (u: +2/3 e, d: −1/3 e)",
+      "options": [
+        "0",
+        "1",
+        "1/3",
+        "2/3",
+        "2"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "d antikuarkının yükü +1/3 e'dir. Toplam 2/3 + 1/3 = +1 e olur."
+    },
+    {
+      "id": 17,
+      "difficulty": "medium",
+      "category": "Higgs bozonu",
+      "question": "Günümüz verilerine göre evrenin yaşı yaklaşık kaç milyar yıldır?",
+      "options": [
+        "4,6",
+        "9,2",
+        "13,8",
+        "20,5",
+        "100"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Kozmik arka plan ışıması ve genişleme ölçümleri evrenin yaşını yaklaşık 13,8 milyar yıl vermektedir. 4,6 milyar yıl Güneş sisteminin yaşına yakındır."
+    },
+    {
+      "id": 18,
+      "difficulty": "hard",
+      "category": "Karanlık madde",
+      "question": "Aşağıdakilerin hangisinde verilen parçacıkların tamamı bozondur?",
+      "options": [
+        "Elektron, foton, glüon",
+        "Kuark, W, foton",
+        "Nötrino, Z, Higgs",
+        "Proton, glüon, W",
+        "Foton, glüon, Z"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Foton, glüon, W, Z ve Higgs bozondur. Kuarklar, leptonlar ve proton fermiyondur."
+    },
+    {
+      "id": 19,
+      "difficulty": "medium",
+      "category": "Evrenin geleceği",
+      "question": "Temel kuvvetlerden menzili sonsuz olanlar aşağıdakilerden hangisinde birlikte verilmiştir?",
+      "options": [
+        "Güçlü ve zayıf nükleer",
+        "Güçlü nükleer ve kütle çekim",
+        "Zayıf nükleer ve elektromanyetik",
+        "Güçlü nükleer ve elektromanyetik",
+        "Kütle çekim ve elektromanyetik"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Güçlü ve zayıf nükleer kuvvetler yalnızca çekirdek boyutlarında etkilidir."
+    },
+    {
+      "id": 20,
+      "difficulty": "hard",
+      "category": "Genel parçacık fiziği",
+      "question": "Büyük Patlama teorisine göre,\nI. Evren başlangıçta çok sıcak ve yoğundu.\nII. Evren genişlemektedir.\nIII. Evren genişledikçe ortalama sıcaklığı artmaktadır.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Evren genişledikçe soğur. Kozmik arka plan ışımasının sıcaklığı bugün yaklaşık 2,7 K'dir."
+    }
+  ]
+}

@@ -1,22 +1,332 @@
-{"id":"ayt-fizik-elektriksel-kuvvet-elektriksel-alan-test-1","title":"Elektriksel Kuvvet ve Elektriksel Alan Testi","lesson":"AYT Fizik","description":"Elektrik yükleri, Coulomb kuvveti ve elektrik alan konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Elektrik yükü","question":"Elektrik yükünün SI birimi aşağıdakilerden hangisidir?","options":["Coulomb","Newton","Volt","Joule","Watt"],"answer":0,"answerLetter":"A","solution":"Elektrik yükünün SI birimi coulomb (C) olur."},
-{"id":2,"difficulty":"easy","category":"Yük korunumu","question":"Elektrik yüklerinin korunumu ilkesi için hangisi doğrudur?","options":["Yalıtılmış sistemde toplam yük sabittir","Yük her durumda yok olur","Yük yalnızca pozitif olabilir","Nötr cisimde proton yoktur","Yük kütleden bağımsız değişir"],"answer":0,"answerLetter":"A","solution":"Yalıtılmış sistemde elektrik yükü ne yoktan var olur ne de yok olur."},
-{"id":3,"difficulty":"medium","category":"Coulomb yasası","question":"İki noktasal yük arasındaki elektriksel kuvvetin büyüklüğü hangi bağıntıyla verilir?","options":["k|q1q2|/r²","kq1q2r²","q1q2/(kr²)","kr²/(q1q2)","q1+q2"],"answer":0,"answerLetter":"A","solution":"Coulomb yasasına göre F=k|q1q2|/r²’dir."},
-{"id":4,"difficulty":"medium","category":"Coulomb kuvveti","question":"İki yük arasındaki uzaklık iki katına çıkarılırsa elektriksel kuvvet nasıl değişir?","options":["Dörtte birine iner","2 katına çıkar","Yarıya iner","Değişmez","4 katına çıkar"],"answer":0,"answerLetter":"A","solution":"Kuvvet uzaklığın karesiyle ters orantılıdır; r iki katına çıkarsa F dörtte bire iner."},
-{"id":5,"difficulty":"easy","category":"Yük etkileşimi","question":"Aynı işaretli iki elektrik yükü arasındaki kuvvet nasıldır?","options":["İtme kuvvetidir","Çekme kuvvetidir","Her zaman sıfırdır","Yalnızca nötr cisimlerde oluşur","Kütle çekimidir"],"answer":0,"answerLetter":"A","solution":"Aynı işaretli yükler birbirini iter, zıt işaretli yükler çeker."},
-{"id":6,"difficulty":"medium","category":"Elektrik alan","question":"Bir elektrik yükünün çevresinde başka bir test yüküne elektriksel kuvvet uygulayabildiği bölgeye ne ad verilir?","options":["Elektrik alan","Manyetik akı","Potansiyel fark","Direnç alanı","Kütle merkezi"],"answer":0,"answerLetter":"A","solution":"Elektrik alan, yükün çevresinde elektriksel etki oluşturduğu bölgedir."},
-{"id":7,"difficulty":"medium","category":"Elektrik alan bağıntısı","question":"Noktasal q yükünün r uzaklığındaki elektrik alanının büyüklüğü nedir?","options":["k|q|/r²","kqr²","kr²/q","q/r","kq/r"],"answer":0,"answerLetter":"A","solution":"Noktasal yük alanı E=k|q|/r² bağıntısıyla bulunur."},
-{"id":8,"difficulty":"hard","category":"Elektrik alan yönü","question":"Pozitif bir noktasal yükün elektrik alan çizgileri hangi yöndedir?","options":["Yükten dışarı doğru","Yüke doğru","Çembersel","Her zaman aşağı","Rastgele"],"answer":0,"answerLetter":"A","solution":"Elektrik alan yönü pozitif test yüküne etki eden kuvvet yönüdür; pozitif yükten dışarıdır."},
-{"id":9,"difficulty":"hard","category":"Elektrik alan yönü","question":"Negatif noktasal yükün elektrik alan çizgileri hangi yöndedir?","options":["Yüke doğru","Yükten dışarı","Yatay doğrultuda her zaman","Sıfır yönde","Çembersel"],"answer":0,"answerLetter":"A","solution":"Negatif yük pozitif test yükünü çektiği için alan çizgileri yüke doğrudur."},
-{"id":10,"difficulty":"medium","category":"Süperpozisyon","question":"Bir noktadaki toplam elektrik alan nasıl bulunur?","options":["Alan vektörleri vektörel olarak toplanır","Alanların yalnızca büyüklükleri çarpılır","En büyük alan seçilir","Alanlar toplanamaz","Yükler bölünür"],"answer":0,"answerLetter":"A","solution":"Elektrik alan vektörel bir niceliktir; toplam alan vektörlerin bileşkesidir."},
-{"id":11,"difficulty":"easy","category":"Test yükü","question":"Elektrik alanın tanımı hangi bağıntıyla ifade edilir?","options":["E=F/q","E=Fq","E=q/F","E=F+r","E=q/r"],"answer":0,"answerLetter":"A","solution":"Elektrik alan, birim pozitif test yüküne etki eden kuvvettir: E=F/q."},
-{"id":12,"difficulty":"medium","category":"Alan birimi","question":"Elektrik alanın SI birimlerinden biri aşağıdakilerden hangisidir?","options":["N/C","C/N","N·C","J·C","W/C"],"answer":0,"answerLetter":"A","solution":"E=F/q olduğundan elektrik alanın birimi N/C’dir."},
-{"id":13,"difficulty":"hard","category":"Alan ve uzaklık","question":"Noktasal yükten uzaklık üç katına çıkarılırsa elektrik alan kaç katına değişir?","options":["Dokuzda birine iner","3 katına çıkar","Üçte birine iner","Değişmez","9 katına çıkar"],"answer":0,"answerLetter":"A","solution":"E uzaklığın karesiyle ters orantılıdır; r üç kat olursa E 1/9 olur."},
-{"id":14,"difficulty":"medium","category":"İletken denge","question":"Elektrostatik dengedeki iletkenin içinde elektrik alanın değeri nasıldır?","options":["Sıfırdır","Maksimumdur","Sonsuzdur","Yüzey alanına eşittir","Yük miktarına eşittir"],"answer":0,"answerLetter":"A","solution":"İletken içindeki serbest yükler dengede alanı sıfırlayacak şekilde yüzeye dağılır."},
-{"id":15,"difficulty":"hard","category":"Elektrik alan çizgileri","question":"Elektrik alan çizgileri için hangisi doğrudur?","options":["Birbirlerini kesmezler","Her zaman çember oluştururlar","Negatiften negatife giderler","Sıklıkları alan yönünü gösterir","Yalnızca iletken içinde bulunurlar"],"answer":0,"answerLetter":"A","solution":"Bir noktada elektrik alanın tek yönü olduğundan alan çizgileri kesişemez."},
-{"id":16,"difficulty":"medium","category":"Elektriksel kuvvet","question":"Bir test yükü elektrik alanın bulunduğu bölgeden çıkarılırsa alanın kendisi için hangisi söylenir?","options":["Alan test yüküne bağlı olmadığından değişmez","Alan kesinlikle sıfır olur","Alan yön değiştirir","Kaynak yük yok olur","Alan iki katına çıkar"],"answer":0,"answerLetter":"A","solution":"Elektrik alan kaynak yükler tarafından oluşturulur; test yükünün varlığı alanı değiştirmez."},
-{"id":17,"difficulty":"hard","category":"Denge noktası","question":"İki aynı işaretli eşit yükün tam orta noktasındaki elektrik alan için hangisi doğrudur?","options":["Sıfırdır","Maksimumdur","Tek yük alanına eşittir","Sonsuzdur","Yüklerin toplamına eşittir"],"answer":0,"answerLetter":"A","solution":"İki yükün orta noktadaki alanları eşit büyüklükte ve zıt yönlüdür."},
-{"id":18,"difficulty":"hard","category":"Elektrik dipolü","question":"Zıt işaretli eşit iki yükten oluşan sisteme ne ad verilir?","options":["Elektrik dipolü","Nötr iletken","Tek kutuplu alan","Manyetik monopole","Kapasitör zorunlu olarak"],"answer":0,"answerLetter":"A","solution":"Büyüklükleri eşit, işaretleri zıt iki yük elektrik dipolünü oluşturur."},
-{"id":19,"difficulty":"medium","category":"Kuvvet karşılaştırması","question":"Elektriksel kuvvet ile kütle çekim kuvveti için hangisi doğrudur?","options":["Elektriksel kuvvet itici veya çekici olabilir, kütle çekim kuvveti çekicidir","İkisi de yalnızca iticidir","Elektriksel kuvvet her zaman zayıftır","Kütle çekim kuvveti işarete bağlıdır","İkisi de yalnızca çekicidir"],"answer":0,"answerLetter":"A","solution":"Elektrik yüklerinin işaretine göre itme veya çekme olur; kütle çekimi daima çekicidir."},
-{"id":20,"difficulty":"hard","category":"Alan analizi","question":"Elektrik alanın bir noktadaki yönünü belirlemek için hangi yöntem kullanılır?","options":["O noktaya konulan pozitif test yüküne etkiyen kuvvet yönü","Negatif test yükünün hareket yönü","Kaynak yükün hız yönü","Yer çekimi yönü","Manyetik alan yönü"],"answer":0,"answerLetter":"A","solution":"Elektrik alan yönü tanım gereği pozitif test yüküne etki eden kuvvetin yönüdür."
-}]}
+{
+  "id": "ayt-fizik-elektriksel-kuvvet-elektriksel-alan-test-1",
+  "title": "Elektriksel Kuvvet ve Elektriksel Alan Testi",
+  "lesson": "AYT Fizik",
+  "description": "Elektrik yükleri, Coulomb kuvveti ve elektrik alan konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "easy",
+      "category": "Elektrik yükü",
+      "question": "Aralarında d uzaklığı bulunan iki noktasal yükün birbirine uyguladığı kuvvet F'dir.\nUzaklık 2d yapılırsa kuvvet kaç F olur?",
+      "options": [
+        "1/2",
+        "1",
+        "2",
+        "1/4",
+        "4"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Kuvvet uzaklığın karesiyle ters orantılıdır: 1/2² = 1/4."
+    },
+    {
+      "id": 2,
+      "difficulty": "easy",
+      "category": "Yük korunumu",
+      "question": "İki noktasal yükten birinin yükü 2 katına, diğerininki 6 katına, aralarındaki uzaklık da 2 katına çıkarılıyor.\nYükler arasındaki kuvvet kaç katına çıkar?",
+      "options": [
+        "3",
+        "4",
+        "6",
+        "8",
+        "12"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Kuvvet 2·6/2² = 3 katına çıkar."
+    },
+    {
+      "id": 3,
+      "difficulty": "medium",
+      "category": "Coulomb yasası",
+      "question": "Aralarında 30 cm uzaklık bulunan 2 μC ve 3 μC'luk noktasal yüklerin birbirine uyguladığı kuvvet kaç N'dir? (k = 9·10⁹ N·m²/C²)",
+      "options": [
+        "0,18",
+        "0,2",
+        "0,6",
+        "1,8",
+        "6"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "F = 9·10⁹·(2·10⁻⁶)(3·10⁻⁶)/(0,3)² = 0,6 N'dir."
+    },
+    {
+      "id": 4,
+      "difficulty": "medium",
+      "category": "Coulomb kuvveti",
+      "question": "+q ve +4q yüklü noktasal iki cisim birbirini itiyor.\n+q yüküne etki eden kuvvetin büyüklüğü F olduğuna göre +4q yüküne etki eden kuvvet kaç F'dir?",
+      "options": [
+        "1",
+        "1/4",
+        "1/2",
+        "2",
+        "4"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Kuvvetler etki-tepki çiftidir; büyüklükleri her zaman eşittir."
+    },
+    {
+      "id": 5,
+      "difficulty": "easy",
+      "category": "Yük etkileşimi",
+      "question": "Aralarında 30 cm uzaklık bulunan +q ve +4q yükleri sabitlenmiştir.\nYükleri birleştiren doğru üzerinde elektrik alanın sıfır olduğu nokta +q yükünden kaç cm uzaktadır?",
+      "options": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "25"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "q/x² = 4q/(30 − x)² ise 30 − x = 2x, x = 10 cm'dir."
+    },
+    {
+      "id": 6,
+      "difficulty": "medium",
+      "category": "Elektrik alan",
+      "question": "4 μC'luk noktasal yükün 3 m uzağında oluşturduğu elektrik alanın büyüklüğü kaç N/C'dir? (k = 9·10⁹ N·m²/C²)",
+      "options": [
+        "800",
+        "1000",
+        "1200",
+        "3000",
+        "4000"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "E = kQ/d² = 9·10⁹·4·10⁻⁶/9 = 4000 N/C'dir."
+    },
+    {
+      "id": 7,
+      "difficulty": "medium",
+      "category": "Elektrik alan bağıntısı",
+      "question": "+2 μC ve −2 μC'luk noktasal yükler arasındaki uzaklık 2 m'dir.\nYüklerin tam ortasındaki noktada elektrik alanın büyüklüğü kaç N/C'dir? (k = 9·10⁹ N·m²/C²)",
+      "options": [
+        "0",
+        "9000",
+        "18000",
+        "36000",
+        "72000"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Her yük 1 m uzakta 18000 N/C'luk alan oluşturur. Zıt işaretli yüklerin alanları ortada aynı yönlü olduğundan toplanır."
+    },
+    {
+      "id": 8,
+      "difficulty": "hard",
+      "category": "Elektrik alan yönü",
+      "question": "Elektrik alan çizgileriyle ilgili,\nI. Birbirini kesmezler.\nII. Pozitif yükten çıkıp negatif yüke doğru yönelirler.\nIII. Sık oldukları bölgede elektrik alan daha küçüktür.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Çizgilerin sıklaştığı bölgede elektrik alan daha büyüktür."
+    },
+    {
+      "id": 9,
+      "difficulty": "hard",
+      "category": "Elektrik alan yönü",
+      "question": "Yarıçapı R olan yüklü iletken kürenin merkezinden R/2 uzaktaki noktada elektrik alanın büyüklüğü, yüzeydeki alanın (E) kaç katıdır?",
+      "options": [
+        "1/4",
+        "1/2",
+        "2",
+        "4",
+        "0"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Yükler iletkenin dış yüzeyinde toplanır. Kürenin içinde elektrik alan sıfırdır."
+    },
+    {
+      "id": 10,
+      "difficulty": "medium",
+      "category": "Süperpozisyon",
+      "question": "Yarıçapı R olan yüklü iletken kürenin yüzeyindeki elektrik alan 800 N/C'dir.\nKürenin merkezinden 2R uzaktaki elektrik alan kaç N/C'dir?",
+      "options": [
+        "0",
+        "100",
+        "200",
+        "400",
+        "1600"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Küre dışında alan merkeze uzaklığın karesiyle ters orantılıdır: 800/4 = 200 N/C."
+    },
+    {
+      "id": 11,
+      "difficulty": "easy",
+      "category": "Test yükü",
+      "question": "Yükleri +6q ve −2q olan özdeş iki iletken küre birbirine dokundurulup ayrılıyor.\nKürelerden birinin son yükü aşağıdakilerden hangisidir?",
+      "options": [
+        "+4q",
+        "+2q",
+        "−2q",
+        "+8q",
+        "−4q"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Toplam yük +4q'dur. Özdeş küreler bu yükü eşit paylaşır: +2q."
+    },
+    {
+      "id": 12,
+      "difficulty": "medium",
+      "category": "Alan birimi",
+      "question": "Yükleri +6q ve −2q olan özdeş iletken küreler arasındaki kuvvet F'dir. Küreler dokundurulup yeniden aynı uzaklığa konuyor.\nAralarındaki kuvvetin büyüklüğü kaç F olur? (Küreler, aralarındaki uzaklığa göre çok küçüktür.)",
+      "options": [
+        "1/3",
+        "1/2",
+        "2/3",
+        "1",
+        "4/3"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Önce kuvvet 6·2 = 12, sonra 2·2 = 4 ile orantılıdır. Oran 4/12 = 1/3'tür."
+    },
+    {
+      "id": 13,
+      "difficulty": "hard",
+      "category": "Alan ve uzaklık",
+      "question": "Yarıçapları r ve 2r olan iletken kürelerin toplam yükü 12 μC'dur. Küreler birbirine dokundurulup ayrılıyor.\nBüyük kürenin yükü kaç μC olur?",
+      "options": [
+        "3",
+        "4",
+        "6",
+        "8",
+        "9"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Yük, yarıçaplarla doğru orantılı paylaşılır: 12·2/3 = 8 μC."
+    },
+    {
+      "id": 14,
+      "difficulty": "medium",
+      "category": "İletken denge",
+      "question": "Büyüklüğü 500 N/C olan düzgün elektrik alana 2 μC'luk yük konuyor.\nYüke etki eden elektriksel kuvvet kaç mN'dur?",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "10",
+        "25"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "F = qE = 2·10⁻⁶·500 = 10⁻³ N = 1 mN'dur."
+    },
+    {
+      "id": 15,
+      "difficulty": "hard",
+      "category": "Elektrik alan çizgileri",
+      "question": "Kütlesi 2·10⁻⁶ kg, yükü 4·10⁻⁹ C olan parçacık düşey doğrultulu düzgün elektrik alanda dengededir.\nElektrik alanın büyüklüğü kaç N/C'dir? (g = 10 m/s²)",
+      "options": [
+        "500",
+        "800",
+        "2000",
+        "5000",
+        "8000"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "qE = mg olduğundan E = 2·10⁻⁵/4·10⁻⁹ = 5000 N/C'dir."
+    },
+    {
+      "id": 16,
+      "difficulty": "medium",
+      "category": "Elektriksel kuvvet",
+      "question": "Yalıtkan ipe asılı 80 g kütleli yüklü cisim, yatay düzgün elektrik alanda ip düşeyle 37° açı yapacak biçimde dengededir.\nCisme etki eden elektriksel kuvvet kaç N'dir? (g = 10 m/s², tan37° = 0,75)",
+      "options": [
+        "0,4",
+        "0,48",
+        "0,6",
+        "0,8",
+        "1"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "F = mg·tan37° = 0,8·0,75 = 0,6 N'dir."
+    },
+    {
+      "id": 17,
+      "difficulty": "hard",
+      "category": "Denge noktası",
+      "question": "Eşkenar üçgenin köşelerine eşit +q yükleri konmuştur. İki yükün birbirine uyguladığı kuvvetin büyüklüğü F'dir.\nYüklerden birine etki eden net kuvvetin büyüklüğü kaç F'dir?",
+      "options": [
+        "1",
+        "√3",
+        "√2",
+        "2",
+        "3"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Eşit F kuvvetleri arasındaki açı 60°'dir. Bileşke √3F olur."
+    },
+    {
+      "id": 18,
+      "difficulty": "hard",
+      "category": "Elektrik dipolü",
+      "question": "Düzgün bir elektrik alanda serbest bırakılan elektronun hareketi için aşağıdakilerden hangisi doğrudur? (Yer çekimi önemsizdir.)",
+      "options": [
+        "Alanla aynı yönde sabit ivmeyle hızlanır.",
+        "Alana zıt yönde sabit hızla ilerler.",
+        "Alana dik yönde çembersel hareket yapar.",
+        "Yüksüz bir parçacık gibi hareketsiz kalır.",
+        "Alana zıt yönde sabit ivmeyle hızlanır."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Negatif yüke etki eden kuvvet alana zıt yönlüdür. Alan düzgün olduğundan kuvvet ve ivme sabittir."
+    },
+    {
+      "id": 19,
+      "difficulty": "medium",
+      "category": "Kuvvet karşılaştırması",
+      "question": "+q yüklü K cismi ile −4q yüklü L cismi arasındaki uzaklık 10 cm'dir.\nBu iki yükü birleştiren doğru üzerinde elektrik alanın sıfır olduğu nokta, K'nin L'den uzak tarafında, K'den kaç cm uzaktadır?",
+      "options": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "30"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "q/x² = 4q/(x + 10)² ise x + 10 = 2x, x = 10 cm'dir.",
+      "image": "gorseller/ayt/aytFizik/kuvvet-19.png",
+      "imageQuestion": "Elektrik alanın sıfır olduğu P noktası K'den kaç cm uzaktadır?"
+    },
+    {
+      "id": 20,
+      "difficulty": "hard",
+      "category": "Alan analizi",
+      "question": "Aşağıdaki birimlerden hangisi elektrik alan birimidir?",
+      "options": [
+        "N·m",
+        "J/C",
+        "C/V",
+        "N·C",
+        "N/C"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "E = F/q olduğundan birimi N/C'dir; bu birim V/m ile eşdeğerdir. J/C volttur, C/V faraddır."
+    }
+  ]
+}

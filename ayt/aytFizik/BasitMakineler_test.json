@@ -1,22 +1,334 @@
-{"id":"ayt-fizik-basit-makineler-test-1","title":"Basit Makineler Testi","lesson":"AYT Fizik","description":"Kaldıraç, makara, eğik düzlem, çıkrık ve verim konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Basit makine","question":"Basit makinelerin temel amacı aşağıdakilerden hangisidir?","options":["Kuvvetin yönünü veya büyüklüğünü değiştirmek","Yapılan işi azaltmak","Enerji üretmek","Sürtünmeyi her zaman yok etmek","Kütleyi değiştirmek"],"answer":0,"answerLetter":"A","solution":"Basit makineler idealde işi değiştirmez; kuvvetin yönünü veya büyüklüğünü değiştirir."},
-{"id":2,"difficulty":"easy","category":"İş korunumu","question":"İdeal basit makinelerde giriş işi ile çıkış işi arasındaki ilişki nedir?","options":["Eşittir","Giriş işi daima küçüktür","Çıkış işi daima büyüktür","İkisi de sıfırdır","İlişkileri yoktur"],"answer":0,"answerLetter":"A","solution":"Sürtünmesiz ideal makinede enerji ve iş korunur."},
-{"id":3,"difficulty":"medium","category":"Kaldıraç","question":"Birinci tür kaldıraçta hangi nokta kuvvet ile yük arasındadır?","options":["Destek noktası","Yük noktası","Kuvvet noktası","Kütle merkezi","Serbest uç"],"answer":0,"answerLetter":"A","solution":"Birinci tür kaldıraçta destek, kuvvet ile yükün arasındadır."},
-{"id":4,"difficulty":"medium","category":"Kaldıraç dengesi","question":"Dengede olan kaldıraç için hangi bağıntı geçerlidir?","options":["Kuvvet·kuvvet kolu = yük·yük kolu","Kuvvet+yük=0 her zaman","Kuvvet/yük=0","Kolların toplamı sıfırdır","Kuvvet ve yük aynı yöndedir"],"answer":0,"answerLetter":"A","solution":"Denge için zıt yönlü torklar eşit olmalıdır."},
-{"id":5,"difficulty":"easy","category":"Sabit makara","question":"İdeal sabit makaranın kuvvet kazancı ve temel yararı nedir?","options":["Kuvvet kazancı 1’dir, kuvvetin yönünü değiştirir","Kuvvet kazancı 2’dir","Yükü yok eder","Enerji üretir","Kuvveti sonsuz artırır"],"answer":0,"answerLetter":"A","solution":"Sabit makara idealde kuvvetin büyüklüğünü değiştirmez, yönünü değiştirir."},
-{"id":6,"difficulty":"medium","category":"Hareketli makara","question":"İdeal tek hareketli makarada yükü kaldırmak için gereken kuvvet yaklaşık kaçtır?","options":["Yükün yarısı","Yükün tamamı","Yükün iki katı","Sıfır","Yükün dörtte biri"],"answer":0,"answerLetter":"A","solution":"Yük iki ip parçası tarafından taşındığı için ideal kuvvet G/2’dir."},
-{"id":7,"difficulty":"medium","category":"Makara sistemi","question":"Palanga sistemlerinde destekleyen ip parçası sayısı artırılırsa ideal kuvvet kazancı nasıl değişir?","options":["Artar","Azalır","Değişmez","Sıfır olur","Yükten bağımsız kaybolur"],"answer":0,"answerLetter":"A","solution":"Yükü taşıyan ip parçası sayısı arttıkça gereken kuvvet azalır."},
-{"id":8,"difficulty":"easy","category":"Eğik düzlem","question":"Sürtünmesiz eğik düzlemde yükü daha uzun bir yoldan çıkarmanın sonucu nedir?","options":["Gereken kuvvet azalır","Gereken kuvvet artar","Yapılan iş yok olur","Yük hafifler","Enerji üretilir"],"answer":0,"answerLetter":"A","solution":"Aynı işi daha uzun yola yaymak gereken kuvveti azaltır."},
-{"id":9,"difficulty":"medium","category":"Eğik düzlem","question":"Sürtünmesiz eğik düzlemde ideal mekanik avantaj hangi orana eşittir?","options":["Eğik düzlem uzunluğu/yüksekliği","Yükseklik/uzunluk","Kuvvet/yol","Kütle/hız","Sürtünme/alan"],"answer":0,"answerLetter":"A","solution":"İdeal kuvvet kazancı L/h oranıdır."},
-{"id":10,"difficulty":"medium","category":"Çıkrık","question":"Çıkrıkta kuvvet kazancını artırmak için hangi değişiklik yapılabilir?","options":["Kol yarıçapı artırılıp mil yarıçapı azaltılabilir","Mil yarıçapı artırılır","Kol kısaltılır","Yük artırılır","Sürtünme artırılır"],"answer":0,"answerLetter":"A","solution":"İdeal çıkrıkta kuvvet kazancı kol yarıçapının mil yarıçapına oranıdır."},
-{"id":11,"difficulty":"easy","category":"Vida","question":"Vida, hangi basit makinenin bir uygulaması olarak düşünülebilir?","options":["Eğik düzlemin","Sabit makaranın","Kaldıracın yalnızca","Çıkrığın yalnızca","Kama olmayanın"],"answer":0,"answerLetter":"A","solution":"Vida, silindir etrafına sarılmış eğik düzlem gibi düşünülebilir."},
-{"id":12,"difficulty":"medium","category":"Kama","question":"Kama hangi basit makineye benzer?","options":["İki eğik düzlemin birleşimine","Sabit makaraya","Çıkrığa","Dişli çarka","Sıvı basıncına"],"answer":0,"answerLetter":"A","solution":"Kama, sırt sırta birleştirilmiş iki eğik düzlem gibi çalışır."},
-{"id":13,"difficulty":"hard","category":"Verim","question":"Gerçek bir basit makinede verimin yüzde 100’den küçük olmasının nedeni nedir?","options":["Sürtünme ve enerji kayıpları","İşin korunmaması","Kütlenin yok olması","Kuvvetin yön değiştirmesi tek başına","Yükün hareketsiz olması"],"answer":0,"answerLetter":"A","solution":"Sürtünme nedeniyle verilen enerjinin bir bölümü ısıya dönüşür."},
-{"id":14,"difficulty":"medium","category":"Verim hesabı","question":"Bir makineye 500 J enerji verilip 400 J yararlı iş alınıyor. Verim kaçtır?","options":["%80","%20","%125","%40","%90"],"answer":0,"answerLetter":"A","solution":"Verim=400/500=0,8=%80."},
-{"id":15,"difficulty":"hard","category":"Kuvvet kazancı","question":"Bir basit makinenin kuvvet kazancı 4 ise 800 N yükü ideal olarak kaldırmak için gereken kuvvet kaç N’dir?","options":["200","400","800","3200","4"],"answer":0,"answerLetter":"A","solution":"Kuvvet kazancı=Yük/Kuvvet olduğundan F=800/4=200 N."},
-{"id":16,"difficulty":"medium","category":"Hız kazancı","question":"Kuvvet kazancı sağlayan ideal bir basit makinede kuvvetten kazanç varsa yoldan ne olur?","options":["Kuvvetten kazanılan oran kadar yoldan kaybedilir","Yoldan da aynı oranda kazanılır","Yol sıfır olur","Yol değişmez her zaman","Enerji artar"],"answer":0,"answerLetter":"A","solution":"İş korunumu nedeniyle kuvvetten kazanç yoldan kayıpla dengelenir."},
-{"id":17,"difficulty":"hard","category":"Dişli çark","question":"Birbirine geçen dişlilerde temas noktasındaki çizgisel hızlar için hangisi doğrudur?","options":["Büyüklükleri eşittir","Büyük dişlinin hızı daima büyüktür","İkisi de sıfırdır","Yalnızca küçük dişli hareket eder","Hızlar kütleye eşittir"],"answer":0,"answerLetter":"A","solution":"Kayma olmadığında temas eden dişlerin çizgisel hız büyüklükleri eşittir."},
-{"id":18,"difficulty":"medium","category":"Hidrolik sistem","question":"Hidrolik liftlerin çalışması hangi ilkeye dayanır?","options":["Pascal ilkesine","Arşimet ilkesine yalnızca","Newton’un üçüncü yasasına yalnızca","Ohm yasasına","Boyle yasasına"],"answer":0,"answerLetter":"A","solution":"Kapalı sıvıya uygulanan basıncın her yöne iletilmesi Pascal ilkesidir."},
-{"id":19,"difficulty":"hard","category":"Hidrolik avantaj","question":"Hidrolik sistemde büyük pistonun alanı küçük pistonun 5 katıysa ideal kuvvet kazancı nedir?","options":["5","1/5","25","10","0"],"answer":0,"answerLetter":"A","solution":"F1/A1=F2/A2 olduğundan kuvvet kazancı alanlar oranı, yani 5’tir."},
-{"id":20,"difficulty":"hard","category":"Genel değerlendirme","question":"İdeal basit makineler için hangisi kesinlikle doğrudur?","options":["Kuvvetten kazanç varsa yoldan kayıp vardır","Hem kuvvetten hem yoldan kazanç sağlanır","Enerji üretilir","Verim yüzde 50’dir","Yapılan iş azalır"],"answer":0,"answerLetter":"A","solution":"İdeal makinelerde enerji korunur; kuvvet kazancı yoldan kayıpla dengelenir."
-}]}
+{
+  "id": "ayt-fizik-basit-makineler-test-1",
+  "title": "Basit Makineler Testi",
+  "lesson": "AYT Fizik",
+  "description": "Kaldıraç, makara, eğik düzlem, çıkrık ve verim konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "easy",
+      "category": "Basit makine",
+      "question": "K kasnağı L kasnağına düz, L kasnağı da M kasnağına çapraz kayışla bağlıdır.\nK kasnağı saat yönünde döndürülürse L ve M'nin dönme yönleri aşağıdakilerden hangisidir?",
+      "options": [
+        "L saat yönünde, M ters yönde",
+        "L ters yönde, M saat yönünde",
+        "L ve M saat yönünde",
+        "L ve M ters yönde",
+        "L saat yönünde, M hareketsiz"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Düz kayış aynı yönde, çapraz kayış zıt yönde dönme sağlar.",
+      "image": "gorseller/ayt/aytFizik/makine-01.png",
+      "imageQuestion": "K kasnağı saat yönünde döndürülüyor. L ve M kasnaklarının dönme yönleri aşağıdakilerden hangisidir?"
+    },
+    {
+      "id": 2,
+      "difficulty": "easy",
+      "category": "İş korunumu",
+      "question": "Kol yarıçapı 40 cm, silindir yarıçapı 10 cm olan sürtünmesiz çıkrıkla 200 N ağırlığındaki yük dengeleniyor.\nKola uygulanan kuvvet kaç N'dir?",
+      "options": [
+        "20",
+        "50",
+        "80",
+        "100",
+        "800"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "F·40 = 200·10 eşitliğinden F = 50 N bulunur."
+    },
+    {
+      "id": 3,
+      "difficulty": "medium",
+      "category": "Kaldıraç",
+      "question": "Aşağıdaki araçlardan hangisi kuvvetten kazanç sağlamak için değil, yoldan kazanç sağlamak için kullanılır?",
+      "options": [
+        "Ceviz kıracağı",
+        "El arabası",
+        "Gazoz açacağı",
+        "Kriko",
+        "Cımbız"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Cımbızda kuvvet, destek ile yük arasına uygulanır. Kuvvet kolu yük kolundan kısa olduğu için yoldan kazanç vardır."
+    },
+    {
+      "id": 4,
+      "difficulty": "medium",
+      "category": "Kaldıraç dengesi",
+      "question": "Pedala bağlı ön dişlisi 48, arka dişlisi 16 dişli olan bisikletin arka tekerleğinin çevresi 2 m'dir.\nPedal 5 tur çevrildiğinde bisiklet kaç m yol alır?",
+      "options": [
+        "10",
+        "15",
+        "20",
+        "30",
+        "60"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Arka dişli 5·48/16 = 15 tur döner. Yol 15·2 = 30 m olur."
+    },
+    {
+      "id": 5,
+      "difficulty": "easy",
+      "category": "Sabit makara",
+      "question": "Yarıçapları sırasıyla 3r ve r olan K ve L dişlileri birbirine temas etmektedir. K dişlisi saat yönünde 2 tur dönüyor.\nL dişlisinin hareketi için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Saat yönünde 6 tur döner.",
+        "Saat yönünün tersine 2 tur döner.",
+        "Saat yönünün tersine 2/3 tur döner.",
+        "Saat yönünde 2/3 tur döner.",
+        "Saat yönünün tersine 6 tur döner."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Temas eden dişliler zıt yönlerde döner. 2·3r = n·r eşitliğinden n = 6 turdur."
+    },
+    {
+      "id": 6,
+      "difficulty": "medium",
+      "category": "Hareketli makara",
+      "question": "Sürtünmesiz sabit makarayla 40 N ağırlığındaki yük sabit hızla yukarı çekiliyor.\nİpe uygulanan kuvvet kaç N'dir?",
+      "options": [
+        "40",
+        "60",
+        "80",
+        "100",
+        "120"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Sabit makara yalnızca kuvvetin yönünü değiştirir; F = P = 40 N'dir."
+    },
+    {
+      "id": 7,
+      "difficulty": "medium",
+      "category": "Makara sistemi",
+      "question": "Sürtünmesiz olsaydı kuvvet kazancı 5 olacak bir basit makinenin verimi %80'dir.\nBu makineyle 400 N ağırlığındaki yük kaç N'lik kuvvetle sabit hızla kaldırılır?",
+      "options": [
+        "64",
+        "80",
+        "100",
+        "125",
+        "160"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Sürtünmesiz durumda kuvvet 400/5 = 80 N'dir. Verim %80 olduğundan gerçek kuvvet 80/0,8 = 100 N olur."
+    },
+    {
+      "id": 8,
+      "difficulty": "easy",
+      "category": "Eğik düzlem",
+      "question": "Ağırlığı 10 N olan hareketli makaraya 50 N ağırlığında yük asılmıştır. İpler paralel ve düşeydir.\nYükü dengeleyen kuvvet kaç N'dir? (Sürtünme önemsizdir.)",
+      "options": [
+        "30",
+        "50",
+        "60",
+        "70",
+        "80"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Toplam 60 N'yi iki ip taşır: F = 60/2 = 30 N.",
+      "image": "gorseller/ayt/aytFizik/makine-08.png",
+      "imageQuestion": "Makaranın ağırlığı 10 N'dir. 50 N'luk yükü dengeleyen F kuvveti kaç N'dir? (Sürtünme önemsizdir.)"
+    },
+    {
+      "id": 9,
+      "difficulty": "medium",
+      "category": "Eğik düzlem",
+      "question": "Basit makinelerle ilgili,\nI. Hiçbir basit makine işten kazanç sağlamaz.\nII. Kuvvetten kazanç varsa yoldan kayıp vardır.\nIII. Sürtünme azaltılırsa verim %100'ün üzerine çıkarılabilir.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Enerji korunduğundan verim en fazla %100 olabilir; gerçek makinelerde %100'den küçüktür."
+    },
+    {
+      "id": 10,
+      "difficulty": "medium",
+      "category": "Çıkrık",
+      "question": "Silindir yarıçapı 10 cm, kol yarıçapı 40 cm olan çıkrığın kolu 1 tam tur döndürülüyor.\nİpe bağlı yük kaç cm yükselir? (π = 3)",
+      "options": [
+        "10",
+        "15",
+        "20",
+        "30",
+        "60"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Silindire bir çevre boyu ip sarılır: 2·3·10 = 60 cm."
+    },
+    {
+      "id": 11,
+      "difficulty": "easy",
+      "category": "Vida",
+      "question": "Birbirine temas eden K dişlisinin 40, L dişlisinin 24 dişi vardır. K dişlisi 3 tur dönüyor.\nL dişlisi kaç tur döner?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "8"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Dönen diş sayıları eşittir: 40·3 = 24·n, n = 5."
+    },
+    {
+      "id": 12,
+      "difficulty": "medium",
+      "category": "Kama",
+      "question": "Bir palangada yükü taşıyan hareketli bloğu yukarı çeken ip sayısı 4'tür. Makara ağırlıkları ve sürtünme önemsizdir.\n200 N ağırlığındaki yük kaç N'lik kuvvetle dengelenir?",
+      "options": [
+        "25",
+        "50",
+        "100",
+        "200",
+        "800"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Yükü 4 ip eşit paylaşır: F = 200/4 = 50 N."
+    },
+    {
+      "id": 13,
+      "difficulty": "hard",
+      "category": "Verim",
+      "question": "Bir hareketli makaraya asılı yükün 3 m yükselmesi için ipin serbest ucu kaç m çekilmelidir? (İpler paraleldir.)",
+      "options": [
+        "1,5",
+        "3",
+        "6",
+        "9",
+        "12"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Yükü iki ip taşıdığından ip, yükselme miktarının 2 katı kadar çekilir: 6 m."
+    },
+    {
+      "id": 14,
+      "difficulty": "medium",
+      "category": "Verim hesabı",
+      "question": "Yarıçapı 2r olan K dişlisi ile yarıçapı r olan L dişlisi eş merkezli olarak perçinlidir. L dişlisi, yarıçapı 4r olan M dişlisine temas etmektedir.\nK dişlisi 8 tur dönerse M dişlisi kaç tur döner?",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "16",
+        "32"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Perçinli dişliler eşit tur atar: L de 8 tur döner. 8·r = n·4r ise n = 2'dir."
+    },
+    {
+      "id": 15,
+      "difficulty": "hard",
+      "category": "Kuvvet kazancı",
+      "question": "Vida adımı 0,5 cm olan bir vida tahtaya 8 tur döndürülüyor.\nVida tahtada kaç cm ilerler?",
+      "options": [
+        "0,5",
+        "2",
+        "4",
+        "8",
+        "16"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "İlerleme h = n·a = 8·0,5 = 4 cm'dir."
+    },
+    {
+      "id": 16,
+      "difficulty": "medium",
+      "category": "Hız kazancı",
+      "question": "Uzunluğu 5 m, yüksekliği 2 m olan sürtünmesiz eğik düzlemde 200 N ağırlığındaki yük, düzleme paralel kuvvetle sabit hızla çıkarılıyor.\nKuvvet kaç N'dir?",
+      "options": [
+        "80",
+        "100",
+        "120",
+        "160",
+        "200"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "F·L = P·h bağıntısından F = 200·2/5 = 80 N'dir."
+    },
+    {
+      "id": 17,
+      "difficulty": "hard",
+      "category": "Dişli çark",
+      "question": "Vida adımı 0,5 cm olan sürtünmesiz vida, 20 cm uzunluğundaki kolun ucuna uygulanan 10 N'lik dik kuvvetle döndürülüyor.\nVidanın yenebileceği direnç kuvveti kaç N'dir? (π = 3)",
+      "options": [
+        "240",
+        "600",
+        "1200",
+        "2400",
+        "4800"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "F·2πr = R·a eşitliğinden R = 10·120/0,5 = 2400 N bulunur."
+    },
+    {
+      "id": 18,
+      "difficulty": "medium",
+      "category": "Hidrolik sistem",
+      "question": "Destek noktasının bir yanında, desteğe 0,5 m uzakta 120 N ağırlığında yük bulunan ağırlıksız kaldıraç yatay dengededir.\nDesteğin diğer yanında 2 m uzağa uygulanan dik kuvvet kaç N'dir?",
+      "options": [
+        "15",
+        "30",
+        "40",
+        "60",
+        "480"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "F·2 = 120·0,5 eşitliğinden F = 30 N'dir."
+    },
+    {
+      "id": 19,
+      "difficulty": "hard",
+      "category": "Hidrolik avantaj",
+      "question": "4 m uzunluğunda ve 20 N ağırlığındaki homojen çubuk, K ucundan 1 m uzaktan desteklenmiştir. K ucuna 110 N ağırlığında yük asılıdır.\nÇubuğun yatay dengede kalması için diğer uca aşağı doğru uygulanacak dik kuvvet kaç N'dir?",
+      "options": [
+        "8",
+        "10",
+        "15",
+        "20",
+        "30"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Çubuğun ağırlığı desteğin 1 m ötesinden etki eder: 110·1 = 20·1 + F·3, F = 30 N."
+    },
+    {
+      "id": 20,
+      "difficulty": "hard",
+      "category": "Genel değerlendirme",
+      "question": "Uzunluğu 5 m, yüksekliği 2 m olan eğik düzlemde 200 N ağırlığındaki yük, düzleme paralel 100 N'lik kuvvetle sabit hızla çıkarılıyor.\nEğik düzlemin verimi yüzde kaçtır?",
+      "options": [
+        "%40",
+        "%50",
+        "%60",
+        "%80",
+        "%90"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Yararlı iş 200·2 = 400 J, harcanan iş 100·5 = 500 J'dür. Verim %80'dir."
+    }
+  ]
+}

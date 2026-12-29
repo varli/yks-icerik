@@ -1,22 +1,334 @@
-{"id":"ayt-fizik-manyetizma-elektromanyetik-induklenme-test-1","title":"Manyetizma ve Elektromanyetik İndüklenme Testi","lesson":"AYT Fizik","description":"Manyetik alan, manyetik kuvvet, akı ve elektromanyetik indüklenme konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Manyetik alan","question":"Manyetik alanın SI birimi aşağıdakilerden hangisidir?","options":["Tesla","Coulomb","Volt","Ohm","Joule"],"answer":0,"answerLetter":"A","solution":"Manyetik alanın SI birimi tesla (T) olur."},
-{"id":2,"difficulty":"easy","category":"Akım ve manyetik alan","question":"Akım geçen düz bir telin çevresinde nasıl bir manyetik alan oluşur?","options":["Telin çevresinde çembersel alan çizgileri","Tel boyunca sabit elektrik alan","Yalnızca telin içinde alan","Alan oluşmaz","Küresel alan çizgileri"],"answer":0,"answerLetter":"A","solution":"Akım geçen düz telin çevresindeki manyetik alan çizgileri tel etrafında çemberlerdir."},
-{"id":3,"difficulty":"medium","category":"Manyetik kuvvet","question":"Manyetik alanda hareket eden yüklü parçacığa etki eden kuvvetin büyüklüğü hangisidir?","options":["qvB sinθ","qvB cosθ","qB/v","qv/B","q+B+v"],"answer":0,"answerLetter":"A","solution":"Manyetik kuvvet F=qvB sinθ bağıntısıyla bulunur."},
-{"id":4,"difficulty":"easy","category":"Kuvvet yönü","question":"Pozitif yüklü parçacık manyetik alana paralel hareket ederse manyetik kuvveti kaçtır?","options":["0","qvB","qB/v","Sonsuz","mg"],"answer":0,"answerLetter":"A","solution":"θ=0 olduğundan sin0=0 ve manyetik kuvvet sıfırdır."},
-{"id":5,"difficulty":"medium","category":"Manyetik kuvvet yönü","question":"Pozitif yüklü parçacığın manyetik kuvvet yönü hangi yöntemle bulunur?","options":["Sağ el kuralıyla","Sol el kuralıyla her zaman","Enerji korunumu ile","Coulomb yasasıyla","Kütle merkeziyle"],"answer":0,"answerLetter":"A","solution":"Pozitif yük için hız ve manyetik alan vektörleri sağ el kuralıyla kullanılır."},
-{"id":6,"difficulty":"medium","category":"Parçacık hareketi","question":"Yüklü parçacık manyetik alana dik girerse nasıl hareket eder?","options":["Düzgün çembersel hareket yapar","Düzgün doğrusal hareket yapar","Durur","Parabolik hareket yapar","Rastgele hareket eder"],"answer":0,"answerLetter":"A","solution":"Manyetik kuvvet hıza dik olduğundan parçacık düzgün çembersel hareket yapar."},
-{"id":7,"difficulty":"hard","category":"Yörünge yarıçapı","question":"Manyetik alana dik giren yüklü parçacığın yörünge yarıçapı hangi bağıntıdır?","options":["r=mv/(qB)","r=qB/(mv)","r=mvB/q","r=qv/(mB)","r=mq/(vB)"],"answer":0,"answerLetter":"A","solution":"qvB=mv²/r eşitliğinden r=mv/(qB) elde edilir."},
-{"id":8,"difficulty":"medium","category":"Manyetik alan işi","question":"Manyetik kuvvetin yüklü parçacığın kinetik enerjisine yaptığı iş neden sıfırdır?","options":["Kuvvet hıza diktir","Kuvvet yoktur","Parçacık hareketsizdir","Alan sıfırdır","Yük nötrdür"],"answer":0,"answerLetter":"A","solution":"Manyetik kuvvet her an hıza dik olduğundan iş yapmaz ve sürati değiştirmez."},
-{"id":9,"difficulty":"medium","category":"Akım taşıyan tel","question":"Manyetik alandaki akım geçen tele etki eden kuvvet hangi bağıntıdır?","options":["F=BIL sinθ","F=B/I L","F=BI/L","F=BL/I","F=B+I+L"],"answer":0,"answerLetter":"A","solution":"Akım taşıyan tel için manyetik kuvvet F=BIL sinθ’dir."},
-{"id":10,"difficulty":"hard","category":"Manyetik dipol","question":"Akım makarasının manyetik dipol momentinin büyüklüğü hangi bağıntıdır?","options":["μ=NIA","μ=NI/A","μ=NA/I","μ=N/I A","μ=IA/N"],"answer":0,"answerLetter":"A","solution":"N sarımlı makaranın manyetik momenti μ=NIA’dır."},
-{"id":11,"difficulty":"easy","category":"Manyetik akı","question":"Manyetik akının birimi aşağıdakilerden hangisidir?","options":["Weber","Tesla/s","Volt/metre","Newton","Coulomb"],"answer":0,"answerLetter":"A","solution":"Manyetik akının SI birimi weber (Wb) olur."},
-{"id":12,"difficulty":"medium","category":"Manyetik akı","question":"Düzgün manyetik alanda yüzeyden geçen manyetik akı hangi bağıntıdır?","options":["Φ=BA cosθ","Φ=B/A","Φ=BA sinθ her zaman","Φ=B+A","Φ=A/B"],"answer":0,"answerLetter":"A","solution":"Manyetik akı Φ=B·A=B A cosθ bağıntısıyla hesaplanır; θ alanla yüzey normali arasındaki açıdır."},
-{"id":13,"difficulty":"medium","category":"Faraday yasası","question":"Elektromanyetik indüksiyonda indüksiyon emk’si neye bağlıdır?","options":["Manyetik akının zamana göre değişimine","Yalnızca akının kendisine","Kütleye","Sıcaklığa kesinlikle","Yükün karesine"],"answer":0,"answerLetter":"A","solution":"Faraday yasasına göre ε=-dΦ/dt’dir."},
-{"id":14,"difficulty":"hard","category":"Lenz yasası","question":"Lenz yasasına göre indüksiyon akımı hangi yönde oluşur?","options":["Manyetik akı değişimine karşı koyacak yönde","Akı değişimini artıracak yönde","Her zaman saat yönünde","Her zaman saat yönünün tersinde","Rastgele"],"answer":0,"answerLetter":"A","solution":"İndüksiyon akımı kendisini oluşturan akı değişimine karşı koyar."},
-{"id":15,"difficulty":"medium","category":"Hareketli çubuk","question":"Manyetik alanda hareket eden iletken çubukta oluşan hareket emk’si hangi bağıntıyla verilir?","options":["ε=BLv","ε=B/Lv","ε=BL/v","ε=B+L+v","ε=Lv/B"],"answer":0,"answerLetter":"A","solution":"Alan, çubuk ve hız birbirine dikse hareket emk’si ε=BLv olur."},
-{"id":16,"difficulty":"hard","category":"İndüksiyon akımı","question":"Mıknatıs bir iletken halkaya yaklaştırılırken halkada neden akım oluşur?","options":["Halkadan geçen manyetik akı değiştiği için","Halkanın kütlesi arttığı için","Mıknatıs elektrik yükü taşıdığı için kesinlikle","Sıcaklık sıfır olduğu için","Manyetik alan sabit kaldığı için"],"answer":0,"answerLetter":"A","solution":"Manyetik akı değişimi halkada indüksiyon emk’si ve akımı oluşturur."},
-{"id":17,"difficulty":"medium","category":"Transformatör","question":"İdeal transformatörde gerilim oranı ile sarım sayıları arasındaki ilişki hangisidir?","options":["Vp/Vs=Np/Ns","Vp/Vs=Ns/Np","VpVs=NpNs","Vp+Vs=Np+Ns","Vp=Vs her zaman"],"answer":0,"answerLetter":"A","solution":"İdeal transformatörde gerilimler sarım sayılarıyla orantılıdır."},
-{"id":18,"difficulty":"hard","category":"Transformatör gücü","question":"İdeal transformatörde giriş ve çıkış güçleri için hangisi doğrudur?","options":["Yaklaşık eşittir","Çıkış gücü daima sıfırdır","Giriş gücü sonsuzdur","Çıkış gücü kesinlikle daha büyüktür","Güç korunmaz"],"answer":0,"answerLetter":"A","solution":"İdeal transformatörde kayıp olmadığından giriş ve çıkış güçleri eşittir."},
-{"id":19,"difficulty":"hard","category":"Manyetik alan yönü","question":"Akım geçen telin çevresindeki manyetik alan yönü hangi kuralla bulunur?","options":["Sağ el başparmak kuralıyla","Coulomb kuralıyla","Lenz yasasıyla her zaman","Enerji korunumu ile","Newton’un üçüncü yasasıyla"],"answer":0,"answerLetter":"A","solution":"Başparmak akım yönünü gösterdiğinde kıvrılan parmaklar manyetik alan yönünü gösterir."},
-{"id":20,"difficulty":"medium","category":"İndüksiyon analizi","question":"Manyetik akı değişimi olmayan kapalı iletken halkada indüksiyon emk’si için hangisi doğrudur?","options":["Sıfırdır","Maksimumdur","Sonsuzdur","Akımdan bağımsız olarak pozitiftir","Yükle aynıdır"],"answer":0,"answerLetter":"A","solution":"Faraday yasasına göre dΦ/dt=0 ise indüksiyon emk’si sıfırdır."
-}]}
+{
+  "id": "ayt-fizik-manyetizma-elektromanyetik-induklenme-test-1",
+  "title": "Manyetizma ve Elektromanyetik İndüklenme Testi",
+  "lesson": "AYT Fizik",
+  "description": "Manyetik alan, manyetik kuvvet, akı ve elektromanyetik indüklenme konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "easy",
+      "category": "Manyetik alan",
+      "question": "Üzerinden i akımı geçen uzun düz telin d uzağında oluşturduğu manyetik alan B'dir.\nAkım 3 katına çıkarılıp uzaklık yarıya indirilirse manyetik alan kaç B olur?",
+      "options": [
+        "6",
+        "9",
+        "12",
+        "14",
+        "16"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "B = 2ki/d olduğundan alan 3/(1/2) = 6 katına çıkar."
+    },
+    {
+      "id": 2,
+      "difficulty": "easy",
+      "category": "Akım ve manyetik alan",
+      "question": "Üzerinden 10 A akım geçen uzun düz telden 10 cm uzaktaki manyetik alan kaç T'dır? (k = 10⁻⁷ N/A²)",
+      "options": [
+        "10⁻⁵",
+        "2·10⁻⁶",
+        "2·10⁻⁴",
+        "4·10⁻⁵",
+        "2·10⁻⁵"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "B = 2ki/d = 2·10⁻⁷·10/0,1 = 2·10⁻⁵ T'dır."
+    },
+    {
+      "id": 3,
+      "difficulty": "medium",
+      "category": "Manyetik kuvvet",
+      "question": "Boyu değişmeyen bir akım makarasının (bobinin) sarım sayısı 2 katına, akımı 3 katına çıkarılıyor.\nBobinin merkezindeki manyetik alan kaç katına çıkar?",
+      "options": [
+        "2",
+        "3",
+        "5",
+        "6",
+        "9"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "B = 4πkNi/L olduğundan alan 2·3 = 6 katına çıkar."
+    },
+    {
+      "id": 4,
+      "difficulty": "easy",
+      "category": "Kuvvet yönü",
+      "question": "Büyüklüğü 0,5 T olan düzgün manyetik alana dik yerleştirilen 0,3 m uzunluğundaki telden 4 A akım geçiyor.\nTele etki eden manyetik kuvvet kaç N'dir?",
+      "options": [
+        "0,3",
+        "0,6",
+        "1,2",
+        "2",
+        "6"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "F = BiL = 0,5·4·0,3 = 0,6 N'dir."
+    },
+    {
+      "id": 5,
+      "difficulty": "medium",
+      "category": "Manyetik kuvvet yönü",
+      "question": "Düzgün manyetik alan içine, manyetik alana paralel olarak yerleştirilen akım geçen düz tele etki eden manyetik kuvvet için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Sıfırdır.",
+        "En büyük değerini alır.",
+        "Alanla aynı yöndedir.",
+        "Akımla aynı yöndedir.",
+        "Akıma zıt yöndedir."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "F = BiL·sinα bağıntısında α = 0° olduğundan kuvvet sıfırdır."
+    },
+    {
+      "id": 6,
+      "difficulty": "medium",
+      "category": "Parçacık hareketi",
+      "question": "Birbirine paralel iki uzun telden aynı yönlü akımlar geçiyor.\nTeller arasındaki manyetik etkileşim için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Eşit büyüklükte kuvvetlerle birbirini iterler.",
+        "Akımı büyük olan tel daha küçük kuvvet uygular.",
+        "Aralarında manyetik kuvvet oluşmaz.",
+        "Akımı büyük olan tel daha büyük kuvvet uygular.",
+        "Eşit büyüklükte kuvvetlerle birbirini çekerler."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Aynı yönlü akımlar birbirini çeker, zıt yönlüler iter. Kuvvetler etki-tepki çifti olduğundan eşittir."
+    },
+    {
+      "id": 7,
+      "difficulty": "hard",
+      "category": "Yörünge yarıçapı",
+      "question": "Düzgün manyetik alana dik olarak giren yüklü parçacık r yarıçaplı çembersel yörünge izliyor.\nParçacığın hızı 2 katına çıkarılırsa yarıçap kaç r olur?",
+      "options": [
+        "1/2",
+        "√2",
+        "4",
+        "2",
+        "8"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "r = mv/(qB) olduğundan yarıçap hızla doğru orantılıdır."
+    },
+    {
+      "id": 8,
+      "difficulty": "medium",
+      "category": "Manyetik alan işi",
+      "question": "Düzgün manyetik alana dik giren yüklü parçacıkla ilgili,\nI. Sürati değişmez.\nII. Manyetik kuvvet parçacık üzerinde iş yapmaz.\nIII. Çembersel hareketin periyodu parçacığın süratiyle doğru orantılıdır.\nyargılarından hangileri doğrudur? (Yalnızca manyetik kuvvet etki etmektedir.)",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Kuvvet hıza dik olduğundan iş yapmaz. T = 2πm/(qB) sürate bağlı değildir."
+    },
+    {
+      "id": 9,
+      "difficulty": "medium",
+      "category": "Akım taşıyan tel",
+      "question": "Sayfa düzleminde sağa doğru hareket eden pozitif yüklü parçacık, sayfa düzlemine dik ve içe doğru olan düzgün manyetik alana giriyor.\nAlana girdiği anda parçacığa etki eden manyetik kuvvetin yönü aşağıdakilerden hangisidir?",
+      "options": [
+        "Sayfa düzleminde yukarı",
+        "Sayfa düzleminde aşağı",
+        "Sayfa düzleminde sola",
+        "Sayfadan dışarı",
+        "Sayfadan içeri"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Sağ el kuralında başparmak hızı (sağ), dört parmak alanı (içeri) gösterirken avuç içi yukarı bakar.",
+      "image": "gorseller/ayt/aytFizik/manyetizma-09.png",
+      "imageQuestion": "Pozitif yüklü parçacık, sayfa düzleminden içeri yönlü manyetik alana giriyor. Giriş anında parçacığa etki eden kuvvetin yönü nedir?"
+    },
+    {
+      "id": 10,
+      "difficulty": "hard",
+      "category": "Manyetik dipol",
+      "question": "Aşağıdaki parçacıklardan hangisi düzgün manyetik alana dik olarak girdiğinde sapmaz?",
+      "options": [
+        "Proton",
+        "Elektron",
+        "Alfa parçacığı",
+        "Nötron",
+        "Pozitron"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Manyetik kuvvet F = qvB'dir. Nötron yüksüz olduğundan kuvvet etki etmez."
+    },
+    {
+      "id": 11,
+      "difficulty": "easy",
+      "category": "Manyetik akı",
+      "question": "Yüzey alanı 0,5 m² olan çerçeve, 0,2 T büyüklüğündeki manyetik alana dik konumdadır.\nÇerçeveden geçen manyetik akı kaç Wb'dir?",
+      "options": [
+        "0,01",
+        "0,1",
+        "0,25",
+        "0,4",
+        "0,7"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Alan çizgileri yüzeye dik olduğundan Φ = B·A = 0,2·0,5 = 0,1 Wb'dir."
+    },
+    {
+      "id": 12,
+      "difficulty": "medium",
+      "category": "Manyetik akı",
+      "question": "100 sarımlı bir bobinden geçen manyetik akı 0,2 saniyede 0,05 Wb'den 0,01 Wb'ye düşüyor.\nBobinde oluşan ortalama indüksiyon emk'sının büyüklüğü kaç V'tur?",
+      "options": [
+        "2",
+        "5",
+        "20",
+        "25",
+        "40"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "ε = N·ΔΦ/Δt = 100·0,04/0,2 = 20 V'tur."
+    },
+    {
+      "id": 13,
+      "difficulty": "medium",
+      "category": "Faraday yasası",
+      "question": "Bir çubuk mıknatısın N kutbu, sabit duran iletken bir halkaya yaklaştırılıyor.\nHalkada oluşan indüksiyon akımı için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Mıknatısa bakan yüz S kutbu gibi davranır.",
+        "Halka mıknatısı kendine doğru çeker.",
+        "Akım yalnızca mıknatıs durunca oluşur.",
+        "Akı artışını destekleyecek yönde oluşur.",
+        "Mıknatısa bakan yüz N kutbu gibi davranır."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Lenz yasasına göre halka, akı artışına karşı koyar ve yaklaşan N kutbunu iter."
+    },
+    {
+      "id": 14,
+      "difficulty": "hard",
+      "category": "Lenz yasası",
+      "question": "Büyüklüğü 0,5 T olan düzgün manyetik alanda 0,4 m uzunluğundaki iletken çubuk, alana ve kendi boyuna dik olarak 10 m/s hızla hareket ediyor.\nÇubuğun uçları arasında oluşan emk kaç V'tur?",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "5",
+        "20"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "ε = B·L·v = 0,5·0,4·10 = 2 V'tur."
+    },
+    {
+      "id": 15,
+      "difficulty": "medium",
+      "category": "Hareketli çubuk",
+      "question": "Öz indüksiyon katsayısı 0,2 H olan bobinden geçen akım 0,1 saniyede 5 A azalıyor.\nBobinde oluşan öz indüksiyon emk'sının büyüklüğü kaç V'tur?",
+      "options": [
+        "1",
+        "2,5",
+        "5",
+        "10",
+        "100"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "ε = L·Δi/Δt = 0,2·5/0,1 = 10 V'tur."
+    },
+    {
+      "id": 16,
+      "difficulty": "hard",
+      "category": "İndüksiyon akımı",
+      "question": "Bir bobin ve bir mıknatısla,\nI. Bobin sabitken mıknatısı bobine yaklaştırmak,\nII. Mıknatıs sabitken bobini mıknatısa yaklaştırmak,\nIII. Bobini ve mıknatısı aynı yönde ve aynı hızla birlikte hareket ettirmek\nişlemleri yapılıyor. Hangilerinde bobinde indüksiyon akımı oluşur? (Bobin kapalı devredir.)",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Akımın oluşması için bobinden geçen akı değişmelidir. III'te aralarındaki uzaklık değişmediği için akı sabittir."
+    },
+    {
+      "id": 17,
+      "difficulty": "medium",
+      "category": "Transformatör",
+      "question": "Aralarında 40 cm uzaklık bulunan paralel iki uzun telden aynı yönde 2 A ve 6 A akım geçiyor.\nTeller arasında manyetik alanın sıfır olduğu nokta 2 A'lik telden kaç cm uzaktadır?",
+      "options": [
+        "8",
+        "10",
+        "15",
+        "20",
+        "30"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "2/x = 6/(40 − x) ise 40 − x = 3x, x = 10 cm'dir."
+    },
+    {
+      "id": 18,
+      "difficulty": "hard",
+      "category": "Transformatör gücü",
+      "question": "Bobin içeren bir devrede anahtar kapatıldığında akım en büyük değerine hemen ulaşmaz.\nBunun nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Bobinin direncinin zamanla sonsuza ulaşması",
+        "Bobinde ana akımla aynı yönde öz indüksiyon akımı oluşması",
+        "Üretecin geriliminin zamanla artması",
+        "Bobinden geçen manyetik akının hep sabit kalması",
+        "Bobinde ana akıma zıt yönde öz indüksiyon akımı oluşması"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Akım artarken bobindeki akı da artar. Öz indüksiyon akımı bu artışa karşı koyacak yöndedir."
+    },
+    {
+      "id": 19,
+      "difficulty": "hard",
+      "category": "Manyetik alan yönü",
+      "question": "Yüzey alanı 0,05 m² olan 10 sarımlı çerçeveden 3 A akım geçiyor. Çerçeve düzlemi, 0,2 T büyüklüğündeki düzgün manyetik alana paraleldir.\nÇerçeveye etki eden tork kaç N·m'dir?",
+      "options": [
+        "0",
+        "0,03",
+        "0,3",
+        "0,6",
+        "3"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "τ = N·B·i·A = 10·0,2·3·0,05 = 0,3 N·m'dir."
+    },
+    {
+      "id": 20,
+      "difficulty": "medium",
+      "category": "İndüksiyon analizi",
+      "question": "Tek sarımlı bir halkadan geçen manyetik akı 0-2 s arasında düzgün artarak 0'dan 8 Wb'ye çıkıyor, 2-5 s arasında sabit kalıyor, 5-9 s arasında düzgün azalarak sıfır oluyor.\n0-2 s aralığında oluşan indüksiyon emk'sının büyüklüğü kaç V'tur?",
+      "options": [
+        "4",
+        "8",
+        "16",
+        "20",
+        "24"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "ε = ΔΦ/Δt = 8/2 = 4 V'tur. 2-5 s arasında emk oluşmaz.",
+      "image": "gorseller/ayt/aytFizik/manyetizma-20.png",
+      "imageQuestion": "Tek sarımlı halkadan geçen manyetik akının zamana bağlı grafiği verilmiştir. 0-2 s aralığında oluşan emk'nın büyüklüğü kaç V'tur?"
+    }
+  ]
+}

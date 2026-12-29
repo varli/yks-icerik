@@ -70,7 +70,7 @@
     <h2>3. ÇEMBERSEL HAREKETİN GERÇEK HAYAT UYGULAMALARI</h2>
     <ul>
         <li><b>Yatay Virajda Emniyetli Dönüş:</b> Bir aracın yatay bir virajı savrulmadan dönebilmesini sağlayan merkezcil kuvvet, tekerlekler ile yol arasındaki sürtünme kuvvetidir ($F_s \ge F_m$). Güvenli dönüş için maksimum hız limiti: <b>V<sub>maks</sub> = &radic;(k . g . r)</b> (Akılda kalması için "Kargalar" olarak kodlanır).</li>
-        <li><b>Düşey Çembersel Hareket (İpe Bağlı Cisim):</b> Cisim düşey düzlemde dönerken ağırlığı (m.g) sürekli yön değiştirdiği için ip gerilmesi (T) her noktada farklı olur:
+        <li><b>Düşey Çembersel Hareket (İpe Bağlı Cisim):</b> Cismin ağırlığı (m.g) her noktada düşey aşağı yönlüdür; merkeze doğru olan yön ise sürekli değişir. Bu nedenle ip gerilmesi (T) her noktada farklı olur (F<sub>m</sub>, cismin o noktadaki hızına göre hesaplanır):
         <br>&bull; En üst noktada (Minimum gerilme): <b>T<sub>üst</sub> = F<sub>m</sub> - m.g</b>
         <br>&bull; En alt noktada (Maksimum gerilme): <b>T<sub>alt</sub> = F<sub>m</sub> + m.g</b></li>
     </ul>

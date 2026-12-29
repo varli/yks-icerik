@@ -1,22 +1,332 @@
-{"id":"ayt-fizik-radyoaktivite-test-1","title":"Radyoaktivite Testi","lesson":"AYT Fizik","description":"Radyoaktif bozunma, yarı ömür, nükleer tepkimeler ve ışınım türleri konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Radyoaktivite","question":"Radyoaktivite nedir?","options":["Kararsız çekirdeklerin kendiliğinden ışınım yayarak dönüşmesi","Elektronların iletkende akması","Maddelerin ısınması","Ses dalgası yayılması","Atomların ışığı yansıtması"],"answer":0,"answerLetter":"A","solution":"Kararsız atom çekirdekleri daha kararlı hâle geçerken ışınım yayar."},
-{"id":2,"difficulty":"easy","category":"Alfa ışını","question":"Alfa ışımasının yapısı aşağıdakilerden hangisidir?","options":["İki proton ve iki nötrondan oluşan helyum çekirdeği","Bir elektron","Bir foton","Bir nötron","Bir proton"],"answer":0,"answerLetter":"A","solution":"Alfa parçacığı helyum çekirdeğidir ve 2 proton ile 2 nötron içerir."},
-{"id":3,"difficulty":"easy","category":"Beta ışını","question":"Beta eksi ışıması temelde hangi parçacıktan oluşur?","options":["Elektrondan","Helyum çekirdeğinden","Fotonlardan yalnızca","Nötrondan","Protondan"],"answer":0,"answerLetter":"A","solution":"Beta eksi bozunmasında çekirdekten yüksek hızlı elektron yayılır."},
-{"id":4,"difficulty":"medium","category":"Gama ışını","question":"Gama ışını için hangisi doğrudur?","options":["Yüksek enerjili elektromanyetik ışınımdır","Pozitif yüklü helyum çekirdeğidir","Elektrondur","Kütlesi büyük parçacıktır","Yalnızca sıvılarda yayılır"],"answer":0,"answerLetter":"A","solution":"Gama ışını çekirdeğin enerji geçişinde yayılan yüksek enerjili fotondur."},
-{"id":5,"difficulty":"medium","category":"Nüfuz gücü","question":"Alfa, beta ve gama ışınlarının nüfuz etme gücü genel olarak nasıl sıralanır?","options":["Gama > beta > alfa","Alfa > beta > gama","Beta > gama > alfa","Hepsi eşit","Gama > alfa > beta"],"answer":0,"answerLetter":"A","solution":"Gama en yüksek, alfa en düşük nüfuz gücüne sahiptir."},
-{"id":6,"difficulty":"medium","category":"Yarı ömür","question":"Yarı ömür neyi ifade eder?","options":["Radyoaktif çekirdeklerin yarısının bozunması için geçen süreyi","Tüm çekirdeklerin yok olma süresini","Bir atomun çapını","Işının hızını","Çekirdeğin sıcaklığını"],"answer":0,"answerLetter":"A","solution":"Yarı ömür, başlangıçtaki çekirdek sayısının yarıya düşme süresidir."},
-{"id":7,"difficulty":"easy","category":"Yarı ömür hesabı","question":"Bir örneğin yarı ömrü 5 günse 10 gün sonra başlangıç miktarının ne kadarı kalır?","options":["1/4’ü","1/2’si","3/4’ü","1/8’i","Tamamı"],"answer":0,"answerLetter":"A","solution":"10 gün iki yarı ömürdür; kalan miktar (1/2)²=1/4 olur."},
-{"id":8,"difficulty":"hard","category":"Bozunma yasası","question":"Radyoaktif bozunma sürecinde aktivite zamanla nasıl değişir?","options":["Üstel olarak azalır","Doğrusal olarak artar","Sabit kalır","Sonsuza çıkar","Periyodik artar"],"answer":0,"answerLetter":"A","solution":"N=N0e^(-λt) olduğundan aktivite de üstel olarak azalır."},
-{"id":9,"difficulty":"medium","category":"Aktivite","question":"Radyoaktif bir örneğin aktivitesi neyi gösterir?","options":["Birim zamanda gerçekleşen bozunma sayısını","Toplam kütleyi","Çekirdek çapını","Yaydığı ışığın rengini","Sıcaklığını"],"answer":0,"answerLetter":"A","solution":"Aktivite A, birim zamandaki bozunma sayısıdır ve birimi becquerel’dir."},
-{"id":10,"difficulty":"easy","category":"Becquerel","question":"Becquerel birimi neyin birimidir?","options":["Radyoaktif aktivitenin","Enerjinin","Yükün","Elektrik alanın","Kütlenin"],"answer":0,"answerLetter":"A","solution":"1 Bq, saniyede 1 bozunmaya karşılık gelir."},
-{"id":11,"difficulty":"hard","category":"Alfa bozunması","question":"Alfa bozunmasında çekirdeğin atom numarası nasıl değişir?","options":["2 azalır","1 artar","1 azalır","Değişmez","2 artar"],"answer":0,"answerLetter":"A","solution":"Alfa parçacığı 2 proton taşıdığı için atom numarası 2 azalır."},
-{"id":12,"difficulty":"hard","category":"Beta bozunması","question":"Beta eksi bozunmasında çekirdeğin atom numarası nasıl değişir?","options":["1 artar","2 azalır","Değişmez","1 azalır","2 artar"],"answer":0,"answerLetter":"A","solution":"Bir nötron protona dönüştüğünden atom numarası 1 artar, kütle numarası değişmez."},
-{"id":13,"difficulty":"medium","category":"Gama bozunması","question":"Gama bozunmasında atom ve kütle numaraları için hangisi doğrudur?","options":["İkisi de değişmez","Atom numarası 1 artar","Kütle numarası 4 azalır","İkisi de azalır","Atom numarası 2 azalır"],"answer":0,"answerLetter":"A","solution":"Gama yayımı yalnızca çekirdeğin enerjisini azaltır; proton ve nötron sayıları değişmez."},
-{"id":14,"difficulty":"medium","category":"Nükleer kuvvet","question":"Çekirdekte proton ve nötronları bir arada tutan temel kuvvet hangisidir?","options":["Güçlü nükleer kuvvet","Kütle çekim kuvveti yalnızca","Sürtünme kuvveti","Elektriksel itme","Manyetik kuvvet"],"answer":0,"answerLetter":"A","solution":"Kısa menzilli güçlü nükleer kuvvet çekirdeği bağlar."},
-{"id":15,"difficulty":"hard","category":"Bağlanma enerjisi","question":"Bir çekirdeğin bağlanma enerjisi neyi ifade eder?","options":["Çekirdeği nükleonlarına ayırmak için gereken enerjiyi","Elektron koparma enerjisini","Işık hızını","Çekirdek sıcaklığını","Kütlenin kendisini"],"answer":0,"answerLetter":"A","solution":"Bağlanma enerjisi çekirdeği proton ve nötronlarına ayırmak için gereken enerjidir."},
-{"id":16,"difficulty":"medium","category":"Kütle kusuru","question":"Çekirdeğin kütlesinin serbest nükleonların toplam kütlesinden küçük olmasına ne ad verilir?","options":["Kütle kusuru","Yarı ömür","Aktivite","İyonlaşma","Foton enerjisi"],"answer":0,"answerLetter":"A","solution":"Kütle farkı bağlanma enerjisine karşılık gelir ve kütle kusuru olarak adlandırılır."},
-{"id":17,"difficulty":"hard","category":"Fisyon","question":"Nükleer fisyon olayı nedir?","options":["Ağır bir çekirdeğin daha küçük çekirdeklere ayrılması","İki hafif çekirdeğin birleşmesi","Elektronun enerji kaybetmesi","Fotonun soğurulması","Atomun iyonlaşması"],"answer":0,"answerLetter":"A","solution":"Fisyon ağır çekirdeğin bölünmesiyle enerji açığa çıkmasıdır."},
-{"id":18,"difficulty":"medium","category":"Füzyon","question":"Nükleer füzyon olayı nedir?","options":["Hafif çekirdeklerin birleşerek daha ağır çekirdek oluşturması","Ağır çekirdeğin bölünmesi","Elektronların kopması","Gama ışınının soğurulması","Protonun yok olması"],"answer":0,"answerLetter":"A","solution":"Füzyonda hafif çekirdekler birleşir; Güneş’in enerjisi bu süreçle ilişkilidir."},
-{"id":19,"difficulty":"easy","category":"Radyasyon güvenliği","question":"Radyasyondan korunmada temel ilkeler hangileridir?","options":["Süreyi azaltmak, uzaklığı artırmak ve zırhlama kullanmak","Kaynağa yaklaşmak ve süreyi artırmak","Yalnızca ışığı kapatmak","Kütleyi artırmak","Sıcaklığı düşürmek"],"answer":0,"answerLetter":"A","solution":"Maruziyet süresini azaltmak, uzaklığı artırmak ve uygun zırhlama kullanmak korunmayı sağlar."},
-{"id":20,"difficulty":"hard","category":"Nükleer enerji","question":"Nükleer tepkimelerde büyük enerjinin açığa çıkmasının temel nedeni nedir?","options":["Kütlenin küçük bir kısmının E=mc² ile enerjiye dönüşmesi","Elektronların durması","Sıcaklığın sıfırlanması","Yükün yok olması","Kuvvetin yok olması"],"answer":0,"answerLetter":"A","solution":"Kütle farkı çok küçük olsa bile c² çarpanı nedeniyle büyük enerji açığa çıkabilir."
-}]}
+{
+  "id": "ayt-fizik-radyoaktivite-test-1",
+  "title": "Radyoaktivite Testi",
+  "lesson": "AYT Fizik",
+  "description": "Radyoaktif bozunma, yarı ömür, nükleer tepkimeler ve ışınım türleri konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "easy",
+      "category": "Radyoaktivite",
+      "question": "Kütle numarası 238, atom numarası 92 olan çekirdek bir alfa ışıması yapıyor.\nOluşan çekirdeğin kütle ve atom numaraları aşağıdakilerden hangisidir?",
+      "options": [
+        "234 ve 92",
+        "236 ve 90",
+        "238 ve 93",
+        "236 ve 88",
+        "234 ve 90"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Alfa parçacığı ₂⁴He çekirdeğidir. Kütle numarası 4, atom numarası 2 azalır."
+    },
+    {
+      "id": 2,
+      "difficulty": "easy",
+      "category": "Alfa ışını",
+      "question": "Bir çekirdek beta eksi (β⁻) ışıması yaptığında kütle numarası (A) ve atom numarası (Z) nasıl değişir?",
+      "options": [
+        "A değişmez, Z 1 azalır.",
+        "A 1 azalır, Z değişmez.",
+        "A 1 artar, Z 1 artar.",
+        "A 4 azalır, Z 2 azalır.",
+        "A değişmez, Z 1 artar."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Bir nötron protona dönüşür, elektron ve antinötrino yayılır. Nükleon sayısı aynı kalır."
+    },
+    {
+      "id": 3,
+      "difficulty": "easy",
+      "category": "Beta ışını",
+      "question": "Kütle numarası 238, atom numarası 92 olan çekirdek, alfa ve beta eksi ışımaları yaparak kütle numarası 206, atom numarası 82 olan çekirdeğe dönüşüyor.\nBu sırada kaç beta eksi ışıması yapılmıştır?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "16"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Alfa sayısı (238 − 206)/4 = 8'dir. Atom numarası 92 − 16 = 76 olur; 82 için 6 beta eksi gerekir."
+    },
+    {
+      "id": 4,
+      "difficulty": "medium",
+      "category": "Gama ışını",
+      "question": "Kütle numarası 232, atom numarası 90 olan çekirdek, alfa ve beta eksi ışımalarıyla kütle numarası 208 olan çekirdeğe dönüşüyor.\nBu sırada kaç alfa ışıması yapılmıştır?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "12",
+        "24"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Beta ışıması kütle numarasını değiştirmez. Alfa sayısı (232 − 208)/4 = 6'dır."
+    },
+    {
+      "id": 5,
+      "difficulty": "medium",
+      "category": "Nüfuz gücü",
+      "question": "Uyarılmış bir çekirdek gama ışıması yaptığında aşağıdakilerden hangisi gerçekleşir?",
+      "options": [
+        "Çekirdeğin enerjisi azalır.",
+        "Proton sayısı azalır.",
+        "Nötron sayısı artar.",
+        "Kütle numarası 4 azalır.",
+        "Element türü değişir."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Gama ışını bir fotondur. Kütle ve atom numaraları değişmez, çekirdek daha düşük enerji düzeyine geçer."
+    },
+    {
+      "id": 6,
+      "difficulty": "medium",
+      "category": "Yarı ömür",
+      "question": "Yarı ömrü 5 gün olan radyoaktif bir maddenin 80 gramından 15 gün sonra kaç gramı bozunmadan kalır?",
+      "options": [
+        "5",
+        "10",
+        "20",
+        "40",
+        "70"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "15 gün 3 yarı ömürdür: 80 → 40 → 20 → 10 g."
+    },
+    {
+      "id": 7,
+      "difficulty": "easy",
+      "category": "Yarı ömür hesabı",
+      "question": "Radyoaktif bir maddenin 24 gün sonunda 1/16'sı bozunmadan kalıyor.\nMaddenin yarı ömrü kaç gündür?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6",
+        "8"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "1/16 = (1/2)⁴ olduğundan 24 günde 4 yarı ömür geçmiştir: 24/4 = 6 gün."
+    },
+    {
+      "id": 8,
+      "difficulty": "hard",
+      "category": "Bozunma yasası",
+      "question": "Alfa, beta ve gama ışımalarının maddeye giricilikleri aşağıdakilerin hangisinde küçükten büyüğe doğru sıralanmıştır?",
+      "options": [
+        "Alfa, beta, gama",
+        "Gama, beta, alfa",
+        "Beta, alfa, gama",
+        "Alfa, gama, beta",
+        "Gama, alfa, beta"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Alfa kâğıtla, beta ince alüminyum levhayla durdurulabilir. Gamayı zayıflatmak için kalın kurşun gerekir."
+    },
+    {
+      "id": 9,
+      "difficulty": "medium",
+      "category": "Aktivite",
+      "question": "Radyoaktif bir kaynaktan çıkan ışınlar düzgün manyetik alana dik giriyor.\nHangi ışıma sapmadan ilerler?",
+      "options": [
+        "Alfa",
+        "Beta eksi",
+        "Beta artı",
+        "Gama",
+        "Alfa ve beta eksi"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Gama ışınları yüksüz fotonlardır; manyetik alanda kuvvet etkisinde kalmaz."
+    },
+    {
+      "id": 10,
+      "difficulty": "easy",
+      "category": "Becquerel",
+      "question": "²³⁵U çekirdeği bir nötron yutarak ¹⁴¹Ba ve ⁹²Kr çekirdeklerine bölünüyor.\nBu tepkimede kaç nötron açığa çıkar?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Kütle numaraları korunur: 235 + 1 = 141 + 92 + n, n = 3."
+    },
+    {
+      "id": 11,
+      "difficulty": "hard",
+      "category": "Alfa bozunması",
+      "question": "Döteryum (²H) ve trityum (³H) çekirdekleri birleşerek helyum (⁴He) çekirdeği oluşturuyor.\nBu tepkimede açığa çıkan diğer parçacık aşağıdakilerden hangisidir?",
+      "options": [
+        "Proton",
+        "Nötron",
+        "Elektron",
+        "Pozitron",
+        "Alfa parçacığı"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Kütle numaraları 2 + 3 = 4 + 1, atom numaraları 1 + 1 = 2 + 0'dır. Bu parçacık nötrondur."
+    },
+    {
+      "id": 12,
+      "difficulty": "hard",
+      "category": "Beta bozunması",
+      "question": "Çekirdek tepkimeleriyle ilgili,\nI. Güneş'in enerjisi füzyon tepkimelerinden kaynaklanır.\nII. Günümüzdeki nükleer santrallerde fisyondan yararlanılır.\nIII. Füzyon, oda sıcaklığında kendiliğinden gerçekleşir.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Pozitif yüklü çekirdeklerin itme kuvvetini yenebilmesi için füzyonda çok yüksek sıcaklık gerekir."
+    },
+    {
+      "id": 13,
+      "difficulty": "medium",
+      "category": "Gama bozunması",
+      "question": "Bir çekirdek tepkimesinde 2 mg'lık kütle enerjiye dönüşüyor.\nAçığa çıkan enerji kaç J'dür? (c = 3·10⁸ m/s)",
+      "options": [
+        "6·10²",
+        "1,8·10¹⁴",
+        "1,8·10¹⁷",
+        "6·10¹¹",
+        "1,8·10¹¹"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "E = m·c² = 2·10⁻⁶·9·10¹⁶ = 1,8·10¹¹ J'dür."
+    },
+    {
+      "id": 14,
+      "difficulty": "medium",
+      "category": "Nükleer kuvvet",
+      "question": "Beta artı (β⁺) bozunması sırasında çekirdekte aşağıdakilerden hangisi gerçekleşir?",
+      "options": [
+        "Bir nötron protona dönüşür.",
+        "Bir proton ile bir nötron birleşir.",
+        "Çekirdekten iki proton ayrılır.",
+        "Bir proton nötrona dönüşür.",
+        "Çekirdek bir elektron yayar."
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Proton nötrona dönüşürken pozitron ve nötrino yayılır. Atom numarası 1 azalır."
+    },
+    {
+      "id": 15,
+      "difficulty": "hard",
+      "category": "Bağlanma enerjisi",
+      "question": "Başlangıçta 800 çekirdek içeren radyoaktif bir örnekte bozunmadan kalan çekirdek sayısı 5. yılda 400, 10. yılda 200 oluyor.\nBozunmadan kalan çekirdek sayısı 15. yılda kaç olur?",
+      "options": [
+        "0",
+        "50",
+        "100",
+        "150",
+        "160"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Yarı ömür 5 yıldır. 15 yılda 3 yarı ömür geçer: 800/8 = 100.",
+      "image": "gorseller/ayt/aytFizik/radyo-15.png",
+      "imageQuestion": "Radyoaktif bir örnekte bozunmadan kalan çekirdek sayısının grafiği verilmiştir. 15. yılda bozunmadan kalan çekirdek sayısı kaçtır?"
+    },
+    {
+      "id": 16,
+      "difficulty": "medium",
+      "category": "Kütle kusuru",
+      "question": "Radyoaktif bir maddenin yarı ömrü aşağıdakilerden hangisine bağlıdır?",
+      "options": [
+        "Çekirdeğin türüne",
+        "Maddenin kütlesine",
+        "Ortamın sıcaklığına",
+        "Ortamın basıncına",
+        "Maddenin fiziksel hâline"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Yarı ömür çekirdeğe özgüdür; kütle, sıcaklık ve basınç gibi koşullarla değişmez."
+    },
+    {
+      "id": 17,
+      "difficulty": "hard",
+      "category": "Fisyon",
+      "question": "Yarı ömrü 5730 yıl olan karbon-14'ün bir ahşap kalıntıdaki miktarı, canlı ağaçtakinin 1/4'ü olarak ölçülüyor.\nKalıntının yaşı yaklaşık kaç yıldır?",
+      "options": [
+        "2865",
+        "5730",
+        "11460",
+        "17190",
+        "22920"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "1/4 = (1/2)² olduğundan 2 yarı ömür geçmiştir: 2·5730 = 11460 yıl."
+    },
+    {
+      "id": 18,
+      "difficulty": "medium",
+      "category": "Füzyon",
+      "question": "Kütle numarası 60, atom numarası 27 olan kobalt çekirdeğinde kaç nötron vardır?",
+      "options": [
+        "27",
+        "30",
+        "33",
+        "60",
+        "87"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Nötron sayısı A − Z = 60 − 27 = 33'tür."
+    },
+    {
+      "id": 19,
+      "difficulty": "easy",
+      "category": "Radyasyon güvenliği",
+      "question": "Bir X çekirdeği art arda bir alfa ve iki beta eksi ışıması yapıyor.\nOluşan çekirdek için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "X ile aynı kütle numaralıdır.",
+        "Atom numarası X'inkinden 2 azdır.",
+        "Atom numarası X'inkinden 2 fazladır.",
+        "Nötron sayısı X'inkine eşittir.",
+        "X'in izotopudur."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Atom numarası önce 2 azalır, sonra 2 artar ve aynı kalır. Kütle numarası 4 azaldığından izotoptur."
+    },
+    {
+      "id": 20,
+      "difficulty": "hard",
+      "category": "Nükleer enerji",
+      "question": "Bir çekirdeğin kütlesi, onu oluşturan serbest proton ve nötronların kütleleri toplamından küçüktür.\nBu kütle farkı aşağıdakilerden hangisinin karşılığıdır?",
+      "options": [
+        "Elektronların kinetik enerjisinin",
+        "Atomun iyonlaşma enerjisinin",
+        "Çekirdeğin elektrik yükünün",
+        "Çekirdeğin bağlanma enerjisinin",
+        "Çekirdeğin açısal momentumunun"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "E = Δm·c² bağıntısıyla hesaplanan bu enerji, çekirdeği nükleonlarına ayırmak için gereken enerjidir."
+    }
+  ]
+}

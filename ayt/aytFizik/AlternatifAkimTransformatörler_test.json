@@ -1,22 +1,334 @@
-{"id":"ayt-fizik-alternatif-akim-transformatörler-test-1","title":"Alternatif Akım ve Transformatörler Testi","lesson":"AYT Fizik","description":"Alternatif akım, etkin değer, indüktans, kapasitans ve transformatörler konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Alternatif akım","question":"Alternatif akım için hangisi doğrudur?","options":["Yönü ve/veya şiddeti zamanla değişir","Yalnızca doğru yönde akar","Şiddeti her zaman sabittir","Gerilim oluşturamaz","Sadece pillerde bulunur"],"answer":0,"answerLetter":"A","solution":"Alternatif akım zamanla yönü ve şiddeti değişen akımdır."},
-{"id":2,"difficulty":"easy","category":"Periyot-frekans","question":"Alternatif akımın frekansı ile periyodu arasındaki ilişki hangisidir?","options":["f=1/T","f=T","f=2T","f=T²","f=R/T"],"answer":0,"answerLetter":"A","solution":"Frekans, periyodun tersidir: f=1/T."},
-{"id":3,"difficulty":"medium","category":"Etkin değer","question":"Sinüzoidal alternatif akımın etkin değeri için hangi bağıntı doğrudur?","options":["I_etkin=I_maks/√2","I_etkin=√2 I_maks","I_etkin=I_maks²","I_etkin=I_maks/2","I_etkin=0"],"answer":0,"answerLetter":"A","solution":"Sinüzoidal akımda etkin değer maksimum değerin 1/√2’sidir."},
-{"id":4,"difficulty":"medium","category":"Etkin gerilim","question":"Maksimum değeri 100 V olan sinüzoidal gerilimin etkin değeri yaklaşık kaç volttur?","options":["70,7","141,4","50","100","10"],"answer":0,"answerLetter":"A","solution":"V_etkin=100/√2≈70,7 V."},
-{"id":5,"difficulty":"easy","category":"Dirençli devre","question":"Saf dirençli alternatif akım devresinde akım ve gerilim arasındaki faz farkı kaçtır?","options":["0°","90°","180°","45°","270°"],"answer":0,"answerLetter":"A","solution":"Saf dirençte akım ve gerilim aynı fazdadır."},
-{"id":6,"difficulty":"medium","category":"Bobinli devre","question":"Saf bobinli alternatif akım devresinde akım, gerilime göre nasıldır?","options":["90° geridedir","90° ileridedir","Aynı fazdadır","180° geridedir","Faz farkı yoktur"],"answer":0,"answerLetter":"A","solution":"Saf bobinde akım gerilimin 90° gerisindedir."},
-{"id":7,"difficulty":"medium","category":"Kondansatörlü devre","question":"Saf kondansatörlü alternatif akım devresinde akım, gerilime göre nasıldır?","options":["90° ileridedir","90° geridedir","Aynı fazdadır","180° ileridedir","Sıfırdır"],"answer":0,"answerLetter":"A","solution":"Saf kondansatörde akım gerilimin 90° önündedir."},
-{"id":8,"difficulty":"hard","category":"Endüktif reaktans","question":"Bobinin alternatif akıma karşı gösterdiği zorluğa ne ad verilir?","options":["Endüktif reaktans","Kapasitif reaktans","Direnç","İletkenlik","Manyetik akı"],"answer":0,"answerLetter":"A","solution":"Bobinin zorluğu X_L=ωL olan endüktif reaktanstır."},
-{"id":9,"difficulty":"hard","category":"Kapasitif reaktans","question":"Kondansatörün alternatif akıma karşı gösterdiği zorluk hangi bağıntıdır?","options":["X_C=1/(ωC)","X_C=ωC","X_C=ω/C","X_C=C/ω","X_C=LC"],"answer":0,"answerLetter":"A","solution":"Kapasitif reaktans X_C=1/(ωC) bağıntısıyla bulunur."},
-{"id":10,"difficulty":"medium","category":"Rezonans","question":"RLC devresinde rezonans hangi koşulda gerçekleşir?","options":["X_L=X_C olduğunda","R=0 olduğunda her zaman","Akım sıfırken","Gerilim sıfırken","L=C olduğunda her zaman"],"answer":0,"answerLetter":"A","solution":"Rezonansta endüktif ve kapasitif reaktanslar eşitlenir."},
-{"id":11,"difficulty":"easy","category":"Transformatör","question":"Transformatörler hangi akım türüyle çalışır?","options":["Alternatif akımla","Yalnızca doğru akımla","Akımsız","Sadece statik elektrikle","Kısa devre akımıyla"],"answer":0,"answerLetter":"A","solution":"Transformatörde değişen manyetik akı gerektiği için alternatif akım kullanılır."},
-{"id":12,"difficulty":"medium","category":"Transformatör oranı","question":"İdeal transformatörde gerilim oranı ile sarım oranı arasındaki ilişki hangisidir?","options":["Vp/Vs=Np/Ns","Vp/Vs=Ns/Np","Vp+Vs=Np+Ns","VpVs=NpNs","Vp=Vs her zaman"],"answer":0,"answerLetter":"A","solution":"İdeal transformatörde gerilimler sarım sayılarıyla orantılıdır."},
-{"id":13,"difficulty":"medium","category":"Yükseltici transformatör","question":"Sekonder sarım sayısı primerden büyük olan transformatör ne yapar?","options":["Gerilimi yükseltir","Gerilimi düşürür","Akımı ve gerilimi aynı anda artırır","Frekansı değiştirir","Akımı sıfırlar"],"answer":0,"answerLetter":"A","solution":"Ns>Np ise Vs>Vp olur ve transformatör yükselticidir."},
-{"id":14,"difficulty":"medium","category":"Düşürücü transformatör","question":"Düşürücü transformatörde sekonder gerilim için hangisi doğrudur?","options":["Primer gerilimden küçüktür","Primer gerilimden büyüktür","Her zaman sıfırdır","Frekansından büyüktür","Sarım sayısından bağımsızdır"],"answer":0,"answerLetter":"A","solution":"Düşürücü transformatörde Ns<Np olduğundan Vs<Vp olur."},
-{"id":15,"difficulty":"hard","category":"Transformatör akımı","question":"İdeal transformatörde gerilim yükseltilirse sekonder akım nasıl değişir?","options":["Azalır","Artar","Değişmez","Sıfır olur","Frekansa dönüşür"],"answer":0,"answerLetter":"A","solution":"Güç korunur: VpIp=VsIs. Gerilim artarsa akım azalır."},
-{"id":16,"difficulty":"hard","category":"Güç aktarımı","question":"Elektrik enerjisi uzak mesafelere neden yüksek gerilimle taşınır?","options":["Aynı güçte akımı azaltıp Joule kayıplarını düşürmek için","Akımı artırmak için","Frekansı sıfırlamak için","Direnci sonsuz yapmak için","Gerilimi yok etmek için"],"answer":0,"answerLetter":"A","solution":"P=VI olduğundan V artırılırsa I azalır; hat kaybı I²R de düşer."},
-{"id":17,"difficulty":"medium","category":"Ortalama güç","question":"Saf dirençli AC devrede ortalama güç hangi bağıntıyla bulunur?","options":["P=V_etkin I_etkin","P=V_maks I_maks²","P=V/I","P=VI²","P=0 her zaman"],"answer":0,"answerLetter":"A","solution":"Saf dirençte ortalama güç P=V_etkin I_etkin=I_etkin²R’dir."},
-{"id":18,"difficulty":"hard","category":"Güç faktörü","question":"AC devrede güç faktörü hangi ifadeyle ilişkilidir?","options":["cosφ","sinφ her zaman","tanφ²","R/L","ωC"],"answer":0,"answerLetter":"A","solution":"Ortalama güç P=V_etkin I_etkin cosφ olduğundan güç faktörü cosφ’dir."},
-{"id":19,"difficulty":"medium","category":"Frekans","question":"İdeal transformatörde giriş frekansı 50 Hz ise çıkış frekansı kaç Hz olur?","options":["50","100","25","0","Sarım oranına bağlı"],"answer":0,"answerLetter":"A","solution":"Transformatör frekansı değiştirmez; çıkış frekansı giriş frekansına eşittir."},
-{"id":20,"difficulty":"hard","category":"RLC devre analizi","question":"Seri RLC devresinde rezonans anında empedans ve akım için hangisi doğrudur?","options":["Empedans minimum, akım maksimumdur","Empedans maksimum, akım minimumdur","İkisi de sıfırdır","Akım gerilimden 90° geridedir","Frekans sıfırdır"],"answer":0,"answerLetter":"A","solution":"Rezonansta reaktanslar birbirini götürür, empedans R’ye iner ve akım maksimum olur."
-}]}
+{
+  "id": "ayt-fizik-alternatif-akim-transformatörler-test-1",
+  "title": "Alternatif Akım ve Transformatörler Testi",
+  "lesson": "AYT Fizik",
+  "description": "Alternatif akım, etkin değer, indüktans, kapasitans ve transformatörler konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "easy",
+      "category": "Alternatif akım",
+      "question": "Bir alternatif gerilim kaynağının en büyük (maksimum) gerilimi 220√2 V'tur.\nBu kaynağın etkin gerilimi kaç V'tur?",
+      "options": [
+        "110",
+        "220",
+        "311",
+        "380",
+        "440"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Etkin gerilim, maksimum gerilimin √2'ye bölümüdür: 220 V'tur."
+    },
+    {
+      "id": 2,
+      "difficulty": "easy",
+      "category": "Periyot-frekans",
+      "question": "Bir devreden geçen alternatif akımın zamana bağlı denklemi i = 8√2·sin(100πt) amperdir.\nDevredeki ampermetre kaç A gösterir?",
+      "options": [
+        "4",
+        "8√2",
+        "16",
+        "100",
+        "8"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Ampermetre etkin değeri gösterir: 8√2/√2 = 8 A."
+    },
+    {
+      "id": 3,
+      "difficulty": "medium",
+      "category": "Etkin değer",
+      "question": "Etkin gerilimi 100 V olan alternatif gerilim kaynağına yalnızca 20 Ω'luk direnç bağlanıyor.\nDirencin harcadığı ortalama güç kaç W'tır?",
+      "options": [
+        "100",
+        "250",
+        "500",
+        "1000",
+        "2000"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "i = 100/20 = 5 A'dir. P = V·i = 500 W olur."
+    },
+    {
+      "id": 4,
+      "difficulty": "medium",
+      "category": "Etkin gerilim",
+      "question": "Öz indüksiyon katsayısı 0,1 H olan bobin, frekansı 50 Hz olan alternatif akım devresine bağlanıyor.\nBobinin indüktansı kaç Ω'dur? (π = 3)",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "15",
+        "30"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "XL = 2πfL = 2·3·50·0,1 = 30 Ω'dur."
+    },
+    {
+      "id": 5,
+      "difficulty": "easy",
+      "category": "Dirençli devre",
+      "question": "Sığası 1/6000 F olan sığaç, frekansı 50 Hz olan alternatif akım devresine bağlanıyor.\nSığacın kapasitansı kaç Ω'dur? (π = 3)",
+      "options": [
+        "10",
+        "20",
+        "40",
+        "60",
+        "120"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "XC = 1/(2πfC) = 6000/300 = 20 Ω'dur."
+    },
+    {
+      "id": 6,
+      "difficulty": "medium",
+      "category": "Bobinli devre",
+      "question": "Bir alternatif akım devresinde yalnızca akımın frekansı 2 katına çıkarılıyor.\nBobinin indüktansı (XL) ve sığacın kapasitansı (XC) nasıl değişir?",
+      "options": [
+        "XL 2 katına çıkar, XC yarıya iner.",
+        "XL yarıya iner, XC 2 katına çıkar.",
+        "XL ve XC 2 katına çıkar.",
+        "XL ve XC yarıya iner.",
+        "XL 2 katına çıkar, XC değişmez."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "XL = 2πfL frekansla doğru, XC = 1/(2πfC) ters orantılıdır."
+    },
+    {
+      "id": 7,
+      "difficulty": "medium",
+      "category": "Kondansatörlü devre",
+      "question": "6 Ω'luk direnç ile indüktansı 8 Ω olan bobin seri bağlanarak alternatif akım devresi oluşturuluyor.\nDevrenin empedansı kaç Ω'dur?",
+      "options": [
+        "10",
+        "12",
+        "14",
+        "16",
+        "21"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Z = √(R² + XL²) = √(36 + 64) = 10 Ω'dur."
+    },
+    {
+      "id": 8,
+      "difficulty": "hard",
+      "category": "Endüktif reaktans",
+      "question": "Seri bağlı bir alternatif akım devresinde R = 12 Ω, XL = 15 Ω ve XC = 10 Ω'dur.\nDevrenin empedansı kaç Ω'dur?",
+      "options": [
+        "5",
+        "13",
+        "17",
+        "25",
+        "37"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Z = √(R² + (XL − XC)²) = √(144 + 25) = 13 Ω'dur.",
+      "image": "gorseller/ayt/aytFizik/ac-08.png",
+      "imageQuestion": "Şekildeki alternatif akım devresinin empedansı kaç Ω'dur?"
+    },
+    {
+      "id": 9,
+      "difficulty": "hard",
+      "category": "Kapasitif reaktans",
+      "question": "Etkin gerilimi 100 V olan kaynağa seri bağlı R = 20 Ω, XL = 30 Ω ve XC = 30 Ω'luk devrede etkin akım kaç A'dir?",
+      "options": [
+        "1,25",
+        "2",
+        "2,5",
+        "5",
+        "10"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "XL = XC olduğundan devre rezonanstadır ve Z = R = 20 Ω'dur. i = 100/20 = 5 A olur."
+    },
+    {
+      "id": 10,
+      "difficulty": "medium",
+      "category": "Rezonans",
+      "question": "Seri RLC devresi rezonans durumundadır.\nBuna göre,\nI. İndüktans ile kapasitans eşittir.\nII. Empedans en küçük değerindedir.\nIII. Etkin akım en küçük değerindedir.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Rezonansta XL = XC ve Z = R olur. Empedans en küçük olduğu için etkin akım en büyüktür."
+    },
+    {
+      "id": 11,
+      "difficulty": "easy",
+      "category": "Transformatör",
+      "question": "Birincil sarım sayısı 1000, ikincil sarım sayısı 50 olan ideal transformatörün girişine 220 V alternatif gerilim uygulanıyor.\nÇıkış gerilimi kaç V olur?",
+      "options": [
+        "11",
+        "22",
+        "44",
+        "110",
+        "4400"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Vₛ = 220·50/1000 = 11 V'tur."
+    },
+    {
+      "id": 12,
+      "difficulty": "medium",
+      "category": "Transformatör oranı",
+      "question": "İdeal bir transformatörün girişinde gerilim 220 V, akım 2 A; çıkışında gerilim 44 V'tur.\nÇıkış akımı kaç A'dir?",
+      "options": [
+        "0,4",
+        "4",
+        "5",
+        "10",
+        "20"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Vₚ·iₚ = Vₛ·iₛ eşitliğinden iₛ = 440/44 = 10 A olur."
+    },
+    {
+      "id": 13,
+      "difficulty": "medium",
+      "category": "Yükseltici transformatör",
+      "question": "Bir transformatörün girişinde gerilim 200 V ve akım 5 A, çıkışında gerilim 50 V ve akım 16 A'dir.\nTransformatörün verimi yüzde kaçtır?",
+      "options": [
+        "%25",
+        "%40",
+        "%75",
+        "%80",
+        "%90"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Giriş gücü 1000 W, çıkış gücü 800 W'tır. Verim %80'dir."
+    },
+    {
+      "id": 14,
+      "difficulty": "medium",
+      "category": "Düşürücü transformatör",
+      "question": "Bir transformatörün birincil sargısına 12 V'luk akü bağlanıyor. Birincil sarım sayısı 100, ikincil sarım sayısı 1000'dir.\nAkım kararlı hâle geldikten sonra ikincil sargının uçları arasındaki gerilim kaç V'tur?",
+      "options": [
+        "0",
+        "1,2",
+        "12",
+        "120",
+        "1200"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Doğru akımda manyetik akı değişmez. Akı değişimi olmadığından ikincil sargıda gerilim oluşmaz."
+    },
+    {
+      "id": 15,
+      "difficulty": "hard",
+      "category": "Transformatör akımı",
+      "question": "İdeal bir yükseltici transformatörle ilgili,\nI. Çıkış geriliminin frekansı giriş gerilimininkine eşittir.\nII. Çıkış akımı giriş akımından küçüktür.\nIII. Çıkış gücü giriş gücünden büyüktür.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "İdeal transformatörde güçler eşittir. Gerilim yükselirken akım aynı oranda küçülür, frekans değişmez."
+    },
+    {
+      "id": 16,
+      "difficulty": "hard",
+      "category": "Güç aktarımı",
+      "question": "Elektrik enerjisinin uzak mesafelere yüksek gerilimle iletilmesinin temel nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Akımı büyültüp iletimi hızlandırmak",
+        "Tellerin direncini sıfıra indirmek",
+        "Alternatif akımı doğru akıma çevirmek",
+        "Akımı küçültüp tellerdeki ısı kaybını azaltmak",
+        "Akımın frekansını yükseltmek"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Aynı güç yüksek gerilimde daha küçük akımla iletilir. Isı kaybı i²R ile orantılı olduğundan azalır."
+    },
+    {
+      "id": 17,
+      "difficulty": "medium",
+      "category": "Ortalama güç",
+      "question": "Bir alternatif gerilimin tam bir devri 0,02 saniyede tamamlanmaktadır.\nBu gerilimin frekansı kaç Hz'dir?",
+      "options": [
+        "10",
+        "15",
+        "20",
+        "25",
+        "50"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "f = 1/T = 1/0,02 = 50 Hz'dir.",
+      "image": "gorseller/ayt/aytFizik/ac-17.png",
+      "imageQuestion": "Zamana bağlı grafiği verilen alternatif gerilimin frekansı kaç Hz'dir?"
+    },
+    {
+      "id": 18,
+      "difficulty": "hard",
+      "category": "Güç faktörü",
+      "question": "Seri bağlı 10 Ω'luk direnç ve bobinden oluşan alternatif akım devresinde etkin akım 2 A'dir. Bobinin iç direnci önemsizdir.\nDevrede harcanan ortalama güç kaç W'tır?",
+      "options": [
+        "20",
+        "40",
+        "80",
+        "100",
+        "200"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Ortalama güç yalnızca dirençte harcanır: P = i²R = 4·10 = 40 W."
+    },
+    {
+      "id": 19,
+      "difficulty": "medium",
+      "category": "Frekans",
+      "question": "Alternatif akım devresine bağlanan ampermetre ve voltmetre aşağıdakilerden hangisini gösterir?",
+      "options": [
+        "Akımın ve gerilimin maksimum değerlerini",
+        "Akımın ve gerilimin anlık değerlerini",
+        "Akımın etkin, gerilimin maksimum değerini",
+        "Akımın ve gerilimin frekanslarını",
+        "Akımın ve gerilimin etkin değerlerini"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Alternatif akım ölçü aletleri, aynı ısı etkisini oluşturan doğru akıma karşılık gelen etkin değerlere göre ölçeklendirilir."
+    },
+    {
+      "id": 20,
+      "difficulty": "hard",
+      "category": "RLC devre analizi",
+      "question": "Birincil ve ikincil sarım sayıları 200 ve 1000 olan ideal transformatörün çıkışı, sarım sayıları 400 ve 200 olan ikinci bir ideal transformatörün girişine bağlanıyor.\nBirinci transformatörün girişine 100 V alternatif gerilim uygulanırsa ikinci transformatörün çıkış gerilimi kaç V olur?",
+      "options": [
+        "50",
+        "125",
+        "250",
+        "500",
+        "1000"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "İlk çıkış 100·5 = 500 V'tur. İkinci transformatör gerilimi yarıya indirir: 250 V."
+    }
+  ]
+}
