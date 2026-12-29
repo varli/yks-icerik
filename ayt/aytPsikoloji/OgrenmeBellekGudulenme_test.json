@@ -6,25 +6,285 @@
   "questionCount": 20,
   "version": 1,
   "questions": [
-    {"id":1,"difficulty":"orta","category":"Öğrenme","question":"Öğrenme aşağıdakilerden hangisidir?","options":["Yaşantı sonucu oluşan görece kalıcı davranış değişikliği","Sadece doğuştan gelen davranış","Geçici duygu değişimi","Fiziksel büyüme","Refleks hareket"],"answer":0,"answerLetter":"A","solution":"Öğrenme, yaşantı ve deneyim sonucunda oluşan görece kalıcı davranış değişikliğidir."},
-    {"id":2,"difficulty":"orta","category":"Klasik koşullanma","question":"Klasik koşullanma kuramıyla özdeşleşen psikolog aşağıdakilerden hangisidir?","options":["Pavlov","Skinner","Bandura","Köhler","Piaget"],"answer":0,"answerLetter":"A","solution":"Pavlov, köpeklerle yaptığı deneylerle klasik koşullanmayı açıklamıştır."},
-    {"id":3,"difficulty":"orta","category":"Klasik koşullanma","question":"Klasik koşullanmada başlangıçta nötr olan uyarıcı koşulsuz uyarıcıyla eşleştirildiğinde neye dönüşür?","options":["Koşullu uyarıcı","Koşulsuz tepki","Birincil pekiştireç","Ceza","İçgüdü"],"answer":0,"answerLetter":"A","solution":"Nötr uyarıcı, koşulsuz uyarıcıyla eşleşme sonucunda koşullu uyarıcı hâline gelir."},
-    {"id":4,"difficulty":"orta","category":"Edimsel koşullanma","question":"Edimsel koşullanma kuramıyla en çok ilişkilendirilen psikolog hangisidir?","options":["Skinner","Pavlov","Freud","Rogers","Köhler"],"answer":0,"answerLetter":"A","solution":"Skinner, davranışların sonuçlarıyla şekillenmesini edimsel koşullanma yoluyla açıklamıştır."},
-    {"id":5,"difficulty":"orta","category":"Pekiştirme","question":"Bir davranışın tekrarlanma olasılığını artıran uyarıcıya ne ad verilir?","options":["Pekiştireç","Ceza","Sönme","Genelleme","Ket vurma"],"answer":0,"answerLetter":"A","solution":"Davranışın tekrarını artıran sonuç pekiştireç olarak adlandırılır."},
-    {"id":6,"difficulty":"orta","category":"Olumlu pekiştirme","question":"Ödevini yapan öğrenciye övgü verilmesi aşağıdakilerden hangisine örnektir?","options":["Olumlu pekiştirme","Olumsuz pekiştirme","Ceza","Sönme","Kaçınma"],"answer":0,"answerLetter":"A","solution":"Davranışın ardından hoş bir uyarıcı eklenerek davranış artırıldığı için olumlu pekiştirmedir."},
-    {"id":7,"difficulty":"orta","category":"Olumsuz pekiştirme","question":"Emniyet kemeri takıldığında rahatsız edici sesin kesilmesi hangi kavrama örnektir?","options":["Olumsuz pekiştirme","Olumlu pekiştirme","Ceza","Sönme","Model alma"],"answer":0,"answerLetter":"A","solution":"Rahatsız edici uyarıcı kaldırıldığı için ve davranış arttığı için olumsuz pekiştirmedir."},
-    {"id":8,"difficulty":"orta","category":"Gözlem yoluyla öğrenme","question":"Başkalarının davranışlarını gözleyerek öğrenmeye ne ad verilir?","options":["Model alma","Klasik koşullanma","Deneme-yanılma","İçgörü","Alışkanlık"],"answer":0,"answerLetter":"A","solution":"Bandura’ya göre bireyler davranışları gözlemleyip taklit ederek model alma yoluyla öğrenebilir."},
-    {"id":9,"difficulty":"orta","category":"İçgörüyle öğrenme","question":"Problemin çözümünün bir anda kavranması hangi öğrenme türüdür?","options":["İçgörü yoluyla öğrenme","Edimsel koşullanma","Klasik koşullanma","Ezberleme","Sönme"],"answer":0,"answerLetter":"A","solution":"Çözümün ani ve bütünsel olarak kavranmasına içgörü yoluyla öğrenme denir."},
-    {"id":10,"difficulty":"orta","category":"Bellek","question":"Bilginin belleğe alınması sürecine ne ad verilir?","options":["Kodlama","Geri getirme","Unutma","Sönme","Transfer"],"answer":0,"answerLetter":"A","solution":"Bilginin işlenip belleğe yerleştirilmesi kodlama olarak adlandırılır."},
-    {"id":11,"difficulty":"orta","category":"Bellek","question":"Bilginin bellekte tutulması hangi süreçtir?","options":["Depolama","Kod çözme","Duyum","Genelleme","Pekiştirme"],"answer":0,"answerLetter":"A","solution":"Kodlanan bilginin bellekte korunmasına depolama denir."},
-    {"id":12,"difficulty":"orta","category":"Bellek","question":"Daha önce öğrenilen bir bilginin hatırlanarak bilinç alanına getirilmesi nedir?","options":["Geri getirme","Kodlama","Depolama","Koşullanma","Sönme"],"answer":0,"answerLetter":"A","solution":"Bellekte depolanan bilginin hatırlanması geri getirme sürecidir."},
-    {"id":13,"difficulty":"orta","category":"Bellek türleri","question":"Bilginin çok kısa süre tutulduğu bellek türü hangisidir?","options":["Duyusal kayıt","Uzun süreli bellek","Anlamsal bellek","Episodik bellek","İşlemsel bellek"],"answer":0,"answerLetter":"A","solution":"Duyusal kayıt, duyulardan gelen bilgiyi çok kısa süre tutar."},
-    {"id":14,"difficulty":"orta","category":"Bellek türleri","question":"Telefon numarasını kısa süre akılda tutup sonra kullanmak hangi bellekle ilgilidir?","options":["Kısa süreli bellek","Duyusal kayıt","Uzun süreli bellek","Episodik bellek","Örtük bellek"],"answer":0,"answerLetter":"A","solution":"Bilginin kısa süre işlenip tutulması kısa süreli bellekle ilgilidir."},
-    {"id":15,"difficulty":"orta","category":"Uzun süreli bellek","question":"Bisiklete binme gibi becerilerin bellekte tutulduğu bölüm hangisidir?","options":["İşlemsel bellek","Anlamsal bellek","Episodik bellek","Duyusal kayıt","Kısa süreli bellek"],"answer":0,"answerLetter":"A","solution":"Motor beceriler ve nasıl yapılacağını bildiğimiz işlemler işlemsel bellekte tutulur."},
-    {"id":16,"difficulty":"orta","category":"Güdülenme","question":"Davranışı başlatan ve yönlendiren içsel veya dışsal güçlere ne ad verilir?","options":["Güdü","Algı","Duyum","Refleks","Kişilik"],"answer":0,"answerLetter":"A","solution":"Davranışı başlatan, yönlendiren ve sürdürmeye yardımcı olan güç güdüdür."},
-    {"id":17,"difficulty":"orta","category":"İçsel güdülenme","question":"Bir öğrencinin yalnızca öğrenmekten zevk aldığı için çalışması hangi güdülenmedir?","options":["İçsel güdülenme","Dışsal güdülenme","Olumsuz pekiştirme","Ceza","Dürtü azaltma"],"answer":0,"answerLetter":"A","solution":"Davranışın kaynağı kişinin ilgisi ve zevki olduğu için içsel güdülenmedir."},
-    {"id":18,"difficulty":"orta","category":"Dışsal güdülenme","question":"Ödül almak için ders çalışmak aşağıdakilerden hangisine örnektir?","options":["Dışsal güdülenme","İçsel güdülenme","İçgörü","Sönme","Unutma"],"answer":0,"answerLetter":"A","solution":"Davranış dışarıdan sağlanan ödül için yapıldığı için dışsal güdülenmedir."},
-    {"id":19,"difficulty":"orta","category":"İhtiyaçlar","question":"Maslow’un ihtiyaçlar hiyerarşisinde en temel basamak hangisidir?","options":["Fizyolojik ihtiyaçlar","Kendini gerçekleştirme","Saygı ihtiyacı","Ait olma","Güvenlik"],"answer":0,"answerLetter":"A","solution":"Maslow’un piramidinin temelinde yeme, içme ve uyku gibi fizyolojik ihtiyaçlar bulunur."},
-    {"id":20,"difficulty":"zor","category":"Öğrenme ve bellek","question":"Aşağıdakilerden hangisi yanlıştır?","options":["Öğrenme her zaman doğuştan gelir","Kodlama bilginin belleğe alınmasıdır","Pekiştirme davranışı artırabilir","Geri getirme hatırlama sürecidir","İçsel güdülenme davranışın kendi ödülünden kaynaklanır"],"answer":0,"answerLetter":"A","solution":"Öğrenme yaşantı ve deneyim sonucu oluşur; her zaman doğuştan gelmez. Bu nedenle A yanlıştır."}
+    {
+      "id": 1,
+      "question": "Aşağıdakilerden hangisi öğrenme sonucu oluşan bir davranış değişikliğidir?",
+      "options": [
+        "Göze toz kaçınca göz kırpmak",
+        "Yorgunluktan yavaş yürümek",
+        "Ergenlikte sesin kalınlaşması",
+        "Ateşi çıkınca sayıklamak",
+        "Yağmur bulutlarını görünce şemsiye almak"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Öğrenme, yaşantı yoluyla oluşan ve oldukça kalıcı olan değişmedir. Göz kırpma refleks, ses kalınlaşması olgunlaşma, öteki ikisi geçici durumdur."
+    },
+    {
+      "id": 2,
+      "question": "Diş hekiminde canı yanan bir çocuk, bir süre sonra yalnızca dişçi aletinin sesini duyunca da korkmaya başlamıştır.\n\nBuna göre \"alet sesi\" ve \"alet sesine duyulan korku\" sırasıyla nedir?",
+      "options": [
+        "Koşulsuz uyarıcı - koşulsuz tepki",
+        "Koşullu uyarıcı - koşulsuz tepki",
+        "Koşullu uyarıcı - koşullu tepki",
+        "Nötr uyarıcı - koşulsuz tepki",
+        "Koşulsuz uyarıcı - koşullu tepki"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Başlangıçta nötr olan ses, acıyla eşleşerek koşullu uyarıcı olmuştur. Sese gösterilen öğrenilmiş korku koşullu tepkidir. Koşulsuz uyarıcı ise acıdır."
+    },
+    {
+      "id": 3,
+      "question": "Zil sesine salya salgılamayı öğrenen köpeğe zil defalarca çalınmış, ama et verilmemiş; sonunda salya tepkisi kaybolmuştur. Ertesi gün zil yeniden çalındığında köpek kısa süreliğine tekrar salya salgılamıştır.\n\nBu süreçte sırasıyla hangileri görülmüştür?",
+      "options": [
+        "Genelleme - ayırt etme",
+        "Sönme - genelleme",
+        "Ayırt etme - sönme",
+        "Ceza - pekiştirme",
+        "Sönme - kendiliğinden geri gelme"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Koşullu uyarıcı tek başına verildikçe tepkinin kaybolması sönmedir. Aradan sonra yeniden görülmesi kendiliğinden geri gelmedir."
+    },
+    {
+      "id": 4,
+      "question": "Bir bebek önce sakallı bütün erkeklere \"dede\" derken zamanla yalnızca kendi dedesine \"dede\" demeye başlamıştır.\n\nBebeğin davranışındaki değişme sırasıyla hangi süreçlerle açıklanır?",
+      "options": [
+        "Ayırt etme - genelleme",
+        "Sönme - ayırt etme",
+        "Genelleme - sönme",
+        "Genelleme - ayırt etme",
+        "Pekiştirme - ceza"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Benzer uyarıcılara aynı tepkiyi vermek genelleme, tepkiyi yalnızca belirli uyarıcıya vermek ayırt etmedir."
+    },
+    {
+      "id": 5,
+      "question": "Emniyet kemeri takılmadığında araçta rahatsız edici bir uyarı sesi çalmakta, kemer takılınca ses kesilmektedir. Sürücü artık arabaya biner binmez kemerini takmaktadır.\n\nSürücünün kemer takma davranışını artıran aşağıdakilerden hangisidir?",
+      "options": [
+        "Olumsuz pekiştirme",
+        "Olumlu pekiştirme",
+        "Birinci tip ceza",
+        "İkinci tip ceza",
+        "Sönme"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Davranış arttığına göre pekiştirme vardır. Rahatsız edici ses ortamdan çıkarıldığı için bu olumsuz pekiştirmedir."
+    },
+    {
+      "id": 6,
+      "question": "Kardeşine vuran çocuğun o akşamki bilgisayar oynama hakkı alınmış ve vurma davranışı azalmıştır.\n\nBu uygulama aşağıdakilerden hangisidir?",
+      "options": [
+        "Birinci tip ceza",
+        "Olumsuz pekiştirme",
+        "Olumlu pekiştirme",
+        "İkinci tip ceza",
+        "Kendiliğinden geri gelme"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Davranış azaldığı için cezadır. Hoşa giden bir şey ortamdan çıkarıldığı için ikinci tip cezadır."
+    },
+    {
+      "id": 7,
+      "question": "Şans oyunu makinesinin ne zaman kazandıracağı belli değildir; kişi kaçıncı denemede kazanacağını bilmediği için oynamayı sürdürür.\n\nBu durumda uygulanan pekiştirme tarifesi aşağıdakilerden hangisidir?",
+      "options": [
+        "Sabit oranlı",
+        "Değişken oranlı",
+        "Sabit aralıklı",
+        "Değişken aralıklı",
+        "Sürekli"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Pekiştireç, sayısı belli olmayan davranıştan sonra gelir. Bu tarifede davranış sönmeye çok dirençlidir."
+    },
+    {
+      "id": 8,
+      "question": "Bir eğitmen, köpeğe takla atmayı öğretirken önce yere yatmasını, sonra yan dönmesini, en sonunda tam dönmesini ödüllendirmiştir.\n\nEğitmenin kullandığı yöntem aşağıdakilerden hangisidir?",
+      "options": [
+        "Kavrama yoluyla öğrenme",
+        "Biçimlendirme (kademeli yaklaştırma)",
+        "Klasik koşullanma",
+        "Gizil öğrenme",
+        "Uyarıcı genellemesi"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "İstenen davranışa götüren küçük adımlar sırayla pekiştirilmiştir. Bu yöntem edimsel koşullanmada biçimlendirme diye adlandırılır."
+    },
+    {
+      "id": 9,
+      "question": "Bir öğrenci saatlerce uğraştığı geometri sorusuna ara vermiş, çay içerken birden çözüm yolunu görmüş ve soruyu hemen çözmüştür.\n\nBu öğrenme türü aşağıdakilerden hangisidir?",
+      "options": [
+        "Klasik koşullanma",
+        "Deneme-yanılma yoluyla öğrenme",
+        "Model alarak öğrenme",
+        "Kavrama yoluyla öğrenme",
+        "Edimsel koşullanma"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Ögeler arasındaki ilişkinin birden görülmesi kavrama (içgörü) yoluyla öğrenmedir. Köhler'in şempanze deneyleri buna örnektir."
+    },
+    {
+      "id": 10,
+      "question": "Her gün servisle okula giden bir öğrenci, yolu öğrendiğinin farkında değildir. Servisin gelmediği bir gün okula yürüyerek kolayca ulaşmıştır.\n\nBu durum aşağıdakilerden hangisine örnektir?",
+      "options": [
+        "Uyarıcı genellemesi",
+        "Olumsuz aktarma",
+        "Gizil öğrenme",
+        "Klasik koşullanma",
+        "Kendiliğinden geri gelme"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Yol öğrenilmiş, ama gerek duyulana kadar davranışa yansımamıştır. Tolman bunu gizil öğrenme olarak adlandırır."
+    },
+    {
+      "id": 11,
+      "question": "Ablasının odasını topladığı için övüldüğünü gören küçük kardeş de odasını toplamaya başlamıştır.\n\nBandura'ya göre küçük kardeşin öğrenmesi aşağıdakilerden hangisiyle açıklanır?",
+      "options": [
+        "Gözlem yoluyla öğrenme",
+        "Klasik koşullanma",
+        "Kavrama yoluyla öğrenme",
+        "Deneme-yanılma",
+        "Kademeli yaklaştırma"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Kardeş kendisi pekiştirilmeden, başkasının davranışını ve sonucunu izleyerek öğrenmiştir. Buna dolaylı pekiştirme de denir."
+    },
+    {
+      "id": 12,
+      "question": "Q klavyeye alışmış bir kişinin F klavyede yazmayı öğrenirken parmaklarının sürekli eski yerlere gitmesi aşağıdakilerden hangisine örnektir?",
+      "options": [
+        "Olumlu aktarma",
+        "Gizil öğrenme",
+        "Olumsuz aktarma",
+        "Sönme",
+        "Geriye ket vurma"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Önceki öğrenme yeni öğrenmeyi zorlaştırmıştır. Kolaylaştırsaydı olumlu aktarma olurdu."
+    },
+    {
+      "id": 13,
+      "question": "Yeni taşındığı evin adresini iyice öğrenen Deniz, birkaç ay sonra eski adresi sorulduğunda onu hatırlayamamış, aklına hep yeni adresi gelmiştir.\n\nBu durum aşağıdakilerden hangisiyle açıklanır?",
+      "options": [
+        "İleriye ket vurma",
+        "Geriye ket vurma",
+        "Olumlu aktarma",
+        "Bastırma",
+        "Duyusal uyum"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Yeni öğrenilen bilgi eskisinin hatırlanmasını engellemiştir: geriye ket vurma. Eski adres yenisini engelleseydi ileriye ket vurma olurdu."
+    },
+    {
+      "id": 14,
+      "question": "192314531071 rakam dizisini tek tek rakamlar yerine \"1923 - 1453 - 1071\" biçiminde ezberlemek daha kolaydır.\n\nBu kolaylık aşağıdakilerden hangisiyle açıklanır?",
+      "options": [
+        "Duyusal belleğin süresinin uzamasıyla",
+        "Gruplama ile kısa süreli belleğin daha verimli kullanılmasıyla",
+        "Uzun süreli belleğin kapasitesinin artmasıyla",
+        "Geriye ket vurmanın ortadan kalkmasıyla",
+        "Bilginin işlemsel belleğe aktarılmasıyla"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Kısa süreli bellek sınırlı sayıda birim tutar. Rakamlar gruplanınca birim sayısı azalır ve daha çok bilgi akılda tutulur."
+    },
+    {
+      "id": 15,
+      "question": "I. Lisedeki ilk gününü ayrıntılarıyla anlatmak\nII. Suyun 100 °C'ta kaynadığını bilmek\nIII. Yıllar sonra bisiklete binebilmek\n\nBu örnekler sırasıyla hangi uzun süreli bellek türleriyle ilgilidir?",
+      "options": [
+        "Anısal - anlamsal - işlemsel",
+        "Anlamsal - anısal - işlemsel",
+        "İşlemsel - anlamsal - anısal",
+        "Anısal - işlemsel - anlamsal",
+        "Anlamsal - işlemsel - anısal"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Kişisel yaşantılar anısal, genel bilgiler anlamsal, beceriler işlemsel bellekte saklanır."
+    },
+    {
+      "id": 16,
+      "question": "Bir öğrenci tarih dersine 6 saat aralıksız çalışmak yerine aynı süreyi üç güne bölmüş ve bir ay sonra daha çok bilgi hatırlamıştır.\n\nBu sonuç aşağıdakilerden hangisini destekler?",
+      "options": [
+        "Toplu çalışma kalıcılığı artırır.",
+        "Çalışma süresi öğrenmeyi etkilemez.",
+        "Aralıklı çalışma kalıcılığı artırır.",
+        "Tekrar öğrenmeyi zorlaştırır.",
+        "Unutma yalnızca ilgi eksikliğinden olur."
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Toplam süre aynıdır; fark çalışmanın zamana yayılmasından gelir. Aralıklı çalışmada bilgi uzun vadede daha iyi hatırlanır."
+    },
+    {
+      "id": 17,
+      "question": "Resim yapmayı çok seven bir çocuğa her resmi için para verilmeye başlanmış, para kesilince çocuk resim yapmayı bırakmıştır.\n\nBu durum aşağıdakilerden hangisine örnek gösterilebilir?",
+      "options": [
+        "İçsel güdünün dışsal güdüyü artırmasına",
+        "Fizyolojik güdünün sosyal güdüye dönüşmesine",
+        "Homeostasinin bozulmasına",
+        "Olumsuz pekiştirmenin davranışı artırmasına",
+        "Dışsal güdünün içsel güdüyü zayıflatmasına"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Çocuk başta zevk için resim yapıyordu (içsel güdü). Ödül verilince etkinlik ödüle bağlanmış, ödül kalkınca istek de azalmıştır."
+    },
+    {
+      "id": 18,
+      "question": "Uzun süre susuz kalan bir kişinin su araması ve içtikten sonra rahatlaması sürecinin doğru sırası aşağıdakilerden hangisidir?",
+      "options": [
+        "Dürtü - ihtiyaç - doyum - davranış",
+        "Davranış - dürtü - ihtiyaç - doyum",
+        "İhtiyaç - davranış - dürtü - doyum",
+        "İhtiyaç - dürtü - davranış - doyum",
+        "Doyum - ihtiyaç - davranış - dürtü"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Su eksikliği (ihtiyaç) gerilim yaratır (dürtü), kişi su arar ve içer (davranış), denge yeniden kurulur (doyum)."
+    },
+    {
+      "id": 19,
+      "question": "Yeni bir şehre taşınan Ece'nin düzenli geliri ve güvenli bir evi vardır; ancak hiç arkadaşı yoktur ve bir gruba katılmak istemektedir.\n\nMaslow'a göre Ece'nin karşılamaya çalıştığı ihtiyaç aşağıdakilerden hangisidir?",
+      "options": [
+        "Ait olma ve sevgi",
+        "Güvenlik",
+        "Saygınlık",
+        "Fizyolojik",
+        "Kendini gerçekleştirme"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Fizyolojik ve güvenlik ihtiyaçları karşılanmıştır. Sıradaki basamak arkadaşlık, bir gruba katılma ve sevgidir."
+    },
+    {
+      "id": 20,
+      "question": "Tornavidası olmayan bir kişi vidayı sıkamayacağını düşünüp vazgeçmiş, masadaki madenî parayı kullanabileceği aklına gelmemiştir.\n\nBu kişinin problemi çözememesi aşağıdakilerden hangisiyle açıklanır?",
+      "options": [
+        "Iraksak düşünme",
+        "Olumlu aktarma",
+        "Algoritma kullanma",
+        "Kavrama",
+        "İşleve takılma"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Kişi parayı yalnızca alışılmış işleviyle (alışveriş) düşünmüştür. Bir nesnenin başka kullanımını görememek işleve takılmadır."
+    }
   ]
 }
