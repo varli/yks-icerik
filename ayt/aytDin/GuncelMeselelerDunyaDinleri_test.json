@@ -6,25 +6,285 @@
   "questionCount": 20,
   "version": 1,
   "questions": [
-    {"id":1,"difficulty":"orta","category":"Çevre ahlakı","question":"İslam ahlakında çevreye karşı sorumluluğun temel dayanağı aşağıdakilerden hangisidir?","options":["İnsanın yeryüzünde sorumlu bir varlık olması","Doğanın sınırsız bir kaynak olması","Sadece ekonomik fayda gözetilmesi","Çevrenin insandan bağımsız düşünülmesi","Tüketimin artırılması"],"answer":0,"answerLetter":"A","solution":"İslam anlayışında insan yeryüzünde sorumlu ve emanet bilincine sahip bir varlıktır; çevreyi korumak bu sorumluluğun gereğidir."},
-    {"id":2,"difficulty":"orta","category":"Kul hakkı","question":"Aşağıdakilerden hangisi kul hakkına giren bir davranıştır?","options":["Başkasının malını izinsiz almak","Gönüllü yardım yapmak","Sözünde durmak","Emaneti korumak","İhtiyaç sahibini gözetmek"],"answer":0,"answerLetter":"A","solution":"Başkasının malını izinsiz almak, kişinin hakkını ihlal ettiği için kul hakkıdır."},
-    {"id":3,"difficulty":"orta","category":"İsraf","question":"Kur’an’da israfla ilgili vurgulanan temel ilke aşağıdakilerden hangisidir?","options":["Aşırılıktan kaçınmak","Daha çok tüketmek","Sadece zenginlerin sorumlu olması","Kaynakları sınırsız kabul etmek","Paylaşmayı bırakmak"],"answer":0,"answerLetter":"A","solution":"İslam, tüketimde ölçülü olmayı ve israftan kaçınmayı öğütler."},
-    {"id":4,"difficulty":"orta","category":"Tıp etiği","question":"Organ nakliyle ilgili etik değerlendirmede aşağıdakilerden hangisi öncelikle gözetilmelidir?","options":["İnsanın hayatını koruma ve gönüllülük","Maddi kazanç","Toplumsal baskı","Kişinin izni olmadan işlem yapma","Ayrımcılık"],"answer":0,"answerLetter":"A","solution":"Tıp etiğinde hayatın korunması, kişinin rızası ve insan onuru temel ilkelerdir."},
-    {"id":5,"difficulty":"orta","category":"Dünya dinleri","question":"Yahudiliğin kutsal kitabı aşağıdakilerden hangisidir?","options":["Tanah","Tripitaka","Veda","Avesta","Kojiki"],"answer":0,"answerLetter":"A","solution":"Yahudiliğin kutsal metin külliyatı Tanah olarak adlandırılır."},
-    {"id":6,"difficulty":"orta","category":"Dünya dinleri","question":"Hristiyanlığın kutsal kitabı aşağıdakilerden hangisidir?","options":["İncil","Tanah","Vedalar","Avesta","Upanişadlar"],"answer":0,"answerLetter":"A","solution":"Hristiyanların kutsal kitabı İncil’dir."},
-    {"id":7,"difficulty":"orta","category":"Dünya dinleri","question":"İslam’ın temel ibadet ve inanç esaslarını bildiren son ilahî kitap hangisidir?","options":["Kur’an-ı Kerim","Veda","Tripitaka","Tanah","Avesta"],"answer":0,"answerLetter":"A","solution":"İslam’ın temel kaynağı Kur’an-ı Kerim’dir."},
-    {"id":8,"difficulty":"orta","category":"Yahudilik","question":"Yahudilikte haftanın kutsal dinlenme günü aşağıdakilerden hangisidir?","options":["Şabat","Pazar","Cuma","Diwali","Vesak"],"answer":0,"answerLetter":"A","solution":"Yahudilikte cuma gün batımından cumartesi gün batımına kadar süren Şabat kutsal dinlenme günüdür."},
-    {"id":9,"difficulty":"orta","category":"Hristiyanlık","question":"Hristiyanlıkta Hz. İsa’nın doğumunu anmak için kutlanan bayram hangisidir?","options":["Noel","Paskalya","Şavuot","Holi","Vesak"],"answer":0,"answerLetter":"A","solution":"Noel, Hristiyan gelenekte Hz. İsa’nın doğumunun anıldığı bayramdır."},
-    {"id":10,"difficulty":"orta","category":"Hristiyanlık","question":"Hristiyanlıkta Hz. İsa’nın dirilişini anan bayram aşağıdakilerden hangisidir?","options":["Paskalya","Noel","Şabat","Diwali","Roş Aşana"],"answer":0,"answerLetter":"A","solution":"Paskalya, Hristiyanlıkta Hz. İsa’nın dirilişinin anıldığı bayramdır."},
-    {"id":11,"difficulty":"orta","category":"Hinduizm","question":"Hinduizmde karma anlayışı aşağıdakilerden hangisini ifade eder?","options":["Eylemlerin sonuçlarının kişiyi etkilemesi","Tek tanrılı inanç sistemini","Haftalık ibadet gününü","Dinî liderlik makamını","Sadece doğum törenini"],"answer":0,"answerLetter":"A","solution":"Karma, kişinin eylemlerinin sonuçlarının bu hayatını veya sonraki varoluşlarını etkilemesi inancıdır."},
-    {"id":12,"difficulty":"orta","category":"Hinduizm","question":"Hinduizmde yeniden doğuş döngüsüne ne ad verilir?","options":["Samsara","Nirvana","Şabat","Kilise","Dharma"],"answer":0,"answerLetter":"A","solution":"Doğum, ölüm ve yeniden doğuş döngüsü Hinduizmde samsara olarak adlandırılır."},
-    {"id":13,"difficulty":"orta","category":"Budizm","question":"Budizmde acının sona ermesi ve özgürleşme durumuna ne ad verilir?","options":["Nirvana","Karma","Samsara","Veda","Şabat"],"answer":0,"answerLetter":"A","solution":"Budizmde arzuların sona ermesiyle ulaşılan özgürleşme hâli nirvanadır."},
-    {"id":14,"difficulty":"orta","category":"Budizm","question":"Budizmde öğreti ve hakikat yolu anlamında kullanılan kavram hangisidir?","options":["Dharma","Tanah","Kilise","Kurban","Karma"],"answer":0,"answerLetter":"A","solution":"Dharma, Budizmde Buda’nın öğretisini ve hakikate götüren yolu ifade eder."},
-    {"id":15,"difficulty":"orta","category":"Konfüçyanizm","question":"Konfüçyanizmde toplumsal düzenin temelinde aşağıdakilerden hangisi bulunur?","options":["Ahlaki erdem ve aileye saygı","Dünya nimetlerinden tamamen uzaklaşma","Sadece ritüel kurban","Çok tanrılı tapınak sistemi","Maddi başarı"],"answer":0,"answerLetter":"A","solution":"Konfüçyanizmde aileye saygı, erdem ve toplumsal sorumluluk düzenin temel unsurlarıdır."},
-    {"id":16,"difficulty":"orta","category":"Sihizm","question":"Sihizm’in kurucusu olarak kabul edilen kişi aşağıdakilerden hangisidir?","options":["Guru Nanak","Konfüçyüs","Buda","Zerdüşt","Lao Tzu"],"answer":0,"answerLetter":"A","solution":"Sihizm, 15. yüzyılda Guru Nanak’ın öğretileri etrafında ortaya çıkmıştır."},
-    {"id":17,"difficulty":"orta","category":"Zerdüştlük","question":"Zerdüştlükte iyilik ve kötülük arasındaki mücadelede insanın sorumluluğu nasıl özetlenir?","options":["İyi düşünce, iyi söz ve iyi eylem","Sadece inzivaya çekilmek","Dünya nimetlerini çoğaltmak","Kaderi bütünüyle reddetmek","Toplumsal bağları koparmak"],"answer":0,"answerLetter":"A","solution":"Zerdüştlükte insanın iyi düşünce, iyi söz ve iyi eylemle iyiliğin yanında yer alması beklenir."},
-    {"id":18,"difficulty":"orta","category":"Dinler arası ilişkiler","question":"Dinler arası hoşgörü ilkesinin gereği aşağıdakilerden hangisidir?","options":["Farklı inançlara saygılı davranmak","Kendi inancını zorla kabul ettirmek","Önyargıyı yaymak","Diyaloğu reddetmek","Ayrımcılık yapmak"],"answer":0,"answerLetter":"A","solution":"Hoşgörü, farklı inançlara sahip kişilerin haklarına ve inançlarına saygı göstermeyi gerektirir."},
-    {"id":19,"difficulty":"orta","category":"Güncel meseleler","question":"Küresel yoksullukla mücadelede İslam ahlakının önerdiği temel davranış hangisidir?","options":["Dayanışma ve paylaşma","Bireysel çıkarı üstün tutma","İsrafı artırma","Yardımı engelleme","Zenginliği tek ölçü sayma"],"answer":0,"answerLetter":"A","solution":"Zekât, sadaka ve infak gibi uygulamalar dayanışmayı ve paylaşmayı güçlendirir."},
-    {"id":20,"difficulty":"zor","category":"Güncel meseleler","question":"Aşağıdakilerden hangisi dinî açıdan güncel meseleleri değerlendirirken izlenmesi gereken doğru bir yaklaşım değildir?","options":["Bilgi sahibi olmadan kesin hüküm vermek","İnsan onurunu gözetmek","Adalet ilkesini dikkate almak","Uzman görüşlerinden yararlanmak","Zarar ve yarar dengesini değerlendirmek"],"answer":0,"answerLetter":"A","solution":"Bilgi sahibi olmadan kesin hüküm vermek doğru değildir; güncel meselelerde bilgi, adalet, insan onuru ve uzmanlık dikkate alınmalıdır."}
+    {
+      "id": 1,
+      "question": "Bilginler, organ nakli gibi Kur'an ve sünnette doğrudan yer almayan bir konuyu ele alırken dinin korumayı amaçladığı temel değerleri göz önünde bulundurur.\n\nOrgan nakline izin verilirken öncelikle aşağıdaki değerlerden hangisinin korunması gözetilir?",
+      "options": [
+        "Mal",
+        "Nesil",
+        "Din",
+        "Akıl",
+        "Can"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Organ nakli insan hayatını kurtarmayı amaçlar. Dinin korumayı amaçladığı beş değer can, akıl, din, nesil ve maldır."
+    },
+    {
+      "id": 2,
+      "question": "\"Kim bir canı kurtarırsa bütün insanları kurtarmış gibi olur.\" (Mâide suresi, 32. ayet)\n\nAşağıdakilerden hangisi bu ayetin teşvik ettiği davranışlardan biri olamaz?",
+      "options": [
+        "Kan bağışında bulunmak",
+        "İlk yardım öğrenmek",
+        "Organını para karşılığında satmak",
+        "Trafik kurallarına uymak",
+        "Kök hücre bağışçısı olmak"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Can kurtarmayı amaçlayan bağış övülür; ancak organın ticareti insan onuruna aykırı görülür ve caiz sayılmaz."
+    },
+    {
+      "id": 3,
+      "question": "\"Kendi ellerinizle kendinizi tehlikeye atmayın.\" (Bakara suresi, 195. ayet)\n\nBu ayet aşağıdakilerden hangisinden uzak durmanın dayanağı olarak gösterilebilir?",
+      "options": [
+        "Tıbbi tedavi görmekten",
+        "Düzenli spor yapmaktan",
+        "Farklı ülkelere gitmekten",
+        "Yeni bir meslek öğrenmekten",
+        "Uyuşturucu madde kullanmaktan"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Uyuşturucu insanın bedenine, aklına ve yaşamına zarar verir. Ayet, kişinin bile bile kendine zarar vermesini yasaklar."
+    },
+    {
+      "id": 4,
+      "question": "Hz. Muhammed: \"Ey Allah'ın kulları, tedavi olun! Çünkü Allah yarattığı her hastalığın çaresini de yaratmıştır.\"\n\nBu hadise göre hastalanan bir Müslümanın tutumu aşağıdakilerden hangisi olmalıdır?",
+      "options": [
+        "Kaderine razı olup tedaviyi reddetmek",
+        "Hastalığını yakınlarından gizlemek",
+        "Yalnızca dua ederek iyileşmeyi beklemek",
+        "Hekime başvurup Allah'tan şifa dilemek",
+        "Tedaviyi hastalık ağırlaşınca düşünmek"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Hadis tedavi olmayı ister. Gereken tedbiri alıp ardından Allah'a güvenmek ve dua etmek İslam'daki tevekkül anlayışına uygundur."
+    },
+    {
+      "id": 5,
+      "question": "Bir internet sitesi, katılım ücreti alınan ve kazananın çekilişle belirlendiği bir oyunla \"Kolay para!\" vadetmektedir. Çok sayıda kişi yatırdığını kaybetmekte, bir kişi kazanmaktadır.\n\nBu uygulama İslam'a göre aşağıdakilerden hangisi kapsamında değerlendirilir?",
+      "options": [
+        "Kumar",
+        "Kâr ortaklığı",
+        "Vakıf",
+        "Karz-ı hasen",
+        "Bağış"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Emeksiz ve başkalarının kaybına dayanan, şansa bağlı kazanç kumardır; Mâide suresinin 90. ayetinde yasaklanmıştır."
+    },
+    {
+      "id": 6,
+      "question": "Bir satıcı, internetten sattığı telefonun ekranının sonradan değiştiğini alıcıya söylememiştir.\n\nBu davranış Hz. Muhammed'in aşağıdaki hadislerinden hangisiyle doğrudan çelişir?",
+      "options": [
+        "\"Temizlik imanın yarısıdır.\"",
+        "\"Kolaylaştırınız, zorlaştırmayınız.\"",
+        "\"Veren el alan elden üstündür.\"",
+        "\"Bizi aldatan bizden değildir.\"",
+        "\"Komşusu açken tok yatan bizden değildir.\""
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Malın kusurunu gizlemek alıcıyı aldatmaktır. Hz. Muhammed bu sözü, ıslak buğdayı alta saklayan bir satıcıya söylemiştir."
+    },
+    {
+      "id": 7,
+      "question": "Din İşleri Yüksek Kurulu tüp bebek uygulamasını, belirli şartlarla ve yalnızca evli çiftin kendi hücrelerinin kullanılması durumunda caiz görmüştür.\n\nBu şartla öncelikle aşağıdakilerden hangisinin korunması amaçlanır?",
+      "options": [
+        "Mal",
+        "Nesil",
+        "Akıl",
+        "Vatan",
+        "Çevre"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Üçüncü bir kişinin hücresinin kullanılmaması, çocuğun soyunun belli olmasını sağlar. Bu, dinin koruduğu beş değerden neslin korunmasıyla ilgilidir."
+    },
+    {
+      "id": 8,
+      "question": "\"İnsanların kendi elleriyle yaptıkları yüzünden karada ve denizde bozulma ortaya çıkmıştır...\" (Rûm suresi, 41. ayet)\n\nBu ayet günümüzde aşağıdaki sorunlardan hangisiyle ilişkilendirilebilir?",
+      "options": [
+        "Yanardağların püskürmesiyle",
+        "Fabrika atıklarının denizi kirletmesiyle",
+        "Gece ile gündüzün değişmesiyle",
+        "Göktaşlarının atmosfere girmesiyle",
+        "Mevsimlerin birbirini izlemesiyle"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Ayette insanın yol açtığı bozulmadan söz edilir. Seçenekler içinde insandan kaynaklanan tek sorun atıkların denizi kirletmesidir."
+    },
+    {
+      "id": 9,
+      "question": "Bir kişi, \"Evreni bir Tanrı yaratmıştır; ancak insan aklı yeterli olduğu için ne peygambere ne de vahye gerek vardır.\" demektedir.\n\nİslam'ın peygamberlik inancıyla çelişen bu yaklaşım aşağıdakilerden hangisidir?",
+      "options": [
+        "Teizm",
+        "Ateizm",
+        "Politeizm",
+        "Deizm",
+        "Agnostisizm"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Yaratıcıyı kabul edip vahiy ve peygamberliği reddeden yaklaşım deizmdir. İslam'a göre akıl değerlidir; vahiy de ona rehberlik eder."
+    },
+    {
+      "id": 10,
+      "question": "\"Dediler ki: Dünya hayatımızdan başka hayat yoktur. Ölürüz ve yaşarız. Bizi ancak zaman yok eder...\" (Câsiye suresi, 24. ayet)\n\nAyette sözleri aktarılan kişilerin görüşü, günümüzdeki hangi yaklaşıma en yakındır?",
+      "options": [
+        "Teizme",
+        "Panteizme",
+        "Materyalizme",
+        "Politeizme",
+        "Deizme"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Yaşamı yalnızca dünyadan ibaret sayıp ahireti reddetmek, maddeden başka gerçeklik kabul etmeyen materyalist yaklaşıma yakındır."
+    },
+    {
+      "id": 11,
+      "question": "Yahudi kutsal kitabı Tanah üç bölümden oluşur. Bunlardan ilki Hz. Musa'ya verildiğine inanılan beş kitaptır ve Müslümanlarca Tevrat olarak bilinir.\n\nTanah'ın bu bölümüne Yahudilikte verilen ad aşağıdakilerden hangisidir?",
+      "options": [
+        "Tora",
+        "Talmud",
+        "Neviim",
+        "Ketuvim",
+        "Mişna"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Tanah; Tora, Neviim (Peygamberler) ve Ketuvim'den (Yazılar) oluşur. Talmud ve onun bir parçası olan Mişna ise sözlü geleneğin yazıya geçirilmiş biçimidir."
+    },
+    {
+      "id": 12,
+      "question": "I. İbadethanesi sinagogdur.\nII. Haftalık kutsal günü cuma gün batımında başlayıp cumartesi akşamı biter.\nIII. Mısır'dan çıkışı Pesah (Hamursuz) Bayramı'nda kutlar.\n\nBu özelliklerin tümü aşağıdaki dinlerden hangisine aittir?",
+      "options": [
+        "Hristiyanlık",
+        "İslam",
+        "Yahudilik",
+        "Sihizm",
+        "Budizm"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Sinagog, Şabat ve Pesah Yahudiliğe özgüdür. Hristiyanlıkta ibadethane kilise, haftalık ibadet günü pazardır."
+    },
+    {
+      "id": 13,
+      "question": "Hristiyanlıkta Hz. İsa'nın çarmıha gerildikten sonra dirildiğine inanılan günün anısına kutlanan bayram aşağıdakilerden hangisidir?",
+      "options": [
+        "Noel",
+        "Paskalya",
+        "Pesah",
+        "Yom Kippur",
+        "Diwali"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Paskalya, Hz. İsa'nın dirildiğine inanılan günün bayramıdır; Noel ise doğumunun. Pesah ve Yom Kippur Yahudilikte, Diwali Hinduizm'dedir. İslam inancında Hz. İsa'nın çarmıha gerilmediği bildirilir (Nisâ suresi, 157. ayet)."
+    },
+    {
+      "id": 14,
+      "question": "16. yüzyılda Martin Luther, papanın inanç konularındaki üstün otoritesine ve para karşılığında günah bağışlama belgesi (endüljans) verilmesine karşı çıkmış; inancın temel kaynağının Kutsal Kitap olduğunu savunmuştur.\n\nBu gelişme aşağıdaki Hristiyan mezheplerinden hangisinin doğmasını sağlamıştır?",
+      "options": [
+        "Ortodoksluk",
+        "Protestanlık",
+        "Katoliklik",
+        "Süryanilik",
+        "Gregoryenlik"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Luther'in başlattığı Reform hareketi Protestanlığı doğurmuştur. Ortodoksluk ile Katolikliğin ayrılması ise 1054 yılındadır."
+    },
+    {
+      "id": 15,
+      "question": "Hristiyanlıkta kişinin suya batırılarak ya da üzerine su dökülerek inanç topluluğuna katıldığı kabul edilen sakrament aşağıdakilerden hangisidir?",
+      "options": [
+        "Vaftiz",
+        "Evharistiya",
+        "Konfirmasyon",
+        "Nikâh",
+        "Tövbe"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Vaftiz, Hristiyanlığa giriş sakramentidir. Evharistiya ise Hz. İsa'nın son akşam yemeğinin anıldığı ekmek - şarap ayinidir."
+    },
+    {
+      "id": 16,
+      "question": "Hinduizm'de Brahma yaratıcı, Vişnu koruyucu, Şiva ise yok edici ve dönüştürücü tanrı olarak kabul edilir.\n\nBu üç tanrının birlikte anıldığı kavram aşağıdakilerden hangisidir?",
+      "options": [
+        "Tripitaka",
+        "Teslis",
+        "Trimurti",
+        "Samsara",
+        "Nirvana"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Hinduizm'deki üç tanrı anlayışına Trimurti denir. Teslis Hristiyanlıktaki üçlemedir; Tripitaka ise Budizm'in kutsal metnidir."
+    },
+    {
+      "id": 17,
+      "question": "Hint kökenli dinlerde insanın eylemlerinin sonucunun kendisine döneceği yasasına I, doğum ve ölümün birbirini izlediği döngüye II denir.\n\nParçada I ve II ile gösterilen kavramlar sırasıyla aşağıdakilerden hangisidir?",
+      "options": [
+        "Samsara - karma",
+        "Kast - nirvana",
+        "Nirvana - karma",
+        "Dharma - kast",
+        "Karma - samsara"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Karma, eylemlerin karşılığını bulmasıdır. Samsara ise yeniden doğuş döngüsüdür. Budizm'de bu döngüden kurtuluşa nirvana denir."
+    },
+    {
+      "id": 18,
+      "question": "Mahavira'nın öğretilerine dayanan bir Hint dininde inananlar hiçbir canlıya zarar vermemeye çalışır. Rahipler bir böceği ezmemek için yürürken yeri süpürür, bazıları ağızlarını örter.\n\nBu din ve öne çıkan ilkesi aşağıdakilerin hangisinde birlikte verilmiştir?",
+      "options": [
+        "Sihizm - ahimsa",
+        "Budizm - kast",
+        "Taoizm - karma",
+        "Caynizm - ahimsa",
+        "Caynizm - şabat"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Caynizm'in en önemli ilkesi hiçbir canlıya zarar vermemektir; buna ahimsa denir."
+    },
+    {
+      "id": 19,
+      "question": "15. yüzyılda Hindistan'ın Pencap bölgesinde ortaya çıkan bu dinin kurucusu Guru Nanak'tır. Tek Tanrı'ya inanılır, kast ayrımı reddedilir. En önemli merkezi Amritsar'daki Altın Tapınak'tır.\n\nTanıtılan din aşağıdakilerden hangisidir?",
+      "options": [
+        "Sihizm",
+        "Caynizm",
+        "Hinduizm",
+        "Şintoizm",
+        "Konfüçyanizm"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Guru Nanak'ın kurduğu, kutsal kitabı Adi Granth olan din Sihizm'dir."
+    },
+    {
+      "id": 20,
+      "question": "I. Aile bağlarına, büyüklere saygıya ve toplumsal görevlere önem verir.\nII. Doğanın akışıyla uyumlu, sade ve zorlamasız yaşamayı öğütler.\n\nBu özellikler sırasıyla aşağıdaki Çin öğretilerinden hangilerine aittir?",
+      "options": [
+        "Taoizm - Konfüçyanizm",
+        "Budizm - Şintoizm",
+        "Taoizm - Sihizm",
+        "Konfüçyanizm - Caynizm",
+        "Konfüçyanizm - Taoizm"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Konfüçyanizm toplum düzenini ve ahlaki görevleri, Taoizm ise Tao'ya (yola), yani doğanın akışına uygun yaşamayı öne çıkarır."
+    }
   ]
 }

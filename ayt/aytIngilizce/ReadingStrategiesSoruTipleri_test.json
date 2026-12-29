@@ -6,25 +6,285 @@
   "questionCount": 20,
   "version": 1,
   "questions": [
-    {"id":1,"difficulty":"orta","category":"Main idea","question":"A paragraph’s main idea is best described as ___.","options":["the central point of the paragraph","a minor supporting detail","an unfamiliar word","the last sentence only","the title of the book"],"answer":0,"answerLetter":"A","solution":"Main idea, paragrafın bütününü kapsayan temel düşüncedir."},
-    {"id":2,"difficulty":"orta","category":"Skimming","question":"Which reading strategy is used to understand the general topic quickly?","options":["Skimming","Scanning","Inferring","Paraphrasing","Proofreading"],"answer":0,"answerLetter":"A","solution":"Skimming, metni hızlıca tarayarak genel konu ve ana fikri bulma stratejisidir."},
-    {"id":3,"difficulty":"orta","category":"Scanning","question":"Which strategy is most useful for finding a specific date in a text?","options":["Scanning","Skimming","Predicting","Summarizing","Evaluating"],"answer":0,"answerLetter":"A","solution":"Scanning, belirli bir bilgi veya kelimeyi metin içinde hızlıca bulmak için kullanılır."},
-    {"id":4,"difficulty":"orta","category":"Detail questions","question":"In a detail question, the answer should be based primarily on ___.","options":["information explicitly stated in the text","personal opinion","the title only","unrelated background knowledge","the longest option"],"answer":0,"answerLetter":"A","solution":"Detay sorularında metinde açıkça verilen bilgiler bulunmalı ve kanıtlanmalıdır."},
-    {"id":5,"difficulty":"orta","category":"Inference","question":"An inference is a conclusion that is ___.","options":["implied by the text but not directly stated","copied word for word","unrelated to the text","always an opinion","found only in the title"],"answer":0,"answerLetter":"A","solution":"Inference, metindeki ipuçlarından çıkarılan ancak doğrudan yazılmamış sonuçtur."},
-    {"id":6,"difficulty":"orta","category":"Context clues","question":"To guess the meaning of an unknown word, a reader should first examine ___.","options":["the surrounding context","the length of the word","the first option","the punctuation only","the author’s name"],"answer":0,"answerLetter":"A","solution":"Bilinmeyen kelimenin anlamı için cümle ve paragraftaki bağlam ipuçları incelenir."},
-    {"id":7,"difficulty":"orta","category":"Reference questions","question":"In ‘The scientists published their results. This study was widely discussed.’, what does ‘This study’ refer to?","options":["the scientists’ research","the results being discussed","the newspaper","the discussion room","the author"],"answer":0,"answerLetter":"A","solution":"‘This study’, bilim insanlarının yayımladığı araştırmayı ifade eder."},
-    {"id":8,"difficulty":"orta","category":"Pronoun reference","question":"In ‘The city built a new library because it needed more study space.’, what does ‘it’ refer to?","options":["the city","the library","the space","the book","the building plan"],"answer":0,"answerLetter":"A","solution":"Fiil öznesi ve anlam bakımından ‘it’ sözcüğü city yerine kullanılmıştır."},
-    {"id":9,"difficulty":"orta","category":"Tone","question":"A text that uses words such as ‘unfortunately’ and ‘a serious problem’ probably has a ___.","options":["concerned tone","celebratory tone","humorous tone","neutral list","joyful tone"],"answer":0,"answerLetter":"A","solution":"Bu kelimeler yazarın endişeli ve sorunlara dikkat çeken bir ton kullandığını gösterir."},
-    {"id":10,"difficulty":"orta","category":"Purpose","question":"If a text gives steps for making a cake, its main purpose is to ___.","options":["instruct","persuade","entertain","criticize","compare"],"answer":0,"answerLetter":"A","solution":"Adım adım yol gösteren metinlerin amacı instruct, yani talimat vermektir."},
-    {"id":11,"difficulty":"orta","category":"Text organization","question":"A text that explains similarities and differences uses which organization?","options":["Comparison and contrast","Cause and effect","Chronological order","Problem and solution","Definition only"],"answer":0,"answerLetter":"A","solution":"Benzerlik ve farklılıkların açıklanması comparison and contrast düzenidir."},
-    {"id":12,"difficulty":"orta","category":"Text organization","question":"A text explaining why a forest fire happened and what it caused uses ___.","options":["cause and effect","comparison","chronological order","classification","description only"],"answer":0,"answerLetter":"A","solution":"Nedenleri ve sonuçları açıklayan metin cause and effect düzenindedir."},
-    {"id":13,"difficulty":"orta","category":"Vocabulary","question":"In ‘The scientist was meticulous; she checked every detail twice.’, meticulous most nearly means ___.","options":["very careful","careless","quick","angry","confused"],"answer":0,"answerLetter":"A","solution":"Every detail twice ifadesi meticulous kelimesinin çok dikkatli anlamını verir."},
-    {"id":14,"difficulty":"orta","category":"Vocabulary","question":"In ‘The old bridge was fragile, so heavy vehicles were forbidden.’, fragile means ___.","options":["easily broken","very strong","modern","expensive","wide"],"answer":0,"answerLetter":"A","solution":"Ağır araçların yasaklanması köprünün kolay kırılabilir olduğunu gösterir."},
-    {"id":15,"difficulty":"orta","category":"Paraphrase","question":"‘The project was postponed because of financial problems.’ has the same meaning as ___.","options":["Financial problems caused the project to be delayed.","The project was completed early.","The project made a lot of money.","Financial problems solved the project.","The project was never planned."],"answer":0,"answerLetter":"A","solution":"Postponed, delayed anlamına gelir; cümle finansal sorunların projeyi geciktirdiğini anlatır."},
-    {"id":16,"difficulty":"orta","category":"Sentence completion","question":"Although the experiment was difficult, ___.","options":["the researchers completed it successfully","the researchers gave up immediately","it was never started","no one studied it","the results were ignored"],"answer":0,"answerLetter":"A","solution":"Although zıtlık bağlacıdır; zor olmasına rağmen başarıyla tamamlanması anlamca uygundur."},
-    {"id":17,"difficulty":"orta","category":"Best title","question":"A passage describes how regular exercise improves sleep, mood and heart health. Which title is best?","options":["The Benefits of Regular Exercise","A History of Hospitals","Why People Avoid Sports","The Cost of Food","Different Sleeping Rooms"],"answer":0,"answerLetter":"A","solution":"Paragraf egzersizin çeşitli faydalarını anlattığı için en uygun başlık budur."},
-    {"id":18,"difficulty":"orta","category":"Author’s opinion","question":"Words such as ‘fortunately’ and ‘remarkable’ usually reveal the author’s ___.","options":["positive attitude","lack of opinion","confusion","negative attitude only","question"],"answer":0,"answerLetter":"A","solution":"Bu olumlu kelimeler yazarın konuya olumlu baktığını gösterir."},
-    {"id":19,"difficulty":"orta","category":"Reading strategy","question":"Before reading a long passage, looking at its title and subtitles helps the reader ___.","options":["predict the content and activate background knowledge","memorize every word","avoid understanding the topic","change the author’s opinion","find every detail immediately"],"answer":0,"answerLetter":"A","solution":"Başlık ve alt başlıklar metnin konusu hakkında tahmin yapmayı ve ön bilgileri etkinleştirmeyi sağlar."},
-    {"id":20,"difficulty":"zor","category":"Reading comprehension","question":"Which statement is the best general strategy for solving reading questions?","options":["Read the question carefully and support the answer with evidence from the text.","Choose the longest option.","Use personal opinion instead of the passage.","Ignore linking words.","Read only the first sentence."],"answer":0,"answerLetter":"A","solution":"Okuma sorularında soru kökü dikkatle okunmalı ve cevap metindeki kanıtlarla desteklenmelidir."}
+    {
+      "id": 1,
+      "question": "Honeybees communicate the location of food through a movement known as the \"waggle dance\". The angle of the dance shows the direction of the flowers in relation to the sun, while its duration indicates how far away they are. Other bees follow the dancer closely in the darkness of the hive and then fly out to find the source themselves.\n\nAccording to the passage, the length of time a bee dances ----.",
+      "options": [
+        "depends on how many bees are watching",
+        "shows the direction of the flowers",
+        "changes according to the light in the hive",
+        "tells the others about the distance to the food",
+        "reveals the type of flower it has found"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Metinde \"its duration indicates how far away they are\" denir; yani dansın süresi uzaklığı bildirir. Yönü gösteren ise dansın açısıdır."
+    },
+    {
+      "id": 2,
+      "question": "Honeybees communicate the location of food through a movement known as the \"waggle dance\". The angle of the dance shows the direction of the flowers in relation to the sun, while its duration indicates how far away they are. Other bees follow the dancer closely in the darkness of the hive and then fly out to find the source themselves.\n\nThe word \"themselves\" at the end of the passage refers to ----.",
+      "options": [
+        "the flowers near the hive",
+        "the bees that perform the dance",
+        "the bees that follow the dancer",
+        "the scientists observing the hive",
+        "the movements of the dance"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Son cümlenin öznesi \"other bees\"tir: dansçıyı izleyen arılar. \"Themselves\" onları karşılar."
+    },
+    {
+      "id": 3,
+      "question": "When the Svalbard Global Seed Vault opened in Norway in 2008, its purpose was to protect the world's crops against disasters. Built deep inside a frozen mountain, it stores duplicate samples of seeds held in gene banks around the world. In 2015, researchers made the first withdrawal to replace samples from a gene bank in Syria that had become inaccessible because of the war.\n\nIt can be understood from the passage that the seeds withdrawn in 2015 ----.",
+      "options": [
+        "were needed to make up for a collection lost to conflict",
+        "had been damaged by the cold inside the mountain",
+        "were the first ones ever placed in the vault",
+        "were sold to farmers in northern Norway",
+        "proved that the vault was no longer necessary"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Suriye'deki gen bankasına savaş nedeniyle ulaşılamadığı için örneklerin yerine yenileri konmak istenmiştir."
+    },
+    {
+      "id": 4,
+      "question": "When the Svalbard Global Seed Vault opened in Norway in 2008, its purpose was to protect the world's crops against disasters. Built deep inside a frozen mountain, it stores duplicate samples of seeds held in gene banks around the world. In 2015, researchers made the first withdrawal to replace samples from a gene bank in Syria that had become inaccessible because of the war.\n\nWhat is the passage mainly about?",
+      "options": [
+        "The effects of war on Syrian farmers",
+        "The history of agriculture in Norway",
+        "The dangers of building inside mountains",
+        "The methods of growing crops in cold climates",
+        "The purpose and use of a global seed store"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Metin tohum deposunun neden kurulduğunu, nasıl çalıştığını ve ilk kez nasıl kullanıldığını anlatır. Diğerleri ya ayrıntı ya da metinde olmayan konulardır."
+    },
+    {
+      "id": 5,
+      "question": "Many people believe that reading in dim light permanently damages the eyes. Eye specialists, however, say there is little evidence for this claim. Poor lighting makes the eyes work harder and blink less, which can lead to dryness and headaches. These effects are temporary and usually disappear after a good rest.\n\nWhich of the following is TRUE according to the passage?",
+      "options": [
+        "Reading in poor light can cause short-term discomfort.",
+        "Specialists agree that dim light harms the eyes for good.",
+        "People blink more often when the light is poor.",
+        "Headaches caused by reading never go away.",
+        "Reading at night should be avoided completely."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Metinde kuruluk ve baş ağrısı gibi geçici etkilerden söz edilir. Kalıcı zarar için yeterli kanıt olmadığı ve göz kırpmanın azaldığı belirtilir."
+    },
+    {
+      "id": 6,
+      "question": "Many people believe that reading in dim light permanently damages the eyes. Eye specialists, however, say there is little evidence for this claim. Poor lighting makes the eyes work harder and blink less, which can lead to dryness and headaches. These effects are temporary and usually disappear after a good rest.\n\nThe word \"dim\" in the passage is closest in meaning to ----.",
+      "options": [
+        "bright",
+        "natural",
+        "colourful",
+        "expensive",
+        "weak"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "\"Dim light\" loş, zayıf ışıktır. Sonraki cümledeki \"poor lighting\" ifadesi de bu anlamı destekler."
+    },
+    {
+      "id": 7,
+      "question": "Göbeklitepe, located near Şanlıurfa in southeastern Türkiye, was built more than 11,000 years ago, long before Stonehenge. Its massive T-shaped pillars are decorated with carvings of animals. What makes the site so significant is that it was constructed by people who had not yet fully adopted farming. This has led many scholars to question the belief that large monuments appeared only after settled agricultural life.\n\nAccording to the passage, Göbeklitepe is important because it ----.",
+      "options": [
+        "proves that farming began in southeastern Türkiye",
+        "was built by the same people who built Stonehenge",
+        "challenges a common view about when monuments first appeared",
+        "contains the oldest animal bones ever discovered",
+        "shows that early people did not create any art"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Anıtların ancak yerleşik tarım yaşamından sonra ortaya çıktığı görüşünü sorgulatmıştır. Diğer seçenekler metinde yer almaz ya da metinle çelişir."
+    },
+    {
+      "id": 8,
+      "question": "Regular walking is one of the simplest ways to stay healthy. It strengthens the heart and helps control weight. ----. Even a short walk in a park can reduce stress and improve a person's mood. For this reason, many doctors recommend it to patients suffering from anxiety.\n\nWhich of the following best completes the paragraph?",
+      "options": [
+        "Its benefits, however, are not only physical",
+        "However, walking alone at night can be risky",
+        "Running shoes are generally more expensive",
+        "Most people prefer driving to their workplace",
+        "Swimming, on the other hand, requires a pool"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Boşluktan önce bedensel, sonra ruhsal yararlar anlatılır. Bu geçişi yararların yalnızca bedensel olmadığını söyleyen cümle sağlar."
+    },
+    {
+      "id": 9,
+      "question": "(I) Octopuses are among the most intelligent animals without a backbone. (II) They can open jars, find their way through mazes and even recognise individual people. (III) In some countries, octopus is considered a delicious dish. (IV) They have also been observed using coconut shells as shelter. (V) Such behaviour suggests that they are able to plan ahead.\n\nWhich sentence does not fit in with the flow of the paragraph?",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Parça ahtapotların zekâsını anlatır. III. cümle ise onların yemek olarak tüketilmesine geçerek akışı bozar."
+    },
+    {
+      "id": 10,
+      "question": "(I) The first public railway to use steam engines opened in England in 1825. (II) Trains soon made it possible to transport goods faster and more cheaply. (III) Cities located on railway lines grew rapidly. (IV) Railways also changed daily life by encouraging the use of a standard time. (V) Today, many people collect model trains as a hobby.\n\nWhich sentence does not fit in with the flow of the paragraph?",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "I-IV. cümleler demir yollarının gelişimini ve toplumsal etkilerini anlatır. V. cümledeki model tren hobisi konunun dışındadır."
+    },
+    {
+      "id": 11,
+      "question": "Emre: I've been offered a job in Berlin, but I'm not sure whether I should accept it.\nSelin: ----\nEmre: The salary is great, but I would have to leave my family and friends behind.\nSelin: You could still visit them often. It's only a three-hour flight.\n\nWhich of the following best completes the dialogue?",
+      "options": [
+        "When did you come back from Berlin?",
+        "What is making you hesitate?",
+        "How long have you worked there?",
+        "Did they offer the job to someone else?",
+        "Have you ever been on a plane before?"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Emre'nin yanıtında kararsızlığının nedeni (ailesinden ayrılmak) açıklanır. Bu yanıtı doğuran soru, onu neyin duraksattığıdır."
+    },
+    {
+      "id": 12,
+      "question": "Tom: I'm thinking of buying a second-hand laptop online.\nLisa: Be careful. My brother did that last month, and it stopped working after two days.\nTom: ----\nLisa: No, the seller refused and closed his account.\n\nWhich of the following best completes the dialogue?",
+      "options": [
+        "Has he recommended the website to you?",
+        "How much did he pay for the laptop?",
+        "Why did he need a new computer?",
+        "Is he still using the same laptop?",
+        "Did he manage to get his money back?"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Lisa \"Hayır, satıcı kabul etmedi ve hesabını kapattı.\" der. Bu yanıt, paranın geri alınıp alınmadığını soran bir soruya uygundur."
+    },
+    {
+      "id": 13,
+      "question": "Your friend has worked very hard for a competition but has not won any prize. You want to comfort them and encourage them to try again.\n\nWhat would you say to your friend?",
+      "options": [
+        "I told you that the other competitors were much better than you.",
+        "You should have started preparing much earlier than you did.",
+        "It was obvious from the beginning that you weren't going to win.",
+        "I know you're disappointed, but what you learned will help you next time.",
+        "Maybe competitions like this are simply not suitable for you."
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Hem duygusunu anlayıp teselli eden hem de yeniden denemeye yüreklendiren tek seçenek budur. Diğerleri eleştirir ya da cesaret kırar."
+    },
+    {
+      "id": 14,
+      "question": "A colleague invites you to dinner on Friday, but you have already made other plans. You want to refuse politely and suggest another time.\n\nWhat would you say to your colleague?",
+      "options": [
+        "Friday sounds perfect. What time should I be there?",
+        "I'd love to, but I'm busy on Friday. How about next week instead?",
+        "I don't usually enjoy eating out with people from work.",
+        "You should have asked me before making such a plan.",
+        "I can't come, and I don't think I'll ever have time."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Durumda iki amaç vardır: nazikçe reddetmek ve başka bir zaman önermek. İkisini birlikte yerine getiren tek seçenek budur."
+    },
+    {
+      "id": 15,
+      "question": "\"Hardly any of the passengers realised that the flight had been delayed.\"\n\nWhich of the following is closest in meaning to the sentence above?",
+      "options": [
+        "Most of the passengers knew that the flight had been delayed.",
+        "Almost none of the passengers were aware of the flight delay.",
+        "None of the passengers had been told about the delay.",
+        "Some passengers complained because the flight was delayed.",
+        "The passengers found it hard to accept the flight delay."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "\"Hardly any\" neredeyse hiç demektir; \"almost none\" bu miktarı korur. \"None\" ise hiçbiri demektir ve anlamı değiştirir."
+    },
+    {
+      "id": 16,
+      "question": "\"Had it not been for the quick response of the firefighters, the whole forest would have burned down.\"\n\nWhich of the following is closest in meaning to the sentence above?",
+      "options": [
+        "The whole forest burned down although the firefighters responded quickly.",
+        "The firefighters would have saved the forest if they had arrived earlier.",
+        "The forest was saved from total destruction because the firefighters acted quickly.",
+        "The firefighters responded quickly, but they could not stop the fire at all.",
+        "The forest might burn down unless the firefighters respond quickly."
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Cümle gerçekleşmemiş bir sonucu anlatır: İtfaiyecilerin hızlı davranması sayesinde ormanın tamamı yanmamıştır."
+    },
+    {
+      "id": 17,
+      "question": "\"Bilim insanları, bu yöntemin gelecekte kanserin erken teşhisinde kullanılabileceğini düşünüyor.\"\n\nAşağıdakilerden hangisi bu cümlenin İngilizce çevirisidir?",
+      "options": [
+        "Scientists thought that this method had been used in the early diagnosis of cancer.",
+        "Scientists think that this method may be used in the early diagnosis of cancer in the future.",
+        "Scientists think that this method must be used in the early treatment of cancer in the future.",
+        "This method, scientists think, is already being used in the early diagnosis of cancer.",
+        "Scientists think that cancer may be prevented in the future by using this method."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "\"Kullanılabileceğini\" gelecekteki olasılıktır: may be used. \"Erken teşhis\" early diagnosis'tir; treatment tedavi, prevent önlemek demektir."
+    },
+    {
+      "id": 18,
+      "question": "\"Although renewable energy sources are becoming cheaper, many countries still depend on coal to meet their electricity needs.\"\n\nAşağıdakilerden hangisi bu cümlenin Türkçe çevirisidir?",
+      "options": [
+        "Yenilenebilir enerji kaynakları ucuzluyor olsa da birçok ülke elektrik ihtiyacını karşılamak için hâlâ kömüre bağımlıdır.",
+        "Yenilenebilir enerji kaynakları ucuzladığı için birçok ülke elektrik ihtiyacını artık kömürle karşılamamaktadır.",
+        "Yenilenebilir enerji ucuz olsa da bazı ülkeler elektrik üretmek için kömür kullanmayı tercih etmektedir.",
+        "Birçok ülke, kömüre bağımlı olmamak için daha ucuz olan yenilenebilir enerji kaynaklarına yönelmektedir.",
+        "Yenilenebilir enerji kaynakları ucuzlarsa birçok ülkenin elektrik için kömüre bağımlılığı sona erecektir."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Although karşıtlık, \"are becoming cheaper\" ucuzlamakta olma, \"still depend on\" hâlâ bağımlı olma anlamı taşır. Bunların tümünü koruyan tek çeviri budur."
+    },
+    {
+      "id": 19,
+      "question": "The new advertising campaign was so successful that the company had to ---- extra staff to deal with the growing number of orders.",
+      "options": [
+        "dismiss",
+        "avoid",
+        "ignore",
+        "hire",
+        "replace"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Sipariş arttığı için ek personel \"işe almak\" gerekir: hire. Dismiss işten çıkarmak demektir."
+    },
+    {
+      "id": 20,
+      "question": "Scientists are trying to develop crops that are ---- to drought so that farmers can grow them in dry regions.",
+      "options": [
+        "harmful",
+        "similar",
+        "grateful",
+        "resistant",
+        "responsible"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "\"Resistant to\" -e dayanıklı demektir. Kurak bölgelerde yetişecek ürünün kuraklığa dayanıklı olması gerekir."
+    }
   ]
 }

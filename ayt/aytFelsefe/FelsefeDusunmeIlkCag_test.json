@@ -6,25 +6,285 @@
   "questionCount": 20,
   "version": 1,
   "questions": [
-    {"id":1,"difficulty":"orta","category":"Felsefi düşünce","question":"Felsefi düşüncenin temel özelliklerinden biri aşağıdakilerden hangisidir?","options":["Sorgulayıcı ve eleştirel olması","Dogmaları olduğu gibi kabul etmesi","Kanıt aramaması","Sadece duyulara dayanması","Kişisel çıkara yönelmesi"],"answer":0,"answerLetter":"A","solution":"Felsefe, mevcut bilgileri sorgular, gerekçelendirir ve eleştirel bir tutumla değerlendirir."},
-    {"id":2,"difficulty":"orta","category":"Felsefi soru","question":"Aşağıdakilerden hangisi felsefi soruya örnektir?","options":["Adalet nedir?","Bugün hava kaç derece?","Bu kitap kaç sayfa?","Saat kaçta geldin?","Su kaç derecede kaynar?"],"answer":0,"answerLetter":"A","solution":"‘Adalet nedir?’ sorusu kavramsal, genel ve temellendirme gerektiren bir felsefi sorudur."},
-    {"id":3,"difficulty":"orta","category":"Felsefe ve bilim","question":"Felsefe ile bilimi birbirinden ayıran temel özelliklerden biri aşağıdakilerden hangisidir?","options":["Felsefenin kavramları ve ilkeleri bütüncül biçimde sorgulaması","Bilimin hiçbir yöntem kullanmaması","Felsefenin yalnızca deney yapması","Bilimin değer sorunlarını tamamen çözmesi","İkisinin de soru sormaması"],"answer":0,"answerLetter":"A","solution":"Bilim belirli alanlarda yöntemli araştırma yaparken felsefe bilgi, varlık ve değer sorunlarını daha genel ve bütüncül biçimde sorgular."},
-    {"id":4,"difficulty":"orta","category":"Felsefe ve mitoloji","question":"Felsefi düşüncenin mitolojik düşünceden ayrıldığı temel nokta hangisidir?","options":["Akla ve gerekçeye dayalı açıklamalar yapması","Doğa olaylarını tanrısal öykülerle açıklaması","Sorgulamayı reddetmesi","Geleneği tek ölçüt kabul etmesi","Kişileştirmeye dayanması"],"answer":0,"answerLetter":"A","solution":"Felsefe, mitolojik anlatıların yerine akla dayalı, sorgulanabilir ve gerekçeli açıklamalar getirmeye çalışır."},
-    {"id":5,"difficulty":"orta","category":"İlk Çağ felsefesi","question":"İlk Çağ felsefesinin başlangıç noktası kabul edilen medeniyet aşağıdakilerden hangisidir?","options":["Antik Yunan","Roma İmparatorluğu","Orta Çağ Avrupa’sı","Modern İngiltere","Yeni Çağ Fransa’sı"],"answer":0,"answerLetter":"A","solution":"Batı felsefesinin sistemli başlangıcı Antik Yunan’da ortaya çıkmıştır."},
-    {"id":6,"difficulty":"orta","category":"Arkhe","question":"İlk Çağ filozoflarının ‘arkhe’ sorusuyla araştırdığı şey nedir?","options":["Varlığın temelindeki ilk ilke veya madde","En iyi devlet biçimi","Ahlaki yasa","Bilginin sınırları","Sanatın amacı"],"answer":0,"answerLetter":"A","solution":"Arkhe, varlığın temelinde bulunan ilk maddeyi veya ilk ilkeyi ifade eder."},
-    {"id":7,"difficulty":"orta","category":"Milet Okulu","question":"‘Her şeyin temeli sudur.’ görüşü aşağıdaki filozoflardan hangisine aittir?","options":["Thales","Anaksimandros","Anaksimenes","Herakleitos","Demokritos"],"answer":0,"answerLetter":"A","solution":"Thales, arkheyi su olarak kabul etmiştir."},
-    {"id":8,"difficulty":"orta","category":"Milet Okulu","question":"Anaksimandros’a göre arkhe aşağıdakilerden hangisidir?","options":["Apeiron","Su","Hava","Ateş","Atom"],"answer":0,"answerLetter":"A","solution":"Anaksimandros, varlığın temelini belirli olmayan sınırsız ilke olan apeironla açıklamıştır."},
-    {"id":9,"difficulty":"orta","category":"Değişim","question":"‘Aynı ırmağa iki kez girilemez.’ sözü aşağıdaki filozoflardan hangisinin değişim anlayışını yansıtır?","options":["Herakleitos","Parmenides","Sokrates","Platon","Epikuros"],"answer":0,"answerLetter":"A","solution":"Herakleitos’a göre evrende sürekli değişim vardır; bu düşünce panta rhei sözüyle ifade edilir."},
-    {"id":10,"difficulty":"orta","category":"Değişim","question":"Parmenides’in varlık anlayışı aşağıdakilerden hangisidir?","options":["Varlık birdir, değişmez ve bölünmez","Her şey sürekli değişir","Varlık atomlardan oluşur","Varlık duyulardan ibarettir","Hiçbir şey bilinemez"],"answer":0,"answerLetter":"A","solution":"Parmenides gerçek varlığın bir, sürekli ve değişmez olduğunu; değişimin görünüş olduğunu savunur."},
-    {"id":11,"difficulty":"orta","category":"Atomculuk","question":"Varlığın bölünemeyen atomlardan ve boşluktan oluştuğunu savunan filozof aşağıdakilerden hangisidir?","options":["Demokritos","Sokrates","Platon","Aristoteles","Protagoras"],"answer":0,"answerLetter":"A","solution":"Demokritos, varlığı atomlar ve boşlukla açıklayan atomcu görüşün önemli temsilcisidir."},
-    {"id":12,"difficulty":"orta","category":"Sofistler","question":"‘İnsan her şeyin ölçüsüdür.’ sözü aşağıdaki filozoflardan hangisine aittir?","options":["Protagoras","Gorgias","Sokrates","Pythagoras","Zenon"],"answer":0,"answerLetter":"A","solution":"Protagoras, doğruların kişiye göre değişebileceğini insanı ölçüt alarak açıklamıştır."},
-    {"id":13,"difficulty":"orta","category":"Sokrates","question":"Sokrates’in felsefi yöntemlerinden biri olan maiotik aşağıdakilerden hangisini ifade eder?","options":["Sorularla kişinin doğru bilgiyi kendisinin bulmasına yardım etmek","Doğayı matematikle açıklamak","Devlet yönetimini sınıflandırmak","Duyulara güvenmemek","Atomları araştırmak"],"answer":0,"answerLetter":"A","solution":"Maiotik, soru-cevap yoluyla kişinin zihnindeki bilgiyi ortaya çıkarmasına yardımcı olma yöntemidir."},
-    {"id":14,"difficulty":"orta","category":"Sokrates","question":"Sokrates’in ahlak anlayışına göre aşağıdakilerden hangisi doğrudur?","options":["Bilgi erdemdir","Haz en yüce değerdir","Güç haklılığın ölçüsüdür","Doğru bilgi imkânsızdır","Ahlak göreceli değildir"],"answer":0,"answerLetter":"A","solution":"Sokrates’e göre kişi iyinin bilgisine sahip olursa doğru davranır; bu nedenle bilgi erdemle ilişkilidir."},
-    {"id":15,"difficulty":"orta","category":"Platon","question":"Platon’un felsefesinde gerçek varlıklar aşağıdakilerden hangisidir?","options":["İdealar","Duyusal nesneler","Atomlar","Tanrısal güçler","Toplumsal kurumlar"],"answer":0,"answerLetter":"A","solution":"Platon’a göre değişmeyen ve gerçek varlıklar idealar dünyasındadır; duyusal varlıklar onların gölgeleridir."},
-    {"id":16,"difficulty":"orta","category":"Platon","question":"Platon’un mağara alegorisinde mağaradaki gölgeler neyi temsil eder?","options":["Duyular dünyasındaki görünüşleri","İdeaların gerçekliğini","Bilimsel kesinliği","Ahlaki erdemleri","Mutlak bilgiyi"],"answer":0,"answerLetter":"A","solution":"Mağaradaki gölgeler, insanların duyular yoluyla edindiği eksik ve görünüşe dayalı bilgiyi simgeler."},
-    {"id":17,"difficulty":"orta","category":"Aristoteles","question":"Aristoteles’e göre erdemli davranış hangi ilkeye dayanır?","options":["Aşırılıklardan kaçınarak orta yolu bulmaya","Her durumda aşırı davranmaya","Haz peşinde koşmaya","Bilgiyi reddetmeye","Toplumu terk etmeye"],"answer":0,"answerLetter":"A","solution":"Aristoteles’in altın orta anlayışına göre erdem, aşırılıklar arasındaki uygun orta noktadır."},
-    {"id":18,"difficulty":"orta","category":"Aristoteles","question":"Aristoteles’in dört neden öğretisinde bir varlığın neden yapıldığını açıklayan neden hangisidir?","options":["Maddi neden","Formel neden","Fail neden","Ereksel neden","Mantıksal neden"],"answer":0,"answerLetter":"A","solution":"Bir şeyin yapıldığı maddeyi açıklayan neden maddi nedendir."},
-    {"id":19,"difficulty":"orta","category":"Helenistik felsefe","question":"Stoacılığa göre mutlu olmak isteyen insan ne yapmalıdır?","options":["Doğaya ve akla uygun yaşamalıdır","Bütün duygularını sınırsızca izlemelidir","Toplumdan kopmalıdır","Zenginliği amaç edinmelidir","Bilgiyi reddetmelidir"],"answer":0,"answerLetter":"A","solution":"Stoacılar, insanın akla ve doğaya uygun yaşayarak tutkularını denetlemesini mutluluğun yolu sayar."},
-    {"id":20,"difficulty":"zor","category":"İlk Çağ felsefesi","question":"Aşağıdaki eşleştirmelerden hangisi yanlıştır?","options":["Thales – Su arkhedir","Herakleitos – Değişim","Demokritos – Atomculuk","Platon – İdealar","Aristoteles – İdeaların ayrı bir dünyada bulunduğu görüşü"],"answer":4,"answerLetter":"E","solution":"İdeaların ayrı bir dünyada bulunduğu görüş Platon’a aittir. Aristoteles, bu görüşü eleştirmiş ve formu nesnelerden ayrı kabul etmemiştir."}
+    {
+      "id": 1,
+      "question": "Sümer, Mısır ve Hint uygarlıklarında ahlak, evren ve ölüm üzerine zengin düşünceler geliştirilmiş; ancak bu düşünceler çoğunlukla dinî inanç ve geleneğin otoritesine dayandırılmıştır. İyonya'da ise düşünürler görüşlerini gerekçelendirmiş, birbirlerinin görüşlerini tartışmıştır.\n\nBu parçaya göre İyonya'daki düşünceyi öncekilerden ayıran özellik aşağıdakilerden hangisidir?",
+      "options": [
+        "Evren konusunu ele alması",
+        "Akla ve eleştiriye dayanması",
+        "Ahlaki öğütler vermesi",
+        "Yazıyla aktarılması",
+        "Pratik yarar gözetmesi"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Evren ve ahlak konuları her iki gelenekte de vardır. Parçada fark, görüşlerin gelenekle değil gerekçe ve tartışmayla desteklenmesidir."
+    },
+    {
+      "id": 2,
+      "question": "Milet'te üç kuşak boyunca aynı soruya farklı yanıtlar verilmiştir: Thales evrenin ana maddesinin su olduğunu, öğrencisi Anaksimandros sınırsız ve belirsiz olan apeiron olduğunu, onun öğrencisi Anaksimenes ise hava olduğunu söylemiştir.\n\nBu filozofların ortak yanı aşağıdakilerden hangisidir?",
+      "options": [
+        "Değişimin olanaksızlığını savunmak",
+        "Duyu verilerini tümüyle reddetmek",
+        "Evreni bir amaçla temellendirmek",
+        "İnsanı araştırmanın odağına almak",
+        "Çokluğu tek bir ilkeyle açıklamak"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Üçü de varlıktaki çeşitliliği tek bir arkheye dayandırır. İlkeleri farklı, soruları ve bir ilkede birleştirme çabaları ortaktır."
+    },
+    {
+      "id": 3,
+      "question": "Anaksimandros'a göre su, ateş gibi belirli bir madde her şeyin kaynağı olamaz. Çünkü bu maddelerin her birinin bir karşıtı vardır; bunlardan biri sınırsız olsaydı karşıtını çoktan yok etmiş olurdu.\n\nAnaksimandros bu gerekçeyle arkhenin aşağıdakilerden hangisi olması gerektiği sonucuna varmıştır?",
+      "options": [
+        "En ağır ve en katı olan",
+        "Duyularla algılanabilen",
+        "Karşıtı en güçlü olan",
+        "Niteliği belirlenmemiş olan",
+        "Yalnızca canlılarda bulunan"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Belirli bir niteliği olan maddenin karşıtı vardır. Bu yüzden arkhe belirsiz ve sınırsız olmalıdır; Anaksimandros buna apeiron der."
+    },
+    {
+      "id": 4,
+      "question": "Pythagorasçılar, telli çalgılarda tel uzunlukları arasındaki basit oranların uyumlu sesler verdiğini fark etmişlerdir. Buradan yola çıkarak gök cisimlerinin hareketlerinde de benzer bir uyum bulunduğunu ileri sürmüşlerdir.\n\nBuna göre Pythagorasçılar evrenin temeline aşağıdakilerden hangisini koyar?",
+      "options": [
+        "Ateşi",
+        "Atomu",
+        "Sevgiyi",
+        "Sayıyı",
+        "Apeironu"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Pythagorasçılar evrendeki düzen ve uyumun sayısal oranlarla açıklanabileceğini, varlığın ilkesinin sayı olduğunu savunur."
+    },
+    {
+      "id": 5,
+      "question": "Empedokles'e göre toprak, su, hava ve ateş yok olmaz; başka bir şeye de dönüşmez. Varlıklar bu dört ögenin farklı oranlarda birleşmesiyle oluşur, ayrılmasıyla dağılır.\n\nBu görüşle ilgili,\nI. Varlığın birden çok ilkesi vardır.\nII. Oluş ve yok oluş, karışma ve ayrılmadır.\nIII. Ögeler zamanla birbirine dönüşür.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Dört öge kabul edildiğinden görüş çokçudur. Oluş, ögelerin birleşmesi ve ayrılmasıdır. Ögelerin başka bir şeye dönüşmediği açıkça söylendiği için III yanlıştır."
+    },
+    {
+      "id": 6,
+      "question": "Elealı Zenon'a göre hızlı koşan Akhilleus, önünden başlayan kaplumbağaya hiçbir zaman yetişemez. Çünkü Akhilleus onun bulunduğu noktaya her vardığında kaplumbağa biraz daha ilerlemiş olacaktır.\n\nZenon bu paradoksla hocası Parmenides'in hangi görüşünü desteklemek istemiştir?",
+      "options": [
+        "Evrenin atomlardan oluştuğunu",
+        "Hareketin bir yanılsama olduğunu",
+        "Duyuların güvenilir olduğunu",
+        "Varlığın sürekli aktığını",
+        "Sayıların varlığın özü olduğunu"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Parmenides değişim ve hareketi duyuların yanılgısı sayar. Zenon da hareketin varlığını kabul etmenin mantıksal güçlüklere yol açtığını göstermeye çalışır."
+    },
+    {
+      "id": 7,
+      "question": "Herakleitos'a göre yay ile telin karşıt yönlerdeki gerilimi olmasa yay ok atamaz. Evrende de sıcak ile soğuk, gece ile gündüz arasındaki gerilim, düzeni bozan değil, onu kuran şeydir.\n\nBu parçada Herakleitos'un vurguladığı düşünce aşağıdakilerden hangisidir?",
+      "options": [
+        "Karşıtlardan birinin sonunda yok olacağı",
+        "Evrende rastlantının egemen olduğu",
+        "Uyumun karşıtların birliğinden doğduğu",
+        "Gerçek varlığın hiç değişmediği",
+        "Doğanın insan için yaratıldığı"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Yay örneğinde işleyen düzeni sağlayan, karşıt kuvvetlerin gerilimidir. Herakleitos evrendeki uyumu karşıtların birliğiyle açıklar."
+    },
+    {
+      "id": 8,
+      "question": "Sofistler, demokrasinin geliştiği Atina'da yurttaşlara ücret karşılığında söz söyleme ve tartışma sanatını öğretmişlerdir. Mahkemede ve mecliste başarılı olmak isteyen gençler bu derslere büyük ilgi göstermiştir.\n\nBuna göre sofistlerin yaygınlaşmasında aşağıdakilerden hangisi daha çok etkili olmuştur?",
+      "options": [
+        "Siyasal yaşamın ikna becerisini gerektirmesi",
+        "Doğa olaylarının açıklanamaması",
+        "Mutlak doğruya ulaşma isteği",
+        "Dinî kurumların eğitimi yönetmesi",
+        "Tarımsal üretimin artması"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Parçada mahkeme ve mecliste başarılı olma isteği vurgulanır. Yurttaşların söz söyleyerek karar aldığı düzen, hitabet eğitimine ihtiyaç doğurmuştur."
+    },
+    {
+      "id": 9,
+      "question": "Sokrates bir komutana cesaretin ne olduğunu sorar. Komutan savaş meydanında kaçmamak gibi örnekler verir. Sokrates, tek tek örnekleri değil, bütün cesaret örneklerinde ortak olanı öğrenmek istediğini söyler.\n\nSokrates'in bu tutumu aşağıdakilerden hangisini amaçladığını gösterir?",
+      "options": [
+        "Ahlakın kişiye göre değiştiğini göstermeyi",
+        "Komutanın bilgisini övmeyi",
+        "Örnekleri çoğaltarak ikna etmeyi",
+        "Kavramın genel tanımına ulaşmayı",
+        "Doğa yasalarını açıklamayı"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Sokrates tek tek örneklerle yetinmez; hepsinde ortak olan özü, yani kavramın herkes için geçerli tanımını arar."
+    },
+    {
+      "id": 10,
+      "question": "Sofist: \"Bir davranış, onu yapanın toplumu onaylıyorsa iyidir; başka bir toplum onu kötü bulabilir.\"\nSokrates: \"O hâlde iyinin ne olduğunu değil, yalnızca neyin onaylandığını söylemiş oluyorsun.\"\n\nBu konuşmada tarafların ayrıldığı nokta aşağıdakilerden hangisidir?",
+      "options": [
+        "Toplumların farklı kuralları olup olmadığı",
+        "Ahlakın tartışılıp tartışılamayacağı",
+        "Evrensel ahlaki değerlerin olup olmadığı",
+        "Erdemin öğretilip öğretilemeyeceği",
+        "İnsanın özgür olup olmadığı"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Sofist iyiyi toplumun onayına bağlar. Sokrates ise onaydan bağımsız, herkes için geçerli bir iyi olduğunu düşünür. Kuralların farklı olabileceğini ikisi de bilir."
+    },
+    {
+      "id": 11,
+      "question": "Platon'un mağara benzetmesinde zincirli insanlar duvardaki gölgeleri gerçek sanır. İçlerinden biri kurtulup dışarı çıkar, önce ışıktan gözleri kamaşır, sonra asıl varlıkları görür. Geri dönüp anlattığında ise ötekiler ona inanmaz.\n\nBenzetmede dışarı çıkan kişi aşağıdakilerden hangisini temsil eder?",
+      "options": [
+        "Duyularına güvenen sıradan insanı",
+        "Bilginin olanaksız olduğunu savunan şüpheciyi",
+        "Akılla ideaların bilgisine yükselen filozofu",
+        "Halkı sözleriyle etkileyen sofisti",
+        "Doğanın ana maddesini arayan bilgini"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Gölgeler duyulur nesneleri, dışarıdaki varlıklar ideaları simgeler. Dışarı çıkan kişi, sanıdan gerçek bilgiye yükselen filozoftur."
+    },
+    {
+      "id": 12,
+      "question": "Platon'a göre çizdiğimiz hiçbir daire kusursuz değildir; yine de \"daire\"nin ne olduğunu biliriz ve çizimleri buna göre değerlendiririz.\n\nPlaton bu örnekle aşağıdakilerden hangisini temellendirmek ister?",
+      "options": [
+        "Geometrinin yalnızca çizimle öğrenilebileceğini",
+        "Bilginin deney sayısı arttıkça kesinleştiğini",
+        "Dairenin insanların uzlaşısıyla tanımlandığını",
+        "Kusurlu nesnelerin hiçbir varlığı olmadığını",
+        "Duyulur nesnelerin üstünde değişmez ölçülerin bulunduğunu"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Kusurlu çizimleri değerlendirebilmemiz, zihnimizde kusursuz bir ölçü bulunduğunu gösterir. Platon bu ölçüyü daire ideası olarak görür."
+    },
+    {
+      "id": 13,
+      "question": "Bir heykelin mermerden yapılmış olması I. nedeni, heykeltıraşın onu yontması II. nedeni, bir kahramanı anmak için yapılmış olması ise III. nedeni gösterir.\n\nAristoteles'in dört neden öğretisine göre I, II ve III sırasıyla aşağıdakilerden hangisidir?",
+      "options": [
+        "Formel - Maddi - Fail",
+        "Maddi - Fail - Ereksel",
+        "Maddi - Formel - Fail",
+        "Fail - Ereksel - Maddi",
+        "Ereksel - Fail - Formel"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Mermer nesnenin yapıldığı madde (maddi), heykeltıraş değişimi başlatan (fail), anma amacı ise yapılış ereğidir (ereksel). Heykelin biçimi formel nedendir."
+    },
+    {
+      "id": 14,
+      "question": "Aristoteles'e göre bir meşe palamudu henüz meşe ağacı değildir; ancak ağaç olma olanağını içinde taşır. Uygun koşullarda bu olanak gerçekleşir.\n\nBu örnekte Aristoteles değişimi aşağıdakilerden hangisiyle açıklar?",
+      "options": [
+        "İdeaların nesnelere yansımasıyla",
+        "Atomların boşlukta çarpışmasıyla",
+        "Duyuların insanı yanıltmasıyla",
+        "Karşıtların birbirini yok etmesiyle",
+        "Gizil olanın edimsel hâle geçmesiyle"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Aristoteles'e göre değişim, varlıkta olanak hâlinde (potansiyel) bulunanın gerçeklik (aktüel) kazanmasıdır. Palamut gizil, ağaç edimsel durumdur."
+    },
+    {
+      "id": 15,
+      "question": "I. İdealar, nesnelerden ayrı bir evrende bulunur.\nII. Öz, nesnenin kendi içindedir ve ondan ayrı var olamaz.\n\nBu görüşleri savunan filozoflar sırasıyla aşağıdakilerin hangisinde verilmiştir?",
+      "options": [
+        "Aristoteles - Platon",
+        "Platon - Aristoteles",
+        "Sokrates - Protagoras",
+        "Platon - Parmenides",
+        "Demokritos - Aristoteles"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Platon ideaları duyulur evrenin dışında görür. Aristoteles ise formu (özü) maddeyle birlikte nesnenin kendisinde bulur."
+    },
+    {
+      "id": 16,
+      "question": "Epiktetos: \"İnsanları rahatsız eden, olayların kendisi değil, onlar hakkındaki yargılarıdır. Elinde olmayana üzülme; elinde olana, yani tutumuna özen göster.\"\n\nBu sözler aşağıdaki okullardan hangisinin ahlak anlayışını yansıtır?",
+      "options": [
+        "Stoacılık",
+        "Kinikler",
+        "Epikürosçuluk",
+        "Sofizm",
+        "Kuşkuculuk"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Elimizde olanla olmayanı ayırmak ve elimizde olmayanı dinginlikle karşılamak Stoacı ahlakın temelidir. Epiktetos, Roma dönemi Stoacılarındandır."
+    },
+    {
+      "id": 17,
+      "question": "Büyük İskender, Sinoplu Diogenes'e bir dileği olup olmadığını sorar. Diogenes, \"Gölge etme, başka ihsan istemem.\" der. Diogenes yaşamı boyunca mal, ün ve toplumsal gösterişten uzak durmuştur.\n\nBu tutum Kiniklerin mutluluğu aşağıdakilerden hangisinde aradığını gösterir?",
+      "options": [
+        "Güçlü kişilerin dostluğunda",
+        "Bedensel hazları çoğaltmada",
+        "Devlet yönetimine katılmada",
+        "Kesin bilgiye ulaşmada",
+        "İhtiyaçlardan bağımsız olmada"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Kinikler mutluluğu insanın kendine yetmesinde, servet, ün ve gereksiz ihtiyaçlardan bağımsız olmasında bulur."
+    },
+    {
+      "id": 18,
+      "question": "Epiküros: \"Ölüm bizi ilgilendirmez; biz varken ölüm yoktur, ölüm geldiğinde ise biz yokuz.\"\n\nEpiküros'un bu sözle ulaşmak istediği amaç aşağıdakilerden hangisidir?",
+      "options": [
+        "Ruhu korkudan kurtarıp dinginliğe kavuşturmak",
+        "Ruhun ölümsüz olduğunu kanıtlamak",
+        "İnsanı dünya işlerinden uzaklaştırmak",
+        "Aşırı bedensel hazları haklı göstermek",
+        "Ölümden sonraki yaşama hazırlamak"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Epiküros'a göre mutluluk, bedensel acıdan ve ruhsal sıkıntıdan uzak olmaktır. Ölüm korkusunun yersiz olduğunu göstererek ruh dinginliğini (ataraksia) amaçlar."
+    },
+    {
+      "id": 19,
+      "question": "Bir öğrenci, \"Platon'un adaletle ilgili soruları yaklaşık 2400 yıl sonra hâlâ tartışılıyor. Oysa o dönemin gök bilimi kuramları bugün yalnızca bilim tarihinin konusu.\" demiştir.\n\nÖğrencinin sözü felsefenin hangi özelliğini belirtir?",
+      "options": [
+        "Konularının deneyle sınanabilmesini",
+        "Her soruya kesin yanıt vermesini",
+        "Yalnızca uzmanlarca anlaşılmasını",
+        "Eski görüşlerin yenileriyle geçersizleşmemesini",
+        "Günlük yaşamla ilgisinin olmamasını"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Bilimde yeni kuram eskisinin yerini alabilir. Felsefede ise eski sorular ve görüşler değerini korur, yenileriyle birlikte tartışılmaya devam eder."
+    },
+    {
+      "id": 20,
+      "question": "Demokritos'a göre \"Tatlı, acı, sıcak, soğuk yalnızca bizim algımıza göredir; gerçekte var olan, atomlar ve boşluktur.\"\n\nBu sözden aşağıdakilerden hangisi çıkarılabilir?",
+      "options": [
+        "Duyusal nitelikler nesnenin kendisine ait değildir.",
+        "Atomlar tat ve sıcaklık bakımından farklıdır.",
+        "Evrende boş olan hiçbir yer bulunmaz.",
+        "Varlığın temelinde düşünce vardır.",
+        "Nesneler duyularımıza nasıl görünüyorsa öyledir."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Demokritos tat ve sıcaklık gibi niteliklerin algılayana bağlı olduğunu, gerçekte yalnızca atomlar ile boşluğun bulunduğunu söyler."
+    }
   ]
 }

@@ -6,25 +6,285 @@
   "questionCount": 20,
   "version": 1,
   "questions": [
-    {"id":1,"difficulty":"orta","category":"Örnek şahsiyet","question":"Hz. Muhammed’in güvenilirliği sebebiyle Mekkeliler tarafından verilen lakap aşağıdakilerden hangisidir?","options":["el-Emin","el-Faruk","Zinnureyn","Sıddık","Seyfullah"],"answer":0,"answerLetter":"A","solution":"Hz. Muhammed, güvenilirliği sebebiyle Mekkeliler tarafından el-Emin olarak anılmıştır."},
-    {"id":2,"difficulty":"orta","category":"Güzel ahlak","question":"Hz. Muhammed’in güzel ahlakı aşağıdakilerden hangisiyle en doğru ifade edilir?","options":["Doğruluk, adalet ve merhamet","Baskı ve zorbalık","Ayrımcılık ve kibir","İsraf ve bencillik","Sadece maddi başarı"],"answer":0,"answerLetter":"A","solution":"Hz. Muhammed’in örnek ahlakında doğruluk, adalet, merhamet, sabır ve affedicilik öne çıkar."},
-    {"id":3,"difficulty":"orta","category":"Sünnet","question":"Hz. Muhammed’in söz, davranış ve onaylarının bütünü aşağıdakilerden hangisidir?","options":["Sünnet","İcma","Kıyas","İcaz","Fetva"],"answer":0,"answerLetter":"A","solution":"Hz. Muhammed’in sözleri, uygulamaları ve onayları sünnet olarak adlandırılır."},
-    {"id":4,"difficulty":"orta","category":"Hadis","question":"Hz. Muhammed’in sözlerini, davranışlarını ve onaylarını aktaran rivayetlere ne ad verilir?","options":["Hadis","Ayet","Sure","Fıkıh","Kelam"],"answer":0,"answerLetter":"A","solution":"Hz. Peygamberin söz, fiil ve takrirlerini aktaran rivayetler hadistir."},
-    {"id":5,"difficulty":"orta","category":"Adalet","question":"Hz. Muhammed’in insanlar arasında hüküm verirken gözettiği temel ilke aşağıdakilerden hangisidir?","options":["Adalet","Ayrımcılık","Soy üstünlüğü","Zenginlik","Güç"],"answer":0,"answerLetter":"A","solution":"İslam’da adalet temel ilkedir; Hz. Muhammed hüküm verirken kişiler arasında ayrım yapmamıştır."},
-    {"id":6,"difficulty":"orta","category":"Merhamet","question":"Hz. Muhammed’in çocuklara yaklaşımı aşağıdakilerden hangisini gösterir?","options":["Sevgi ve merhamet","İlgisizlik","Küçümseme","Ayrımcılık","Sertlik"],"answer":0,"answerLetter":"A","solution":"Hz. Muhammed çocuklara sevgi gösterir, onlarla ilgilenir ve merhametli davranırdı."},
-    {"id":7,"difficulty":"orta","category":"Danışma","question":"Hz. Muhammed’in önemli işlerde sahabeleriyle görüş alışverişi yapması hangi ilkeyle ilgilidir?","options":["İstişare","İsraf","Tevekkülsüzlük","Bencillik","Taklit"],"answer":0,"answerLetter":"A","solution":"Karar öncesinde ehil kişilerle görüş alışverişi yapmak istişare olarak adlandırılır."},
-    {"id":8,"difficulty":"orta","category":"Sabır","question":"Müslüman şahsiyetinde zorluklar karşısında dayanma ve kararlılık hangi kavramla ifade edilir?","options":["Sabır","Kibir","Haset","İsraf","Gaflet"],"answer":0,"answerLetter":"A","solution":"Zorluklara karşı dayanmak ve doğru davranışta kararlı olmak sabırdır."},
-    {"id":9,"difficulty":"orta","category":"Tevekkül","question":"Gerekli tedbirleri aldıktan sonra sonucu Allah’a bırakmaya ne ad verilir?","options":["Tevekkül","Tembellik","Kadercilik","İsraf","Şükürsüzlük"],"answer":0,"answerLetter":"A","solution":"Tevekkül, tedbir ve çabadan sonra Allah’a güvenip sonucu O’na bırakmaktır; tembellik değildir."},
-    {"id":10,"difficulty":"orta","category":"Şükür","question":"Allah’ın nimetlerini bilip O’na teşekkür etmeye ne ad verilir?","options":["Şükür","Sabır","Tevazu","İnfak","Hicret"],"answer":0,"answerLetter":"A","solution":"Nimetlerin Allah’tan geldiğini bilerek teşekkür etmek şükürdür."},
-    {"id":11,"difficulty":"orta","category":"Tevazu","question":"Kişinin kendisini başkalarından üstün görmemesi aşağıdaki ahlaki özelliklerden hangisidir?","options":["Tevazu","Kibir","Haset","Riya","Öfke"],"answer":0,"answerLetter":"A","solution":"Alçak gönüllülük ve üstünlük taslamama tevazudur."},
-    {"id":12,"difficulty":"orta","category":"Doğruluk","question":"Hz. Muhammed’in doğruluğa verdiği önem aşağıdaki davranışlardan hangisini gerektirir?","options":["Yalan ve hileden kaçınmak","Çıkar için gerçeği gizlemek","Emanete ihanet etmek","Sözünde durmamak","İftira atmak"],"answer":0,"answerLetter":"A","solution":"Doğruluk, yalan ve hileden uzak durmayı; söz ve davranışta güvenilir olmayı gerektirir."},
-    {"id":13,"difficulty":"orta","category":"Emanet","question":"Bir Müslümanın kendisine bırakılan mala ve göreve karşı sorumluluğu aşağıdakilerden hangisidir?","options":["Emaneti korumak","Emaneti izinsiz kullanmak","Gizlemek","İnkâr etmek","Zarar vermek"],"answer":0,"answerLetter":"A","solution":"Emanet, sahibine zarar vermeden korunmalı ve gerektiğinde sahibine teslim edilmelidir."},
-    {"id":14,"difficulty":"orta","category":"Affedicilik","question":"Hz. Muhammed’in kendisine kötülük edenleri bağışlaması hangi ahlaki değeri gösterir?","options":["Affedicilik","İntikam","Kibir","Haset","Bencillik"],"answer":0,"answerLetter":"A","solution":"Kötülüğe kötülükle karşılık vermemek ve uygun durumda bağışlamak affediciliktir."},
-    {"id":15,"difficulty":"orta","category":"Komşuluk","question":"İslam ahlakında komşuluk ilişkilerinin temelinde aşağıdakilerden hangisi bulunur?","options":["Saygı ve yardımlaşma","İlgisizlik","Düşmanlık","Rekabet","Ayrımcılık"],"answer":0,"answerLetter":"A","solution":"Komşuya iyi davranmak, ihtiyaç hâlinde yardım etmek ve zarar vermemek İslam ahlakının gereğidir."},
-    {"id":16,"difficulty":"orta","category":"İnsan onuru","question":"Hz. Muhammed’in farklı inanç ve topluluklara adil davranması hangi anlayışı destekler?","options":["İnsan onuruna saygı","Zorla inandırma","Soy üstünlüğü","Ayrımcılık","Dışlama"],"answer":0,"answerLetter":"A","solution":"İslam, insan onurunu korumayı ve insanlara adaletle davranmayı esas alır."},
-    {"id":17,"difficulty":"orta","category":"İlim","question":"Hz. Muhammed’in ilim öğrenmeye teşvik etmesi aşağıdakilerden hangisini gösterir?","options":["Bilgiye verilen değeri","Cehaletin üstünlüğünü","Sorgulamayı reddetmeyi","Eğitimi küçümsemeyi","Sadece zenginlerin öğrenmesini"],"answer":0,"answerLetter":"A","solution":"İslam’da bilgi öğrenmek ve bilgiyi yararlı biçimde kullanmak önemlidir."},
-    {"id":18,"difficulty":"orta","category":"İbadet ve ahlak","question":"İbadetlerin Müslüman şahsiyetine katkısı aşağıdakilerden hangisidir?","options":["Sorumluluk ve güzel ahlak bilincini güçlendirmek","Gösterişi artırmak","Başkalarını küçümsemek","Dünyadan tamamen kopmak","Çalışmayı bırakmak"],"answer":0,"answerLetter":"A","solution":"İbadetler insanı sorumluluk, disiplin, şükür ve güzel ahlak konusunda geliştirir."},
-    {"id":19,"difficulty":"orta","category":"Riya","question":"İbadet ve iyilikleri insanların beğenisi için yapmaya ne ad verilir?","options":["Riya","İhlas","Tevazu","Şükür","Takva"],"answer":0,"answerLetter":"A","solution":"İyilikleri Allah rızası yerine insanların beğenisi için yapmak riya olarak adlandırılır."},
-    {"id":20,"difficulty":"zor","category":"Müslüman şahsiyeti","question":"Aşağıdakilerden hangisi örnek bir Müslüman şahsiyetinin özelliği değildir?","options":["Kibir ve insanları küçümseme","Doğruluk ve güvenilirlik","Adalet ve merhamet","Sorumluluk ve sabır","Tevazu ve yardımlaşma"],"answer":0,"answerLetter":"A","solution":"Kibir ve insanları küçümseme İslam ahlakıyla bağdaşmaz. Örnek Müslüman doğruluk, adalet, merhamet, sabır ve tevazu sahibi olmaya çalışır."}
+    {
+      "id": 1,
+      "question": "\"De ki: Allah dilemedikçe ben kendime bir yarar sağlayacak ya da bir zararı önleyecek güçte değilim. Eğer gaybı bilseydim elbette daha çok iyilik yapardım...\" (A'râf suresi, 188. ayet)\n\nBu ayet Hz. Muhammed'le ilgili aşağıdakilerden hangisini reddeder?",
+      "options": [
+        "İnsanlara örnek olduğu düşüncesini",
+        "İnsanüstü güçlere sahip olduğu düşüncesini",
+        "Vahiy aldığı düşüncesini",
+        "Son peygamber olduğu düşüncesini",
+        "Uyarıcı olarak gönderildiği düşüncesini"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Ayet, Hz. Muhammed'in gaybı kendiliğinden bilmediğini ve bağımsız bir güce sahip olmadığını bildirir. Onun bir insan olduğunu vurgular."
+    },
+    {
+      "id": 2,
+      "question": "\"Muhammed ancak bir peygamberdir. Ondan önce de peygamberler gelip geçmiştir. Şimdi o ölür ya da öldürülürse gerisin geriye mi döneceksiniz?\" (Âl-i İmrân suresi, 144. ayet)\n\nHz. Muhammed vefat ettiğinde Hz. Ebu Bekir'in bu ayeti okumasının amacı aşağıdakilerden hangisidir?",
+      "options": [
+        "Yeni bir peygamberin geleceğini bildirmek",
+        "Halifenin nasıl seçileceğini göstermek",
+        "Kur'an'ın bir kitap hâline getirilmesini istemek",
+        "Dinin henüz tamamlanmadığını açıklamak",
+        "Onun ölümlü bir insan olduğunu hatırlatmak"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Hz. Ebu Bekir, vefata inanamayan Müslümanlara Hz. Muhammed'in de ölümlü olduğunu, inancın kişiye değil Allah'a bağlılık olduğunu hatırlatmıştır."
+    },
+    {
+      "id": 3,
+      "question": "\"Allah'ın rahmeti sayesinde onlara yumuşak davrandın. Eğer kaba, katı yürekli olsaydın onlar senin etrafından dağılıp giderlerdi. Artık onları affet, bağışlanmaları için dua et; iş konusunda onlara danış.\" (Âl-i İmrân suresi, 159. ayet)\n\nBu ayette aşağıdakilerden hangisine değinilmemiştir?",
+      "options": [
+        "Bağışlayıcı olmaya",
+        "Yumuşak huylu olmaya",
+        "İstişare etmeye",
+        "Zengin ile yoksulun eşitliğine",
+        "Başkaları için dua etmeye"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Ayette yumuşak huyluluk, affetme, dua etme ve danışma geçer. Zengin ile yoksulun eşitliğinden söz edilmez."
+    },
+    {
+      "id": 4,
+      "question": "\"Ey Peygamber! Rabbinden sana indirileni duyur. Eğer bunu yapmazsan O'nun elçiliğini yerine getirmemiş olursun.\" (Mâide suresi, 67. ayet)\n\nBu ayetin doğrudan ilgili olduğu peygamberlik görevi aşağıdakilerden hangisidir?",
+      "options": [
+        "Tebyin",
+        "Teşri",
+        "Temsil",
+        "Tebliğ",
+        "Tefsir"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Ayette vahyin insanlara duyurulması istenir. Bu görev tebliğdir. Tebyin açıklama, teşri hüküm koyma, temsil örnek olmadır."
+    },
+    {
+      "id": 5,
+      "question": "Kur'an'da murdar (boğazlanmadan ölmüş) hayvanın eti yasaklanmıştır. Hz. Muhammed ise denizde ölmüş balığın yenebileceğini bildirerek genel hükmün kapsamını açıklamıştır.\n\nHz. Muhammed'in ayetin hükmünü açıklayıp sınırlarını göstermesi hangi göreviyle ilgilidir?",
+      "options": [
+        "Tebliğ",
+        "Tebyin",
+        "Temsil",
+        "Tezkiye",
+        "İsmet"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Ayetteki genel hükmü açıklamak, kapsamını ve ayrıntısını bildirmek tebyindir. İsmet ise peygamberlerin bir sıfatıdır."
+    },
+    {
+      "id": 6,
+      "question": "\"Seni ancak âlemlere rahmet olarak gönderdik.\" (Enbiyâ suresi, 107. ayet)\n\nHz. Muhammed'in aşağıdaki davranışlarından hangisi bu ayetin kapsamının yalnızca insanlarla sınırlı olmadığını gösterir?",
+      "options": [
+        "Yetimlerin hakkının korunmasını istemesi",
+        "Komşulara iyilik edilmesini öğütlemesi",
+        "Devesini aç bırakan kişiyi uyarması",
+        "Hasta olanları ziyaret etmesi",
+        "Çocuklarla şakalaşması"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Âlem sözcüğü bütün varlıkları kapsar. Hayvanlara eziyet edilmesine karşı çıkması, rahmetinin insan dışındaki canlılara da uzandığını gösterir."
+    },
+    {
+      "id": 7,
+      "question": "Hz. Hatice, ilk vahyin ardından heyecanla eve gelen Hz. Muhammed'e şöyle demiştir: \"Allah seni asla utandırmaz. Çünkü sen akrabanı gözetir, doğru söyler, güçsüzün yükünü taşır, yoksula yardım eder, konuğu ağırlarsın.\"\n\nBu sözler Hz. Muhammed'in peygamberlikten önceki yaşamıyla ilgili aşağıdakilerden hangisini gösterir?",
+      "options": [
+        "Erdemli bir kişiliğe sahip olduğunu",
+        "Mekke'nin yöneticisi olduğunu",
+        "Şiirle uğraştığını",
+        "Kutsal kitapları incelediğini",
+        "Toplumdan uzak yaşadığını"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Hz. Hatice onun peygamberlikten önce de dürüst, yardımsever ve konuksever olduğunu anlatmaktadır."
+    },
+    {
+      "id": 8,
+      "question": "Kureyşlilerin Kâbe'yi onarırken Hacerülesved'i kimin yerine koyacağı konusunda anlaşmazlığa düşmesi üzerine Hz. Muhammed, taşı bir örtünün üzerine koymuş, her kabileden bir kişinin örtünün ucundan tutmasını istemiştir.\n\nBu olay onun hangi özelliğini öncelikle gösterir?",
+      "options": [
+        "Savaşta cesur olmasını",
+        "Zengin bir tüccar olmasını",
+        "Sır saklamasını",
+        "Uzlaştırıcı ve adil olmasını",
+        "İbadete düşkün olmasını"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Her kabileyi işe katarak çatışmayı önlemiştir. Bu çözüm adaletini, zekâsını ve uzlaştırıcılığını gösterir."
+    },
+    {
+      "id": 9,
+      "question": "Hz. Muhammed'in peygamberliğini herkese duyurmak için çıktığı Safâ Tepesi'nde \"Şu dağın ardında bir ordu var desem bana inanır mısınız?\" diye sorması üzerine orada toplananlar \"Evet, çünkü senden hiç yalan duymadık.\" demiştir.\n\nBu olay peygamberlerin aşağıdaki sıfatlarından hangisine örnektir?",
+      "options": [
+        "Fetanet",
+        "İsmet",
+        "Sıdk",
+        "Tebliğ",
+        "Tekvin"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Sıdk, peygamberlerin doğru sözlü olmasıdır. Mekkelilerin yanıtı onun hiç yalan söylemediğini kabul ettiklerini gösterir. Tekvin ise Allah'ın sıfatlarındandır."
+    },
+    {
+      "id": 10,
+      "question": "\"Kim peygambere itaat ederse Allah'a itaat etmiş olur.\" (Nisâ suresi, 80. ayet)\n\nBu ayet aşağıdaki sorulardan hangisine yanıt vermektedir?",
+      "options": [
+        "İlk vahiy nerede gelmiştir?",
+        "Kur'an kaç yılda indirilmiştir?",
+        "Hz. Muhammed'in buyruklarına uymanın değeri nedir?",
+        "Peygamberler hangi toplumlara gönderilmiştir?",
+        "Hadisler ne zaman yazıya geçirilmiştir?"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Ayet, peygambere uymayı Allah'a itaat olarak niteler; sünnetin dindeki önemini gösterir."
+    },
+    {
+      "id": 11,
+      "question": "Hz. Muhammed bir hadisinde şöyle buyurmuştur: \"Ben güzel ahlakı tamamlamak için gönderildim.\"\n\nHadisteki \"tamamlamak\" sözünden aşağıdakilerden hangisi çıkarılabilir?",
+      "options": [
+        "İslam'dan önce hiçbir ahlaki değerin bulunmadığı",
+        "Ahlakın ibadetten ayrı düşünülmesi gerektiği",
+        "Ahlakın yalnızca Araplara öğretildiği",
+        "Önceki peygamberlerin ahlaktan söz etmediği",
+        "İslam'dan önce de güzel ahlak örneklerinin bulunduğu"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Bir şeyi tamamlamak için onun önceden bir ölçüde var olması gerekir. Önceki peygamberler ve toplumlar da güzel ahlak örnekleri ortaya koymuştur."
+    },
+    {
+      "id": 12,
+      "question": "Bilgiye değer veren, konuşmadan önce düşünen, olayların nedenini kavrayıp yerinde karar veren bir kişinin bu bilgece tutumu ahlaktaki dört temel erdemden hangisine örnektir?",
+      "options": [
+        "Şecaat",
+        "Hikmet",
+        "İffet",
+        "İhlas",
+        "İnfak"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Hikmet; doğruyu yanlıştan ayırabilme, olayların nedenini kavrayıp yerinde karar vermedir. Dört temel erdem hikmet, şecaat, iffet ve adalettir."
+    },
+    {
+      "id": 13,
+      "question": "İslam ahlakçılarına göre her erdem iki aşırılığın ortasıdır. İffet; arzulara tümüyle teslim olmak ile meşru ihtiyaçları bile yok saymak arasındaki dengedir.\n\nBuna göre aşağıdakilerden hangisi iffet sahibi bir kişinin davranışıdır?",
+      "options": [
+        "Bütün dünya nimetlerini kendine yasaklaması",
+        "Her isteğini hemen gerçekleştirmesi",
+        "Yasak olduğunu bildiği hâlde merakına yenilmesi",
+        "Evlenmeyi ve aile kurmayı kötü görmesi",
+        "Helal olanla yetinip isteklerini denetlemesi"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "İffet, arzuların aklın ve dinin denetiminde tutulmasıdır. Bütün nimetleri yasaklamak ve her isteği yerine getirmek iki aşırı uçtur."
+    },
+    {
+      "id": 14,
+      "question": "Bir hadisi aktaranların adları \"Bize Ali anlattı, ona Hasan, ona da Enes...\" biçiminde sıralanır; ardından Hz. Muhammed'in sözü gelir.\n\nHadisin aktaranlar zincirini gösteren bölümüne ve söz bölümüne sırasıyla ne ad verilir?",
+      "options": [
+        "Metin - sened",
+        "Sened - metin",
+        "Ravi - sahih",
+        "Sünnet - tefsir",
+        "Sahih - metin"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Hadisi aktaranların zinciri sened, aktarılan söz ya da olay metindir. Hadis bilginleri güvenilirliği belirlemek için ikisini de inceler."
+    },
+    {
+      "id": 15,
+      "question": "Hz. Muhammed'in abdest alışını gören sahabiler onu aynı biçimde uygulamış ve sonraki kuşaklara anlatmıştır.\n\nHz. Muhammed'in davranışlarına dayanan bu sünnet türü aşağıdakilerden hangisidir?",
+      "options": [
+        "Fiilî sünnet",
+        "Kavlî sünnet",
+        "Takrirî sünnet",
+        "Kutsî hadis",
+        "Mütevatir hadis"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Hz. Muhammed'in davranışları fiilî, sözleri kavlî, onayladığı davranışlar takrirî sünnettir."
+    },
+    {
+      "id": 16,
+      "question": "Anlamı Allah'a, sözleri Hz. Muhammed'e ait olan; Kur'an ayeti sayılmayan ve genellikle \"Allah Teâlâ buyurdu ki...\" diye başlayan hadislere verilen ad aşağıdakilerden hangisidir?",
+      "options": [
+        "Mütevatir hadis",
+        "Mevzu hadis",
+        "Kavlî sünnet",
+        "Takrirî sünnet",
+        "Kutsî hadis"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Anlamı Allah'tan, ifadesi Hz. Muhammed'den olan hadislere kutsî hadis denir. Kur'an ise hem anlamı hem sözüyle vahiydir."
+    },
+    {
+      "id": 17,
+      "question": "Bir kişi internette gördüğü \"Şu duayı on kişiye gönderen sınavı kazanır, peygamberimiz böyle buyurdu.\" mesajını hemen paylaşmak istemiştir.\n\nBu kişinin öncelikle yapması gereken aşağıdakilerden hangisidir?",
+      "options": [
+        "Sözün güvenilir hadis kaynaklarında olup olmadığını araştırmak",
+        "Mesajı yalnızca yakın arkadaşlarına göndermek",
+        "Sınav sonucunu bekleyip ona göre karar vermek",
+        "Mesajı gönderenin yaşına bakmak",
+        "Mesajı kısaltarak paylaşmak"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Hz. Muhammed'e söylemediği bir sözü dayandırmak büyük bir sorumluluktur; uydurma hadislere mevzu hadis denir. Söz, güvenilir kaynaklardan araştırılmalıdır."
+    },
+    {
+      "id": 18,
+      "question": "\"Andolsun, size kendi içinizden öyle bir peygamber geldi ki sizin sıkıntıya uğramanız ona ağır gelir; o size çok düşkündür, müminlere karşı şefkatlidir, merhametlidir.\" (Tevbe suresi, 128. ayet)\n\nBu ayette Hz. Muhammed'in hangi yönü öne çıkarılmıştır?",
+      "options": [
+        "Yöneticilik becerisi",
+        "Güzel konuşması",
+        "Savaştaki kararlılığı",
+        "Ümmetine düşkünlüğü",
+        "Ticaretteki dürüstlüğü"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Ayette insanların sıkıntısının ona ağır geldiği, onlara düşkün ve merhametli olduğu bildirilir."
+    },
+    {
+      "id": 19,
+      "question": "Hz. Muhammed evinde kendi söküğünü diker, ayakkabısını onarır, ev işlerine yardım ederdi. Devlet yöneticisi olduğu hâlde bir topluluğa girdiğinde boş bulduğu yere otururdu.\n\nBu davranışlar aşağıdaki değerlerden hangisini yansıtır?",
+      "options": [
+        "Tevazu",
+        "Şecaat",
+        "Kanaat",
+        "Tevekkül",
+        "Feraset"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Konumuna karşın kendini başkalarından üstün görmemek, gösterişsiz davranmak tevazudur (alçak gönüllülük)."
+    },
+    {
+      "id": 20,
+      "question": "Hz. Muhammed gençlere büyük sorumluluklar vermiştir. Mus'ab b. Umeyr'i Medine'ye öğretmen olarak göndermiş, Üsâme b. Zeyd'i yirmi yaşına varmadan orduya komutan yapmıştır.\n\nBu bilgilerden,\nI. Gençlere güvendiği,\nII. Görev verirken yeteneği dikkate aldığı,\nIII. Görevleri yalnızca yaşlılara verdiği\nsonuçlarından hangilerine ulaşılabilir?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "İki örnekte de gençlere yeteneklerine uygun önemli görevler verilmiştir. Bu, III. yargıyı geçersiz kılar."
+    }
   ]
 }

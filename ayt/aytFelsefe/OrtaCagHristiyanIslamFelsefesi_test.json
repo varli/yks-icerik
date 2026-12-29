@@ -6,25 +6,285 @@
   "questionCount": 20,
   "version": 1,
   "questions": [
-    {"id":1,"difficulty":"orta","category":"Orta Çağ felsefesi","question":"Orta Çağ felsefesinin temel problemlerinden biri aşağıdakilerden hangisidir?","options":["Akıl ile inanç arasındaki ilişki","Sadece doğa olayları","Modern bilim yöntemi","Sanayi toplumunun yapısı","Dil oyunları"],"answer":0,"answerLetter":"A","solution":"Orta Çağ düşüncesinde akıl-vahiy, inanç-bilgi ve Tanrı’nın varlığı gibi konular öne çıkmıştır."},
-    {"id":2,"difficulty":"orta","category":"Patristik felsefe","question":"Hristiyanlığın ilk dönemlerinde kilise babalarının düşüncelerini ifade eden dönem hangisidir?","options":["Patristik dönem","Skolastik dönem","Rönesans dönemi","Aydınlanma dönemi","Helenistik dönem"],"answer":0,"answerLetter":"A","solution":"Kilise babalarının Hristiyan inancını felsefi olarak temellendirdiği dönem patristik dönemdir."},
-    {"id":3,"difficulty":"orta","category":"Augustinus","question":"Augustinus’un felsefesinde hakikate ulaşmada aşağıdakilerden hangisi önemlidir?","options":["İman ve içsel aydınlanma","Sadece duyular","Maddi haz","Siyasi güç","Şüpheyi tamamen reddetme"],"answer":0,"answerLetter":"A","solution":"Augustinus, hakikate ulaşmada imanı ve Tanrı’nın insan zihnini aydınlatmasını önemser."},
-    {"id":4,"difficulty":"orta","category":"Augustinus","question":"Augustinus’un ‘Anlamak için inanıyorum.’ yaklaşımı hangi ilişkiyi vurgular?","options":["İman ile akıl arasındaki ilişkiyi","Bilim ile sanat arasındaki ilişkiyi","Devlet ile ekonomi arasındaki ilişkiyi","Duygu ile sezgi arasındaki ilişkiyi","Dil ile toplum arasındaki ilişkiyi"],"answer":0,"answerLetter":"A","solution":"Augustinus’a göre iman, aklın hakikati anlamasına yol açan başlangıç noktasıdır."},
-    {"id":5,"difficulty":"orta","category":"Skolastik felsefe","question":"Skolastik felsefenin temel amacı aşağıdakilerden hangisidir?","options":["Hristiyan inancını akılla sistemleştirmek","Dini tamamen reddetmek","Doğa bilimlerini kurmak","Siyasi devrim yapmak","Sanatı din dışına çıkarmak"],"answer":0,"answerLetter":"A","solution":"Skolastik düşünürler, kilise öğretisini akli ve mantıksal temellendirmelerle açıklamaya çalışmıştır."},
-    {"id":6,"difficulty":"orta","category":"Anselmus","question":"Anselmus’un Tanrı’nın varlığı için ileri sürdüğü kanıt aşağıdakilerden hangisidir?","options":["Ontolojik kanıt","Kozmolojik kanıt","Düzen ve amaç kanıtı","Ahlak kanıtı","Deneysel kanıt"],"answer":0,"answerLetter":"A","solution":"Anselmus, Tanrı’yı kendisinden daha büyüğü düşünülemeyen varlık olarak tanımlayarak ontolojik kanıtı savunmuştur."},
-    {"id":7,"difficulty":"orta","category":"Thomas Aquinas","question":"Thomas Aquinas’ın Tanrı’nın varlığına ilişkin yaklaşımı aşağıdakilerden hangisine dayanır?","options":["Akıl ve inancı uzlaştırmaya","Akıl ile dini tamamen ayırmaya","Duyuları reddetmeye","Tanrı’yı inkâr etmeye","Sadece sezgiye"],"answer":0,"answerLetter":"A","solution":"Aquinas, Aristotelesçi düşünceden yararlanarak akıl ile Hristiyan inancını uzlaştırmaya çalışmıştır."},
-    {"id":8,"difficulty":"orta","category":"Skolastik tartışma","question":"Tümeller tartışmasında tümellerin gerçek varlıklar olduğunu savunan görüş hangisidir?","options":["Realizm","Nominalizm","Septisizm","Empirizm","Pragmatizm"],"answer":0,"answerLetter":"A","solution":"Realizme göre tümel kavramlar zihinden bağımsız bir gerçekliğe sahiptir."},
-    {"id":9,"difficulty":"orta","category":"Tümeller tartışması","question":"Tümellerin yalnızca isimlerden ibaret olduğunu savunan görüş hangisidir?","options":["Nominalizm","Realizm","İdealizm","Rasyonalizm","Stoacılık"],"answer":0,"answerLetter":"A","solution":"Nominalizme göre tümeller bağımsız gerçeklikler değil, tek tek varlıkları adlandıran isimlerdir."},
-    {"id":10,"difficulty":"orta","category":"İslam felsefesi","question":"İslam felsefesinin oluşumunda aşağıdakilerden hangisi etkili olmuştur?","options":["Yunan felsefesinin Arapçaya çevrilmesi","Sanayi Devrimi","Modern laboratuvarların kurulması","Rönesans resim sanatı","Sömürgecilik"],"answer":0,"answerLetter":"A","solution":"Çeviri faaliyetleriyle Yunan felsefesi eserleri Arapçaya aktarılmış ve İslam düşünürleri bu birikimden yararlanmıştır."},
-    {"id":11,"difficulty":"orta","category":"Kindî","question":"İslam felsefesinin ilk filozofu kabul edilen düşünür aşağıdakilerden hangisidir?","options":["Kindî","Farabi","İbn Sina","İbn Rüşd","Gazali"],"answer":0,"answerLetter":"A","solution":"Kindî, İslam felsefesinin ilk filozofu ve felsefi düşünceyi İslam dünyasında tanıtan önemli bir isimdir."},
-    {"id":12,"difficulty":"orta","category":"Farabi","question":"Farabi’nin ideal devlet anlayışını anlattığı eseri aşağıdakilerden hangisidir?","options":["El-Medinetü’l Fazıla","Şifa","Tehâfütü’l-Felâsife","Hayy bin Yakzan","Mukaddime"],"answer":0,"answerLetter":"A","solution":"Farabi, erdemli toplum ve devleti El-Medinetü’l Fazıla adlı eserinde ele almıştır."},
-    {"id":13,"difficulty":"orta","category":"Farabi","question":"Farabi’ye göre erdemli devletin amacı aşağıdakilerden hangisidir?","options":["Toplumun gerçek mutluluğa ulaşması","Savaş yoluyla genişlemek","Zenginliği tek elde toplamak","Bireyi baskılamak","Bilgiyi sınırlandırmak"],"answer":0,"answerLetter":"A","solution":"Farabi’ye göre erdemli devlet, yurttaşlarını gerçek mutluluğa ve erdemli yaşama yöneltir."},
-    {"id":14,"difficulty":"orta","category":"İbn Sina","question":"İbn Sina’nın felsefesinde aşağıdakilerden hangisi önemli bir ayrımdır?","options":["Zorunlu varlık ile mümkün varlık ayrımı","Akıl ile duyunun tamamen aynı olması","Madde ile formun reddi","Bilginin imkânsızlığı","Ahlakın gereksizliği"],"answer":0,"answerLetter":"A","solution":"İbn Sina, varlıkları zorunlu ve mümkün varlık olarak ayırır; zorunlu varlık Allah’tır."},
-    {"id":15,"difficulty":"orta","category":"İbn Rüşd","question":"İbn Rüşd’ün felsefesinde öne çıkan düşünce aşağıdakilerden hangisidir?","options":["Akıl ile vahyin çelişmeyeceği","Felsefenin yasaklanması","Duyuların tek bilgi kaynağı olması","Bilginin imkânsızlığı","Ahlakın göreli olması"],"answer":0,"answerLetter":"A","solution":"İbn Rüşd, doğru akli kanıtlarla doğru dinî yorumun çatışmayacağını savunmuştur."},
-    {"id":16,"difficulty":"orta","category":"Gazali","question":"Gazali’nin filozoflara yönelttiği eleştirileri içeren eser aşağıdakilerden hangisidir?","options":["Tehâfütü’l-Felâsife","El-Medinetü’l Fazıla","El-Kanun fi’t-Tıp","İhya-u Ulumi’d-Din","Mukaddime"],"answer":0,"answerLetter":"A","solution":"Gazali, filozofların bazı görüşlerini Tehâfütü’l-Felâsife adlı eserinde eleştirmiştir."},
-    {"id":17,"difficulty":"orta","category":"Tasavvuf felsefesi","question":"İslam düşüncesinde insanın nefsini arındırarak hakikate ulaşmasını konu alan yaklaşım hangisidir?","options":["Tasavvuf","Nominalizm","Skolastik","Atomculuk","Sofizm"],"answer":0,"answerLetter":"A","solution":"Tasavvuf, manevi arınma ve güzel ahlak yoluyla hakikate ulaşmayı amaçlar."},
-    {"id":18,"difficulty":"orta","category":"İslam felsefesi","question":"İslam filozoflarının felsefeyle uğraşmalarının amaçlarından biri aşağıdakilerden hangisidir?","options":["Akıl ve vahiy arasında uyum kurmak","Dini ortadan kaldırmak","Bilimi reddetmek","Siyaseti yasaklamak","Ahlakı önemsizleştirmek"],"answer":0,"answerLetter":"A","solution":"Birçok İslam filozofu, akıl yürütme ile vahiy arasında uyum kurmaya ve hakikati açıklamaya çalışmıştır."},
-    {"id":19,"difficulty":"orta","category":"Orta Çağ felsefesi","question":"Orta Çağ’da felsefenin çoğunlukla dinî düşünceyle ilişki içinde olmasının nedeni nedir?","options":["Dinî kurumların toplum ve eğitim hayatında belirleyici olması","Bilimin tamamen gelişmiş olması","Felsefenin yasaklanmaması","Siyasi yönetimlerin laik olması","Sanayileşmenin başlaması"],"answer":0,"answerLetter":"A","solution":"Orta Çağ’da eğitim ve kültür hayatında dinî kurumlar etkili olduğu için felsefi sorunlar da dinle ilişki içinde ele alınmıştır."},
-    {"id":20,"difficulty":"zor","category":"Karşılaştırma","question":"Aşağıdaki eşleştirmelerden hangisi yanlıştır?","options":["Augustinus – Patristik felsefe","Thomas Aquinas – Skolastik felsefe","Farabi – Erdemli şehir","İbn Sina – Zorunlu varlık","Sokrates – İslam felsefesinin kurucusu"],"answer":4,"answerLetter":"E","solution":"Sokrates İlk Çağ Yunan filozofudur; İslam felsefesinin kurucusu kabul edilen isim Kindî’dir."}
+    {
+      "id": 1,
+      "question": "Augustinus: \"Kötülük, kendi başına var olan bir şey değildir. Karanlık nasıl ışığın yokluğuysa kötülük de iyiliğin yokluğudur.\"\n\nAugustinus bu görüşle aşağıdakilerden hangisini savunmak ister?",
+      "options": [
+        "İyiliğin göreli olduğunu",
+        "Kötülüğü Tanrı'nın yaratmadığını",
+        "İnsanın özgür olmadığını",
+        "Evrende kötülüğe rastlanmadığını",
+        "İyi ile kötünün iki ayrı tanrısı olduğunu"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Kötülük bir varlık değil yokluk ise Tanrı'nın yarattığı bir şey de olamaz. Böylece iyi Tanrı inancı ile kötülüğün görülmesi bağdaştırılır."
+    },
+    {
+      "id": 2,
+      "question": "Patristik dönem düşünürleri, Hristiyanlığa yöneltilen eleştirileri yanıtlamak ve inancın temel ilkelerini belirlemek için Platon ve Yeni Platonculuktan yararlanmıştır.\n\nBuna göre bu dönemde felsefeye verilen görev aşağıdakilerden hangisidir?",
+      "options": [
+        "İnancı bilimsel deneyle sınamak",
+        "Dinden bağımsız ahlak kurmak",
+        "Doğayı matematikle açıklamak",
+        "Kilisenin gücünü sınırlamak",
+        "İnancı savunup temellendirmek"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Parçada felsefenin eleştirileri yanıtlama ve inanç ilkelerini belirleme amacıyla kullanıldığı belirtilmiştir."
+    },
+    {
+      "id": 3,
+      "question": "Skolastik dönemde dersler belli bir düzenle işlenirdi: Önce bir otoritenin metni okunur, ardından metinle ilgili bir soru ortaya atılır, karşıt görüşler sıralanır ve mantık kurallarıyla çözüm aranırdı.\n\nBu yöntemle ilgili,\nI. Mantıksal tartışma önemli bir yer tutar.\nII. Otorite sayılan metinler çıkış noktasıdır.\nIII. Sonuçlar deneyle doğrulanır.\nyargılarından hangilerine ulaşılabilir?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Parçada otorite metinleri ve mantık kurallarıyla tartışma vardır. Deneyle doğrulamadan söz edilmez."
+    },
+    {
+      "id": 4,
+      "question": "Aquinalı Thomas, \"Hareket eden her şeyi bir başkası hareket ettirir; bu zincir sonsuza uzanamayacağına göre kendisi hareket etmeyen bir ilk hareket ettirici olmalıdır.\" der.\n\nThomas'ın bu akıl yürütmesinin özelliği aşağıdakilerden hangisidir?",
+      "options": [
+        "Tanrı kavramının tanımından yola çıkması",
+        "Vahyi tek dayanak olarak göstermesi",
+        "Kişisel dinî deneyime dayanması",
+        "Evrendeki olgulardan Tanrı'ya ulaşması",
+        "Ahlak yasasını temel alması"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Akıl yürütme gözlenebilen hareketten başlar ve ilk nedene varır. Kavramın tanımından yola çıkan kanıt ise Anselmus'un ontolojik kanıtıdır."
+    },
+    {
+      "id": 5,
+      "question": "Rahip Gaunilo, Anselmus'un ontolojik kanıtını şöyle eleştirir: \"Zihnimde en kusursuz adayı tasarlayabilirim; ancak bu, böyle bir adanın gerçekte bulunduğunu göstermez.\"\n\nGaunilo'nun itirazı aşağıdakilerden hangisidir?",
+      "options": [
+        "Tanrı kavramının çelişkili olduğu",
+        "Adaların kusursuz olamayacağı",
+        "İnancın akıldan üstün tutulamayacağı",
+        "Düşünülen şeyin var olması gerekmediği",
+        "Evrendeki düzenin rastlantı olduğu"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Gaunilo, bir şeyi en yetkin olarak düşünmenin onun gerçekte var olduğunu kanıtlamayacağını, düşünceden varlığa geçilemeyeceğini söyler."
+    },
+    {
+      "id": 6,
+      "question": "Ockhamlı William: \"Bir olayı daha az varsayımla açıklayabiliyorken daha çok varsayım kullanmak boşunadır.\"\n\nSonradan \"Ockham'ın usturası\" adını alan bu ilke, bir araştırmacıya aşağıdakilerden hangisini önerir?",
+      "options": [
+        "Her varsayımı doğru kabul etmeyi",
+        "Gereksiz varsayımlardan kaçınmayı",
+        "Otoritelerin görüşüne bağlı kalmayı",
+        "Açıklamaları olabildiğince ayrıntılandırmayı",
+        "Deney yerine sezgiye güvenmeyi"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "İlke, aynı olguyu açıklayan seçeneklerden daha az varsayım içerenin yeğlenmesini önerir."
+    },
+    {
+      "id": 7,
+      "question": "Üç öğrenci \"insan\" kavramı üzerine tartışmaktadır:\nAyşe: Tek tek insanlardan önce ve onlardan ayrı bir \"insan\" vardır.\nBora: \"İnsan\", tek tek insanların içinde bulunan ortak özdür.\nCem: \"İnsan\", benzer varlıklara verdiğimiz ortak bir addır.\n\nTümeller tartışmasında Ayşe, Bora ve Cem'in görüşlerine en yakın düşünürler sırasıyla aşağıdakilerden hangisidir?",
+      "options": [
+        "Aristoteles - Platon - Ockhamlı William",
+        "Ockhamlı William - Platon - Aristoteles",
+        "Platon - Aristoteles - Ockhamlı William",
+        "Platon - Ockhamlı William - Aristoteles",
+        "Aristoteles - Ockhamlı William - Platon"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Tümelin nesneden önce olduğunu Platon, nesnenin içinde olduğunu Aristoteles, yalnızca ad olduğunu nominalist Ockhamlı William savunur."
+    },
+    {
+      "id": 8,
+      "question": "Orta Çağ'da nominalizmin yaygınlaşması, düşünürlerin dikkatini genel kavramlardan tek tek nesnelere çevirmiştir.\n\nBu yönelişin aşağıdakilerden hangisine zemin hazırladığı söylenebilir?",
+      "options": [
+        "Gözleme dayalı bilim anlayışına",
+        "Mitolojik açıklamalara dönülmesine",
+        "Kilise otoritesinin güçlenmesine",
+        "Tümellerin gerçek sayılmasına",
+        "Şüpheciliğin ortadan kalkmasına"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Gerçek olan tek tek nesneler sayılınca bilgi için onları gözlemlemek önem kazanır. Bu, deney ve gözleme dayalı bilimin gelişmesini kolaylaştırmıştır."
+    },
+    {
+      "id": 9,
+      "question": "8 ve 9. yüzyıllarda Bağdat'ta Aristoteles, Platon ve Galenos'un eserleri Arapçaya çevrilmiş; 12. yüzyılda Toledo'da ise bu eserler ve İslam düşünürlerinin yorumları Arapçadan Latinceye aktarılmıştır.\n\nBu bilgilerden aşağıdakilerden hangisi çıkarılabilir?",
+      "options": [
+        "İslam düşünürleri yalnızca çeviri yapmıştır.",
+        "Batı, Yunanca eserleri hiç tanımamıştır.",
+        "Felsefe yalnızca Yunancayla yapılabilir.",
+        "Çeviriler uygarlıklar arasında köprü kurmuştur.",
+        "Orta Çağ'da bilgi alışverişi olmamıştır."
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Yunan mirası önce İslam dünyasına, sonra yorumlarla zenginleşerek Batı'ya geçmiştir. İslam düşünürlerinin yorumlarından söz edildiği için onların yalnızca çeviri yaptığı söylenemez."
+    },
+    {
+      "id": 10,
+      "question": "Kindi: \"Gerçeği, nereden gelirse gelsin, uzak uluslardan bile olsa benimsemekten utanmamalıyız. Gerçeği arayan için gerçekten daha değerli bir şey yoktur.\"\n\nKindi bu sözüyle aşağıdakilerden hangisini savunur?",
+      "options": [
+        "Geçmişteki görüşlerin değersizliğini",
+        "Doğrunun topluma göre değiştiğini",
+        "Bilginin evrensel olduğunu",
+        "Bilginin yalnızca vahiyle elde edildiğini",
+        "Felsefenin dinden üstün olduğunu"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Gerçeğin kaynağına değil kendisine değer verilmesi, bilginin belli bir topluma ait olmadığı, evrensel olduğu anlamına gelir."
+    },
+    {
+      "id": 11,
+      "question": "Farabi'ye göre varlıklar, güneşten ışığın yayılması gibi Zorunlu Varlık'tan derece derece çıkar. Bu çıkış O'nda hiçbir eksilmeye yol açmaz.\n\nFarabi'nin varlığın oluşunu açıkladığı bu öğreti aşağıdakilerden hangisidir?",
+      "options": [
+        "Tecelli",
+        "Atomculuk",
+        "Sudur",
+        "Tenasüh",
+        "Düalizm"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Varlığın Zorunlu Varlık'tan taşma yoluyla derece derece çıkmasını savunan öğretiye sudur (taşma) denir. Tenasüh ruh göçü demektir."
+    },
+    {
+      "id": 12,
+      "question": "Farabi, erdemli toplumu sağlıklı bir bedene benzetir: Kalp bütün organları yönetir, her organ kendi görevini yapar ve hepsi bedenin iyiliği için çalışır.\n\nBu benzetmeyle ilgili aşağıdakilerden hangisi söylenemez?",
+      "options": [
+        "Yöneticinin önemli bir yeri olduğu",
+        "Toplumda iş bölümü bulunduğu",
+        "Ortak bir amacın gözetildiği",
+        "Dayanışmanın gerekli olduğu",
+        "Bireylerin tek başına kendine yettiği"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Organların birbirine ihtiyaç duyması, insanların da kendi başlarına yetersiz olduğunu gösterir. Farabi'ye göre insan ancak yardımlaşarak yetkinleşir."
+    },
+    {
+      "id": 13,
+      "question": "İbn Sina, boşlukta, gözleri kapalı, organları birbirine değmeyecek biçimde yaratılmış bir insan düşünmemizi ister. Bu insan bedenini ve dış dünyayı algılamadığı hâlde kendi varlığından kuşku duymayacaktır.\n\nİbn Sina \"uçan adam\" düşünce deneyiyle aşağıdakilerden hangisini göstermek ister?",
+      "options": [
+        "Bilginin yalnızca duyulardan geldiğini",
+        "Ruhun bedenden ayrı bir varlık olduğunu",
+        "Dış dünyanın var olmadığını",
+        "İnsanın bedeninden ibaret olduğunu",
+        "Boşluğun doğada bulunamayacağını"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Bedenini algılamayan kişi yine de \"ben\"in bilincindeyse benlik bedenle aynı şey olamaz. Deney, ruhun ayrı bir töz olduğunu göstermeyi amaçlar."
+    },
+    {
+      "id": 14,
+      "question": "İbn Sina'ya göre bir üçgenin ne olduğunu bilmek, dışarıda bir üçgenin var olup olmadığını söylemez. Mümkün varlıklarda \"ne olduğu\" ile \"var olması\" farklı şeylerdir. Yalnızca Zorunlu Varlık'ta bu ikisi birdir.\n\nBu parçada aşağıdaki ayrımlardan hangisi ele alınmıştır?",
+      "options": [
+        "Madde - form",
+        "Ruh - beden",
+        "Akıl - vahiy",
+        "Tümel - tikel",
+        "Mahiyet - varlık"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Bir şeyin ne olduğu mahiyetidir (öz); var olması ise ayrı bir konudur. İbn Sina mümkün varlıklarda bu ikisini birbirinden ayırır."
+    },
+    {
+      "id": 15,
+      "question": "Gazali, el-Munkız mine'd-Dalal'de önce duyularından kuşku duyduğunu anlatır: Göz, gölgeyi durağan görür; oysa gölge ilerlemektedir. Ardından akıl bilgilerinden de kuşkulanır. Kesinliğe ise Allah'ın kalbine verdiği bir ışıkla kavuştuğunu söyler.\n\nBuna göre Gazali için şüphe aşağıdakilerden hangisidir?",
+      "options": [
+        "Bilginin olanaksızlığının kanıtı",
+        "Kesin bilgiye götüren bir aşama",
+        "Duyuların doğruluğunun ölçütü",
+        "İnançtan uzaklaşmanın sonucu",
+        "Felsefenin ulaşacağı son nokta"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Gazali şüphede kalmaz; duyu ve akıldan kuşku duyarak başlayan yolculuğu kesin bilgiyle biter. Bu yönüyle şüphe onun için bir araçtır."
+    },
+    {
+      "id": 16,
+      "question": "Gazali'ye göre pamuğun ateşe değince yanması, ateşin zorunlu bir gücünden değildir. Biz yalnızca ikisinin art arda geldiğini görürüz; yanmayı yaratan Allah'tır.\n\nGazali bu görüşüyle aşağıdakilerden hangisini tartışmaya açar?",
+      "options": [
+        "Neden - sonuç bağının zorunluluğunu",
+        "Duyuların var olup olmadığını",
+        "Evrenin düzenli olup olmadığını",
+        "Ateşin arkhe olup olmadığını",
+        "Mantık kurallarının geçerliliğini"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Art arda gelme gözlenir, zorunlu bağ gözlenmez. Gazali doğadaki nedensellik ilişkisinin zorunlu olmadığını, gerçek failin Allah olduğunu savunur."
+    },
+    {
+      "id": 17,
+      "question": "İbn Rüşd'e göre felsefe, varlıklar üzerinde düşünmek ve onlardan Yaratıcı'ya ulaşmaktır. Kur'an da insanı varlıklar üzerinde düşünmeye çağırır. O hâlde felsefeyle uğraşmak dinin yasakladığı değil, istediği bir şeydir.\n\nBu akıl yürütmenin sonucu aşağıdakilerden hangisidir?",
+      "options": [
+        "Vahiy olmadan bilgi elde edilemez.",
+        "Felsefe dinin yerini alabilir.",
+        "Akıl ile vahiy farklı gerçeklere ulaşır.",
+        "Felsefeyle yalnızca din bilginleri uğraşabilir.",
+        "Din felsefi düşünmeyi destekler."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Öncüller felsefenin tanımı ile Kur'an'ın düşünme çağrısını birleştirir. Sonuç, dinin felsefeyle uğraşmayı istediği ve desteklediğidir."
+    },
+    {
+      "id": 18,
+      "question": "İbn Tufeyl'in Hay bin Yakzan adlı eserinde ıssız bir adada tek başına büyüyen Hay; hayvanları, bitkileri ve gökyüzünü gözlemler, düşünerek adım adım bir yaratıcının varlığı fikrine ulaşır.\n\nBu eserin savunduğu düşünce aşağıdakilerden hangisidir?",
+      "options": [
+        "İnsan gözlem ve akılla gerçeğe ulaşabilir.",
+        "İnsan toplum olmadan düşünemez.",
+        "Bilgi yalnızca kitaplardan öğrenilir.",
+        "Doğa insana güvenilmez bilgiler verir.",
+        "Yaratıcının varlığı akılla kavranamaz."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Hay'ın öğretmeni ve kitabı yoktur. Kendi gözlemi ve aklıyla gerçeğe ulaşması, insan aklının gücünü gösterir."
+    },
+    {
+      "id": 19,
+      "question": "İbn Haldun'a göre bir topluluğu bir arada tutan ve ona devlet kurma gücü veren dayanışma duygusu, rahat ve lüks yaşam arttıkça zayıflar. Bu duygu zayıflayınca devlet de çöküşe geçer.\n\nİbn Haldun'un bu dayanışma duygusuna verdiği ad aşağıdakilerden hangisidir?",
+      "options": [
+        "Umran",
+        "Sudur",
+        "Hikmet",
+        "Asabiyet",
+        "İçtihat"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Asabiyet, topluluğu birbirine bağlayan dayanışma ruhudur. İbn Haldun devletlerin kuruluş ve çöküşünü bu kavramla açıklar. Umran ise toplumsal yaşam ve bayındırlıktır."
+    },
+    {
+      "id": 20,
+      "question": "Augustinus: \"Zaman nedir? Kimse sormazsa biliyorum; sorana açıklamak istesem bilmiyorum. Geçmiş artık yok, gelecek henüz yok. Geçmiş belleğimizde, gelecek ise beklentimizde vardır.\"\n\nAugustinus'a göre zaman aşağıdakilerden hangisiyle ilişkilidir?",
+      "options": [
+        "İnsanın zihniyle",
+        "Atomların hareketiyle",
+        "Mekânın büyüklüğüyle",
+        "Toplumun gelenekleriyle",
+        "Tanrı'nın değişmesiyle"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Geçmişin bellekte, geleceğin beklentide bulunması, zamanın insan ruhunda (zihninde) yaşandığını anlatır."
+    }
   ]
 }
