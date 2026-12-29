@@ -11,321 +11,323 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Madde ve Özellikleri",
-      "question": "Kütlenin SI birimi hangisidir?",
+      "question": "Kütlesi 240 g olan bir taş, içinde 150 cm³ su bulunan dereceli silindire bırakıldığında tamamen batıyor ve su düzeyi 230 cm³ çizgisine yükseliyor.\nTaşın özkütlesi kaç g/cm³'tür?",
       "options": [
-        "Pascal",
-        "Kilogram",
-        "Newton",
-        "Metre",
-        "Litre"
+        "3",
+        "4",
+        "5",
+        "6",
+        "8"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Kütlenin SI birimi kilogramdır."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Taşın hacmi 230 − 150 = 80 cm³'tür. d = m/V = 240/80 = 3 g/cm³."
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Madde ve Özellikleri",
-      "question": "Bir maddenin birim hacminin kütlesine ne denir?",
+      "question": "Aynı sıcaklıkta, aynı maddeden yapılmış iki cisimden birinin hacmi diğerinin 3 katıdır.\nBuna göre bu iki cismin,\nI. kütle,\nII. özkütle,\nIII. eylemsizlik\nniceliklerinden hangileri farklıdır?",
       "options": [
-        "Ağırlık",
-        "Enerji",
-        "Sıcaklık",
-        "Özkütle",
-        "Basınç"
+        "Yalnız I",
+        "Yalnız III",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Özkütle d=m/V bağıntısıyla tanımlanır."
+      "solution": "Aynı maddenin aynı sıcaklıktaki özkütlesi eşittir. Hacmi 3 kat olanın kütlesi 3 kattır; eylemsizlik kütleye bağlı olduğundan o da farklıdır."
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Madde ve Özellikleri",
-      "question": "Özkütle hangi bağıntıyla bulunur?",
+      "question": "K ve L sıvılarına ait kütle – hacim grafiği orijinden geçen iki doğrudur. K sıvısının 20 cm³'ü 40 g, L sıvısının 40 cm³'ü 40 g gelmektedir.\nBuna göre, eşit hacimde K ve L sıvıları karıştırılırsa türdeş karışımın özkütlesi kaç g/cm³ olur?",
       "options": [
-        "d=m/V",
-        "d=mV",
-        "d=V/m",
-        "d=m+V",
-        "d=m−V"
+        "1",
+        "1,25",
+        "1,5",
+        "1,75",
+        "2"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Özkütle kütlenin hacme oranıdır."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "dK = 40/20 = 2 g/cm³, dL = 40/40 = 1 g/cm³'tür. Eşit hacimde karışımın özkütlesi ortalamadır: (2 + 1)/2 = 1,5 g/cm³.",
+      "image": "gorseller/tytFizik/madde-03.png",
+      "imageQuestion": "K ve L sıvılarının kütle – hacim grafiği verilmiştir. Eşit hacimde K ve L karıştırılırsa türdeş karışımın özkütlesi kaç g/cm³ olur?"
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "Madde ve Özellikleri",
-      "question": "Kütlesi 200 g, hacmi 100 cm³ olan cismin özkütlesi kaç g/cm³'tür?",
+      "question": "Özkütlesi 3 g/cm³ olan X sıvısı ile özkütlesi 1 g/cm³ olan Y sıvısı eşit kütlede ve türdeş olarak karıştırılıyor.\nKarışımın özkütlesi kaç g/cm³ olur? (Karışımın hacmi, sıvıların hacimleri toplamına eşittir.)",
       "options": [
-        "20",
-        "200",
+        "1,25",
+        "1,5",
+        "1,75",
         "2",
-        "0.5",
-        "1"
+        "2,5"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "d=200/100=2 g/cm³."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Her birinden 3 g alınırsa hacimler 1 cm³ ve 3 cm³ olur. d = 6/4 = 1,5 g/cm³."
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "Madde ve Özellikleri",
-      "question": "Katı maddelerin belirli şekil ve hacme sahip olmasının temel nedeni nedir?",
+      "question": "Bir cismin tüm boyutları (en, boy, yükseklik) aynı oranda 2 katına çıkarılırsa dayanıklılığı nasıl değişir?",
       "options": [
-        "Taneciklerinin olmaması",
-        "Kütlelerinin sıfır olması",
-        "Her zaman sıcak olmaları",
-        "Basınç oluşturmamaları",
-        "Tanecikler arası etkileşimin güçlü olması"
+        "Değişmez",
+        "2 katına çıkar",
+        "4 katına çıkar",
+        "Dörtte birine iner",
+        "Yarıya iner"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Katılarda tanecikler birbirine yakın ve etkileşimleri güçlüdür."
+      "solution": "Dayanıklılık kesit alanının hacme oranıyla ilgilidir. Alan 4, hacim 8 katına çıkar; oran 4/8 = 1/2 olur."
     },
     {
       "id": 6,
       "difficulty": "easy",
       "category": "Madde ve Özellikleri",
-      "question": "Sıvılar için hangisi doğrudur?",
+      "question": "Karıncalar kendi ağırlıklarının kat kat fazlasını taşıyabilirken filler bunu yapamaz.\nBu durumun temel nedeni aşağıdakilerden hangisidir?",
       "options": [
-        "Tanecikleri tamamen hareketsizdir",
-        "Belirli hacimleri vardır, kabın şeklini alırlar",
-        "Belirli şekilleri vardır",
-        "Hacimleri yoktur",
-        "Sıkıştırılmaları çok kolaydır"
+        "Küçük canlıların özkütlesinin çok daha büyük olması",
+        "Büyük canlıların kemiklerinin daha ince olması",
+        "Küçük canlılara etki eden yer çekimi ivmesinin az olması",
+        "Canlı küçüldükçe kesit alanının hacme oranının artması",
+        "Büyük canlıların daha az kas dokusuna sahip olması"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Sıvılar hacimlerini büyük ölçüde korur fakat bulundukları kabın şeklini alır."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Boyut küçüldükçe kesit alanı / hacim oranı büyür, bu da ağırlığa göre dayanıklılığı artırır."
     },
     {
       "id": 7,
       "difficulty": "medium",
       "category": "Madde ve Özellikleri",
-      "question": "Gazların belirgin özelliklerinden biri hangisidir?",
+      "question": "Bir su damlasının temiz cam yüzeyde yayıldığı, cıva damlasının ise küresele yakın kaldığı gözlenmiştir.\nBuna göre,\nI. Su ile cam arasındaki adezyon, suyun kohezyonundan büyüktür.\nII. Cıvanın kohezyonu, cıva ile cam arasındaki adezyondan büyüktür.\nIII. Suyun kohezyonu cıvanın kohezyonundan büyüktür.\nyargılarından hangileri doğrudur?",
       "options": [
-        "Belirli hacimlerinin olması",
-        "Taneciklerinin sabit olması",
-        "Sıkıştırılamamaları",
-        "Bulundukları kabı doldurmaları",
-        "Belirli şekillerinin olması"
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Gazlar bulundukları kabın hacmini doldurur."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Adezyon baskınsa sıvı yüzeyi ıslatır (su), kohezyon baskınsa toplanır (cıva). Cıvanın kohezyonu suyunkinden büyüktür."
     },
     {
       "id": 8,
       "difficulty": "medium",
       "category": "Madde ve Özellikleri",
-      "question": "Bir cismin madde miktarının ölçüsüne ne denir?",
+      "question": "Aşağıdaki olaylardan hangisi kılcallıkla açıklanır?",
       "options": [
-        "Kütle",
-        "Ağırlık",
-        "Özkütle",
-        "Basınç",
-        "Hacim"
+        "Ataşın su yüzeyinde durması",
+        "Kâğıt havlunun suyu emmesi",
+        "Yağmur damlasının küresel olması",
+        "Yağın su üstünde yüzmesi",
+        "Böceklerin su üzerinde yürümesi"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Kütle cismin madde miktarının ölçüsüdür."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Kâğıt havludaki ince boşluklarda su, adezyon ve kohezyonun etkisiyle ilerler. Ataş, damla ve böcek örnekleri yüzey gerilimiyle, yağın yüzmesi özkütleyle ilgilidir."
     },
     {
       "id": 9,
       "difficulty": "medium",
       "category": "Madde ve Özellikleri",
-      "question": "Ağırlık hangi kuvvetin sonucudur?",
+      "question": "Bir kaptaki suyun yüzey gerilimini azaltmak isteyen bir öğrenci,\nI. suyu ısıtma,\nII. suya deterjan ekleme,\nIII. suyu daha geniş bir kaba aktarma\nişlemlerinden hangilerini yapabilir?",
       "options": [
-        "Elektriksel kuvvet",
-        "Esneklik",
-        "Yer çekimi",
-        "Sürtünme",
-        "Manyetik kuvvet"
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Ağırlık cisme etki eden kütle çekim kuvvetidir."
+      "solution": "Sıcaklığın artması ve deterjan eklenmesi yüzey gerilimini azaltır. Yüzey gerilimi kabın genişliğine bağlı değildir."
     },
     {
       "id": 10,
       "difficulty": "medium",
       "category": "Madde ve Özellikleri",
-      "question": "Aynı maddeden yapılmış farklı büyüklükteki homojen cisimlerin özkütleleri için ne söylenir?",
+      "question": "Aynı sıvıya batırılan, iç yarıçapları r ve 2r olan iki ince cam borudan dar olanında sıvı daha çok yükselmiştir.\nBu gözlemden aşağıdakilerden hangisi çıkarılabilir?",
       "options": [
-        "Kütlesi büyük olanın daha fazladır",
-        "Hacmi küçük olanın sıfırdır",
-        "Her zaman farklıdır",
-        "Şekle bağlıdır",
-        "Aynıdır"
+        "Dar borudaki sıvının özkütlesi daha küçüktür.",
+        "Sıvının borudaki yükselme miktarı borunun yarıçapına bağlıdır.",
+        "Sıvının kohezyonu adezyonundan büyüktür.",
+        "Geniş boruda kılcallık olayı görülmez.",
+        "Yükselme miktarı sıvının cinsine bağlı değildir."
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Sabit sıcaklık ve basınçta özkütle saf madde için ayırt edici bir özelliktir."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Değiştirilen tek nicelik yarıçaptır; boru daraldıkça yükselme artmıştır. Sıvı yükseldiğine göre adezyon kohezyondan büyüktür."
     },
     {
       "id": 11,
       "difficulty": "medium",
       "category": "Madde ve Özellikleri",
-      "question": "Dünya'da kütlesi 60 kg olan bir astronotun Ay'daki kütlesi kaç kg'dır?",
+      "question": "Aşağıdakilerden hangisi tek başına bir maddeyi diğerlerinden ayırt etmek için kullanılabilir?",
       "options": [
-        "10",
-        "60",
-        "360",
-        "600",
-        "0"
+        "Kütle",
+        "Hacim",
+        "Sıcaklık",
+        "Sabit basınçta kaynama noktası",
+        "Eylemsizlik"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Kütle madde miktarıdır ve bulunulan yere göre değişmez; değişen ağırlıktır."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Kaynama noktası sabit basınçta saf maddeler için ayırt edicidir. Kütle, hacim, eylemsizlik ve sıcaklık miktara ya da duruma göre değişir."
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Madde ve Özellikleri",
-      "question": "Kütlesi 540 g, özkütlesi 2,7 g/cm³ olan alüminyum parçanın hacmi kaç cm³'tür?",
+      "question": "Boş bir şişenin kütlesi 100 g'dır. Şişe tamamen su ile doldurulunca 400 g, tamamen X sıvısı ile doldurulunca 340 g gelmektedir.\nX sıvısının özkütlesi kaç g/cm³'tür? (dsu = 1 g/cm³)",
       "options": [
-        "100",
-        "1458",
-        "270",
-        "200",
-        "54"
+        "0,8",
+        "0,85",
+        "0,9",
+        "1,2",
+        "1,25"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "V = m/d = 540/2,7 = 200 cm³."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Suyun kütlesi 300 g olduğundan şişenin hacmi 300 cm³'tür. X'in kütlesi 240 g; d = 240/300 = 0,8 g/cm³."
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Madde ve Özellikleri",
-      "question": "Sabit sıcaklıkta aynı maddeden yapılmış iki cisimden birinin hacmi diğerinin 3 katıysa kütleleri için hangisi doğrudur?",
+      "question": "Taban yarıçapları eşit, yükseklikleri h ve 3h olan aynı maddeden yapılmış iki dik silindirin dayanıklılıkları D₁ ve D₂'dir.\nD₁/D₂ oranı kaçtır?",
       "options": [
-        "Büyük olanın kütlesi 3 katıdır",
-        "Kütleleri eşittir",
-        "Büyük olanın kütlesi üçte biridir",
-        "Büyük olanın kütlesi 9 katıdır",
-        "Karşılaştırılamaz"
+        "1",
+        "2",
+        "3",
+        "6",
+        "9"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Özkütle aynı olduğundan m = d·V gereği kütle hacimle doğru orantılıdır."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Silindirde dayanıklılık yükseklikle ters orantılıdır. Yükseklik 3 katı olanın dayanıklılığı üçte biridir; D₁/D₂ = 3."
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Madde ve Özellikleri",
-      "question": "Kütlesi 80 g olan boş bir kap su ile dolunca 280 g geliyor. Kabın hacmi kaç cm³'tür? (d_su = 1 g/cm³)",
+      "question": "Isıtılan bir demir bilyenin kütlesi, hacmi ve özkütlesi için aşağıdakilerden hangisi doğrudur?",
       "options": [
-        "280",
-        "80",
-        "200",
-        "360",
-        "140"
+        "Kütle artar, hacim artar, özkütle değişmez.",
+        "Kütle değişmez, hacim artar, özkütle azalır.",
+        "Kütle değişmez, hacim artar, özkütle artar.",
+        "Kütle azalır, hacim değişmez, özkütle azalır.",
+        "Kütle değişmez, hacim değişmez, özkütle artar."
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Suyun kütlesi 280−80 = 200 g, hacmi 200/1 = 200 cm³'tür."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Isınan demir genleşir; madde miktarı aynı kaldığı için kütle değişmez, d = m/V azalır."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Madde ve Özellikleri",
-      "question": "Suyun ince cam boruda yükselmesi hangi olayla açıklanır?",
+      "question": "Kütlesi 160 g olan bir demir kürenin hacmi 30 cm³'tür. Demirin özkütlesi 8 g/cm³ olduğuna göre kürenin içindeki boşluğun hacmi kaç cm³'tür?",
       "options": [
-        "Genleşme",
-        "Buharlaşma",
-        "Kaldırma kuvveti",
-        "Süblimleşme",
-        "Kılcallık"
+        "10",
+        "15",
+        "20",
+        "25",
+        "30"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Suyun cama yapışması (adezyon) kohezyondan büyük olduğundan su kılcal boruda yükselir."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "160 g demirin hacmi 160/8 = 20 cm³'tür. Boşluk 30 − 20 = 10 cm³ olur."
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Madde ve Özellikleri",
-      "question": "Bazı böceklerin su yüzeyinde batmadan durabilmesini sağlayan özellik hangisidir?",
+      "question": "Plazma hâliyle ilgili,\nI. Pozitif yüklü iyonlar ve serbest elektronlar içerir.\nII. Elektrik akımını iletebilir.\nIII. Yıldızların yapısında bulunur.\nyargılarından hangileri doğrudur?",
       "options": [
-        "Suyun saydamlığı",
-        "Yüzey gerilimi",
-        "Suyun iletkenliği",
-        "Yer çekiminin yokluğu",
-        "Suyun kokusuzluğu"
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Su moleküllerinin birbirini çekmesi yüzeyi gergin bir zar gibi davranmaya zorlar."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Plazma, iyonlaşmış gazdır. İçindeki yüklü parçacıklar nedeniyle elektriği iletir; Güneş ve yıldızlar büyük ölçüde plazma hâlindedir."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Madde ve Özellikleri",
-      "question": "Floresan lambanın içinde ışık yayan, iyonlaşmış gazın bulunduğu madde hâli hangisidir?",
+      "question": "Kenar uzunluğu 2 cm olan içi dolu bir küpün kütlesi 40 g'dır.\nAynı maddeden yapılmış, kenar uzunluğu 4 cm olan içi dolu küpün kütlesi kaç gramdır?",
       "options": [
-        "Katı",
-        "Sıvı",
-        "Kristal",
-        "Plazma",
-        "Amorf"
+        "80",
+        "120",
+        "160",
+        "320",
+        "640"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "İyon ve serbest elektronlardan oluşan, elektriği iletebilen hâl plazmadır."
+      "solution": "Kenar 2 katına çıkınca hacim 8 katına çıkar. Kütle 40 × 8 = 320 g olur."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Madde ve Özellikleri",
-      "question": "Bir cismin tüm boyutları 2 katına çıkarılırsa kesit alanı ve hacmi nasıl değişir?",
+      "question": "Birbirine karışmayan X, Y ve Z sıvıları bir kapta dengedeyken altta Y, ortada X, üstte Z bulunmaktadır.\nSıvıların özkütleleri arasındaki ilişki aşağıdakilerden hangisidir?",
       "options": [
-        "Alan 4 kat, hacim 8 kat olur",
-        "Alan 2 kat, hacim 2 kat olur",
-        "Alan 2 kat, hacim 4 kat olur",
-        "Alan 8 kat, hacim 4 kat olur",
-        "Alan 4 kat, hacim 4 kat olur"
+        "dY > dX > dZ",
+        "dZ > dX > dY",
+        "dX > dY > dZ",
+        "dY > dZ > dX",
+        "dX = dY > dZ"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Alan uzunluğun karesiyle (2²=4), hacim küpüyle (2³=8) artar."
+      "solution": "Karışmayan sıvılarda özkütlesi büyük olan altta kalır."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Madde ve Özellikleri",
-      "question": "Yer çekimi ivmesinin 10 m/s² olduğu yerde 5 kg kütleli cismin ağırlığı kaç N'dur?",
+      "question": "Bir kuyumcuya, saf altından yapıldığı söylenen bir yüzük getirilmiştir. Altının özkütlesi 19,3 g/cm³'tür. Kuyumcu yüzüğün kütlesini 30 g, hacmini 2 cm³ ölçmüştür.\nBu ölçümlere göre aşağıdakilerden hangisi söylenebilir?",
       "options": [
-        "5",
-        "2",
-        "50",
-        "15",
-        "500"
+        "Yüzük kesinlikle saf altındır.",
+        "Yüzüğün özkütlesi 60 g/cm³'tür.",
+        "Özkütle maddeyi tanımada kullanılamaz.",
+        "Yüzüğün kütlesi yanlış ölçülmüştür.",
+        "Yüzük, içinde boşluk yoksa saf altın değildir."
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "G = m·g = 5×10 = 50 N."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "d = 30/2 = 15 g/cm³ bulunur. Bu, altının özkütlesinden küçüktür; yüzükte boşluk yoksa başka bir madde karışmıştır."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Madde ve Özellikleri",
-      "question": "Bir taş, 120 cm³ su bulunan dereceli kaba bütünüyle batırılınca seviye 170 cm³ oluyor. Taşın kütlesi 150 g ise özkütlesi kaç g/cm³'tür?",
+      "question": "Bir böcek türü su yüzeyinde batmadan durabilmektedir. Suya sıvı sabun damlatılınca böcek batmaya başlamıştır.\nBu gözlemin nedeni aşağıdakilerden hangisidir?",
       "options": [
-        "1,25",
-        "2",
-        "0,3",
-        "5",
-        "3"
+        "Suyun özkütlesinin çok artması",
+        "Böceğin ağırlığının artması",
+        "Suyun sıcaklığının düşmesi",
+        "Böceğin hacminin küçülmesi",
+        "Suyun yüzey geriliminin azalması"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Taşın hacmi 170−120 = 50 cm³; d = 150/50 = 3 g/cm³."
+      "solution": "Sabun, su molekülleri arasındaki çekimi zayıflatıp yüzey gerilimini azaltır; yüzey artık böceği taşıyamaz."
     }
   ]
 }

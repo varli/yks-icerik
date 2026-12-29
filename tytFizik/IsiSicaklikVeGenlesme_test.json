@@ -11,321 +11,323 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Isı, Sıcaklık ve Genleşme",
-      "question": "Sıcaklık farkı nedeniyle aktarılan enerjiye ne denir?",
+      "question": "Isı ve sıcaklıkla ilgili aşağıdakilerden hangisi doğrudur?",
       "options": [
-        "Hacim",
-        "Isı",
-        "Sıcaklık",
-        "Kütle",
-        "Basınç"
+        "Sıcaklık bir enerji türüdür.",
+        "Isı termometreyle ölçülür.",
+        "Sıcaklığın SI birimi jouledür.",
+        "Isı, sıcaklık farkı nedeniyle aktarılan enerjidir.",
+        "Soğuk cisimlerin iç enerjisi yoktur."
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Isı, sıcaklık farkı nedeniyle aktarılan enerjidir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Isı aktarılan enerjidir, birimi jouledür ve kalorimetre yardımıyla hesaplanır. Sıcaklık enerji değildir; SI birimi kelvindir ve termometreyle ölçülür."
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Isı, Sıcaklık ve Genleşme",
-      "question": "Isının SI birimi hangisidir?",
-      "options": [
-        "Celsius",
-        "Watt",
-        "Newton",
-        "Joule",
-        "Kelvin"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Isı bir enerji olduğundan SI birimi joule'dür."
-    },
-    {
-      "id": 3,
-      "difficulty": "easy",
-      "category": "Isı, Sıcaklık ve Genleşme",
-      "question": "Sıcaklığın SI temel birimi hangisidir?",
-      "options": [
-        "Kelvin",
-        "Joule",
-        "Celsius",
-        "Watt",
-        "Pascal"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "SI sıcaklık birimi kelvindir."
-    },
-    {
-      "id": 4,
-      "difficulty": "easy",
-      "category": "Isı, Sıcaklık ve Genleşme",
-      "question": "Isı hangi yönde kendiliğinden aktarılır?",
-      "options": [
-        "Hacmi küçük olandan büyüğe",
-        "Her zaman aşağıya",
-        "Sıcak maddeden soğuk maddeye",
-        "Soğuktan sıcağa",
-        "Kütlesi az olandan çoğa"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Net ısı aktarımı yüksek sıcaklıktan düşük sıcaklığa doğrudur."
-    },
-    {
-      "id": 5,
-      "difficulty": "easy",
-      "category": "Isı, Sıcaklık ve Genleşme",
-      "question": "Öz ısı neyi ifade eder?",
-      "options": [
-        "Toplam kütleyi",
-        "Erime sıcaklığını",
-        "Yoğunluğu",
-        "Hacmi",
-        "Bir maddenin birim kütlesinin sıcaklığını 1 derece değiştirmek için gereken ısıyı"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Öz ısı maddenin sıcaklık değişimine karşı termal tepkisini ifade eder."
-    },
-    {
-      "id": 6,
-      "difficulty": "easy",
-      "category": "Isı, Sıcaklık ve Genleşme",
-      "question": "Q=mcΔT bağıntısında c hangi büyüklüktür?",
-      "options": [
-        "Hacim",
-        "Öz ısı",
-        "Kütle",
-        "Sıcaklık",
-        "Isı"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "c maddenin öz ısısıdır."
-    },
-    {
-      "id": 7,
-      "difficulty": "medium",
-      "category": "Isı, Sıcaklık ve Genleşme",
-      "question": "Katı bir madde ısıtıldığında boyutlarının artmasına ne denir?",
-      "options": [
-        "Yoğuşma",
-        "Donma",
-        "Süblimleşme",
-        "Genleşme",
-        "Büzülme"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Sıcaklık artışı birçok maddede genleşmeye yol açar."
-    },
-    {
-      "id": 8,
-      "difficulty": "medium",
-      "category": "Isı, Sıcaklık ve Genleşme",
-      "question": "Maddelerin soğutulmasıyla boyutlarının küçülmesine ne denir?",
-      "options": [
-        "Büzülme",
-        "Genleşme",
-        "Erime",
-        "Kaynama",
-        "Buharlaşma"
-      ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Sıcaklık azalınca çoğu madde büzülür."
-    },
-    {
-      "id": 9,
-      "difficulty": "medium",
-      "category": "Isı, Sıcaklık ve Genleşme",
-      "question": "Hal değişimi sırasında saf maddenin sıcaklığı, basınç sabitken genellikle nasıl davranır?",
-      "options": [
-        "İki katına çıkar",
-        "Sıfır olur",
-        "Sabit kalır",
-        "Sürekli artar",
-        "Sürekli azalır"
-      ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Hal değişimi sırasında alınan/verilen enerji bağları değiştirmeye harcanır; sıcaklık sabit kalır."
-    },
-    {
-      "id": 10,
-      "difficulty": "medium",
-      "category": "Isı, Sıcaklık ve Genleşme",
-      "question": "Termometre hangi fiziksel büyüklüğü ölçer?",
-      "options": [
-        "Isı",
-        "Enerji",
-        "Basınç",
-        "Güç",
-        "Sıcaklık"
-      ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Termometre sıcaklığı ölçer."
-    },
-    {
-      "id": 11,
-      "difficulty": "medium",
-      "category": "Isı, Sıcaklık ve Genleşme",
-      "question": "Bir bardak kaynar su ile bir kova ılık su için aşağıdakilerden hangisi kesinlikle doğrudur?",
-      "options": [
-        "Kovadaki suyun sıcaklığı daha yüksektir",
-        "Bardaktaki suyun sıcaklığı daha yüksektir",
-        "İkisinin iç enerjisi eşittir",
-        "Bardaktaki suyun kütlesi daha büyüktür",
-        "İkisi arasında ısı aktarımı olamaz"
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Sıcaklık madde miktarına bağlı değildir; toplam iç enerji ise kütleye de bağlıdır."
-    },
-    {
-      "id": 12,
-      "difficulty": "medium",
-      "category": "Isı, Sıcaklık ve Genleşme",
-      "question": "1 kalori yaklaşık 4 J kabul edilirse 50 kalorilik ısı yaklaşık kaç J'dür?",
-      "options": [
-        "12,5",
-        "54",
-        "50",
-        "200",
-        "400"
-      ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "50×4 = 200 J."
-    },
-    {
-      "id": 13,
-      "difficulty": "medium",
-      "category": "Isı, Sıcaklık ve Genleşme",
-      "question": "27 °C sıcaklık kaç kelvindir?",
+      "question": "Hava sıcaklığının 27 °C ölçüldüğü bir yerde sıcaklık kaç kelvindir? (0 °C = 273 K alınacaktır.)",
       "options": [
         "300",
-        "246",
-        "270",
+        "310",
         "327",
-        "80"
+        "373",
+        "400"
       ],
       "answer": 0,
       "answerLetter": "A",
       "solution": "K = °C + 273 = 27 + 273 = 300 K."
     },
     {
-      "id": 14,
-      "difficulty": "medium",
+      "id": 3,
+      "difficulty": "easy",
       "category": "Isı, Sıcaklık ve Genleşme",
-      "question": "20 °C'deki su ile 80 °C'deki eşit kütleli su ısıca yalıtılmış kapta karıştırılıyor. Denge sıcaklığı kaç °C olur?",
+      "question": "Sıcaklığı 10 °C'den 30 °C'ye çıkan bir maddenin sıcaklık değişimi kelvin cinsinden kaçtır?",
       "options": [
-        "60",
+        "10",
+        "20",
         "40",
+        "293",
+        "303"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Celsius ve Kelvin ölçeklerinde bölme aralıkları eşit olduğundan 20 °C'lik değişim 20 K'lik değişime eşittir."
+    },
+    {
+      "id": 4,
+      "difficulty": "easy",
+      "category": "Isı, Sıcaklık ve Genleşme",
+      "question": "Öz ısısı 1 cal/g·°C olan 200 g suyun sıcaklığını 20 °C'den 50 °C'ye çıkarmak için kaç kalori ısı gerekir?",
+      "options": [
+        "600",
+        "3000",
+        "4000",
+        "6000",
+        "10 000"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Q = m·c·Δt = 200 × 1 × 30 = 6000 cal."
+    },
+    {
+      "id": 5,
+      "difficulty": "easy",
+      "category": "Isı, Sıcaklık ve Genleşme",
+      "question": "Isıca yalıtılmış bir kapta 20 °C'deki 100 g su ile 80 °C'deki 200 g su karıştırılıyor. Kabın aldığı ısı önemsizdir.\nKarışımın denge sıcaklığı kaç °C olur?",
+      "options": [
+        "30",
+        "40",
+        "45",
         "50",
-        "100",
-        "30"
+        "60"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "100·(t − 20) = 200·(80 − t) eşitliğinden 300t = 18 000 ve t = 60 °C bulunur."
+    },
+    {
+      "id": 6,
+      "difficulty": "easy",
+      "category": "Isı, Sıcaklık ve Genleşme",
+      "question": "Kütleleri ve ilk sıcaklıkları eşit olan K ve L katılarına eşit miktarda ısı verildiğinde K'nin sıcaklığı L'ninkinden daha çok artmıştır. Hâl değişimi olmamıştır.\nBuna göre,\nI. K'nin öz ısısı daha küçüktür.\nII. L'nin ısı sığası daha büyüktür.\nIII. K daha fazla ısı almıştır.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Kütle ve öz ısılar eşit olduğundan denge sıcaklığı ortalamadır: (20+80)/2 = 50 °C."
+      "solution": "Q = m·c·Δt'de Q ve m eşitken Δt büyükse c küçüktür. Isı sığası m·c olduğundan L'ninki daha büyüktür. Aldıkları ısılar eşittir."
+    },
+    {
+      "id": 7,
+      "difficulty": "medium",
+      "category": "Isı, Sıcaklık ve Genleşme",
+      "question": "Deniz kıyısındaki yerlerde gündüz ile gece arasındaki sıcaklık farkı, iç kesimlere göre daha azdır.\nBu durumun temel nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Suyun özkütlesinin küçük olması",
+        "Suyun ısıyı hiç iletmemesi",
+        "Denizin güneş ışığı almaması",
+        "Karaların daha geç ısınması",
+        "Suyun öz ısısının büyük olması"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Öz ısısı büyük olan su geç ısınıp geç soğur; bu nedenle kıyıda sıcaklık değişimi azdır."
+    },
+    {
+      "id": 8,
+      "difficulty": "medium",
+      "category": "Isı, Sıcaklık ve Genleşme",
+      "question": "Sıcaklık – alınan ısı grafiğine göre −20 °C'deki saf bir katı 200 cal ısı aldığında 0 °C'ye ulaşmış, 200 cal ile 1000 cal arasında sıcaklığı 0 °C'de kalmış, sonra yeniden artmıştır. Maddenin kütlesi 10 g'dır.\nBu maddenin erime ısısı kaç cal/g'dır?",
+      "options": [
+        "20",
+        "60",
+        "80",
+        "100",
+        "120"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Erime sırasında alınan ısı 1000 − 200 = 800 cal'dir. L = Q/m = 800/10 = 80 cal/g.",
+      "image": "gorseller/tytFizik/isi-08.png",
+      "imageQuestion": "10 g kütleli saf bir katının sıcaklık – alınan ısı grafiği verilmiştir. Maddenin erime ısısı kaç cal/g'dır?"
+    },
+    {
+      "id": 9,
+      "difficulty": "medium",
+      "category": "Isı, Sıcaklık ve Genleşme",
+      "question": "Normal atmosfer basıncında 0 °C'deki buz ile 0 °C'deki su, ısıca yalıtılmış bir kapta bir araya getiriliyor.\nBir süre sonra kaptaki buzun kütlesi için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Değişmez.",
+        "Azalır.",
+        "Artar.",
+        "Tümü erir.",
+        "Önce artar, sonra azalır."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Buz ile su aynı sıcaklıktadır. Aralarında net ısı alışverişi olmadığından buzun kütlesi değişmez."
+    },
+    {
+      "id": 10,
+      "difficulty": "medium",
+      "category": "Isı, Sıcaklık ve Genleşme",
+      "question": "Saf bir maddenin kaynaması sırasında sabit basınçta,\nI. sıcaklık,\nII. moleküllerin ortalama kinetik enerjisi,\nIII. potansiyel enerji\nniceliklerinden hangileri artar?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "Yalnız III",
+        "I ve III",
+        "II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Hâl değişimi sırasında sıcaklık ve ona bağlı olan ortalama kinetik enerji sabit kalır; verilen ısı moleküller arasındaki potansiyel enerjiyi artırır."
+    },
+    {
+      "id": 11,
+      "difficulty": "medium",
+      "category": "Isı, Sıcaklık ve Genleşme",
+      "question": "I. Güneş'in Dünya'yı ısıtması\nII. Kaloriferin odanın havasını ısıtması\nIII. Çaydaki metal kaşığın sapının ısınması\nBu olaylarda ısının öncelikli yayılma yolu aşağıdakilerin hangisinde sırasıyla doğru verilmiştir?",
+      "options": [
+        "Işıma – İletim – Konveksiyon",
+        "Işıma – Konveksiyon – İletim",
+        "İletim – Konveksiyon – Işıma",
+        "Konveksiyon – Işıma – İletim",
+        "Konveksiyon – İletim – Işıma"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Boşlukta ısı ışımayla yayılır. Odadaki hava yer değiştirerek (konveksiyon), katı kaşık ise iletimle ısınır."
+    },
+    {
+      "id": 12,
+      "difficulty": "medium",
+      "category": "Isı, Sıcaklık ve Genleşme",
+      "question": "Termosların çift cidarlı yapılması, cidarlar arasındaki havanın boşaltılması ve iç yüzeyin parlak olması sırasıyla ısının hangi yollarla yayılmasını azaltır?",
+      "options": [
+        "Havanın boşaltılması yalnızca ışımayı, parlak yüzey iletimi",
+        "Havanın boşaltılması iletim ve konveksiyonu, parlak yüzey ışımayı",
+        "Havanın boşaltılması ışımayı, parlak yüzey konveksiyonu",
+        "Her ikisi de yalnızca iletimi, ışımayı ise hiç etkilemez",
+        "Her ikisi de yalnızca konveksiyonu, iletimi ise hiç etkilemez"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "İletim ve konveksiyon için madde gerekir; boşluk bunları azaltır. Parlak yüzey ışımayla gelen ısıyı geri yansıtır."
+    },
+    {
+      "id": 13,
+      "difficulty": "medium",
+      "category": "Isı, Sıcaklık ve Genleşme",
+      "question": "Bir pencereden birim zamanda iletilen ısı miktarı,\nI. camın kalınlığı,\nII. pencerenin yüzey alanı,\nIII. iç ve dış ortam arasındaki sıcaklık farkı\nniceliklerinden hangilerinin artmasıyla artar?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "II ve III"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "İletim hızı yüzey alanı ve sıcaklık farkıyla doğru, kalınlıkla ters orantılıdır."
+    },
+    {
+      "id": 14,
+      "difficulty": "medium",
+      "category": "Isı, Sıcaklık ve Genleşme",
+      "question": "Aynı odada uzun süre bekleyen demir ve tahta sandalyelerden demir olana dokunulduğunda daha soğuk hissedilir.\nBunun nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Demirin sıcaklığının daha düşük olması",
+        "Demirin ısıyı daha hızlı iletmesi",
+        "Tahtanın iç enerjisinin olmaması",
+        "Demirin öz ısısının daha büyük olması",
+        "Tahtanın elden daha sıcak olması"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "İkisi de oda sıcaklığındadır. Demir iyi ısı iletkeni olduğundan elden ısıyı daha hızlı çeker."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Isı, Sıcaklık ve Genleşme",
-      "question": "Eşit kütleli su ve demire eşit ısı verildiğinde demirin sıcaklığının daha çok artmasının nedeni hangisidir?",
+      "question": "Tren raylarının arasında bırakılan boşlukların amacı aşağıdakilerden hangisiyle ilgilidir?",
       "options": [
-        "Demirin özkütlesinin daha büyük olması",
-        "Demirin daha parlak olması",
-        "Suyun akışkan olması",
-        "Demirin erime noktasının yüksek olması",
-        "Demirin öz ısısının daha küçük olması"
+        "Yazın genleşen rayların bükülmesini önlemek",
+        "Rayların elektrik iletmesini sağlamak",
+        "Trenin kütlesini azaltmak",
+        "Rayların öz ısısını artırmak",
+        "Kışın rayların uzamasını sağlamak"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "ΔT = Q/(m·c); öz ısısı küçük olan maddenin sıcaklığı daha çok değişir."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Isınan metal raylar uzar. Boşluk bırakılmazsa raylar birbirini iterek bükülebilir."
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Isı, Sıcaklık ve Genleşme",
-      "question": "Öz ısısı 4 J/g·°C olan 100 g suyun sıcaklığını 10 °C artırmak için kaç J ısı gerekir?",
+      "question": "Boyca genleşme katsayısı K metalinde L metalininkinden büyüktür. Oda sıcaklığında düz olan K-L metal çifti, K üstte ve L altta olacak biçimde yatay tutulmaktadır.\nMetal çifti ısıtılırsa nasıl bükülür?",
       "options": [
-        "400",
-        "4000",
-        "1000",
-        "40",
-        "250"
+        "Uçları aşağı, L tarafına doğru",
+        "Uçları yukarı, K tarafına doğru",
+        "Bükülmez, yalnızca boyu uzar",
+        "Bükülmez, yalnızca boyu kısalır",
+        "Önce K, sonra L tarafına doğru"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Q = m·c·ΔT = 100×4×10 = 4000 J."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Isınınca K daha çok uzar ve dış tarafta kalır. K üstte olduğundan çubuk aşağı, L tarafına doğru bükülür."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Isı, Sıcaklık ve Genleşme",
-      "question": "Tren rayları arasında boşluk bırakılmasının nedeni hangisidir?",
+      "question": "Ortasında dairesel bir delik bulunan metal levha her yerinde eşit olarak ısıtılıyor.\nDeliğin çapı için aşağıdakilerden hangisi doğrudur?",
       "options": [
-        "Rayların ağırlığını azaltmak",
-        "Trenin daha hızlı gitmesi",
-        "Yağmur suyunun akması",
-        "Rayların ısınınca uzaması",
-        "Sesin azalması"
+        "Küçülür.",
+        "Değişmez.",
+        "Önce küçülür, sonra büyür.",
+        "Delik tümüyle kapanır.",
+        "Büyür."
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Boşluk olmazsa sıcakta genleşen raylar birbirini iterek eğilir."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Isınan levhanın tüm boyutları aynı oranda büyür; delik de sanki levhanın maddesiyle doluymuş gibi genişler."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Isı, Sıcaklık ve Genleşme",
-      "question": "Isıtılınca bükülen bir metal çiftinde şerit hangi metalin üzerine doğru bükülür?",
+      "question": "İlk boyu 100 m olan bir metal telin sıcaklığı 50 °C artırılıyor. Telin boyca genleşme katsayısı 2·10⁻⁵ 1/°C'dir.\nTelin boyundaki uzama kaç santimetredir?",
       "options": [
-        "Genleşme katsayısı küçük olana",
-        "Genleşme katsayısı büyük olana",
-        "Her zaman üstte olana",
-        "Öz kütlesi büyük olana",
-        "Hiç bükülmez"
+        "1",
+        "2",
+        "5",
+        "10",
+        "20"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Katsayısı büyük olan metal daha çok uzar ve dışta kalır; şerit az uzayana doğru bükülür."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "ΔL = L₀·λ·Δt = 100 × 2·10⁻⁵ × 50 = 0,1 m = 10 cm."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Isı, Sıcaklık ve Genleşme",
-      "question": "0 °C'deki buza ısı verilerek 0 °C'de su elde ediliyor. Bu sırada verilen ısı neye harcanır?",
+      "question": "Göllerin kışın yüzeyden donmaya başlaması ve buz tabakasının altında canlı yaşamının sürmesi suyun hangi özelliğiyle doğrudan ilgilidir?",
       "options": [
-        "Sıcaklığı artırmaya",
-        "Kütleyi artırmaya",
-        "Tanecikler arasındaki bağları zayıflatmaya",
-        "Taneciklerin sayısını artırmaya",
-        "Özkütleyi sıfırlamaya"
+        "Öz ısısının bütün maddelerden küçük olması",
+        "100 °C'de kaynaması",
+        "İyi bir ısı iletkeni olması",
+        "+4 °C'de özkütlesinin en büyük olması",
+        "Donarken hacminin küçülmesi"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Erime sırasında sıcaklık değişmez; ısı, taneciklerin potansiyel enerjisini artırır."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "+4 °C'deki su en yoğun olduğu için dipte toplanır, daha soğuk su ve buz üstte kalır. Su donarken hacmi büyür."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Isı, Sıcaklık ve Genleşme",
-      "question": "Güneş'ten Dünya'ya ısı hangi yolla ulaşır?",
+      "question": "Hissedilen sıcaklık, termometrenin gösterdiği sıcaklıktan farklı olabilir.\nKışın aynı hava sıcaklığında,\nI. rüzgârın şiddetlenmesi,\nII. havadaki nemin değişmesi,\nIII. termometrenin değiştirilmesi\ndurumlarından hangileri hissedilen sıcaklığı etkiler?",
       "options": [
-        "İletim",
-        "Konveksiyon",
-        "Buharlaşma",
-        "Genleşme",
-        "Işıma"
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Uzay boşluğunda madde bulunmadığından ısı elektromanyetik dalgalarla, yani ışımayla yayılır."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Rüzgâr ve nem vücudun ısı alışverişini etkileyerek hissedilen sıcaklığı değiştirir. Ölçüm aracının değişmesi bunu etkilemez."
     }
   ]
 }

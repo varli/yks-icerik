@@ -11,321 +11,327 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Hareket ve Kuvvet",
-      "question": "Bir cismin referans noktasına göre konumunun zamanla değişmesine ne denir?",
+      "question": "Bir koşucu, uzunluğu 400 m olan çembersel pistte başladığı noktaya dönerek 1 turu 80 saniyede tamamlıyor.\nKoşucunun ortalama süratinin ve ortalama hızının büyüklüğü sırasıyla kaç m/s'dir?",
       "options": [
-        "Isı",
-        "Hareket",
-        "Enerji",
-        "Basınç",
-        "Denge"
+        "Sürat 0, hız 5",
+        "Sürat 5, hız 5",
+        "Sürat 0, hız 0",
+        "Sürat 10, hız 5",
+        "Sürat 5, hız 0"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Konumun zamana göre değişmesi harekettir."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Alınan yol 400 m olduğundan ortalama sürat 400/80 = 5 m/s'dir. Başladığı yere döndüğü için yer değiştirme ve ortalama hız sıfırdır."
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Hareket ve Kuvvet",
-      "question": "Alınan yolun zamana oranına ne denir?",
+      "question": "Konum – zaman grafiğine göre bir araç 0-4 s arasında 0'dan 40 m konumuna düzgün olarak ulaşmakta, 4-6 s arasında 40 m'de kalmakta, 6-10 s arasında düzgün olarak 0 konumuna dönmektedir.\nAracın 0-10 s arasında aldığı yol kaç metredir?",
       "options": [
-        "Kuvvet",
-        "Yer değiştirme",
-        "Momentum",
-        "Sürat",
-        "İvme"
+        "0",
+        "20",
+        "40",
+        "80",
+        "100"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "Ortalama sürat toplam yol/toplam zaman ile bulunur."
+      "solution": "Araç 40 m gider, bekler ve 40 m geri döner: 40 + 40 = 80 m. Yer değiştirmesi ise sıfırdır.",
+      "image": "gorseller/tytFizik/hareket-02.png",
+      "imageQuestion": "Doğrusal yolda hareket eden aracın konum – zaman grafiği verilmiştir. Aracın 0-10 s arasında aldığı yol kaç metredir?"
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Hareket ve Kuvvet",
-      "question": "Yer değiştirmenin zamana oranı hangi büyüklüktür?",
+      "question": "Hız – zaman grafiğine göre duruştan harekete geçen bir araç 5 s'de hızını düzgün olarak 20 m/s'ye çıkarmış, sonra 5 s boyunca bu hızla gitmiştir.\nAracın 0-10 s arasındaki yer değiştirmesi kaç metredir?",
       "options": [
-        "Hız",
-        "Sürat",
-        "İvme",
-        "Kütle",
-        "Enerji"
+        "50",
+        "75",
+        "100",
+        "125",
+        "150"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Ortalama hız yer değiştirme/zaman oranıdır."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Yer değiştirme grafiğin altındaki alandır: (5 × 20)/2 + 5 × 20 = 50 + 100 = 150 m.",
+      "image": "gorseller/tytFizik/hareket-03.png",
+      "imageQuestion": "Doğrusal yolda hareket eden aracın hız – zaman grafiği verilmiştir. Aracın 0-10 s arasındaki yer değiştirmesi kaç metredir?"
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "Hareket ve Kuvvet",
-      "question": "Hızın zamana göre değişim oranına ne denir?",
+      "question": "Duran bir otomobil 4 saniyede hızını düzgün olarak 12 m/s'ye çıkarıyor.\nOtomobilin ivmesinin büyüklüğü kaç m/s²'dir?",
       "options": [
-        "Enerji",
-        "İş",
-        "İvme",
-        "Sürat",
-        "Kuvvet"
+        "3",
+        "4",
+        "6",
+        "8",
+        "48"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "İvme hız değişiminin zamana oranıdır."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "a = Δv/Δt = 12/4 = 3 m/s²."
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "Hareket ve Kuvvet",
-      "question": "Kuvvetin SI birimi hangisidir?",
+      "question": "Sürtünmesiz yatay düzlemde duran 4 kg kütleli cisme aynı doğrultuda, sağa doğru 30 N ve sola doğru 10 N büyüklüğünde iki kuvvet uygulanıyor.\nCismin ivmesi için aşağıdakilerden hangisi doğrudur?",
       "options": [
-        "Joule",
-        "Watt",
-        "Pascal",
-        "Kilogram",
-        "Newton"
+        "Sola doğru 5 m/s²",
+        "Sağa doğru 7,5 m/s²",
+        "Sağa doğru 10 m/s²",
+        "Sağa doğru 5 m/s²",
+        "Sola doğru 2,5 m/s²"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Kuvvetin SI birimi newtondur."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Net kuvvet sağa doğru 30 − 10 = 20 N'dur. a = 20/4 = 5 m/s², yönü net kuvvetle aynıdır."
     },
     {
       "id": 6,
       "difficulty": "easy",
       "category": "Hareket ve Kuvvet",
-      "question": "Newton'un ikinci yasası hangi bağıntıyla ifade edilir?",
+      "question": "Ani fren yapan bir otobüste ayakta duran yolcular öne doğru savrulmaktadır.\nBu olay aşağıdakilerden hangisiyle açıklanır?",
       "options": [
-        "F=mg²",
-        "F=ma",
-        "F=mv",
-        "F=m/a",
-        "F=a/m"
+        "Frenin yolcuları öne doğru itmesi",
+        "Yolcuların hareketini sürdürme eğilimi",
+        "Yolcuların ağırlığının artması",
+        "Etki ve tepki kuvvetlerinin dengelenmesi",
+        "Otobüsün hızının yolculardan büyük olması"
       ],
       "answer": 1,
       "answerLetter": "B",
-      "solution": "Net kuvvet kütle ile ivmenin çarpımına eşittir."
+      "solution": "Eylemsizlik nedeniyle yolcular fren öncesindeki hızlarını korumaya çalışır; otobüs yavaşlarken onlar öne savrulur."
     },
     {
       "id": 7,
       "difficulty": "medium",
       "category": "Hareket ve Kuvvet",
-      "question": "2 kg kütleli cisme 6 N net kuvvet uygulanırsa ivmesi kaç m/s² olur?",
+      "question": "Masanın üzerinde duran bir kitap için, kitabın ağırlığının tepkisi olan kuvvet aşağıdakilerden hangisidir?",
       "options": [
-        "4",
-        "8",
-        "12",
-        "3",
-        "2"
+        "Masanın kitaba uyguladığı kuvvet",
+        "Kitabın Dünya'ya uyguladığı çekim kuvveti",
+        "Kitabın masaya uyguladığı kuvvet",
+        "Masanın yere uyguladığı kuvvet",
+        "Yerin masaya uyguladığı kuvvet"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "a=F/m=6/2=3 m/s²."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Ağırlık, Dünya'nın kitaba uyguladığı çekim kuvvetidir. Tepkisi, kitabın Dünya'ya uyguladığı eşit büyüklükte ve zıt yönlü çekim kuvvetidir. Masanın kitaba uyguladığı kuvvet ise kitabın masaya uyguladığı kuvvetin eşidir."
     },
     {
       "id": 8,
       "difficulty": "medium",
       "category": "Hareket ve Kuvvet",
-      "question": "Bir cisme etki eden net kuvvet sıfırsa cisim için hangisi mümkün olabilir?",
+      "question": "Yatay zeminde duran 5 kg kütleli sandıkla zemin arasındaki statik sürtünme katsayısı 0,4'tür. Sandığa yatay doğrultuda 15 N büyüklüğünde kuvvet uygulanıyor.\nSandığa etki eden sürtünme kuvveti kaç newtondur? (g = 10 m/s²)",
       "options": [
-        "Sabit hızla hareket etmek",
-        "Mutlaka hızlanmak",
-        "Mutlaka yavaşlamak",
-        "İvmesinin artması",
-        "Yalnız düşey hareket yapmak"
+        "0",
+        "5",
+        "15",
+        "20",
+        "35"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Net kuvvet sıfırsa ivme sıfırdır; cisim durabilir veya sabit hızla hareket edebilir."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "En büyük statik sürtünme 0,4 × 50 = 20 N'dur. 15 N bunu aşmadığı için sandık durur ve sürtünme kuvveti uygulanan kuvvete eşit, 15 N olur."
     },
     {
       "id": 9,
       "difficulty": "medium",
       "category": "Hareket ve Kuvvet",
-      "question": "Etki-tepki kuvvetleri hangi Newton yasasıyla açıklanır?",
+      "question": "Yatay zeminde kayan 2 kg kütleli cisme hareket yönünde 14 N büyüklüğünde yatay kuvvet uygulanmaktadır. Kinetik sürtünme katsayısı 0,3'tür.\nCismin ivmesi kaç m/s²'dir? (g = 10 m/s²)",
       "options": [
-        "Kütle çekim yasası",
-        "Enerji yasası",
-        "Üçüncü yasa",
-        "Birinci yasa",
-        "İkinci yasa"
+        "4",
+        "5",
+        "7",
+        "8",
+        "10"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Newton'un üçüncü yasası kuvvetlerin karşılıklı çiftler hâlinde oluştuğunu söyler."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "fk = 0,3 × 20 = 6 N; net kuvvet 14 − 6 = 8 N; a = 8/2 = 4 m/s²."
     },
     {
       "id": 10,
       "difficulty": "medium",
       "category": "Hareket ve Kuvvet",
-      "question": "Bir cismin hareket durumunu değiştirmeye karşı gösterdiği dirence ne denir?",
+      "question": "Yatay zeminde kayan bir cisme etki eden kinetik sürtünme kuvveti,\nI. yüzeylerin cinsi,\nII. yüzeye dik tepki kuvveti,\nIII. sürtünen yüzeyin alanı\nniceliklerinden hangilerine bağlıdır?",
       "options": [
-        "İvme",
-        "Enerji",
-        "İş",
-        "Basınç",
-        "Eylemsizlik"
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Eylemsizlik cismin mevcut hareket durumunu koruma eğilimidir."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "f = k·N bağıntısına göre sürtünme kuvveti katsayıya (yüzeylerin cinsine) ve dik tepki kuvvetine bağlıdır; yüzey alanına bağlı değildir."
     },
     {
       "id": 11,
       "difficulty": "medium",
       "category": "Hareket ve Kuvvet",
-      "question": "Yan yana, aynı yönde ve eşit hızla giden iki otobüsten birindeki yolcu diğerini nasıl görür?",
+      "question": "Bir cisme etki eden net kuvvet sıfırdır.\nBu cisimle ilgili aşağıdakilerden hangisi kesinlikle doğrudur?",
       "options": [
-        "İleri gidiyor gibi",
-        "Duruyor gibi",
-        "Geri gidiyor gibi",
-        "Hızlanıyor gibi",
-        "Yukarı çıkıyor gibi"
+        "Durmaktadır.",
+        "Hızı düzgün olarak artar.",
+        "Hızı değişmez.",
+        "Cisme hiçbir kuvvet etki etmez.",
+        "Sabit ivmeyle yavaşlar."
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Hareket görelidir; hızları eşit olduğundan aralarındaki uzaklık değişmez."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Net kuvvet sıfırsa ivme sıfırdır; cisim duruyorsa durur, hareketliyse sabit hızla gider. Dengelenmiş kuvvetler etki ediyor olabilir."
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Hareket ve Kuvvet",
-      "question": "Bir araç 3 saatte 240 km yol alıyor. Ortalama sürati kaç km/sa'tir?",
+      "question": "Düz bir yolda aynı yönde giden K aracının yere göre hızı 25 m/s, L aracının yere göre hızı 15 m/s'dir.\nL aracının sürücüsü K aracını nasıl görür?",
       "options": [
-        "60",
-        "120",
-        "720",
-        "80",
-        "90"
+        "Kendi gidiş yönünde 25 m/s hızla",
+        "Kendi gidiş yönünde 10 m/s hızla",
+        "Kendi gidiş yönünde 40 m/s hızla",
+        "Kendisine zıt yönde 10 m/s hızla",
+        "Kendisine zıt yönde 40 m/s hızla"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Ortalama sürat = yol/zaman = 240/3 = 80 km/sa."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Aynı yönde gidenlerde bağıl hız farktır: 25 − 15 = 10 m/s. K daha hızlı olduğundan gidiş yönünde uzaklaşır."
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Hareket ve Kuvvet",
-      "question": "Çevresi 400 m olan pistte bir tam tur atan koşucunun yer değiştirmesi kaç metredir?",
+      "question": "Dünya'da kütlesi 60 kg ölçülen bir astronotun Ay'daki kütlesi ve ağırlığı aşağıdakilerin hangisinde doğru verilmiştir? (Ay'da çekim ivmesi 1,6 m/s² alınacaktır.)",
       "options": [
-        "0",
-        "400",
-        "200",
-        "800",
-        "100"
+        "Kütle 60 kg, ağırlık 96 N",
+        "Kütle 10 kg, ağırlık 96 N",
+        "Kütle 60 kg, ağırlık 600 N",
+        "Kütle 10 kg, ağırlık 600 N",
+        "Kütle 60 kg, ağırlık 60 N"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Koşucu başladığı noktaya döndüğünden yer değiştirmesi sıfır, aldığı yol 400 m'dir."
+      "solution": "Kütle bulunulan yere göre değişmez. Ağırlık G = m·g = 60 × 1,6 = 96 N'dur."
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Hareket ve Kuvvet",
-      "question": "Durgun bir otomobil 5 saniyede 20 m/s hıza ulaşıyor. Ortalama ivmesi kaç m/s²'dir?",
+      "question": "Buz pistinde duran iki patenciden 40 kg kütleli olan, 80 kg kütleli olanı itmiştir. Sürtünmeler önemsizdir.\nİtme sırasında,\nI. Patencilere etki eden itme kuvvetleri eşit büyüklüktedir.\nII. 40 kg kütleli patencinin ivmesi daha büyüktür.\nIII. Yalnızca itilen patenci hareket eder.\nyargılarından hangileri doğrudur?",
       "options": [
-        "100",
-        "25",
-        "4",
-        "15",
-        "0,25"
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "a = Δv/Δt = 20/5 = 4 m/s²."
+      "solution": "Etki ve tepki kuvvetleri eşit büyüklükte, zıt yönlüdür. Aynı büyüklükteki kuvvet kütlesi küçük olana daha büyük ivme kazandırır. İki patenci de zıt yönlerde hareket eder."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Hareket ve Kuvvet",
-      "question": "Sürtünme kuvvetinin büyüklüğü aşağıdakilerden hangisine bağlı değildir?",
+      "question": "Hız – zaman grafiğinde bir hareketlinin hızının 0-6 s arasında 30 m/s'den 0'a düzgün olarak azaldığı görülmektedir.\nHareketli ile ilgili aşağıdakilerden hangisi doğrudur?",
       "options": [
-        "Yüzeylerin cinsine",
-        "Yüzeyin cisme uyguladığı tepki kuvvetine",
-        "Sürtünme katsayısına",
-        "Yüzeylerin pürüzlülüğüne",
-        "Sürtünen yüzeyin alanına"
+        "İvmesinin büyüklüğü 6 m/s²'dir.",
+        "Net kuvvet hareket yönündedir.",
+        "Sabit hızla hareket etmiştir.",
+        "Üçüncü saniyedeki hızı 10 m/s'dir.",
+        "Durana kadar 90 m yol almıştır."
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Kuru sürtünme kuvveti f = k·N'dir; temas alanının büyüklüğüne bağlı değildir."
+      "solution": "Alınan yol üçgenin alanıdır: 6 × 30 / 2 = 90 m. İvmenin büyüklüğü 5 m/s²'dir, net kuvvet hareketle zıt yönlüdür ve 3. saniyede hız 15 m/s'dir.",
+      "image": "gorseller/tytFizik/hareket-15.png",
+      "imageQuestion": "Doğrusal yolda hareket eden cismin hız – zaman grafiği verilmiştir. Cisimle ilgili aşağıdakilerden hangisi doğrudur?"
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Hareket ve Kuvvet",
-      "question": "Sürtünmesiz yatay düzlemde 4 kg kütleli cisme aynı yönde 12 N ve 8 N kuvvet uygulanıyor. İvmesi kaç m/s² olur?",
+      "question": "Bir araç gideceği yolun 120 km'lik ilk bölümünü 2 saatte, 180 km'lik ikinci bölümünü 3 saatte almıştır.\nAracın tüm yol boyunca ortalama sürati kaç km/h'dir?",
       "options": [
-        "1",
-        "5",
-        "3",
-        "2",
-        "20"
+        "60",
+        "65",
+        "70",
+        "75",
+        "80"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Net kuvvet 12+8 = 20 N; a = 20/4 = 5 m/s²."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Ortalama sürat = toplam yol / toplam süre = 300/5 = 60 km/h."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Hareket ve Kuvvet",
-      "question": "Cisme uygulanan net kuvvet 2 katına, kütlesi de 2 katına çıkarılırsa ivmesi nasıl değişir?",
+      "question": "I. Kışın araçlara zincir takılması\nII. Kapı menteşelerinin yağlanması\nIII. Halterci ellerine magnezyum tozu sürmesi\nBu uygulamaların hangilerinde sürtünme kuvvetinin artırılması amaçlanmıştır?",
       "options": [
-        "2 katına çıkar",
-        "4 katına çıkar",
-        "Yarıya iner",
-        "Değişmez",
-        "Dörtte birine iner"
+        "Yalnız I",
+        "Yalnız III",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "a = F/m bağıntısında pay ve payda aynı oranda arttığından ivme aynı kalır."
+      "solution": "Zincir ve magnezyum tozu tutunmayı artırır. Menteşenin yağlanması sürtünmeyi azaltmak içindir."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Hareket ve Kuvvet",
-      "question": "Masada duran bir kitaba etki eden kuvvetler için hangisi doğrudur?",
+      "question": "Sürtünmesiz yatay düzlemde 2 kg ve 3 kg kütleli iki cisim ip ile birbirine bağlanmış ve 3 kg kütleli olan 20 N büyüklüğünde yatay kuvvetle çekilmiştir.\nCisimleri birbirine bağlayan ipteki gerilme kuvveti kaç newtondur?",
       "options": [
-        "Ağırlık ile masanın tepki kuvveti dengelenmiştir",
-        "Kitaba hiçbir kuvvet etki etmez",
-        "Yalnızca ağırlık etki eder",
-        "Tepki kuvveti ağırlıktan büyüktür",
-        "Net kuvvet aşağı yönlüdür"
+        "4",
+        "8",
+        "10",
+        "12",
+        "20"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Kitap durduğuna göre net kuvvet sıfırdır; iki kuvvet birbirini dengeler."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Sistemin ivmesi 20/5 = 4 m/s²'dir. İp yalnızca 2 kg'lık cismi çeker: T = 2 × 4 = 8 N."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Hareket ve Kuvvet",
-      "question": "Roketin gazı aşağı doğru püskürterek yukarı hareket etmesi hangi ilkeyle açıklanır?",
+      "question": "Doğadaki temel kuvvetlerle ilgili aşağıdakilerden hangisi doğrudur?",
       "options": [
-        "Eylemsizlik",
-        "Kütlenin korunumu",
-        "Etki – tepki",
-        "Kaldırma kuvveti",
-        "Kılcallık"
+        "Kütle çekim kuvveti bunların en şiddetlisidir.",
+        "Zayıf nükleer kuvvet yalnızca gezegenler arasında etkilidir.",
+        "Elektromanyetik kuvvet yalnızca çekirdek içinde etkilidir.",
+        "Güçlü nükleer kuvvet çekirdeği bir arada tutar.",
+        "Sürtünme dört temel kuvvetten biridir."
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Roket gaza aşağı yönde kuvvet uygular, gaz da rokete eşit ve zıt yönlü kuvvet uygular."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Güçlü nükleer kuvvet proton ve nötronları bir arada tutar. Kütle çekim en zayıf temel kuvvettir. Sürtünme ise elektromanyetik kaynaklıdır, temel kuvvet sayılmaz."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Hareket ve Kuvvet",
-      "question": "Ani fren yapan otobüste ayakta duran yolcuların öne savrulması hangi özellikle açıklanır?",
+      "question": "Bir asansörün içinde baskül üzerinde duran öğrencinin ağırlığı 500 N'dur. Asansör sabit hızla yukarı çıkarken baskül kaç newton gösterir? (g = 10 m/s²)",
       "options": [
-        "Sürtünme",
-        "Yer çekimi",
-        "Esneklik",
-        "Kaldırma kuvveti",
-        "Eylemsizlik"
+        "0",
+        "250",
+        "400",
+        "450",
+        "500"
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "Yolcuların vücudu, fren anındaki hareketini sürdürme eğilimindedir."
+      "solution": "Sabit hızda ivme ve net kuvvet sıfırdır; baskülün gösterdiği değer ağırlığa eşittir."
     }
   ]
 }

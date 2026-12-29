@@ -11,321 +11,329 @@
       "id": 1,
       "difficulty": "easy",
       "category": "Elektrostatik ve Elektrik Akımı",
-      "question": "Elektrik yükünün SI birimi hangisidir?",
+      "question": "Nötr bir cam çubuk ipek kumaşa sürtüldüğünde çubuk pozitif yükleniyor.\nBu olayla ilgili aşağıdakilerden hangisi doğrudur?",
       "options": [
-        "Watt",
-        "Coulomb",
-        "Amper",
-        "Volt",
-        "Ohm"
+        "Kumaştan çubuğa proton geçmiştir.",
+        "Çubuktan kumaşa proton geçmiştir.",
+        "Kumaştan çubuğa elektron geçmiştir.",
+        "Kumaş da pozitif yüklenmiştir.",
+        "Çubuktan kumaşa elektron geçmiştir."
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Elektrik yükünün SI birimi coulombdur."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Sürtünmede yalnızca elektronlar aktarılır. Elektron veren çubuk pozitif, alan kumaş negatif yüklenir."
     },
     {
       "id": 2,
       "difficulty": "easy",
       "category": "Elektrostatik ve Elektrik Akımı",
-      "question": "Aynı cins elektrik yükleri birbirine nasıl kuvvet uygular?",
+      "question": "+8q yüklü iletken bir küre ile özdeş, −2q yüklü iletken küre birbirine dokundurulup ayrılıyor.\nSon durumda her bir kürenin yükü aşağıdakilerden hangisidir?",
       "options": [
-        "Kuvvet uygulamaz",
-        "Önce çeker sonra iter",
-        "Yalnız nötrler",
-        "İter",
-        "Çeker"
+        "−2q",
+        "+5q",
+        "+6q",
+        "+10q",
+        "+3q"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Aynı işaretli yükler birbirini iter."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Toplam yük korunur: +8q − 2q = +6q. Küreler özdeş olduğundan eşit paylaşırlar: her biri +3q."
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Elektrostatik ve Elektrik Akımı",
-      "question": "Zıt cins elektrik yükleri birbirine nasıl kuvvet uygular?",
+      "question": "Yalıtkan ayaklar üzerinde birbirine dokunan nötr, iletken K ve L kürelerinden K'ye negatif yüklü bir çubuk yaklaştırılıyor. Çubuk K'nin yakınındayken önce küreler ayrılıyor, sonra çubuk uzaklaştırılıyor.\nKürelerin son yük işaretleri aşağıdakilerin hangisinde doğru verilmiştir?",
       "options": [
-        "Çeker",
-        "İter",
-        "Kuvvet uygulamaz",
-        "Döndürür",
-        "Yalnız temas ederse iter"
+        "K pozitif, L negatif",
+        "K negatif, L pozitif",
+        "K ve L pozitif",
+        "K ve L negatif",
+        "K ve L nötr"
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "Zıt işaretli yükler birbirini çeker."
+      "solution": "Negatif çubuk elektronları uzağa, L'ye iter; K pozitif kalır. Bu durumda ayrıldıkları için yükler kalıcı olur."
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "Elektrostatik ve Elektrik Akımı",
-      "question": "Elektrik akımının SI birimi hangisidir?",
+      "question": "Aralarındaki uzaklık d olan noktasal iki yükün birbirine uyguladığı elektriksel kuvvetin büyüklüğü 36 N'dur.\nYükler değiştirilmeden uzaklık 3d yapılırsa kuvvet kaç newton olur?",
       "options": [
-        "Coulomb",
-        "Joule",
-        "Amper",
-        "Volt",
-        "Ohm"
+        "4",
+        "6",
+        "9",
+        "12",
+        "108"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "Akım şiddetinin birimi amperdir."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Kuvvet uzaklığın karesiyle ters orantılıdır: 36/9 = 4 N."
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "Elektrostatik ve Elektrik Akımı",
-      "question": "Bir iletkenden birim zamanda geçen yük miktarı hangi büyüklüğü verir?",
+      "question": "Yüklü bir elektroskoba dokundurulmadan, yüklü bir cisim yavaşça yaklaştırılınca yapraklar biraz daha açılmıştır.\nBuna göre cisim ve elektroskobun yük işaretleri için aşağıdakilerden hangisi söylenebilir?",
       "options": [
-        "Direnç",
-        "Gerilim",
-        "Güç",
-        "Enerji",
-        "Akım şiddeti"
+        "Cisim pozitif, elektroskop negatiftir.",
+        "Cisim negatif, elektroskop pozitiftir.",
+        "Elektroskop yüksüz, cisim pozitiftir.",
+        "İkisi de aynı işaretli yüklüdür.",
+        "Zıt işaretli, eşit büyüklükte yüklüdürler."
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "I=Q/t bağıntısıyla akım şiddeti bulunur."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Aynı işaretli yük, topuzdaki yükleri yapraklara iter; yapraklardaki yük arttığı için yapraklar daha çok açılır."
     },
     {
       "id": 6,
       "difficulty": "easy",
       "category": "Elektrostatik ve Elektrik Akımı",
-      "question": "Ohm yasasına göre gerilim V, akım I ve direnç R arasındaki bağıntı hangisidir?",
+      "question": "Yakıt tankerlerinin arkasında yere değen zincir bulunması aşağıdakilerden hangisini sağlar?",
       "options": [
-        "V=R/I",
-        "V=IR",
-        "V=I/R",
-        "R=VI",
-        "I=VR"
+        "Tankerin sürtünmesinin azalmasını",
+        "Tankerin daha çok yüklenmesini",
+        "Biriken yükün toprağa aktarılmasını",
+        "Yakıtın sıcaklığının artmasını",
+        "Yıldırımın tankere çekilmesini"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Ohm yasası V=IR şeklindedir."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Sürtünmeyle oluşan yük zincirle toprağa akar; kıvılcım ve yangın tehlikesi azalır."
     },
     {
       "id": 7,
       "difficulty": "medium",
       "category": "Elektrostatik ve Elektrik Akımı",
-      "question": "Gerilimi 12 V, direnci 4 Ω olan devreden geçen akım kaç A'dır?",
+      "question": "Bir iletkenin dik kesitinden 5 saniyede 20 coulomb yük geçmektedir.\nİletkenden geçen akım kaç amperdir?",
       "options": [
+        "0,25",
         "4",
-        "8",
-        "48",
-        "3",
-        "2"
+        "5",
+        "15",
+        "100"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "I=V/R=12/4=3 A."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "I = q/t = 20/5 = 4 A."
     },
     {
       "id": 8,
       "difficulty": "medium",
       "category": "Elektrostatik ve Elektrik Akımı",
-      "question": "Seri bağlı dirençlerin eşdeğer direnci nasıl bulunur?",
+      "question": "Bir iletkenin uçları arasındaki gerilim ile üzerinden geçen akım ölçülmüş; gerilim 12 V iken akımın 3 A olduğu görülmüştür. Sıcaklık sabittir.\nGerilim 20 V yapılırsa akım kaç amper olur?",
       "options": [
-        "Dirençler toplanır",
-        "Tersleri toplanır",
-        "En küçüğü alınır",
-        "En büyüğü alınır",
-        "Çarpımları alınır"
+        "4",
+        "5",
+        "6",
+        "8",
+        "10"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Seri devrede R eşdeğer dirençlerin toplamıdır."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "R = V/I = 12/3 = 4 Ω. 20 V'ta I = 20/4 = 5 A."
     },
     {
       "id": 9,
       "difficulty": "medium",
       "category": "Elektrostatik ve Elektrik Akımı",
-      "question": "Elektriksel direncin birimi hangisidir?",
+      "question": "Gerilim – akım grafiklerinde K iletkeni için 2 A'de 20 V, L iletkeni için 4 A'de 20 V okunmaktadır.\nİletkenlerin dirençleri oranı RK/RL kaçtır?",
       "options": [
-        "Watt",
-        "Coulomb",
-        "Ohm",
-        "Amper",
-        "Volt"
+        "0,5",
+        "1",
+        "2",
+        "4",
+        "8"
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "Direncin birimi ohm (Ω)'dur."
+      "solution": "RK = 20/2 = 10 Ω, RL = 20/4 = 5 Ω'dur. Oran 2'dir.",
+      "image": "gorseller/tytFizik/elektrik-09.png",
+      "imageQuestion": "K ve L iletkenlerinin gerilim – akım grafiği verilmiştir. Buna göre RK/RL oranı kaçtır?"
     },
     {
       "id": 10,
       "difficulty": "medium",
       "category": "Elektrostatik ve Elektrik Akımı",
-      "question": "Elektriksel gücün birimi hangisidir?",
+      "question": "Aynı maddeden yapılmış, aynı sıcaklıktaki iki telden K'nin boyu L, kesit alanı A; M'nin boyu 2L, kesit alanı A/2'dir.\nK telinin direnci 5 Ω ise M telinin direnci kaç ohmdur?",
       "options": [
-        "Joule",
-        "Newton",
-        "Amper",
-        "Ohm",
-        "Watt"
+        "2,5",
+        "5",
+        "10",
+        "20",
+        "40"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Gücün SI birimi watt'tır."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "R = ρL/A olduğundan boy 2 kat, kesit yarı olunca direnç 4 katına çıkar: 20 Ω."
     },
     {
       "id": 11,
       "difficulty": "medium",
       "category": "Elektrostatik ve Elektrik Akımı",
-      "question": "Yünlü kumaşa sürtülen plastik tarak negatif yüklendiğine göre aşağıdakilerden hangisi gerçekleşmiştir?",
+      "question": "2 Ω ve 4 Ω'luk iki direnç seri bağlanıp 18 V'luk bir üretecin uçlarına bağlanıyor. Üretecin iç direnci önemsizdir.\nDevreden geçen akım kaç amperdir?",
       "options": [
-        "Taraktan kumaşa elektron geçmiştir",
-        "Kumaştan tarağa elektron geçmiştir",
-        "Kumaştan tarağa proton geçmiştir",
-        "Tarakta yeni elektronlar oluşmuştur",
-        "Taraktan kumaşa proton geçmiştir"
+        "3",
+        "4,5",
+        "6",
+        "9",
+        "13,5"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "Sürtünmeyle yalnızca elektron aktarılır; elektron alan negatif, veren pozitif yüklenir."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Eşdeğer direnç 2 + 4 = 6 Ω, I = 18/6 = 3 A.",
+      "image": "gorseller/tytFizik/elektrik-11.png",
+      "imageQuestion": "İç direnci önemsiz üreteçle kurulan devre verilmiştir. Devreden geçen akım kaç amperdir?"
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Elektrostatik ve Elektrik Akımı",
-      "question": "Yükleri +6q ve −2q olan özdeş iki iletken küre dokundurulup ayrılıyor. Her birinin son yükü ne olur?",
+      "question": "3 Ω ve 6 Ω'luk iki direnç paralel bağlanıyor. Bu paralel grup, 4 Ω'luk bir dirence seri bağlanmıştır. Üretecin gerilimi 12 V olup iç direnci önemsizdir.\nAna koldan geçen akım kaç amperdir?",
       "options": [
-        "+4q",
-        "−2q",
-        "+3q",
-        "+2q",
-        "0"
+        "1",
+        "2",
+        "3",
+        "4",
+        "6"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "Toplam yük +4q'dur; özdeş küreler bunu eşit paylaşır: +2q."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Paralel grubun eşdeğeri (3·6)/(3+6) = 2 Ω, toplam 2 + 4 = 6 Ω'dur. I = 12/6 = 2 A.",
+      "image": "gorseller/tytFizik/elektrik-12.png",
+      "imageQuestion": "İç direnci önemsiz üreteçle kurulan devre verilmiştir. Ana koldan geçen akım kaç amperdir?"
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Elektrostatik ve Elektrik Akımı",
-      "question": "Yüklü bir cisim nötr ve iletken bir küreye dokundurulmadan yaklaştırıldığında küre için hangisi doğrudur?",
+      "question": "Özdeş K, L ve M lambalarından K ana kolda, L ve M ise birbirine paralel bağlıdır. Üretecin iç direnci önemsizdir.\nLambaların parlaklıkları arasındaki ilişki aşağıdakilerden hangisidir?",
       "options": [
-        "Yükleri ayrışır, net yükü sıfır kalır",
-        "Yaklaşan cisimle aynı cins yüklenir",
-        "Bütün elektronlarını kaybeder",
-        "Net yükü pozitif olur",
-        "Hiçbir değişiklik olmaz"
+        "K = L = M",
+        "L = M > K",
+        "K > L > M",
+        "K > L = M",
+        "K = L > M"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Etkiyle yükler kürenin iki ucunda toplanır; dokunma veya topraklama olmadığı için net yük değişmez."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Ana koldaki akım K'den geçer, L ve M arasında eşit bölünür. Özdeş lambalardan akımı büyük olan daha parlak yanar.",
+      "image": "gorseller/tytFizik/elektrik-13.png",
+      "imageQuestion": "Özdeş K, L ve M lambalarıyla kurulan devre verilmiştir. Üretecin iç direnci önemsizdir. Lambaların parlaklıkları arasındaki ilişki aşağıdakilerden hangisidir?"
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Elektrostatik ve Elektrik Akımı",
-      "question": "Bir iletkenden 4 saniyede 12 C yük geçiyor. Akım şiddeti kaç A'dır?",
+      "question": "Özdeş K ve L lambaları, iç direnci önemsiz bir üretece birbirine paralel bağlıdır. L'nin bulunduğu koldaki S anahtarı kapalıdır.\nS anahtarı açılırsa K lambasının parlaklığı için aşağıdakilerden hangisi doğrudur?",
       "options": [
-        "48",
-        "16",
-        "3",
-        "8",
-        "0,33"
+        "Artar.",
+        "Değişmez.",
+        "Azalır.",
+        "Lamba söner.",
+        "Önce azalır, sonra artar."
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "I = Q/t = 12/4 = 3 A."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "İç direnç önemsiz olduğundan K'nin uçları arasındaki gerilim üretecin gerilimine eşit kalır; akımı ve parlaklığı değişmez."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Elektrostatik ve Elektrik Akımı",
-      "question": "Bir devrede ampermetre ve voltmetre nasıl bağlanmalıdır?",
+      "question": "Evlerde elektrikli aletlerin birbirine paralel bağlanmasının nedenlerinden biri aşağıdakilerden hangisidir?",
       "options": [
-        "Ampermetre paralel, voltmetre seri",
-        "İkisi de seri",
-        "İkisi de paralel",
-        "Nasıl bağlandıkları önemsizdir",
-        "Ampermetre seri, voltmetre paralel"
+        "Aletlerin birbirinden bağımsız çalışabilmesi",
+        "Ana koldaki akımın en küçük değerde kalması",
+        "Her aletten aynı akımın geçmesi",
+        "Eşdeğer direncin en büyük değerde olması",
+        "Aletlere şebekeden düşük gerilim uygulanması"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "Ampermetrenin iç direnci çok küçük olduğundan seri, voltmetreninki çok büyük olduğundan paralel bağlanır."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Paralel bağlamada her aletin gerilimi şebeke gerilimine eşittir; biri kapatıldığında diğerleri çalışmayı sürdürür."
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Elektrostatik ve Elektrik Akımı",
-      "question": "10 Ω'luk dirençten 0,5 A akım geçiyor. Direncin uçları arasındaki gerilim kaç V'tur?",
+      "question": "Bir devrede akımı ve bir lambanın uçları arasındaki gerilimi ölçmek için ampermetre ve voltmetre lambaya nasıl bağlanmalıdır?",
       "options": [
-        "20",
-        "5",
-        "10,5",
-        "0,05",
-        "50"
+        "Ampermetre paralel, voltmetre seri",
+        "İkisi de seri",
+        "İkisi de paralel",
+        "Ampermetre seri, voltmetre topraklı",
+        "Ampermetre seri, voltmetre paralel"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "V = I·R = 0,5×10 = 5 V."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "İç direnci çok küçük olan ampermetre akımın geçtiği kola seri, iç direnci çok büyük olan voltmetre ölçülecek uçlara paralel bağlanır."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Elektrostatik ve Elektrik Akımı",
-      "question": "6 Ω ve 3 Ω'luk iki direnç paralel bağlanıyor. Eşdeğer direnç kaç Ω'dur?",
+      "question": "Üzerinde \"220 V – 1100 W\" yazan bir ütü 220 V gerilimle çalıştırılıyor.\nÜtüden geçen akım kaç amperdir?",
       "options": [
-        "9",
-        "4,5",
-        "18",
-        "2",
-        "3"
+        "0,2",
+        "2,5",
+        "5",
+        "10",
+        "50"
       ],
-      "answer": 3,
-      "answerLetter": "D",
-      "solution": "R = (6×3)/(6+3) = 18/9 = 2 Ω."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "P = V·I olduğundan I = 1100/220 = 5 A."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Elektrostatik ve Elektrik Akımı",
-      "question": "Paralel bağlı özdeş üç lambadan biri patlarsa diğerlerine ne olur?",
+      "question": "Uçları arasındaki gerilim sabit tutulan bir devrede dirençli bir telin boyu yarıya indirilirse telden birim zamanda açığa çıkan ısı nasıl değişir?",
       "options": [
-        "Yanmaya devam ederler",
-        "İkisi de söner",
-        "Yalnızca biri söner",
-        "Üçü de patlar",
-        "Akımları sıfır olur"
+        "Yarıya iner",
+        "Değişmez",
+        "4 katına çıkar",
+        "2 katına çıkar",
+        "Dörtte birine iner"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "Paralel kollar birbirinden bağımsızdır; evlerdeki tesisat da bu yüzden paraleldir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Boy yarıya inince direnç yarıya iner. Sabit gerilimde P = V²/R olduğundan güç 2 katına çıkar."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Elektrostatik ve Elektrik Akımı",
-      "question": "Bir iletken telin boyu 2 katına çıkarılıp kesiti aynı tutulursa direnci nasıl değişir?",
+      "question": "I. Sigorta\nII. Topraklama hattı\nIII. Kaçak akım rölesi\nBu düzeneklerden hangileri elektrik tesisatında güvenliği sağlamak için kullanılır?",
       "options": [
-        "Yarıya iner",
-        "4 katına çıkar",
-        "2 katına çıkar",
-        "Değişmez",
-        "Dörtte birine iner"
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "R = ρ·L/A olduğundan direnç, telin uzunluğuyla doğru orantılıdır."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Sigorta aşırı akımda devreyi keser, topraklama kaçak yükü toprağa iletir, kaçak akım rölesi kaçak algılandığında devreyi açar."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Elektrostatik ve Elektrik Akımı",
-      "question": "Gücü 2000 W olan bir ısıtıcı 3 saat çalışırsa kaç kWh enerji harcar?",
+      "question": "Özdeş iki üreteç önce seri, sonra paralel bağlanarak aynı lambayı çalıştırıyor. Üreteçlerin iç dirençleri önemsizdir.\nBuna göre,\nI. Seri bağlamada lamba daha parlak yanar.\nII. Paralel bağlamada üreteçler daha uzun süre akım verir.\nIII. İki durumda lambanın uçları arasındaki gerilim eşittir.\nyargılarından hangileri doğrudur?",
       "options": [
-        "6000",
-        "1,5",
-        "0,66",
-        "60",
-        "6"
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
       ],
-      "answer": 4,
-      "answerLetter": "E",
-      "solution": "2000 W = 2 kW; enerji = 2×3 = 6 kWh."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Seri bağlamada gerilim 2 katına çıkar, lamba daha parlak yanar. Paralel bağlamada gerilim bir üretecinkine eşittir ve akım paylaşıldığı için üreteçler daha geç tükenir."
     }
   ]
 }
