@@ -57,9 +57,9 @@
     <p></p>
     <ol>
         <li><b>Glikoliz Evresi (Sitoplazma):</b> Oksijenli, oksijensiz solunum ve fermentasyonun <strong>istisnasız tamamında ortak olan</strong> başlangıç evresidir. 6 karbonlu glikoz, peş peşe enzimlerle parçalanarak 2 molekül 3 karbonlu <b>Pirüvat (Pirüvik asit)</b> molekülüne dönüştürülür. Başlangıçta glikozu aktifleştirmek için 2 ATP harcanır, süreçte Substrat Düzeyinde Fosforilasyon (SDF) ile 4 ATP sentezlenir (Net kazanç 2 ATP). Ayrıca 2 adet <b>NADH</b> üretilir. Tüm canlılarda sitoplazmada ortak enzimlerle yürütülür.</li>
-        <li><b>Pirüvatın Asetil-CoA'ya Dönüşümü (Mitokondri Matriksi):</b> Pirüvat mitokondri içine girer. 1 molekül $CO_2$ çıkışı olur ve 2 karbonlu Asetil-CoA (Asetil Koenzim A) oluşur. Bu esnada NADH sentezlenir. Asetil-CoA oluşumu, bir tepkimenin <strong>oksijenli solunuma dahil olduğunun kesin kanıtıdır</strong>.</li>
-        <li><b>Krebs Döngüsü (Sitoplazma / Mitokondri Matriksi):</b> Asetil-CoA, 4 karbonlu oksaloasetik asit ile birleşerek 6 karbonlu <b>Sitrik Asit</b>i oluşturur ve döngü başlar (Sitrik Asit Döngüsü). Döngü boyunca yoğun miktarda <strong>CO₂ çıkışı</strong> gerçekleşir. SDF ile ATP sentezlenir. Ayrıca elektron ve proton taşıyıcı koenzimler olan <strong>NADH</strong> ve bu evreye özgü olan <b>FADH₂</b> molekülleri üretilir.</li>
-        <li><b>Elektron Taşıma Sistemi — ETS (Mitokondri Kristası):</b> Solunumun en çok ATP üreten final evresidir. Önceki evrelerde üretilen tüm NADH ve FADH₂ molekülleri, taşıdıkları yüksek enerjili elektronları krista zarına dizilmiş olan ETS elemanlarına (NADH dehidrogenaz, sitokromlar vb.) bırakarak yükseltgenirler. Elektronlar ETS boyunca akarken açığa çıkan enerjiyle protonlar ($H^+$) matriks aralığından zarlar arası boşluğa pompalanır. Elektronları en sonda bekleyen <strong>son elektron alıcısı Oksijen ($O_2$)</strong> iyonudur. Oksijen elektron ve protonları alarak <strong>Su ($H_2O$)</strong> oluşturur.</li>
+        <li><b>Pirüvatın Asetil-CoA'ya Dönüşümü (Mitokondri Matriksi):</b> Pirüvat mitokondri içine girer. 1 molekül $CO_2$ çıkışı olur ve 2 karbonlu Asetil-CoA (Asetil Koenzim A) oluşur. Bu esnada NADH sentezlenir. Asetil-CoA oluşumu, <strong>fermantasyonda gerçekleşmez</strong>; solunum yapıldığını gösterir.</li>
+        <li><b>Krebs Döngüsü (Ökaryotlarda Mitokondri Matriksi, Prokaryotlarda Sitoplazma):</b> Asetil-CoA, 4 karbonlu oksaloasetik asit ile birleşerek 6 karbonlu <b>Sitrik Asit</b>i oluşturur ve döngü başlar (Sitrik Asit Döngüsü). Döngü boyunca yoğun miktarda <strong>CO₂ çıkışı</strong> gerçekleşir. SDF ile ATP sentezlenir. Ayrıca elektron ve proton taşıyıcı koenzimler olan <strong>NADH</strong> ve bu evreye özgü olan <b>FADH₂</b> molekülleri üretilir.</li>
+        <li><b>Elektron Taşıma Sistemi — ETS (Mitokondri Kristası):</b> Solunumun en çok ATP üreten final evresidir. Önceki evrelerde üretilen tüm NADH ve FADH₂ molekülleri, taşıdıkları yüksek enerjili elektronları krista zarına dizilmiş olan ETS elemanlarına (NADH dehidrogenaz, sitokromlar vb.) bırakarak yükseltgenirler. Elektronlar ETS boyunca akarken açığa çıkan enerjiyle protonlar ($H^+$) matriksten zarlar arası boşluğa pompalanır. Elektronları en sonda bekleyen <strong>son elektron alıcısı Oksijen ($O_2$)</strong> molekülüdür. Oksijen elektron ve protonları alarak <strong>Su ($H_2O$)</strong> oluşturur.</li>
     </ol>
 
     <div class="highlight-box">
@@ -71,7 +71,7 @@
     <p>Oksijenin kullanılmadığı, giren glikozun sadece Glikoliz evresinde parçalanıp <strong>ETS kullanılmadan</strong> son ürün evresiyle tamamlandığı düşük verimli enerji eldesi sürecidir. Sadece Glikoliz evresinde ATP (SDF ile 2 net) sentezlenir, son ürün evresinde kesinlikle ATP sentezi <u>yoktur</u>. Son ürün evresinin tek amacı, glikolizin durmaması için <strong>NADH'ları yükseltgeyip NAD⁺ haline geri döndürmektir</strong>.</p>
     <ul>
         <li><b>Etil Alkol Fermentasyonu:</b> Pirüvattan önce <strong>CO₂ çıkışı</strong> olur ve asetaldehit oluşur. Ardından asetaldehit indirgenerek <b>Etil Alkol (C₂H₅OH)</b> üretilir. (Örn: Maya mantarları, ekmek hamurunun kabarması CO₂ çıkışındandır).</li>
-        <li><b>Laktik Asit Fermentasyonu:</b> Pirüvattan CO₂ çıkışı <u>olmadan</u> doğrudan pirüvat indirgenir ve 3 karbonlu <b>Laktik Asit</b> üretilir. (Örn: Yoğurt bakterileri, çizgili kas hücrelerinde oksijen yetersizliğinde yorgunluk asidi olarak birikir).</li>
+        <li><b>Laktik Asit Fermentasyonu:</b> Pirüvattan CO₂ çıkışı <u>olmadan</u> doğrudan pirüvat indirgenir ve 3 karbonlu <b>Laktik Asit</b> üretilir. (Örn: Yoğurt bakterileri, çizgili kas hücrelerinde oksijen yetersizliğinde birikir).</li>
     </ul>
 
     <h2>5. ÜNİTE PEKİŞTİRME SORULARI (DETAYLI AKADEMİK ÇÖZÜMLÜ)</h2>
@@ -108,7 +108,7 @@
             <div class="solution-title">✓ Doğru Cevap: B</div>
             <b>Geniş Çözüm Analizi:</b> 
             <br>• Biyolojinin en evrensel ve sarsılmaz ortak metabolizma bilgisini arıyoruz.
-            <br>• İster oksijenli solunum, ister oksiyensiz solunum, ister etil alkol veya laktik asit fermentasyonu olsun; dünyadaki tüm hücresel enerji eldesi yöntemleri 6 karbonlu glikozun 3 karbonlu pirüvata kadar yıkılmasıyla başlar. Bu evrensel evrenin adı <b>Glikoliz</b>'dir. Glikoliz evresinin tüm canlılarda sitoplazmada birebir aynı adımlarla ve aynı ara enzimlerle yürütülmesi, tüm canlıların ortak bir atadan geldiğinin en büyük moleküler biyolojik kanıtlarından biridir.
+            <br>• İster oksijenli solunum, ister oksijensiz solunum, ister etil alkol veya laktik asit fermentasyonu olsun; dünyadaki tüm hücresel enerji eldesi yöntemleri 6 karbonlu glikozun 3 karbonlu pirüvata kadar yıkılmasıyla başlar. Bu evrensel evrenin adı <b>Glikoliz</b>'dir. Glikoliz evresinin tüm canlılarda sitoplazmada birebir aynı adımlarla ve aynı ara enzimlerle yürütülmesi, tüm canlıların ortak bir atadan geldiğinin en büyük moleküler biyolojik kanıtlarından biridir.
         </div>
     </div>
 

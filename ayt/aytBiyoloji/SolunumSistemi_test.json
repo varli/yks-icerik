@@ -1,25 +1,292 @@
 {
-  "id":"ayt-biyoloji-solunum-sistemi-test-1","title":"Solunum Sistemi Testi","lesson":"AYT Biyoloji","description":"Solunum sistemi konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,
-  "questions":[
-    {"id":1,"difficulty":"easy","category":"Solunum","question":"Gaz alışverişinin gerçekleştiği solunum sistemi yapısı aşağıdakilerden hangisidir?","options":["Yutak","Gırtlak","Bronş","Alveol","Soluk borusu"],"answer":3,"answerLetter":"D","solution":"Alveollerin ince ve geniş yüzeyli yapısı gaz alışverişine uygundur."},
-    {"id":2,"difficulty":"medium","category":"Solunum yolları","question":"Soluk borusundaki kıkırdak halkaların temel görevi nedir?","options":["Gazları kana bağlamak","Soluk borusunun açık kalmasını sağlamak","Mukus üretimini tamamen durdurmak","Alveolleri oluşturmak","Oksijeni hemoglobine bağlamak"],"answer":1,"answerLetter":"B","solution":"Kıkırdak halkalar soluk borusunun çökmesini önler."},
-    {"id":3,"difficulty":"medium","category":"Solunum yolları","question":"Burundan alınan havanın akciğerlere ulaşmadan önce ısıtılması, nemlendirilmesi ve süzülmesi hangi yapının işlevlerindendir?","options":["Burun boşluğu","Yutak","Gırtlak","Bronşçuk","Diyafram"],"answer":0,"answerLetter":"A","solution":"Burun mukozası ve kılları havayı filtreler, ısıtır ve nemlendirir."},
-    {"id":4,"difficulty":"medium","category":"Alveol","question":"Alveollerin çok sayıda ve ince duvarlı olması aşağıdakilerden hangisini sağlar?","options":["Gaz değişimi için yüzey alanını artırmayı","Akciğerlerin kasılmasını","Kan basıncını yükseltmeyi","Ses oluşumunu","Sindirim enzimlerinin salgılanmasını"],"answer":0,"answerLetter":"A","solution":"Geniş yüzey ve kısa difüzyon mesafesi gaz alışverişini kolaylaştırır."},
-    {"id":5,"difficulty":"hard","category":"Gaz alışverişi","question":"Alveol ile kılcal damar arasındaki oksijen difüzyonunun yönünü belirleyen temel faktör nedir?","options":["Oksijenin kısmi basınç farkı","Kalbin elektriksel uyarısı","Midenin pH değeri","Diyaframın kalınlığı","Alyuvarların çekirdek sayısı"],"answer":0,"answerLetter":"A","solution":"Gazlar yüksek kısmi basınçtan düşük kısmi basınca doğru difüze olur."},
-    {"id":6,"difficulty":"medium","category":"Soluk alma","question":"Soluk alma sırasında aşağıdakilerden hangisi gerçekleşir?","options":["Diyafram gevşeyip kubbeleşir.","Göğüs boşluğu hacmi artar ve akciğer iç basıncı azalır.","Kaburgalar aşağı iner.","Akciğer iç basıncı atmosfer basıncından büyük olur.","Akciğer hacmi azalır."],"answer":1,"answerLetter":"B","solution":"Diyafram kasılır ve düzleşir; göğüs hacmi artınca hava içeri girer."},
-    {"id":7,"difficulty":"medium","category":"Soluk verme","question":"Normal soluk verme sırasında aşağıdakilerden hangisi doğrudur?","options":["Diyafram kasılır ve düzleşir.","Göğüs boşluğu hacmi azalır.","Akciğer iç basıncı azalır.","Kaburgalar dışa doğru yükselir.","Hava alveollere girer."],"answer":1,"answerLetter":"B","solution":"Diyaframın gevşemesi göğüs hacmini azaltır, basıncı artırır ve hava dışarı çıkar."},
-    {"id":8,"difficulty":"hard","category":"Solunum mekaniği","question":"Akciğerlerin göğüs kafesine uyumlu hareket etmesinde plevra sıvısının rolü nedir?","options":["Sürtünmeyi azaltıp akciğerlerin göğüs duvarıyla birlikte hareket etmesini sağlamak","Oksijeni hemoglobine bağlamak","Alveolleri sindirmek","Soluk borusunu sertleştirmek","Ses tellerini titreştirmek"],"answer":0,"answerLetter":"A","solution":"Plevra sıvısı iki zar arasındaki sürtünmeyi azaltır ve hareketi kolaylaştırır."},
-    {"id":9,"difficulty":"medium","category":"Hemoglobin","question":"Hemoglobinin oksijenle bağlanması aşağıdakilerden hangisinde artar?","options":["Akciğer alveollerinde oksijen kısmi basıncı yüksekken","Dokularda karbondioksit çok yüksekken","Ortam pH’ı düştüğünde","Sıcaklık arttığında","Hemoglobin miktarı azaldığında"],"answer":0,"answerLetter":"A","solution":"Akciğerlerde yüksek oksijen kısmi basıncı hemoglobinin oksijenle yüklenmesini sağlar."},
-    {"id":10,"difficulty":"hard","category":"Bohr etkisi","question":"Dokularda CO₂ artışının hemoglobinin oksijeni bırakmasını kolaylaştırması aşağıdakilerden hangisiyle açıklanır?","options":["Bohr etkisi","Kalıtsal varyasyon","Geri bildirim","Osmotik basınç","Süzülme"],"answer":0,"answerLetter":"A","solution":"CO₂ ve H⁺ artışı hemoglobinin oksijene ilgisini azaltır; Bohr etkisiyle oksijen dokuya bırakılır."},
-    {"id":11,"difficulty":"medium","category":"Karbondioksit taşınması","question":"Kandaki karbondioksitin büyük bölümü hangi biçimde taşınır?","options":["Plazmada çözünmüş gaz olarak","Bikarbonat iyonu olarak","Hemoglobine oksijen gibi bağlanarak","Alyuvar çekirdeğinde","Yağ damlacıkları içinde"],"answer":1,"answerLetter":"B","solution":"CO₂’nin çoğu alyuvarlarda karbonik anhidraz etkisiyle bikarbonata çevrilir."},
-    {"id":12,"difficulty":"medium","category":"Solunum kontrolü","question":"Solunum ritminin düzenlenmesinde kandaki hangi değişim en güçlü uyarıcılardan biridir?","options":["CO₂ ve H⁺ artışı","Kalsiyumun kemiklerde depolanması","Safra miktarı","Kan grubu","Trombosit sayısı"],"answer":0,"answerLetter":"A","solution":"CO₂ artışı pH’ı düşürür ve beyin sapındaki solunum merkezlerini uyarır."},
-    {"id":13,"difficulty":"hard","category":"Solunum kontrolü","question":"Omurilik soğanındaki solunum merkezinin temel görevi aşağıdakilerden hangisidir?","options":["Solunum kaslarına ritmik uyarılar göndermek","Oksijeni hemoglobine bağlamak","Alveolleri oluşturmak","Kan hücresi üretmek","Akciğerlerde gazı sindirmek"],"answer":0,"answerLetter":"A","solution":"Solunum merkezi diyafram ve kaburgalar arası kasların ritmik çalışmasını düzenler."},
-    {"id":14,"difficulty":"medium","category":"Solunum kapasitesi","question":"Akciğerlerde normal soluk alıp vermede kullanılan hava hacmine ne ad verilir?","options":["Artık hacim","Soluk hacmi","Vital kapasite","Rezerv hacim","Ölü boşluk"],"answer":1,"answerLetter":"B","solution":"Normal bir solukta alınıp verilen hava soluk hacmidir."},
-    {"id":15,"difficulty":"hard","category":"Solunum kapasitesi","question":"Zorlu bir soluk verme işleminden sonra akciğerlerde kalan hava için aşağıdakilerden hangisi doğrudur?","options":["Artık hacimdir ve akciğerlerin tamamen sönmesini önler.","Soluk hacmidir ve her zaman dışarı atılır.","Alveollerde hiç gaz kalmadığını gösterir.","Yalnızca burunda bulunur.","Kan plazmasının hacmidir."],"answer":0,"answerLetter":"A","solution":"Artık hacim akciğerlerde kalır ve alveollerin tamamen kapanmasını önler."},
-    {"id":16,"difficulty":"medium","category":"Solunum sistemi","question":"Sigara dumanının silli epitelde oluşturduğu hasar öncelikle hangi savunmayı zayıflatır?","options":["Mukusla tutulan yabancı maddelerin dışarı taşınmasını","Hemoglobinin sentezini","Diyaframın kemikleşmesini","Alveollerde kan üretimini","Kıkırdak halkaların oluşumunu"],"answer":0,"answerLetter":"A","solution":"Sillerin hareketi bozulunca mukus ve yabancı parçacıkların dışarı atılması zorlaşır."},
-    {"id":17,"difficulty":"hard","category":"Solunum hastalıkları","question":"Amfizem hastalığında gaz değişiminin azalmasının temel nedeni nedir?","options":["Alveol yüzey alanının azalması","Burun kıllarının uzaması","Kıkırdak halkaların artması","Hemoglobinin çekirdek kazanması","Diyaframın kemikleşmesi"],"answer":0,"answerLetter":"A","solution":"Alveol duvarlarının yıkılması yüzey alanını azaltır ve gaz alışverişini bozar."},
-    {"id":18,"difficulty":"medium","category":"Gaz taşınması","question":"Dokularda oksijenin kandan hücrelere geçmesinin temel nedeni nedir?","options":["Dokularda oksijen kısmi basıncının düşük olması","Alveollerin pH’ının yükselmesi","Kalbin durması","CO₂’nin hiç bulunmaması","Hemoglobinin dokularda üretilmesi"],"answer":0,"answerLetter":"A","solution":"Oksijen kanda yüksek, dokularda düşük kısmi basınçta olduğundan difüzyonla dokulara geçer."},
-    {"id":19,"difficulty":"hard","category":"Solunum ve dolaşım","question":"Akciğer kılcallarında kanın oksijenlenmesi sırasında aşağıdakilerden hangisi olur?","options":["Hemoglobin oksijen bağlar, CO₂ alveole geçer.","Hemoglobin oksijen bırakır, CO₂ kana girer.","Bikarbonatın tamamı proteine dönüşür.","Kan basıncı sıfırlanır.","Alyuvarlar parçalanır."],"answer":0,"answerLetter":"A","solution":"Alveol havasından kana oksijen, kandan alveole CO₂ geçer."},
-    {"id":20,"difficulty":"hard","category":"Deneysel biyoloji","question":"Bir kişinin soluk havasındaki CO₂ miktarını göstermek için kireç suyu kullanıldığında beklenen sonuç nedir?","options":["Kireç suyu bulanır.","Kireç suyu maviye döner.","Kireç suyu tamamen donar.","Hiçbir değişiklik olmaz.","Kireç suyu oksijen üretir."],"answer":0,"answerLetter":"A","solution":"Soluk havasındaki CO₂ kalsiyum karbonat oluşturarak kireç suyunu bulandırır."}
+  "id": "ayt-biyoloji-solunum-sistemi-test-1",
+  "title": "Solunum Sistemi Testi",
+  "lesson": "AYT Biyoloji",
+  "description": "Solunum sistemi konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Soluk alma sırasında aşağıdakilerden hangisi gerçekleşir?",
+      "options": [
+        "Göğüs boşluğunun hacmi azalır.",
+        "Diyafram kasılarak düzleşir.",
+        "Kaburga kasları gevşer.",
+        "Akciğer iç basıncı artar.",
+        "Diyafram kubbeleşir."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Diyafram ve kaburga kasları kasılır; göğüs boşluğu genişler, akciğer iç basıncı düşer."
+    },
+    {
+      "id": 2,
+      "question": "Sağlıklı bir insanda dinlenme hâlindeki soluk vermeyle ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Diyafram kasılır ve düzleşir.",
+        "Göğüs boşluğunun hacmi artar.",
+        "Karın boşluğunun basıncı artar.",
+        "Kaburgalar yukarı ve dışa hareket eder.",
+        "Akciğer iç basıncı atmosfer basıncının üzerine çıkar."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Kaslar gevşer, göğüs boşluğu daralır; artan basınç havayı dışarı iter."
+    },
+    {
+      "id": 3,
+      "question": "Havanın insanda izlediği yol aşağıdakilerden hangisidir?",
+      "options": [
+        "Burun → gırtlak → yutak → soluk borusu → bronş → bronşçuk → alveol",
+        "Burun → yutak → soluk borusu → gırtlak → bronşçuk → bronş → alveol",
+        "Burun → yutak → gırtlak → bronş → soluk borusu → bronşçuk → alveol",
+        "Burun → yutak → gırtlak → soluk borusu → bronş → bronşçuk → alveol",
+        "Burun → gırtlak → soluk borusu → yutak → bronş → alveol → bronşçuk"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Yutaktan sonra gırtlak, soluk borusu, bronşlar, bronşçuklar ve alveoller gelir."
+    },
+    {
+      "id": 4,
+      "question": "Alveollerin gaz alışverişine uygun olmasını sağlayan özelliklerden biri aşağıdakilerden hangisidir?",
+      "options": [
+        "Duvarında kıkırdak halkalar bulunması",
+        "Kalın kas tabakası içermesi",
+        "Kılcal damarlardan oldukça uzakta bulunması",
+        "Duvarının tek katlı yassı epitelden oluşması",
+        "Yüzeyinin tamamen kuru olması"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "İnce ve nemli duvar, geniş yüzey ve zengin kılcal ağ difüzyonu kolaylaştırır."
+    },
+    {
+      "id": 5,
+      "question": "Alveollerin soluk verme sırasında büzüşüp kapanmasını önleyen madde aşağıdakilerden hangisidir?",
+      "options": [
+        "Mukus",
+        "Sürfaktan",
+        "Hemoglobin",
+        "Plevra sıvısı",
+        "Karbonik anhidraz"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Sürfaktan alveollerin yüzey gerilimini azaltır. Erken doğan bebeklerde eksikliği solunum güçlüğüne yol açabilir."
+    },
+    {
+      "id": 6,
+      "question": "Oksijenin kanda en çok taşındığı şekil aşağıdakilerden hangisidir?",
+      "options": [
+        "Plazmada çözünmüş O₂",
+        "Karbaminohemoglobin",
+        "Oksihemoglobin",
+        "Bikarbonat iyonu",
+        "Karbonik asit"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Oksijenin yaklaşık %98'i alyuvarlarda hemoglobine bağlı taşınır."
+    },
+    {
+      "id": 7,
+      "question": "Karbondioksitin kanda en çok taşındığı şekil aşağıdakilerden hangisidir?",
+      "options": [
+        "Bikarbonat iyonu",
+        "Karbaminohemoglobin",
+        "Plazmada çözünmüş CO₂",
+        "Oksihemoglobin",
+        "Karbonik anhidraz"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "CO₂'nin yaklaşık %70'i HCO₃⁻ şeklinde, çoğunlukla plazmada taşınır."
+    },
+    {
+      "id": 8,
+      "question": "Alyuvarlarda CO₂ ile suyun birleşerek karbonik asit oluşturmasını hızlandıran enzim aşağıdakilerden hangisidir?",
+      "options": [
+        "Katalaz",
+        "ATP sentaz",
+        "Trombin",
+        "Karbonik anhidraz",
+        "Laktaz"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Enzim, akciğer kılcallarında tepkimenin ters yönünü de hızlandırır."
+    },
+    {
+      "id": 9,
+      "question": "Doku kılcallarında kanın pH değerinin düşmesi hemoglobinle ilgili aşağıdakilerden hangisine neden olur?",
+      "options": [
+        "Oksijene ilgisinin artmasına",
+        "Hemoglobinin parçalanmasına",
+        "Oksijene ilgisinin azalmasına",
+        "Demirini kaybetmesine",
+        "Karbondioksiti bağlayamamasına"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Asitliğin artmasıyla hemoglobinin oksijeni daha kolay bırakmasına Bohr etkisi denir."
+    },
+    {
+      "id": 10,
+      "question": "Normal pH'taki hemoglobinin oksijen doygunluk eğrisi (I) ile daha asidik ortamdaki eğri (II) karşılaştırılıyor. II. eğri sağa kaymıştır.\nBuna göre aynı O₂ basıncında asidik ortam için hangisi doğrudur?",
+      "options": [
+        "Hemoglobin daha fazla oksijen bağlar.",
+        "Oksijen doygunluğu değişmez.",
+        "Hemoglobin daha fazla oksijen bırakır.",
+        "Hemoglobin oksijeni hiç bağlayamaz.",
+        "Alyuvar sayısı artar."
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Sağa kaymada aynı oksijen basıncındaki doygunluk düşüktür; oksijen dokuya daha çok bırakılır.",
+      "image": "gorseller/ayt/aytBiyoloji/solunum-10.png",
+      "imageQuestion": "Hemoglobinin normal (I) ve daha asidik (II) ortamdaki eğrileri verilmiştir. Aynı O₂ basıncında II için hangisi doğrudur?"
+    },
+    {
+      "id": 11,
+      "question": "Soluk alıp verme hızının artmasında doğrudan en etkili uyarı aşağıdakilerden hangisidir?",
+      "options": [
+        "Kandaki glikozun azalması",
+        "Kandaki azot miktarının artması",
+        "Alyuvar sayısının artması",
+        "Kan pH değerinin yükselmesi",
+        "Kandaki CO₂ miktarının artması"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "CO₂ artınca kanın pH'ı düşer; omurilik soğanındaki solunum merkezi uyarılır."
+    },
+    {
+      "id": 12,
+      "question": "Soluk alıp vermeyi düzenleyen merkez aşağıdakilerden hangisinde bulunur?",
+      "options": [
+        "Beyincik",
+        "Omurilik soğanı",
+        "Talamus",
+        "Uç beyin",
+        "Omurilik"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Omurilik soğanı solunum, dolaşım gibi yaşamsal olayları düzenler."
+    },
+    {
+      "id": 13,
+      "question": "Karbonmonoksitin (CO) zehirli olmasının başlıca nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Alveollerin duvarını doğrudan parçalayarak yok etmesi",
+        "Hemoglobini plazmaya dönüştürmesi",
+        "Alyuvarları çekirdekli yapması",
+        "Soluk borusunu tıkaması",
+        "Hemoglobine oksijenden çok daha güçlü bağlanması"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "CO, hemoglobinin oksijen taşımasını engeller; dokular oksijensiz kalır."
+    },
+    {
+      "id": 14,
+      "question": "Yüksek bir dağa çıkıp uzun süre kalan sağlıklı bir insanda zamanla aşağıdakilerden hangisinin gerçekleşmesi beklenir?",
+      "options": [
+        "Alyuvar sayısının azalması",
+        "Alyuvar sayısının artması",
+        "Hemoglobin yapımının durması",
+        "Soluk alıp vermenin yavaşlaması",
+        "Kanın oksijen basıncının sürekli artması"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Oksijen basıncı düşük olduğundan böbreklerden eritropoietin salgısı artar ve kemik iliğinde alyuvar yapımı hızlanır."
+    },
+    {
+      "id": 15,
+      "question": "Soluk borusunun duvarındaki kıkırdak halkaların görevi aşağıdakilerden hangisidir?",
+      "options": [
+        "Soluk borusunun açık kalmasını sağlamak",
+        "Gaz alışverişi yapmak",
+        "Sürfaktan salgılamak",
+        "Havayı ısıtmak",
+        "Solunum hızını düzenlemek"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "C biçimli halkalar boruyu açık tutar; arkadaki esnek bölüm yutmayı kolaylaştırır."
+    },
+    {
+      "id": 16,
+      "question": "Doku kılcallarında,\nI. HbO₂ → Hb + O₂\nII. CO₂ + H₂O → H₂CO₃ → H⁺ + HCO₃⁻\nIII. H⁺ + HCO₃⁻ → H₂CO₃ → CO₂ + H₂O\ntepkimelerinden hangilerinin gerçekleşmesi beklenir?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "III. tepkime akciğer kılcallarında gerçekleşir ve oluşan CO₂ alveole geçer."
+    },
+    {
+      "id": 17,
+      "question": "Alveol ile kılcal damar arasında gazların geçişi hangi yolla gerçekleşir?",
+      "options": [
+        "Aktif taşıma",
+        "Endositoz",
+        "Ekzositoz",
+        "Ozmoz",
+        "Difüzyon"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Gazlar kısmi basınçlarının yüksek olduğu yerden düşük olduğu yere ATP harcanmadan geçer."
+    },
+    {
+      "id": 18,
+      "question": "Akciğer atardamarındaki kan ile akciğer toplardamarındaki kan karşılaştırıldığında aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Toplardamardaki kanın O₂ miktarı daha fazladır.",
+        "Atardamardaki kanın O₂ miktarı daha fazladır.",
+        "Toplardamardaki kanın CO₂ miktarı daha fazladır.",
+        "İki damardaki kanın O₂ miktarı eşittir.",
+        "Atardamardaki kan sol karıncıktan gelir."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Akciğer atardamarı sağ karıncıktan oksijence fakir kan getirir; kan akciğerde oksijenlenir."
+    },
+    {
+      "id": 19,
+      "question": "Akciğerleri saran ve aralarındaki sıvıyla sürtünmeyi azaltan çift katlı zar aşağıdakilerden hangisidir?",
+      "options": [
+        "Perikart",
+        "Periton",
+        "Periost",
+        "Plevra",
+        "Meninges"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Perikart kalbi, periton karın organlarını, periost kemiği, meninges beyin ve omuriliği sarar."
+    },
+    {
+      "id": 20,
+      "question": "Soluk verme havasında CO₂ bulunduğu aşağıdaki çözeltilerden hangisiyle gösterilebilir?",
+      "options": [
+        "Kireç suyu",
+        "Tuzlu su",
+        "Şekerli su",
+        "Etil alkol",
+        "İyot çözeltisi"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "CO₂, kireç suyunu CaCO₃ çökeleği oluşturarak bulandırır."
+    }
   ]
 }

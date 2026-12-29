@@ -1,25 +1,294 @@
 {
-  "id":"ayt-biyoloji-dolasim-bagisiklik-test-1","title":"Dolaşım Sistemleri ve Bağışıklık Testi","lesson":"AYT Biyoloji","description":"Dolaşım sistemleri ve bağışıklık konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,
-  "questions":[
-    {"id":1,"difficulty":"easy","category":"Kalp","question":"Kalbin hangi bölümünden çıkan kan akciğer atardamarıyla akciğerlere gönderilir?","options":["Sağ kulakçık","Sağ karıncık","Sol kulakçık","Sol karıncık","Aort"],"answer":1,"answerLetter":"B","solution":"Oksijence fakir kan sağ karıncıktan akciğer atardamarına pompalanır."},
-    {"id":2,"difficulty":"medium","category":"Dolaşım","question":"Aşağıdaki damarlardan hangisi oksijence zengin kan taşır?","options":["Akciğer atardamarı","Alt ana toplardamar","Üst ana toplardamar","Akciğer toplardamarı","Karaciğer kapı toplardamarı"],"answer":3,"answerLetter":"D","solution":"Akciğer toplardamarı, akciğerlerden sol kulakçığa oksijence zengin kan getirir."},
-    {"id":3,"difficulty":"medium","category":"Kalp kapakçıkları","question":"Kalp kapakçıklarının temel görevi aşağıdakilerden hangisidir?","options":["Kanı oksijenlendirmek","Kan akışını tek yönlü tutmak","Kan hücresi üretmek","Hormon salgılamak","Damar çapını artırmak"],"answer":1,"answerLetter":"B","solution":"Kapakçıklar kanın kulakçıklara veya karıncıklara geri kaçmasını önler."},
-    {"id":4,"difficulty":"hard","category":"Kalp döngüsü","question":"Karıncıkların kasılması sırasında aşağıdakilerden hangisi gerçekleşir?","options":["Kulakçık-karıncık kapakları açılır.","Aort ve akciğer atardamarı kapakları açılır.","Kan kulakçıklara pompalanır.","Karıncıklara kan dolması hızlanır.","Kalbin tüm kasları gevşer."],"answer":1,"answerLetter":"B","solution":"Karıncık sistolünde kanın aort ve akciğer atardamarlarına geçmesi için yarım ay kapakları açılır."},
-    {"id":5,"difficulty":"medium","category":"Damarlar","question":"Atardamarlarla ilgili aşağıdakilerden hangisi genellikle doğrudur?","options":["Kanı kalbe doğru taşırlar.","Duvarları toplardamarlardan daha incedir.","Kan basıncı ve elastik lifleri daha fazladır.","Kapakçıkları çok sayıdadır.","Kan akış hızları en düşüktür."],"answer":2,"answerLetter":"C","solution":"Atardamarlar yüksek basınca dayanmak için kalın ve elastik duvarlıdır."},
-    {"id":6,"difficulty":"medium","category":"Kılcal damar","question":"Kılcal damarların tek katlı epitelden oluşması hangi olayı kolaylaştırır?","options":["Kalbin kasılması","Madde alışverişi","Kan basıncının yükselmesi","Kan hücresi üretimi","Damarların ritmik hareketi"],"answer":1,"answerLetter":"B","solution":"İnce duvar, kan ile doku sıvısı arasında gaz ve madde alışverişini kolaylaştırır."},
-    {"id":7,"difficulty":"hard","category":"Kan basıncı","question":"Kılcal damarlarda kan akış hızının atardamarlara göre düşük olmasının temel nedeni nedir?","options":["Toplam kesit alanlarının büyük olması","Kalbin burada kasılması","Kılcalların kas dokusundan oluşması","Kan hacminin sıfır olması","Oksijen taşımamaları"],"answer":0,"answerLetter":"A","solution":"Kılcal damarların toplam kesit alanı çok büyük olduğundan kanın akış hızı düşer."},
-    {"id":8,"difficulty":"medium","category":"Kan plazması","question":"Kan plazmasındaki proteinlerden albuminin temel görevlerinden biri nedir?","options":["Antikor üretmek","Osmotik basıncın korunmasına katkı sağlamak","Oksijen taşımak","Pıhtıyı eritmek","Hormonları parçalamak"],"answer":1,"answerLetter":"B","solution":"Albumin, kanın kolloit ozmotik basıncının korunmasına katkıda bulunur."},
-    {"id":9,"difficulty":"medium","category":"Kan hücreleri","question":"Alyuvarların oksijen taşımadaki başarısında aşağıdakilerden hangisi etkilidir?","options":["Olgunlaştıklarında çekirdek taşımamaları ve hemoglobin bulundurmaları","Antikor üretmeleri","Çok sayıda mitokondri taşımaları","Büyük çekirdekli olmaları","Pıhtı oluşturmak için kümelenmeleri"],"answer":0,"answerLetter":"A","solution":"Çekirdeksiz yapı daha fazla hemoglobin taşınmasına olanak verir."},
-    {"id":10,"difficulty":"easy","category":"Kan hücreleri","question":"Kanamanın durdurulmasında doğrudan görev alan kan hücresi aşağıdakilerden hangisidir?","options":["Alyuvar","Akyuvar","Trombosit","Lenfosit","Monosit"],"answer":2,"answerLetter":"C","solution":"Trombositler pıhtılaşma sürecinde görev alır."},
-    {"id":11,"difficulty":"medium","category":"Bağışıklık","question":"Doğuştan gelen bağışıklıkla ilgili aşağıdakilerden hangisi doğrudur?","options":["Yalnızca daha önce karşılaşılan antijene özgüdür.","Derinin ve mukozanın oluşturduğu engelleri kapsar.","Antikor üretimi olmadan gerçekleşemez.","Sadece lenfositlerle sağlanır.","Aşıdan sonra oluşur."],"answer":1,"answerLetter":"B","solution":"Deri, mukus, mide asidi ve fagositoz doğuştan gelen savunmanın parçalarıdır."},
-    {"id":12,"difficulty":"medium","category":"Bağışıklık","question":"B lenfositlerinin antijenle karşılaşması sonucunda farklılaşan plazma hücrelerinin temel görevi nedir?","options":["Antikor üretmek","Alyuvar üretmek","Kemik dokuyu parçalamak","Hormon salgılamak","Sinaps oluşturmak"],"answer":0,"answerLetter":"A","solution":"Plazma hücreleri antijene özgü antikorlar üretir."},
-    {"id":13,"difficulty":"hard","category":"Bağışıklık hafızası","question":"Aşı uygulamasından sonra aynı etkenle karşılaşıldığında daha hızlı ve güçlü yanıt verilmesinin nedeni nedir?","options":["Hafıza hücrelerinin oluşması","Akyuvarların yok olması","Antijenlerin çoğalması","Kan basıncının artması","Deri kalınlığının azalması"],"answer":0,"answerLetter":"A","solution":"Aşı, hafıza B ve T hücrelerinin oluşmasını sağlayarak ikincil yanıtı hızlandırır."},
-    {"id":14,"difficulty":"hard","category":"Bağışıklık","question":"Serum tedavisinin aşıdan temel farkı aşağıdakilerden hangisidir?","options":["Hazır antikor içerir ve kısa süreli koruma sağlar.","Hafıza hücresi oluşturur.","Yalnızca sağlıklı kişilere uygulanır.","Antijen içermez ve bağışıklık oluşturmaz.","Her zaman kalıcı bağışıklık sağlar."],"answer":0,"answerLetter":"A","solution":"Serum hazır antikor verdiği için pasif ve genellikle kısa süreli bağışıklık sağlar."},
-    {"id":15,"difficulty":"medium","category":"Lenf sistemi","question":"Lenf sisteminin görevlerinden biri aşağıdakilerden hangisidir?","options":["Doku sıvısının fazlasını kana geri kazandırmak","Oksijeni alveollere taşımak","Safra üretmek","İdrar oluşturmak","Kalbin ritmini başlatmak"],"answer":0,"answerLetter":"A","solution":"Lenf damarları doku sıvısının fazlasını toplar ve dolaşıma geri taşır."},
-    {"id":16,"difficulty":"hard","category":"Kan grupları","question":"AB kan grubuna sahip bir kişinin alyuvarlarında hangi antijenler bulunur?","options":["Yalnızca A","Yalnızca B","A ve B","Hiç antijen","Yalnızca Rh"],"answer":2,"answerLetter":"C","solution":"AB grubunda alyuvar zarında A ve B antijenleri bulunur."},
-    {"id":17,"difficulty":"hard","category":"Kan grupları","question":"Rh uyuşmazlığında temel risk aşağıdakilerden hangisidir?","options":["Rh negatif annenin Rh pozitif fetüse karşı antikor üretmesi","Alyuvarların çekirdek kazanması","Kan plazmasının tamamen yok olması","Trombositlerin antikor üretmesi","Kalp kapaklarının kapanmaması"],"answer":0,"answerLetter":"A","solution":"Rh negatif anne, Rh pozitif fetüsün alyuvarlarına karşı antikor geliştirebilir."},
-    {"id":18,"difficulty":"medium","category":"Dolaşım","question":"Küçük kan dolaşımının başlangıç ve bitiş noktaları sırasıyla hangisidir?","options":["Sol karıncık-sol kulakçık","Sağ karıncık-sol kulakçık","Sağ kulakçık-sol karıncık","Sol kulakçık-sağ karıncık","Aort-ana toplardamar"],"answer":1,"answerLetter":"B","solution":"Küçük dolaşım sağ karıncıktan başlayıp akciğerlerden geçerek sol kulakçıkta biter."},
-    {"id":19,"difficulty":"hard","category":"Dolaşım ve metabolizma","question":"Karaciğer kapı toplardamarının işlevi aşağıdakilerden hangisidir?","options":["Bağırsaklardan emilen maddeleri karaciğere taşımak","Akciğerlerden kalbe oksijen taşımak","Kalpten böbreğe kan götürmek","Lenfi kalbe taşımak","Kalp kasını beslemek"],"answer":0,"answerLetter":"A","solution":"Karaciğer kapı toplardamarı sindirim organlarından emilen maddeleri karaciğere getirir."},
-    {"id":20,"difficulty":"hard","category":"Bağışıklık","question":"Otoimmün hastalıklarda bağışıklık sisteminin temel hatası nedir?","options":["Kendi hücre ve dokularını yabancı olarak algılaması","Hiç antikor üretememesi","Yalnızca bakterilere karşı çalışması","Tüm alyuvarları parçalamaması","Deri bariyerini güçlendirmesi"],"answer":0,"answerLetter":"A","solution":"Otoimmünitede bağışıklık sistemi kendi antijenlerine karşı yanıt oluşturur."}
+  "id": "ayt-biyoloji-dolasim-bagisiklik-test-1",
+  "title": "Dolaşım Sistemleri ve Bağışıklık Testi",
+  "lesson": "AYT Biyoloji",
+  "description": "Dolaşım sistemleri ve bağışıklık konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Oksijence zengin kan taşıyan damar aşağıdakilerden hangisidir?",
+      "options": [
+        "Akciğer atardamarı",
+        "Akciğer toplardamarı",
+        "Üst ana toplardamar",
+        "Alt ana toplardamar",
+        "Kapı toplardamarı"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Akciğerlerde oksijenlenen kan, akciğer toplardamarlarıyla sol kulakçığa gelir."
+    },
+    {
+      "id": 2,
+      "question": "Kalpte uyartının başladığı ve kalbin ritmini belirleyen yapı aşağıdakilerden hangisidir?",
+      "options": [
+        "Atriyoventriküler düğüm",
+        "His demeti",
+        "Purkinje lifleri",
+        "Mitral kapakçık",
+        "Sinoatriyal düğüm"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "SA düğümü sağ kulakçık duvarındadır."
+    },
+    {
+      "id": 3,
+      "question": "Kalpte uyartının yayılma sırası aşağıdakilerden hangisidir?",
+      "options": [
+        "AV düğümü → SA düğümü → His demeti → Purkinje lifleri",
+        "SA düğümü → His demeti → AV düğümü → Purkinje lifleri",
+        "Purkinje lifleri → His demeti → AV düğümü → SA düğümü",
+        "SA düğümü → AV düğümü → His demeti → Purkinje lifleri",
+        "SA düğümü → Purkinje lifleri → AV düğümü → His demeti"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Uyartı SA düğümünde başlar, AV düğümünde kısa süre gecikir ve karıncıklara yayılır."
+    },
+    {
+      "id": 4,
+      "question": "Büyük kan dolaşımı kalbin hangi bölümünde başlar ve hangi bölümünde biter?",
+      "options": [
+        "Sağ karıncık - sol kulakçık",
+        "Sol kulakçık - sağ karıncık",
+        "Sağ kulakçık - sol karıncık",
+        "Sol karıncık - sağ kulakçık",
+        "Sol karıncık - sol kulakçık"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Kan aortla vücuda dağılır, ana toplardamarlarla sağ kulakçığa döner. Küçük dolaşım sağ karıncıkta başlar."
+    },
+    {
+      "id": 5,
+      "question": "Sol kulakçık ile sol karıncık arasındaki kapakçık aşağıdakilerden hangisidir?",
+      "options": [
+        "Üçlü (triküspit) kapakçık",
+        "İkili (mitral) kapakçık",
+        "Aort yarım ay kapakçığı",
+        "Akciğer yarım ay kapakçığı",
+        "Toplardamar kapakçığı"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Üçlü kapakçık sağ kulakçık ile sağ karıncık arasındadır."
+    },
+    {
+      "id": 6,
+      "question": "Kılcal damarlarda kan akış hızının en düşük olması aşağıdakilerden hangisini kolaylaştırır?",
+      "options": [
+        "Kan basıncının artmasını",
+        "Kanın kalbe hızlı dönmesini",
+        "Madde alışverişini",
+        "Alyuvar üretimini",
+        "Kalbin kasılmasını"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Kanın yavaş akması, doku sıvısıyla madde alışverişine zaman sağlar."
+    },
+    {
+      "id": 7,
+      "question": "Bir kılcal damarın atardamar ucunda kan basıncı 40 mmHg, toplardamar ucunda 15 mmHg'dir; kanın osmotik basıncı ise 25 mmHg'dir.\nBuna göre aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Atardamar ucunda damardan doku sıvısına sıvı geçer.",
+        "Toplardamar ucunda damardan doku sıvısına sıvı geçer.",
+        "Atardamar ucunda doku sıvısından damara sıvı geçer.",
+        "Kılcal boyunca hiç sıvı geçişi olmaz.",
+        "İki uçta da yalnızca damara sıvı girer."
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Atardamar ucunda 40 > 25 olduğundan süzülme, toplardamar ucunda 15 < 25 olduğundan geri emilim olur.",
+      "image": "gorseller/ayt/aytBiyoloji/dolasim-07.png",
+      "imageQuestion": "Kılcal damar boyunca basınç değişimleri verilmiştir. Buna göre aşağıdakilerden hangisi doğrudur?"
+    },
+    {
+      "id": 8,
+      "question": "Aşağıdakilerden hangisi ödem oluşumuna neden olabilir?",
+      "options": [
+        "Lenf dolaşımının normal çalışması",
+        "Kılcal kan basıncının düşmesi",
+        "Plazma osmotik basıncının artması",
+        "Kan plazmasındaki protein miktarının azalması",
+        "Dokudan sıvı emiliminin artması"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Plazma proteinleri azalınca osmotik basınç düşer ve doku sıvısı damara yeterince geri alınamaz."
+    },
+    {
+      "id": 9,
+      "question": "Olgun insan alyuvarlarıyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Fagositoz yapar.",
+        "Antikor üretir.",
+        "Çekirdek ve mitokondri içermez.",
+        "Kanın pıhtılaşmasını başlatır.",
+        "Bölünerek çoğalır."
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Memelilerin olgun alyuvarları çekirdeksizdir. Mitokondri bulunmadığı için taşıdıkları oksijeni solunumda kullanmazlar."
+    },
+    {
+      "id": 10,
+      "question": "Kanın pıhtılaşmasında etkin rol alan kan parçacıkları aşağıdakilerden hangisidir?",
+      "options": [
+        "Eritrositler",
+        "Lenfositler",
+        "Trombositler",
+        "Monositler",
+        "Nötrofiller"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Trombositler (kan pulcukları) damar yaralandığında tıkaç oluşturur ve pıhtılaşma tepkimelerine katılır."
+    },
+    {
+      "id": 11,
+      "question": "Pıhtılaşma sırasında suda çözünen fibrinojenin çözünmeyen fibrine dönüşmesini sağlayan enzim aşağıdakilerden hangisidir?",
+      "options": [
+        "Heparin",
+        "Pepsin",
+        "Protrombin",
+        "Hemoglobin",
+        "Trombin"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Protrombin etkinleşip trombine dönüşür; trombin fibrinojeni fibrine çevirir. Heparin pıhtılaşmayı önler."
+    },
+    {
+      "id": 12,
+      "question": "A Rh⁺ kan grubundaki bir insanın alyuvar zarında ve plazmasında bulunanlar hangi seçenekte doğru verilmiştir?",
+      "options": [
+        "A antijeni - anti-A ve anti-B antikoru",
+        "A ve Rh antijeni - anti-B antikoru",
+        "B ve Rh antijeni - anti-A antikoru",
+        "A ve Rh antijeni - anti-A antikoru",
+        "A ve B antijeni - anti-Rh antikoru"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "A grubunda A antijeni ve anti-B bulunur. Rh⁺ kişide Rh antijeni vardır, anti-Rh oluşmaz."
+    },
+    {
+      "id": 13,
+      "question": "Lenf dolaşımıyla ilgili aşağıdakilerden hangisi yanlıştır?",
+      "options": [
+        "Doku sıvısının fazlasını toplar.",
+        "Bağışıklıkta görev alır.",
+        "Bağırsaktan emilen yağları taşır.",
+        "Lenf damarlarında kapakçık bulunur.",
+        "Lenf, atardamarlarla kalpten dokulara pompalanır."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Lenf dolaşımı dokulardan kan dolaşımına doğru tek yönlüdür ve lenf atardamarı yoktur."
+    },
+    {
+      "id": 14,
+      "question": "Aşağıdakilerden hangisi özgül bağışıklıkta görev alır?",
+      "options": [
+        "Deri",
+        "B lenfositleri",
+        "Mide asidi",
+        "Gözyaşındaki lizozim",
+        "Nötrofiller"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "B lenfositleri belirli bir antijene özgü antikor üretir. Diğerleri özgül olmayan savunmadadır."
+    },
+    {
+      "id": 15,
+      "question": "Antikorları üreten hücreler aşağıdakilerden hangisidir?",
+      "options": [
+        "Plazma hücreleri",
+        "Öldürücü T hücreleri",
+        "Alyuvarlar",
+        "Doğal katil hücreler",
+        "Trombositler"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Antijenle uyarılan B lenfositleri bölünerek plazma ve bellek hücrelerini oluşturur; plazma hücreleri antikor salgılar."
+    },
+    {
+      "id": 16,
+      "question": "Aşı ve serumla ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Aşı pasif, serum aktif bağışıklık sağlar.",
+        "İkisi de bellek hücresi oluşturur.",
+        "Serum, zayıflatılmış mikrop içerir.",
+        "Aşı, hazır antikor içerir.",
+        "Aşı aktif, serum pasif bağışıklık sağlar."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Aşı vücudun antikor ve bellek hücresi üretmesini sağlar. Serum hazır antikor içerir ve etkisi kısa sürelidir."
+    },
+    {
+      "id": 17,
+      "question": "Aynı antijenle ikinci kez karşılaşan bir insanda antikor üretiminin daha hızlı ve fazla olmasını sağlayan aşağıdakilerden hangisidir?",
+      "options": [
+        "Bellek hücreleri",
+        "Alyuvarlar",
+        "Mukus salgısı",
+        "İnterferonlar",
+        "Trombositler"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "İlk karşılaşmada oluşan bellek hücreleri antijeni tanır ve hızla çoğalır.",
+      "image": "gorseller/ayt/aytBiyoloji/dolasim-17.png",
+      "imageQuestion": "Aynı antijenle iki karşılaşmadaki antikor miktarı verilmiştir. İkinci yanıtın güçlü olmasını aşağıdakilerden hangisi sağlar?"
+    },
+    {
+      "id": 18,
+      "question": "T lenfositleriyle ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Antikor salgılar.",
+        "Oksijen taşır.",
+        "Özgül olmayan savunmadadır.",
+        "Timus bezinde olgunlaşır.",
+        "Yalnızca karaciğerde bulunur."
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "T lenfositleri kemik iliğinde oluşur, timusta olgunlaşır ve hücresel bağışıklıkta görev alır."
+    },
+    {
+      "id": 19,
+      "question": "Virüsle enfekte olmuş hücrelerden salgılanan ve komşu hücreleri virüse karşı uyaran proteinler hangi adla bilinir?",
+      "options": [
+        "İnterferon",
+        "Hemoglobin",
+        "Fibrin",
+        "Antijen",
+        "Lizozim"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "İnterferonlar komşu hücrelerin virüs çoğalmasını engelleyen proteinler üretmesini sağlar."
+    },
+    {
+      "id": 20,
+      "question": "Bir insanın kan basıncıyla ilgili,\nI. En yüksek değerini aortta alır.\nII. Atardamarlardan kılcallara doğru azalır.\nIII. En düşük değerini kılcal damarlarda alır.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Kan basıncı toplardamarlarda kılcallardakinden de düşüktür."
+    }
   ]
 }

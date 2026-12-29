@@ -1,25 +1,290 @@
 {
-  "id":"ayt-biyoloji-uriner-sistem-test-1","title":"Üriner Sistem Testi","lesson":"AYT Biyoloji","description":"Üriner sistem konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,
-  "questions":[
-    {"id":1,"difficulty":"easy","category":"Böbrek","question":"Böbreğin temel işlevsel birimi aşağıdakilerden hangisidir?","options":["Nöron","Nefron","Alveol","Osteon","Sarkomer"],"answer":1,"answerLetter":"B","solution":"Nefron, idrar oluşumundan sorumlu böbrek birimidir."},
-    {"id":2,"difficulty":"medium","category":"Nefron","question":"Glomerulus ile Bowman kapsülü birlikte neyi oluşturur?","options":["Henle kulpunu","Malpighi cisimciğini","Toplayıcı kanalı","Üreteri","Böbrek pelvisini"],"answer":1,"answerLetter":"B","solution":"Glomerulus ve Bowman kapsülü renal cisimciği yani Malpighi cisimciğini oluşturur."},
-    {"id":3,"difficulty":"medium","category":"İdrar oluşumu","question":"Süzülme olayı nefronun hangi bölümünde gerçekleşir?","options":["Glomerulus-Bowman kapsülü","Henle kulpunun tamamı","Toplayıcı kanal","Üreter","Mesane"],"answer":0,"answerLetter":"A","solution":"Kan plazmasının bir bölümü glomerulus kılcallarından Bowman kapsülüne süzülür."},
-    {"id":4,"difficulty":"medium","category":"İdrar oluşumu","question":"Nefron tüplerinde yararlı maddelerin kana geri alınmasına ne ad verilir?","options":["Süzülme","Geri emilim","Salgılama","Boşaltım","Difüzyonun durması"],"answer":1,"answerLetter":"B","solution":"Geri emilimde su, glikoz, amino asit ve bazı iyonlar tüpten kana alınır."},
-    {"id":5,"difficulty":"hard","category":"Nefron","question":"Sağlıklı bir insanın idrarında glikoz bulunmamasının temel nedeni nedir?","options":["Glikozun glomerulustan süzülememesi","Glikozun proksimal tüpte tamamen geri emilmesi","Glikozun üreterde parçalanması","Glikozun mesanede proteine dönüşmesi","Glikozun böbreğe hiç ulaşmaması"],"answer":1,"answerLetter":"B","solution":"Glikoz süzülür ancak sağlıklı bireyde proksimal tüpte tamamen geri emilir."},
-    {"id":6,"difficulty":"medium","category":"Henle kulpu","question":"Henle kulpunun inen kolu için aşağıdakilerden hangisi doğrudur?","options":["Suya geçirgenliği yüksektir.","NaCl’ye geçirgenliği yoktur.","Su geçişini tamamen engeller.","Protein sentezler.","Kan hücresi üretir."],"answer":0,"answerLetter":"A","solution":"İnen kol suya geçirgendir; su osmozla doku sıvısına geçebilir."},
-    {"id":7,"difficulty":"hard","category":"Henle kulpu","question":"Henle kulpunun çıkan kolu ile ilgili aşağıdakilerden hangisi doğrudur?","options":["Suya geçirgenliği yüksek, tuza geçirgenliği düşüktür.","NaCl taşınmasına katkı sağlar ve suya geçirgenliği düşüktür.","Yalnızca glikoz taşır.","Süzülmenin gerçekleştiği yerdir.","İdrarı mesaneye taşır."],"answer":1,"answerLetter":"B","solution":"Çıkan kol NaCl’nin taşınmasına katkı verir ve suya büyük ölçüde geçirimsizdir."},
-    {"id":8,"difficulty":"medium","category":"ADH","question":"ADH hormonunun artması nefron ve toplayıcı kanallarda hangi sonucu doğurur?","options":["Su geçirgenliğinin artması ve idrarın yoğunlaşması","Glikoz süzülmesinin tamamen durması","İdrar miktarının artması","Proteinlerin geri emilmemesi","Sodyumun tümüyle atılması"],"answer":0,"answerLetter":"A","solution":"ADH suyun geri emilimini artırır; idrar miktarı azalır ve yoğunluğu artar."},
-    {"id":9,"difficulty":"medium","category":"Böbrek hormonları","question":"Aldosteron hormonunun böbreklerdeki temel etkisi nedir?","options":["Sodyum geri emilimini artırıp potasyum atılımını desteklemek","Suyun tümüyle idrarla atılmasını sağlamak","Glikozu idrara geçirmek","Proteinleri parçalamak","Üre üretimini durdurmak"],"answer":0,"answerLetter":"A","solution":"Aldosteron distal tüp ve toplayıcı kanalda Na⁺ geri emilimini, K⁺ atılımını artırır."},
-    {"id":10,"difficulty":"hard","category":"Böbrek ve homeostazi","question":"Böbreklerin homeostazideki görevlerinden biri aşağıdakilerden hangisidir?","options":["Kan pH’ını ve su-tuz dengesini düzenlemek","Oksijeni alveollerde üretmek","Antikorları doğrudan salgılamak","Besinleri mekanik olarak parçalamak","Sinir impulsu oluşturmak"],"answer":0,"answerLetter":"A","solution":"Böbrekler su, iyon, asit-baz dengesi ve kan hacminin düzenlenmesine katkı verir."},
-    {"id":11,"difficulty":"medium","category":"Boşaltım ürünleri","question":"İnsanlarda amino asitlerin parçalanması sonucunda oluşan amonyağın karaciğerde dönüştürüldüğü madde hangisidir?","options":["Üre","Glikoz","Safra tuzu","Kreatin fosfat","Oksijen"],"answer":0,"answerLetter":"A","solution":"Zehirli amonyak karaciğerde daha az zehirli üreye dönüştürülür."},
-    {"id":12,"difficulty":"hard","category":"İdrar bileşimi","question":"Aşağıdakilerden hangisinin sağlıklı bir insanın idrarında bulunması beklenmez?","options":["Su","Üre","Mineral tuzlar","Glikoz","Ürik asit"],"answer":3,"answerLetter":"D","solution":"Glikoz normalde proksimal tüpte tamamen geri emilir."},
-    {"id":13,"difficulty":"medium","category":"Üriner sistem","question":"İdrarı böbrekten mesaneye taşıyan yapı aşağıdakilerden hangisidir?","options":["Üretra","Üreter","Bowman kapsülü","Toplayıcı kanal","Glomerulus"],"answer":1,"answerLetter":"B","solution":"Üreterler idrarı böbreklerden mesaneye taşır."},
-    {"id":14,"difficulty":"easy","category":"Üriner sistem","question":"İdrarın vücuttan dışarı atılmasını sağlayan kanal hangisidir?","options":["Üreter","Üretra","Nefron","Renal arter","Henle kulpu"],"answer":1,"answerLetter":"B","solution":"Üretra, idrarı mesaneden dış ortama taşır."},
-    {"id":15,"difficulty":"hard","category":"Böbrek dolaşımı","question":"Böbrek atardamarındaki kanın böbrek kılcallarına yüksek basınçla ulaşması neyi kolaylaştırır?","options":["Glomerulusta süzülmeyi","İdrarın mesaneden atılmasını","Suyun akciğerde emilmesini","Protein sentezini","Safra oluşumunu"],"answer":0,"answerLetter":"A","solution":"Glomerulus kılcallarındaki yüksek basınç süzülme için gereklidir."},
-    {"id":16,"difficulty":"medium","category":"Diyaliz","question":"Böbrekleri yeterince çalışmayan bireylerde diyalizin temel amacı nedir?","options":["Kandaki bazı atık maddeleri ve fazla suyu uzaklaştırmak","Sperm üretimini artırmak","Kırmızı kemik iliği oluşturmak","Sindirim enzimlerini üretmek","Akciğer hacmini artırmak"],"answer":0,"answerLetter":"A","solution":"Diyaliz, böbreklerin süzme işlevini kısmen üstlenir."},
-    {"id":17,"difficulty":"hard","category":"Geri bildirim","question":"Kandaki su miktarı azaldığında hipotalamus-ADH mekanizmasında aşağıdakilerden hangisi beklenir?","options":["ADH salgısının artması ve suyun daha fazla geri emilmesi","ADH’nin azalması ve idrarın seyrelmesi","Süzülmenin tamamen durması","Aldosteronun kesinlikle yok olması","Glikozun idrarla atılması"],"answer":0,"answerLetter":"A","solution":"Su azlığında ADH artar; böbrekler daha fazla su tutar."},
-    {"id":18,"difficulty":"medium","category":"Boşaltım","question":"Derinin boşaltım sistemine katkısı aşağıdakilerden hangisidir?","options":["Ter yoluyla su, tuz ve az miktarda üre atmak","Üreyi tamamen parçalamak","İdrarı depolamak","Kanı glomerulusta süzmek","Safra üretmek"],"answer":0,"answerLetter":"A","solution":"Ter bezleri su, mineral tuz ve az miktarda azotlu atıkların atılmasına katkı sağlar."},
-    {"id":19,"difficulty":"hard","category":"Asit-baz dengesi","question":"Böbreklerin kan pH’ını düzenlemesinde aşağıdakilerden hangisi etkili olabilir?","options":["H⁺ iyonlarının salgılanması ve bikarbonatın geri emilmesi","Glikozun tamamen parçalanması","Oksijenin hemoglobinden ayrılması","Safranın kana verilmesi","Trombosit üretimi"],"answer":0,"answerLetter":"A","solution":"Böbrekler H⁺ atılımı ve bikarbonat dengesini düzenleyerek pH’ın korunmasına katkı verir."},
-    {"id":20,"difficulty":"hard","category":"Nefron ve enerji","question":"Nefron tüplerindeki aktif taşıma olaylarının artması için aşağıdakilerden hangisinin artması gerekir?","options":["ATP tüketimi","İdrar kesesinin hacmi","Alveol yüzey alanı","Hemoglobin sentezi","Safra yoğunluğu"],"answer":0,"answerLetter":"A","solution":"Aktif taşıma enerji gerektirir; bu nedenle ATP tüketimi artar."}
+  "id": "ayt-biyoloji-uriner-sistem-test-1",
+  "title": "Üriner Sistem Testi",
+  "lesson": "AYT Biyoloji",
+  "description": "Üriner sistem konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Böbreğin yapı ve işlev birimi aşağıdakilerden hangisidir?",
+      "options": [
+        "Alveol",
+        "Nefron",
+        "Villus",
+        "Havuzcuk",
+        "Üreter"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Kan nefronlarda süzülür; süzüntü geri emilim ve salgılamayla idrara dönüşür."
+    },
+    {
+      "id": 2,
+      "question": "Aşağıdaki maddelerden hangisi sağlıklı bir insanda glomerulustan Bowman kapsülüne geçmez?",
+      "options": [
+        "Glikoz",
+        "Üre",
+        "Amino asit",
+        "Sodyum iyonu",
+        "Albümin"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Plazma proteinleri ve kan hücreleri büyük olduğundan süzülemez."
+    },
+    {
+      "id": 3,
+      "question": "Süzülme (filtrasyon) olayıyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Nefron hücreleri ATP harcayarak yapar.",
+        "Toplama kanalında gerçekleşir.",
+        "Kan hücreleri de süzüntüye geçer.",
+        "Kan basıncının etkisiyle gerçekleşir.",
+        "Süzüntüden kana doğru gerçekleşir."
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Glomerulustaki yüksek kan basıncı maddeleri Bowman kapsülüne iter; bu olayda ATP harcanmaz."
+    },
+    {
+      "id": 4,
+      "question": "Sağlıklı bir insanda süzüntüdeki glikozun tamamı nefronun hangi bölümünde geri emilir?",
+      "options": [
+        "Bowman kapsülü",
+        "Henle kulpu",
+        "Distal tüp",
+        "Proksimal tüp",
+        "Toplama kanalı"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Glikoz proksimal tüpten aktif taşımanın da görev aldığı yolla kana geri verilir."
+    },
+    {
+      "id": 5,
+      "question": "Henle kulpunun çıkan koluyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Su geri emilir, tuzlar geri emilmez.",
+        "Tuzlar geri emilir, su geri emilmez.",
+        "Glikozun tamamı geri emilir.",
+        "Kan proteinleri süzülür.",
+        "Süzüntünün derişimi giderek artar."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Çıkan kol suya geçirgen değildir; tuz çıktıkça süzüntü seyrelir."
+    },
+    {
+      "id": 6,
+      "question": "Sağlıklı bir insanda aşağıdaki sıvıların hangisinde glikoz bulunmaz?",
+      "options": [
+        "Bowman kapsülündeki süzüntü",
+        "Glomerulustaki kan",
+        "Toplama kanalındaki süzüntü",
+        "Böbrek atardamarındaki kan",
+        "Böbrek toplardamarındaki kan"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Glikozun tamamı proksimal tüpte geri emildiğinden toplama kanalında bulunmaz."
+    },
+    {
+      "id": 7,
+      "question": "Nefronda sağlıklı bir insana ait süzüntünün izlediği yol aşağıdakilerden hangisidir?",
+      "options": [
+        "Bowman kapsülü → proksimal tüp → Henle kulpu → distal tüp → toplama kanalı",
+        "Proksimal tüp → Bowman kapsülü → Henle kulpu → distal tüp → toplama kanalı",
+        "Bowman kapsülü → distal tüp → Henle kulpu → proksimal tüp → toplama kanalı",
+        "Bowman kapsülü → Henle kulpu → proksimal tüp → toplama kanalı → distal tüp",
+        "Toplama kanalı → distal tüp → Henle kulpu → proksimal tüp → Bowman kapsülü"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Süzüntü Bowman kapsülünde oluşur ve kanallardan geçerek toplama kanalına ulaşır."
+    },
+    {
+      "id": 8,
+      "question": "ADH salgısının artması aşağıdakilerden hangisine neden olur?",
+      "options": [
+        "İdrar miktarının artmasına",
+        "Suyun geri emiliminin azalmasına",
+        "Kanın osmotik basıncının artmasına",
+        "İdrarın daha derişik olmasına",
+        "Toplama kanalının suya geçirgenliğinin azalmasına"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "ADH suyun geri emilimini artırır; az miktarda ve derişik idrar oluşur."
+    },
+    {
+      "id": 9,
+      "question": "Çok su içen sağlıklı bir insanda aşağıdakilerden hangisinin gerçekleşmesi beklenir?",
+      "options": [
+        "ADH salgısının artması",
+        "İdrar miktarının azalması",
+        "ADH salgısının azalması",
+        "İdrarın derişikleşmesi",
+        "Kanın osmotik basıncının artması"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Kan seyrelince ADH salgısı azalır; bol ve seyreltik idrar atılır."
+    },
+    {
+      "id": 10,
+      "question": "ADH yetersizliğinde ortaya çıkan, bol ve seyreltik idrarla belirginleşen hastalık aşağıdakilerden hangisidir?",
+      "options": [
+        "Şeker hastalığı",
+        "Guatr",
+        "Şekersiz diyabet",
+        "Üremi",
+        "Raşitizm"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Şekersiz diyabette suyun geri emilimi yetersizdir; idrarda glikoz bulunmaz."
+    },
+    {
+      "id": 11,
+      "question": "İnsanda amonyağın üreye dönüştürüldüğü organ aşağıdakilerden hangisidir?",
+      "options": [
+        "Böbrek",
+        "Mide",
+        "Akciğer",
+        "Pankreas",
+        "Karaciğer"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Ornitin döngüsü karaciğerde gerçekleşir. Üre kanla böbreklere taşınıp atılır."
+    },
+    {
+      "id": 12,
+      "question": "Aşağıdaki azotlu atıkların zehirlilik derecesinin çoktan aza doğru sıralanışı hangisidir?",
+      "options": [
+        "Üre > amonyak > ürik asit",
+        "Amonyak > üre > ürik asit",
+        "Ürik asit > üre > amonyak",
+        "Amonyak > ürik asit > üre",
+        "Üre > ürik asit > amonyak"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Amonyağın atılması için çok, ürik asit için çok az su gerekir."
+    },
+    {
+      "id": 13,
+      "question": "Kuşların azotlu atığını ürik asit hâlinde atmasının sağladığı yarar aşağıdakilerden hangisidir?",
+      "options": [
+        "Enerji harcanmaması",
+        "Amonyağın kanda birikmesi",
+        "Kanın sulanması",
+        "İdrar miktarının artması",
+        "Su kaybının azalması"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Ürik asit suda çok az çözünür ve çok az suyla atılır."
+    },
+    {
+      "id": 14,
+      "question": "Bir nefronda K⁺, H⁺ ve bazı ilaçların kılcal damarlardan nefron kanallarına ATP harcanarak verilmesi hangi olaydır?",
+      "options": [
+        "Süzülme",
+        "Salgılama",
+        "Geri emilim",
+        "Ozmoz",
+        "Difüzyon"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Salgılama özellikle proksimal ve distal tüplerde gerçekleşir."
+    },
+    {
+      "id": 15,
+      "question": "Glomerulusa kan getiren ve glomerulustan kan götüren damarlar sırasıyla aşağıdakilerden hangisidir?",
+      "options": [
+        "Atardamar - atardamar",
+        "Atardamar - toplardamar",
+        "Toplardamar - atardamar",
+        "Toplardamar - toplardamar",
+        "Lenf damarı - atardamar"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Glomerulus iki atardamar arasında yer alır; bu, kan basıncının yüksek kalmasını sağlar."
+    },
+    {
+      "id": 16,
+      "question": "Böbrek atardamarı ile böbrek toplardamarı karşılaştırıldığında aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Toplardamarda oksijen miktarı daha fazladır.",
+        "Atardamarda üre miktarı daha azdır.",
+        "Atardamarda karbondioksit miktarı daha fazladır.",
+        "İkisinin üre miktarı eşittir.",
+        "Toplardamarda üre miktarı daha azdır."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Kan böbrekten geçerken üre idrara verilir, oksijen böbrek hücrelerince kullanılır."
+    },
+    {
+      "id": 17,
+      "question": "İdrarın böbrekten dışarı atılıncaya kadar izlediği yol aşağıdakilerden hangisidir?",
+      "options": [
+        "Havuzcuk → üreter → idrar kesesi → üretra",
+        "Üreter → havuzcuk → üretra → idrar kesesi",
+        "Havuzcuk → üretra → idrar kesesi → üreter",
+        "İdrar kesesi → üreter → havuzcuk → üretra",
+        "Üretra → üreter → idrar kesesi → havuzcuk"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "İdrar havuzcukta toplanır, idrar borusuyla (üreter) keseye gelir ve üretradan atılır."
+    },
+    {
+      "id": 18,
+      "question": "Aldosteron salgısı artan bir insanda,\nI. Na⁺ geri emilimi artar.\nII. K⁺ atılımı artar.\nIII. Kan basıncı düşer.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Na⁺ ile birlikte suyun geri emilmesi kan hacmini ve basıncını artırır."
+    },
+    {
+      "id": 19,
+      "question": "Bir insanın idrarında aşağıdakilerden hangisinin bulunması glomerulustaki süzme zarının zarar gördüğünü düşündürür?",
+      "options": [
+        "Üre",
+        "Sodyum iyonu",
+        "Ürik asit",
+        "Bol miktarda albümin",
+        "Su"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Albümin sağlıklı bir glomerulustan süzülemez; idrarda bol bulunması süzme zarının bozulduğunu düşündürür."
+    },
+    {
+      "id": 20,
+      "question": "Terlemeyle çok su kaybeden bir insanda aşağıdaki olaylardan hangisi ilk gerçekleşir?",
+      "options": [
+        "Kanın osmotik basıncının artması",
+        "ADH salgısının artması",
+        "Suyun geri emiliminin artması",
+        "İdrar miktarının azalması",
+        "İdrarın koyulaşması"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Osmotik basınç artışını hipotalamus algılar; sonra ADH salgısı ve suyun geri emilimi artar."
+    }
   ]
 }

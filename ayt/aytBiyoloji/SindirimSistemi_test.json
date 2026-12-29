@@ -1,25 +1,290 @@
 {
-  "id":"ayt-biyoloji-sindirim-sistemi-test-1","title":"Sindirim Sistemi Testi","lesson":"AYT Biyoloji","description":"Sindirim sistemi konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,
-  "questions":[
-    {"id":1,"difficulty":"easy","category":"Sindirim","question":"Besinlerin mekanik sindirimiyle ilgili aşağıdakilerden hangisi doğrudur?","options":["Kimyasal bağlar enzimlerle koparılır.","Besinlerin fiziksel olarak küçük parçalara ayrılmasıdır.","Yalnızca ince bağırsakta gerçekleşir.","Monomer oluşumu zorunludur.","ATP üretiminin temel basamağıdır."],"answer":1,"answerLetter":"B","solution":"Mekanik sindirim besinlerin fiziksel olarak parçalanmasıdır; kimyasal yapı değişmez."},
-    {"id":2,"difficulty":"medium","category":"Ağızda sindirim","question":"Ağızda karbonhidrat sindirimini başlatan enzim aşağıdakilerden hangisidir?","options":["Pepsin","Amilaz","Lipaz","Tripsin","Peptidaz"],"answer":1,"answerLetter":"B","solution":"Tükürükteki amilaz nişastanın sindirimini başlatır."},
-    {"id":3,"difficulty":"medium","category":"Mide","question":"Mide öz suyundaki hidroklorik asidin görevlerinden biri aşağıdakilerden hangisidir?","options":["Pepsinojeni etkinleştirmek","Safrayı üretmek","Glikozu emmek","Lipazı tamamen etkisizleştirmek","Vitaminleri sentezlemek"],"answer":0,"answerLetter":"A","solution":"HCl, pepsinojeni pepsine dönüştürür ve mide ortamını asidik hâle getirir."},
-    {"id":4,"difficulty":"medium","category":"Mide","question":"Protein sindiriminin midede başlamasında aşağıdakilerden hangisi etkilidir?","options":["Pepsin enzimi","Safra tuzları","Pankreatik amilaz","İnce bağırsak villusları","Tükürük lipazı"],"answer":0,"answerLetter":"A","solution":"Pepsin, asidik mide ortamında proteinleri daha küçük polipeptitlere parçalar."},
-    {"id":5,"difficulty":"medium","category":"İnce bağırsak","question":"İnce bağırsakta sindirimin tamamlanması ve emilimin büyük ölçüde gerçekleşmesi hangi özelliğiyle ilişkilidir?","options":["Villus ve mikrovillusların yüzey alanını artırmasıyla","HCl salgısının çok fazla olmasıyla","Kas hücrelerinin bulunmamasıyla","Suyun hiç emilmemesiyle","Yalnızca mekanik sindirim yapmasıyla"],"answer":0,"answerLetter":"A","solution":"Villus ve mikrovilluslar emilim yüzeyini genişletir."},
-    {"id":6,"difficulty":"hard","category":"Pankreas","question":"Pankreas öz suyunun ince bağırsağa aktarılmasıyla aşağıdakilerden hangisi gerçekleşir?","options":["Karbonhidrat, protein ve yağların kimyasal sindirimi desteklenir.","Besinlerin tümü kana doğrudan geçer.","Mide asidi tamamen artar.","Safra üretimi durur.","Su emilimi tamamen engellenir."],"answer":0,"answerLetter":"A","solution":"Pankreas amilaz, lipaz ve proteazlar gibi sindirim enzimleri salgılar."},
-    {"id":7,"difficulty":"medium","category":"Karaciğer ve safra","question":"Safra sıvısının yağ sindirimindeki temel işlevi nedir?","options":["Yağları kimyasal olarak monomerlere ayırmak","Yağları küçük damlacıklara ayırarak yüzey alanını artırmak","Proteinleri amino asitlere çevirmek","Nişastayı glikoza dönüştürmek","Vitaminleri sentezlemek"],"answer":1,"answerLetter":"B","solution":"Safra yağları emülsifiye eder; enzim değildir ve kimyasal bağları koparmaz."},
-    {"id":8,"difficulty":"hard","category":"Sindirim enzimleri","question":"Aşağıdaki enzimlerden hangisi yağların sindiriminde görev alır?","options":["Pepsin","Amilaz","Lipaz","Maltaz","Peptidaz"],"answer":2,"answerLetter":"C","solution":"Lipaz, yağları yağ asidi ve gliserole kadar parçalayabilir."},
-    {"id":9,"difficulty":"medium","category":"Emilim","question":"Glikoz ve amino asitlerin ince bağırsaktan emilerek öncelikle taşındığı damar sistemi hangisidir?","options":["Lenf kılcalları","Kan kılcalları","Akciğer atardamarı","Aort","Safra kanalı"],"answer":1,"answerLetter":"B","solution":"Glikoz ve amino asitler kan kılcallarına geçer; yağların çoğu önce lenfe katılır."},
-    {"id":10,"difficulty":"hard","category":"Emilim","question":"Uzun zincirli yağ asitlerinin emiliminden sonra aşağıdaki yapılardan hangisine katılması beklenir?","options":["Lenf kılcalları","Mide boşluğu","Akciğer alveolleri","Böbrek kanalı","Omurilik"],"answer":0,"answerLetter":"A","solution":"Şilomikronlar hâlinde paketlenen uzun zincirli yağlar çoğunlukla lenf kılcallarına geçer."},
-    {"id":11,"difficulty":"medium","category":"Kalın bağırsak","question":"Kalın bağırsağın temel görevlerinden biri aşağıdakilerden hangisidir?","options":["Suyun ve bazı minerallerin emilmesi","Protein sindirimini başlatmak","Safra üretmek","Oksijeni kana vermek","İnsülin salgılamak"],"answer":0,"answerLetter":"A","solution":"Kalın bağırsakta su, mineraller ve bazı vitaminler emilebilir."},
-    {"id":12,"difficulty":"hard","category":"Sindirim hormonları","question":"Sekretin hormonunun temel etkilerinden biri aşağıdakilerden hangisidir?","options":["Pankreastan bikarbonat salgısını artırmak","Mide asidini artırmak","Safra kesesini tamamen gevşetmek","Tükürük salgısını durdurmak","Proteinleri kana taşımak"],"answer":0,"answerLetter":"A","solution":"Sekretin, asidik kimusun nötralize edilmesi için pankreastan bikarbonat salgısını uyarır."},
-    {"id":13,"difficulty":"medium","category":"Sindirim hormonları","question":"Kolesistokinin hormonunun etkilerinden biri aşağıdakilerden hangisidir?","options":["Safra kesesinin kasılmasını ve pankreas enzimlerinin salgılanmasını artırmak","Mide asidini tamamen yok etmek","Kan şekerini doğrudan düşürmek","Kalp kasını uyarmak","Böbrekte su emilimini durdurmak"],"answer":0,"answerLetter":"A","solution":"Kolesistokinin safra kesesini kasılmaya ve pankreasın sindirim enzimi salgılamasına yardım eder."},
-    {"id":14,"difficulty":"medium","category":"Sindirim","question":"İnsanlarda selülozun sindirilememesinin temel nedeni nedir?","options":["Selülozun yalnızca protein içermesi","Selülozu parçalayan selülaz enziminin bulunmaması","Selülozun suda çözünmesi","Midenin asidik olması","İnce bağırsağın kısa olması"],"answer":1,"answerLetter":"B","solution":"İnsanlarda selülozun beta bağlarını kıran selülaz enzimi bulunmaz."},
-    {"id":15,"difficulty":"hard","category":"Sindirim karşılaştırması","question":"Geviş getiren memelilerde selüloz sindiriminde mikroorganizmaların rolü nedir?","options":["Selülaz enzimi üreterek selülozun parçalanmasına katkı sağlarlar.","Oksijeni bağlayarak kana taşırlar.","Safra üretirler.","Proteinleri doğrudan kana verirler.","Mide asidini tamamen yok ederler."],"answer":0,"answerLetter":"A","solution":"Simbiyotik mikroorganizmalar selülaz üreterek selülozun sindirilmesini sağlar."},
-    {"id":16,"difficulty":"medium","category":"Sindirim ve emilim","question":"Aşağıdakilerden hangisi sindirim kanalında emilmeden önce monomerlerine parçalanmak zorundadır?","options":["Su","Mineral","Glikoz","Protein","Vitamin"],"answer":3,"answerLetter":"D","solution":"Proteinler amino asitlere parçalandıktan sonra emilebilir; glikoz zaten monomerdir."},
-    {"id":17,"difficulty":"hard","category":"Sindirim sistemi","question":"Pankreasın hem hormon hem sindirim enzimi salgılaması aşağıdakilerden hangisini gösterir?","options":["Hem endokrin hem ekzokrin görev yaptığını","Yalnızca sindirim sistemine ait olduğunu","Hormonların tümünün enzim olduğunu","Kan dolaşımına katılmadığını","Sinir hücresi olduğunu"],"answer":0,"answerLetter":"A","solution":"Pankreas insülini kana, sindirim enzimlerini kanalla bağırsağa verir; karma bezdir."},
-    {"id":18,"difficulty":"medium","category":"Sindirim sistemi","question":"Besinlerin sindirim kanalında ilerlemesini sağlayan peristaltik hareket nedir?","options":["Düz kasların ritmik kasılıp gevşemesi","İskelet kaslarının istemli kasılması","Sadece mide bezlerinin salgısı","Villusların bölünmesi","Safra tuzlarının emilimi"],"answer":0,"answerLetter":"A","solution":"Sindirim kanalındaki düz kasların dalga biçimli kasılması besinleri ilerletir."},
-    {"id":19,"difficulty":"hard","category":"Sindirim sistemi","question":"Bir besinin kimyasal sindiriminde enzim kullanılması aşağıdakilerden hangisini sağlar?","options":["Büyük moleküllerdeki bağların hidrolizle koparılmasını","Besinin mutlaka kana doğrudan verilmesini","Enerjinin yok olmasını","Suyun tamamen tüketilmesini","Besinin DNA’ya dönüşmesini"],"answer":0,"answerLetter":"A","solution":"Sindirim enzimleri su katılmasıyla büyük moleküllerin bağlarını hidrolizler."},
-    {"id":20,"difficulty":"hard","category":"Sindirim ve metabolizma","question":"Açlıkta kan glikozu düştüğünde sindirim sistemiyle ilişkili olarak aşağıdakilerden hangisi beklenir?","options":["İnsülin salgısının artması","Glukagon etkisinin artarak karaciğer glikojeninin parçalanması","Pankreas amilazının kana verilmesi","Safranın glikoza dönüşmesi","Pepsin üretiminin kan şekerini doğrudan artırması"],"answer":1,"answerLetter":"B","solution":"Açlıkta glukagon karaciğerde glikojen yıkımını ve kan glikozunun yükselmesini destekler."}
+  "id": "ayt-biyoloji-sindirim-sistemi-test-1",
+  "title": "Sindirim Sistemi Testi",
+  "lesson": "AYT Biyoloji",
+  "description": "Sindirim sistemi konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Proteinlerin kimyasal sindirimi insanda hangi organda başlar?",
+      "options": [
+        "Ağız",
+        "Mide",
+        "İnce bağırsak",
+        "Yemek borusu",
+        "Kalın bağırsak"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Midede pepsin proteinleri polipeptitlere parçalar."
+    },
+    {
+      "id": 2,
+      "question": "Pepsinojenin etkin pepsine dönüşmesini başlatan madde aşağıdakilerden hangisidir?",
+      "options": [
+        "Safra",
+        "Bikarbonat",
+        "Amilaz",
+        "Enterokinaz",
+        "HCl"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Pepsinojen mide asidinin etkisiyle pepsine dönüşür. Enterokinaz ise tripsinojeni etkinleştirir."
+    },
+    {
+      "id": 3,
+      "question": "Safranın yağ sindirimindeki görevi aşağıdakilerden hangisidir?",
+      "options": [
+        "Yağları yağ asitlerine hidrolizlemek",
+        "Yağ asitlerini gliserole dönüştürmek",
+        "Lipaz enzimini üretmek",
+        "Yağları küçük damlacıklara ayırmak",
+        "Yağları glikoza çevirmek"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Safra enzim içermez. Yağların yüzeyini artırarak lipazın etkisini kolaylaştırır."
+    },
+    {
+      "id": 4,
+      "question": "Aşağıdakilerden hangisi pankreastan salgılanmaz?",
+      "options": [
+        "Amilaz",
+        "Lipaz",
+        "Tripsinojen",
+        "Pepsinojen",
+        "Kimotripsinojen"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Pepsinojen mide bezlerinden salgılanır."
+    },
+    {
+      "id": 5,
+      "question": "Onikiparmak bağırsağından salgılanan ve pankreastan bikarbonat salgılanmasını uyaran hormon aşağıdakilerden hangisidir?",
+      "options": [
+        "Gastrin",
+        "Sekretin",
+        "İnsülin",
+        "Kolesistokinin",
+        "Tiroksin"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Bikarbonat, mideden gelen asidik karışımın nötrleşmesini sağlar."
+    },
+    {
+      "id": 6,
+      "question": "Kolesistokinin hormonunun etkilerinden biri aşağıdakilerden hangisidir?",
+      "options": [
+        "Mide asidi salgısının başlatılması",
+        "Kan şekerinin düşürülmesi",
+        "Safra kesesinin kasılması",
+        "Tükürük salgısının artırılması",
+        "Kalın bağırsakta su emiliminin durdurulması"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Kolesistokinin ayrıca pankreastan sindirim enzimi salgılanmasını uyarır."
+    },
+    {
+      "id": 7,
+      "question": "Mide mukozasından salgılanan ve mide öz suyunun salgılanmasını artıran hormon aşağıdakilerden hangisidir?",
+      "options": [
+        "Gastrin",
+        "Sekretin",
+        "Kolesistokinin",
+        "Glukagon",
+        "Pepsin"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Gastrin kana verilir ve kan yoluyla mide bezlerini uyarır. Pepsin hormon değil, enzimdir."
+    },
+    {
+      "id": 8,
+      "question": "Nişastanın sindirimi ağızda başlayıp midede durur.\nBunun başlıca nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Midede hiç su bulunmaması",
+        "Nişastanın midede emilmesi",
+        "Pepsinin nişastayı glikojene çevirmesi",
+        "Amilazın asidik ortamda etkinliğini yitirmesi",
+        "Midenin sıcaklığının çok düşük olması"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Tükürük amilazı nötre yakın pH'ta çalışır; midenin asidik ortamında yapısı bozulur."
+    },
+    {
+      "id": 9,
+      "question": "Yalnızca ince bağırsakta kimyasal sindirime uğrayan besin aşağıdakilerden hangisidir?",
+      "options": [
+        "Nişasta",
+        "Et proteini",
+        "Laktoz",
+        "Glikojen",
+        "Yumurta proteini"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Laktozu parçalayan laktaz ince bağırsak epitelindedir. Nişasta ve glikojen ağızda, proteinler midede de sindirilir."
+    },
+    {
+      "id": 10,
+      "question": "Emilen glikozun ince bağırsaktan kalbe ulaşırken izlediği yol aşağıdakilerden hangisidir?",
+      "options": [
+        "Karaciğer üstü toplardamarı → karaciğer → kapı toplardamarı → alt ana toplardamar",
+        "Peke sarnıcı → göğüs kanalı → sol köprücük altı toplardamarı → üst ana toplardamar",
+        "Kapı toplardamarı → karaciğer → karaciğer üstü toplardamarı → alt ana toplardamar",
+        "Kapı toplardamarı → akciğer toplardamarı → aort → alt ana toplardamar",
+        "Karaciğer atardamarı → karaciğer → kapı toplardamarı → üst ana toplardamar"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Glikoz villus kılcallarından kana geçer ve önce karaciğere uğrar."
+    },
+    {
+      "id": 11,
+      "question": "Yağ asitleri ve A vitamini emildikten sonra kan dolaşımına ilk olarak nerede katılır?",
+      "options": [
+        "Kapı toplardamarında",
+        "Karaciğer üstü toplardamarında",
+        "Akciğer atardamarında",
+        "Alt ana toplardamarda",
+        "Sol köprücük altı toplardamarında"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Şilomikronlar lenf kılcalı, Peke sarnıcı ve göğüs kanalı yoluyla sol köprücük altı toplardamarına ulaşır."
+    },
+    {
+      "id": 12,
+      "question": "Aşağıdakilerden hangileri villuslardaki kan kılcallarına geçerek emilir?\nI. Amino asitler\nII. C vitamini\nIII. D vitamini",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Suda çözünen besinler kan kılcallarına, yağda çözünen A, D, E, K vitaminleri lenf kılcallarına geçer."
+    },
+    {
+      "id": 13,
+      "question": "İnce bağırsakta villus ve mikrovillusların bulunması aşağıdakilerden hangisini sağlar?",
+      "options": [
+        "Mide asidinin üretilmesini",
+        "Emilim yüzeyinin artmasını",
+        "Besinlerin mekanik olarak ezilmesini",
+        "Safranın depolanmasını",
+        "Selülozun sindirilmesini"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Yüzey arttıkça birim zamanda emilen besin miktarı artar."
+    },
+    {
+      "id": 14,
+      "question": "Kalın bağırsakla ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Proteinlerin sindirimi burada başlar.",
+        "Safra burada üretilir.",
+        "Yüzeyinde villuslar bulunur.",
+        "Pankreas öz suyu buraya boşalır.",
+        "Su ve minerallerin bir kısmı burada emilir."
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Kalın bağırsakta villus bulunmaz. Bakteriler K ve bazı B vitaminlerini üretir."
+    },
+    {
+      "id": 15,
+      "question": "Tripsinojeni tripsine dönüştüren enterokinaz enzimi nereden salgılanır?",
+      "options": [
+        "Mideden",
+        "İnce bağırsaktan",
+        "Pankreastan",
+        "Karaciğerden",
+        "Tükürük bezinden"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Tripsinojen pankreastan etkin olmayan hâlde gelir, ince bağırsakta etkinleşir."
+    },
+    {
+      "id": 16,
+      "question": "Bir deney tüpüne nişasta çözeltisi ve tükürük konup 37 °C'de bekletiliyor.\nTüpte zamanla aşağıdakilerden hangisinin miktarı artar?",
+      "options": [
+        "Maltoz",
+        "Nişasta",
+        "Glikojen",
+        "Amino asit",
+        "Yağ asidi"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Tükürükteki amilaz nişastayı maltoz ve dekstrine parçalar."
+    },
+    {
+      "id": 17,
+      "question": "Karaciğerin görevleri arasında aşağıdakilerden hangisi bulunmaz?",
+      "options": [
+        "Safra üretmek",
+        "Glikojen depolamak",
+        "Amonyağı üreye dönüştürmek",
+        "Zehirli maddeleri etkisizleştirmek",
+        "Tripsinojen üretmek"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Tripsinojen pankreasta üretilir."
+    },
+    {
+      "id": 18,
+      "question": "Safra kanalı tıkanan bir insanda öncelikle aşağıdaki besinlerden hangisinin sindirimi ve emilimi güçleşir?",
+      "options": [
+        "Yağlar",
+        "Proteinler",
+        "Nişasta",
+        "Sakkaroz",
+        "Mineraller"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Safra ince bağırsağa ulaşamayınca yağlar damlacıklara ayrılamaz; yağda çözünen vitaminlerin emilimi de azalır."
+    },
+    {
+      "id": 19,
+      "question": "Otçul memelilerde selülozun sindirilmesini sağlayan aşağıdakilerden hangisidir?",
+      "options": [
+        "Hayvanın mide hücrelerinin ürettiği pepsin",
+        "Karaciğerin ürettiği safra",
+        "Pankreasın ürettiği lipaz",
+        "Sindirim kanalındaki mikroorganizmaların enzimleri",
+        "İnce bağırsaktan salgılanan sekretin"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Selülaz enzimini sindirim kanalında ortak yaşayan mikroorganizmalar üretir."
+    },
+    {
+      "id": 20,
+      "question": "Mide duvarının mide öz suyundan zarar görmesini önleyen etkenlerden biri aşağıdakilerden hangisidir?",
+      "options": [
+        "Yüzeyi kaplayan mukus tabakası",
+        "Pepsinin sürekli etkin salgılanması",
+        "Midede protein bulunmaması",
+        "Safranın mideye boşalması",
+        "Mide pH'ının 8 olması"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Mukus asit ve enzime karşı koruma sağlar; ayrıca pepsin etkin olmayan pepsinojen hâlinde salgılanır."
+    }
   ]
 }

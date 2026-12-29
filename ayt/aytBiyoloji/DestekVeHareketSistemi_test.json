@@ -1,25 +1,292 @@
 {
-  "id":"ayt-biyoloji-destek-hareket-test-1","title":"Destek ve Hareket Sistemi Testi","lesson":"AYT Biyoloji","description":"Destek ve hareket sistemi konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,
-  "questions":[
-    {"id":1,"difficulty":"easy","category":"İskelet sistemi","question":"Aşağıdakilerden hangisi kemik dokunun görevlerinden biri değildir?","options":["Vücuda destek sağlamak","İç organları korumak","Mineral depolamak","Kan hücresi üretimine katkı sağlamak","Sindirim enzimlerini salgılamak"],"answer":4,"answerLetter":"E","solution":"Sindirim enzimleri kemik dokuda değil, sindirim sistemi bezlerinde üretilir."},
-    {"id":2,"difficulty":"medium","category":"Kemik doku","question":"Uzun kemiklerin boyuna büyümesini sağlayan yapı aşağıdakilerden hangisidir?","options":["Sarı kemik iliği","Epifiz plağı","Osteon","Periost","Eklem sıvısı"],"answer":1,"answerLetter":"B","solution":"Epifiz plağındaki kıkırdak hücreleri bölünerek kemiğin boyuna uzamasını sağlar."},
-    {"id":3,"difficulty":"medium","category":"Kemik doku","question":"Kemiklerin enine büyümesini sağlayan yapı aşağıdakilerden hangisidir?","options":["Periost","Epifiz plağı","Sarı ilik","Eklem kıkırdağı","Tendon"],"answer":0,"answerLetter":"A","solution":"Periostun iç yüzündeki hücreler kemiğin enine büyümesine katkı sağlar."},
-    {"id":4,"difficulty":"medium","category":"Kemik çeşitleri","question":"Aşağıdakilerden hangisi yassı kemiklere örnek verilebilir?","options":["Pazı kemiği","Kaval kemiği","Kafatası kemiği","Parmak kemiği","Omur kemiği"],"answer":2,"answerLetter":"C","solution":"Kafatası kemikleri yassı kemiklere örnektir."},
-    {"id":5,"difficulty":"hard","category":"Eklem","question":"Oynar eklemlerde eklem sıvısının temel işlevi nedir?","options":["Kemiklerin boyuna uzamasını sağlamak","Sürtünmeyi azaltmak ve hareketi kolaylaştırmak","Kasların kasılmasını başlatmak","Kan hücresi üretmek","Kıkırdak dokuyu kemiğe çevirmek"],"answer":1,"answerLetter":"B","solution":"Eklem sıvısı eklem yüzeylerini kayganlaştırarak sürtünmeyi azaltır."},
-    {"id":6,"difficulty":"medium","category":"Kas dokusu","question":"İskelet kaslarının özellikleri için aşağıdakilerden hangisi doğrudur?","options":["İstem dışı ve ritmik çalışır.","Çizgili yapıda ve istemli çalışır.","Yalnızca iç organlarda bulunur.","Tek çekirdeklidir ve dallanmıştır.","Kasılma yeteneği yoktur."],"answer":1,"answerLetter":"B","solution":"İskelet kasları çizgili yapıdadır ve istemli olarak çalışır."},
-    {"id":7,"difficulty":"medium","category":"Kas kasılması","question":"Kas kasılması sırasında sarkomerin hangi bölgesinin boyu değişmez?","options":["I bandı","H bandı","A bandı","Z çizgileri arası uzaklık","Aktin iplikleri"],"answer":2,"answerLetter":"C","solution":"A bandı kalın filamentin uzunluğunu gösterir ve kasılma sırasında değişmez."},
-    {"id":8,"difficulty":"hard","category":"Kas kasılması","question":"Kas kasılması sırasında kalsiyum iyonlarının temel görevi aşağıdakilerden hangisidir?","options":["ATP’yi doğrudan üretmek","Aktin üzerindeki bağlanma bölgelerini açığa çıkarmak","Miyozini parçalamak","Sarkomer sayısını artırmak","Kas hücresinden çıkmak"],"answer":1,"answerLetter":"B","solution":"Ca²⁺ troponine bağlanarak tropomiyozinin yer değiştirmesini ve aktin bölgelerinin açılmasını sağlar."},
-    {"id":9,"difficulty":"medium","category":"Kas enerjisi","question":"Kas hücresinde ATP’nin kısa süreli yenilenmesinde aşağıdakilerden hangisi görev yapar?","options":["Kreatin fosfat","DNA polimeraz","Hemoglobin","Safra tuzu","İnsülin"],"answer":0,"answerLetter":"A","solution":"Kreatin fosfat, fosfat grubunu ADP’ye aktararak hızlı ATP sentezine katkı verir."},
-    {"id":10,"difficulty":"hard","category":"Kas metabolizması","question":"Yoğun egzersiz sırasında kaslarda oksijen yetersiz kalırsa aşağıdakilerden hangisi artabilir?","options":["Laktik asit birikimi","Oksijenli solunum verimi","Kas hücresine oksijen girişi","Kandaki pH’ın yükselmesi","Kreatin fosfatın sınırsız üretimi"],"answer":0,"answerLetter":"A","solution":"Oksijen yetersizliğinde laktik asit fermantasyonu ve laktat birikimi artabilir."},
-    {"id":11,"difficulty":"medium","category":"Kas çeşitleri","question":"Kalp kası ile ilgili aşağıdakilerden hangisi doğrudur?","options":["İstemli çalışır ve yorulmaz.","Çizgili yapıda, istemsiz ve ritmik çalışır.","Yalnızca tek çekirdek içerir.","Sinirsel uyarı olmadan hiç çalışamaz.","Sadece eklemlerde bulunur."],"answer":1,"answerLetter":"B","solution":"Kalp kası çizgilidir; istemsiz ve ritmik çalışır."},
-    {"id":12,"difficulty":"medium","category":"Kas çeşitleri","question":"Düz kasların aşağıdaki özelliklerinden hangisi yanlıştır?","options":["İstemsiz çalışır.","İç organların yapısında bulunabilir.","Kasılmaları görece yavaştır.","Çizgili yapı gösterir.","Otonom sinir sistemiyle düzenlenebilir."],"answer":3,"answerLetter":"D","solution":"Düz kaslar çizgisizdir."},
-    {"id":13,"difficulty":"hard","category":"Sinir-kas ilişkisi","question":"Motor nöron ile bu nöronun uyardığı kas liflerinin oluşturduğu birim aşağıdakilerden hangisidir?","options":["Motor ünite","Sarkomer","Osteon","Sinaps keseciği","Miyofibril"],"answer":0,"answerLetter":"A","solution":"Bir motor nöron ve onun uyardığı kas lifleri motor üniteyi oluşturur."},
-    {"id":14,"difficulty":"medium","category":"Hareket sistemi","question":"Kasların kemiklere bağlanmasını sağlayan yapı aşağıdakilerden hangisidir?","options":["Ligament","Tendon","Kıkırdak","Periost","Eklem kapsülü"],"answer":1,"answerLetter":"B","solution":"Tendonlar kasları kemiklere bağlar; ligamentler kemikleri birbirine bağlar."},
-    {"id":15,"difficulty":"medium","category":"Hareket sistemi","question":"Kemikleri birbirine bağlayarak eklemi destekleyen yapı aşağıdakilerden hangisidir?","options":["Tendon","Ligament","Miyozin","Sarkoplazma","Epifiz"],"answer":1,"answerLetter":"B","solution":"Ligamentler kemikleri birbirine bağlar ve eklemi destekler."},
-    {"id":16,"difficulty":"hard","category":"Kas kasılması","question":"Kasılma sırasında aktin ve miyozin ipliklerinin boyları için aşağıdakilerden hangisi doğrudur?","options":["İkisi de kısalır.","İkisi de uzar.","Aktin kısalır, miyozin uzar.","İpliklerin boyu değişmez, kayma gerçekleşir.","Yalnızca miyozin parçalanır."],"answer":3,"answerLetter":"D","solution":"Kayan iplikler modeline göre filamentlerin boyu değişmez; birbirleri üzerinde kayarlar."},
-    {"id":17,"difficulty":"hard","category":"Kas kasılması","question":"Bir kasın kasılması sırasında ATP’nin doğrudan kullanıldığı olay aşağıdakilerden hangisidir?","options":["Kalsiyumun troponine bağlanması","Miyozin başının aktinden ayrılması","Aktinin sentezlenmesi","Oksijenin hemoglobine bağlanması","Kemiğin uzaması"],"answer":1,"answerLetter":"B","solution":"ATP’nin miyozin başına bağlanması, miyozinin aktinden ayrılmasını sağlar."},
-    {"id":18,"difficulty":"medium","category":"Kemik metabolizması","question":"Parathormonun kandaki kalsiyum düzeyine etkisi aşağıdakilerden hangisidir?","options":["Kandaki kalsiyumu azaltır.","Kandaki kalsiyumu artırır.","Kalsiyumun tümünü idrarla attırır.","Kemik oluşumunu tamamen durdurur.","Kalsiyum emilimini bağırsakta engeller."],"answer":1,"answerLetter":"B","solution":"Parathormon kemiklerden kana kalsiyum geçişini ve böbreklerde geri emilimi artırır."},
-    {"id":19,"difficulty":"hard","category":"Kas yorgunluğu","question":"Kas yorgunluğunun oluşmasında aşağıdakilerden hangisi etkili olabilir?","options":["ATP ihtiyacının azalması","Laktat ve metabolik artıkların birikmesi","Kas liflerinin hiç enerji kullanmaması","Oksijen taşınmasının artması","Kalsiyumun tamamen yok olması"],"answer":1,"answerLetter":"B","solution":"Yoğun etkinlikte metabolik artıkların birikmesi ve enerji kaynaklarının azalması yorgunluğa katkı sağlar."},
-    {"id":20,"difficulty":"hard","category":"Destek ve hareket","question":"Bir kemiğin kırık sonrası onarılmasında aşağıdakilerden hangisi görev alır?","options":["Osteoblast ve osteoklastların dengeli etkinliği","Yalnızca alyuvarların bölünmesi","Sadece sinapsların çalışması","Kloroplastların ATP üretmesi","Safra tuzlarının salgılanması"],"answer":0,"answerLetter":"A","solution":"Osteoblastlar kemik yapımında, osteoklastlar kemik dokunun yeniden düzenlenmesinde görev alır."}
+  "id": "ayt-biyoloji-destek-hareket-test-1",
+  "title": "Destek ve Hareket Sistemi Testi",
+  "lesson": "AYT Biyoloji",
+  "description": "Destek ve hareket sistemi konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Kemik dokunun canlı hücreleri ile ara maddesi sırasıyla aşağıdakilerden hangisidir?",
+      "options": [
+        "Kondrosit, kondrin",
+        "Osein, osteosit",
+        "Fibroblast, kollajen",
+        "Osteosit, osein",
+        "Osteosit, kondrin"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Kemikte osteosit ve osein, kıkırdakta kondrosit ve kondrin bulunur."
+    },
+    {
+      "id": 2,
+      "question": "Uzun kemiklerin boyca uzamasını sağlayan yapı aşağıdakilerden hangisidir?",
+      "options": [
+        "Epifiz plağı",
+        "Periost",
+        "Sarı kemik iliği",
+        "Havers kanalı",
+        "Eklem sıvısı"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Epifiz plağı büyüme kıkırdağıdır. Kemikleştiğinde boyca uzama durur."
+    },
+    {
+      "id": 3,
+      "question": "Kemiğin enine kalınlaşmasında ve kırıkların onarımında görevli yapı aşağıdakilerden hangisidir?",
+      "options": [
+        "Periost",
+        "Epifiz plağı",
+        "Kırmızı kemik iliği",
+        "Volkmann kanalı",
+        "Eklem kıkırdağı"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Periost kemiği saran, damar ve sinir bakımından zengin zardır."
+    },
+    {
+      "id": 4,
+      "question": "Kan hücrelerinin üretildiği kırmızı kemik iliği yetişkinlerde nerede bulunur?",
+      "options": [
+        "Havers kanallarının içinde",
+        "Eklem boşluğunda",
+        "Süngerimsi kemik dokunun boşluklarında",
+        "Periostun dış yüzeyinde",
+        "Eklem kıkırdağında"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Kırmızı ilik uzun kemiklerin baş kısmındaki, yassı ve kısa kemiklerin içindeki süngerimsi dokuda bulunur."
+    },
+    {
+      "id": 5,
+      "question": "Aşağıdaki eklemlerden hangisi oynamaz eklemdir?",
+      "options": [
+        "Kafatası kemikleri arasındaki eklem",
+        "Diz eklemi",
+        "Omuz eklemi",
+        "Omurlar arasındaki eklem",
+        "Dirsek eklemi"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Omurlar arasındaki eklemler yarı oynar; diz, omuz ve dirsek oynar eklemdir."
+    },
+    {
+      "id": 6,
+      "question": "İki Z çizgisi arasında kalan, çizgili kasın kasılma birimi aşağıdakilerden hangisidir?",
+      "options": [
+        "Sarkolemma",
+        "Sarkoplazma",
+        "Sarkomer",
+        "Miyozin",
+        "Motor uç plak"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Sarkomerler art arda dizilerek miyofibrilleri oluşturur."
+    },
+    {
+      "id": 7,
+      "question": "Bir çizgili kas kasılırken aşağıdakilerden hangisinin uzunluğu değişmez?",
+      "options": [
+        "I bandı",
+        "H bandı",
+        "A bandı",
+        "Sarkomer",
+        "İki Z çizgisi arası"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "A bandı miyozin ipliklerinin boyuna eşittir ve ipliklerin boyu değişmez.",
+      "image": "gorseller/ayt/aytBiyoloji/hareket-07.png",
+      "imageQuestion": "Şekildeki sarkomer kasılırken aşağıdakilerden hangisinin uzunluğu değişmez?"
+    },
+    {
+      "id": 8,
+      "question": "Kayan iplikler modeline göre kasılan bir sarkomerde aşağıdakilerden hangisi gerçekleşir?",
+      "options": [
+        "A bandı kısalır.",
+        "I bandı daralır.",
+        "H bandı genişler.",
+        "Aktin iplikleri kısalır.",
+        "Z çizgileri uzaklaşır."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Aktinler miyozinlerin arasında kayar; I ve H bantları daralır, Z çizgileri yaklaşır."
+    },
+    {
+      "id": 9,
+      "question": "Çizgili kasın kasılması sırasında Ca²⁺ iyonları nereden nereye geçer?",
+      "options": [
+        "Sarkoplazmadan sarkoplazmik retikuluma",
+        "Mitokondriden kana",
+        "Kandan motor nörona",
+        "Sarkoplazmik retikulumdan sarkoplazmaya",
+        "Aktinden miyozine"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Uyartı ulaşınca Ca²⁺ sarkoplazmaya difüzyonla yayılır. Gevşemede ATP harcanarak geri pompalanır."
+    },
+    {
+      "id": 10,
+      "question": "Kasılmakta olan bir kasta kreatin fosfat kullanılırken aşağıdakilerden hangisinin miktarı artar?",
+      "options": [
+        "Glikojen",
+        "Kreatin fosfat",
+        "Oksijen",
+        "Kas glikozu",
+        "Kreatin"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Kreatin fosfat + ADP → kreatin + ATP tepkimesiyle serbest kreatin artar."
+    },
+    {
+      "id": 11,
+      "question": "Bir çizgili kasın gevşemesi sırasında,\nI. Ca²⁺ aktif taşımayla sarkoplazmik retikuluma alınır.\nII. ATP harcanır.\nIII. Sarkomerin boyu kısalır.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Gevşemede Z çizgileri uzaklaşır ve sarkomer uzar. Kalsiyumun geri alınması ATP gerektirir."
+    },
+    {
+      "id": 12,
+      "question": "Bir tek kas sarsısında kasın uyarılması ile kasılmaya başlaması arasında geçen süre hangi adla bilinir?",
+      "options": [
+        "Kasılma evresi",
+        "Gizli evre",
+        "Gevşeme evresi",
+        "Tetanos",
+        "Kas tonusu"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Gizli evrede impuls yayılır ve Ca²⁺ sarkoplazmaya geçer; kasın boyu henüz değişmez."
+    },
+    {
+      "id": 13,
+      "question": "Bir kasa, gevşemesine fırsat vermeyecek sıklıkta uyarı verilmesiyle oluşan sürekli kasılma durumu hangi adla bilinir?",
+      "options": [
+        "Kas tonusu",
+        "Gizli evre",
+        "Tek sarsı",
+        "Kas yorulması",
+        "Fizyolojik tetanos"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Uyarılar çok sık geldiğinde sarsılar birleşir ve kas kasılı kalır."
+    },
+    {
+      "id": 14,
+      "question": "Dinlenme hâlindeki bir insanın iskelet kaslarının hafif kasılı durumda bulunması aşağıdakilerden hangisidir?",
+      "options": [
+        "Tetanos",
+        "Kas krampı",
+        "Gizli evre",
+        "Antagonizma",
+        "Kas tonusu"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Kas tonusu bilinçli çaba olmadan sürer ve vücut duruşunun korunmasına yardım eder."
+    },
+    {
+      "id": 15,
+      "question": "Kol bükülürken pazı kasının kasılıp arka kol kasının gevşemesi, bu iki kasın nasıl çalıştığını gösterir?",
+      "options": [
+        "Antagonist",
+        "Sinerjist",
+        "İstemsiz",
+        "Kesintisiz",
+        "Refleks dışı"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Zıt etki gösteren kaslar antagonist, aynı yönde çalışanlar sinerjisttir."
+    },
+    {
+      "id": 16,
+      "question": "Aşağıdaki kas türlerinden hangisi çizgili olduğu hâlde istemsiz çalışır?",
+      "options": [
+        "Pazı kası",
+        "Kalp kası",
+        "Mide kası",
+        "Damar duvarı kası",
+        "Baldır kası"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Kalp kası bantlaşma gösterir, istemsiz çalışır ve ritmik kasılır. Mide ve damar duvarında düz kas bulunur."
+    },
+    {
+      "id": 17,
+      "question": "Düz kaslarla ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Hücreleri çok çekirdekli ve bantlıdır.",
+        "Hücreleri mekik biçimli ve tek çekirdeklidir.",
+        "İstemli çalışır ve çabuk yorulur.",
+        "Kemiklere kirişlerle bağlanır.",
+        "Kasılırken ATP harcamaz."
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Düz kaslar bantlaşma göstermez; iç organların duvarında bulunur, yavaş ve istemsiz kasılır."
+    },
+    {
+      "id": 18,
+      "question": "Kasları kemiğe bağlayan yapı ile eklemde kemikleri birbirine bağlayan yapı sırasıyla aşağıdakilerden hangisidir?",
+      "options": [
+        "Bağ (ligament), kiriş (tendon)",
+        "Kıkırdak, periost",
+        "Periost, kiriş (tendon)",
+        "Kiriş (tendon), bağ (ligament)",
+        "Bağ (ligament), kıkırdak"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Tendon kas ile kemiği, ligament kemik ile kemiği bağlar."
+    },
+    {
+      "id": 19,
+      "question": "D vitamini eksikliğinde çocuklarda kemiklerin yeterince sertleşememesiyle ortaya çıkan hastalık aşağıdakilerden hangisidir?",
+      "options": [
+        "Skorbüt",
+        "Akromegali",
+        "Gut",
+        "Raşitizm",
+        "Guatr"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "D vitamini bağırsaktan kalsiyum ve fosfat emilimini artırır."
+    },
+    {
+      "id": 20,
+      "question": "Uzun süre yoğun egzersiz yapan bir kişinin kas hücrelerinde oksijen yetersiz kaldığında aşağıdakilerden hangisinin artması beklenir?",
+      "options": [
+        "Glikojen miktarı",
+        "Kreatin fosfat miktarı",
+        "Ortamın pH değeri",
+        "Kasın oksijen miktarı",
+        "Laktik asit miktarı"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Oksijen yetersizliğinde kas hücreleri laktik asit fermantasyonu da yapar; pH düşer."
+    }
   ]
 }
