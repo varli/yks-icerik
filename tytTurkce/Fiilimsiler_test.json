@@ -11,17 +11,17 @@
       "id": 1,
       "difficulty": "easy",
       "category": "İsim-Fiil",
-      "question": "Aşağıdaki cümlelerin hangisinde isim-fiil vardır?",
+      "question": "Aşağıdaki cümlelerin hangisinde zarf-fiil vardır?",
       "options": [
-        "Kitap okumak insanın düşünce dünyasını geliştirir.",
-        "Çocuklar bahçede neşeyle oynuyor.",
-        "Sabah erkenden okula gittik.",
-        "Bu ev geçen yıl yapılmış.",
-        "Arkadaşım beni dün aradı."
+        "Konuşarak sorunu çözdüler.",
+        "Konuşan çocuğu tanıyorum.",
+        "Uzun konuşmayı sevmez.",
+        "Bugün hiç konuşmadı.",
+        "Konuştuğu dili bilmiyorum."
       ],
       "answer": 0,
       "answerLetter": "A",
-      "solution": "'Okumak' sözcüğü '-mak' eki alarak isim-fiil olmuştur."
+      "solution": "\"-arak\" zarf-fiil ekidir ve \"nasıl\" sorusuna cevap verir. \"Konuşan, konuştuğu\" sıfat-fiil, \"konuşmayı\" isim-fiildir."
     },
     {
       "id": 2,
@@ -29,133 +29,117 @@
       "category": "Sıfat-Fiil",
       "question": "Aşağıdaki cümlelerin hangisinde sıfat-fiil vardır?",
       "options": [
-        "Koşarak yanıma geldi.",
-        "Okuduğum kitap beni çok etkiledi.",
-        "Yüzmek sağlığa faydalıdır.",
-        "Eve gidince seni ararım.",
-        "Dün seni uzun süre bekledim."
+        "Vazoyu kırınca üzüldü.",
+        "Vazo dün akşam kırıldı.",
+        "Vazoyu kırmaktan korktu.",
+        "Vazoyu kırmadan taşıdı.",
+        "Kırılan vazoyu yapıştırdı."
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "'Okuduğum' sözcüğü bir ismi nitelediği için sıfat-fiildir."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "\"Kırılan\" sözcüğü \"-an\" ekini almış ve \"vazo\" ismini nitelemiştir."
     },
     {
       "id": 3,
       "difficulty": "easy",
       "category": "Zarf-Fiil",
-      "question": "Aşağıdaki cümlelerin hangisinde zarf-fiil vardır?",
+      "question": "Aşağıdaki cümlelerin hangisinde isim-fiil vardır?",
       "options": [
-        "Gülen çocuk bize el salladı.",
-        "Kitap okumayı çok seviyorum.",
-        "Eve giderken markete uğradım.",
-        "Yazılan mektupları sakladı.",
-        "Koşmak onun için bir tutkuydu."
+        "Erken kalkmayı alışkanlık edindi.",
+        "Sakın geç kalma.",
+        "Erken kalkanlar yola çıktı.",
+        "Sabah kalkınca pencereyi açtı.",
+        "Bugün geç kalkmış."
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "'Giderken' sözcüğü fiile zaman anlamı katarak zarf-fiil görevindedir."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "\"Kalkma-yı\" sözcüğünde \"-ma\" isim-fiil ekidir. \"Kalma\" sözcüğünde ise olumsuzluk ekidir."
     },
     {
       "id": 4,
       "difficulty": "easy",
       "category": "İsim-Fiil",
-      "question": "Aşağıdaki sözcüklerden hangisi isim-fiildir?",
+      "question": "Fiilimsi ekleri almasına karşın bir varlığın kalıcı adı olan sözcükler fiilimsi sayılmaz.\nBuna göre aşağıdaki cümlelerin hangisinde fiilimsi yoktur?",
       "options": [
-        "gelen",
-        "gelince",
-        "gelmek",
-        "gelerek",
-        "gelecek"
+        "Yüzmeyi geçen yaz öğrendi.",
+        "Koşmayı doktoru önerdi.",
+        "Kitap okumayı seviyor.",
+        "Yazması uzun sürdü.",
+        "Dolaptan bir dondurma aldı."
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "'Gelmek' sözcüğü '-mek' ekiyle türetilmiş isim-fiildir."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "\"Dondurma\" bir yiyeceğin kalıcı adıdır. Diğerlerinde isim-fiil vardır."
     },
     {
       "id": 5,
       "difficulty": "easy",
       "category": "Fiilimsi Türleri",
-      "question": "Aşağıdaki cümlelerin hangisinde fiilimsi yoktur?",
+      "question": "Aşağıdaki cümlelerin hangisinde \"-acak / -ecek\" ekini almış sözcük kalıcı isim olmuştur?",
       "options": [
-        "Ders çalışmak için odasına geçti.",
-        "Koşan çocuk yere düştü.",
-        "Eve gelince beni ara.",
-        "Sabah erkenden dışarı çıktı.",
-        "Gülerek yanımıza geldi."
+        "Okunacak kitapları ayırdı.",
+        "Gidecek yeri kalmamıştı.",
+        "Çözülecek iki soru var.",
+        "Pazardan yiyecek aldı.",
+        "Anlatacak çok şeyi vardı."
       ],
       "answer": 3,
       "answerLetter": "D",
-      "solution": "'Sabah erkenden dışarı çıktı.' cümlesinde fiilimsi bulunmamaktadır."
+      "solution": "\"Yiyecek\", yenen şeylerin genel adıdır. Diğerlerinde ek almış sözcükler ismi niteleyen sıfat-fiildir."
     },
     {
       "id": 6,
       "difficulty": "medium",
       "category": "Sıfat-Fiil",
-      "question": "'Bahçede oynayan çocuklar birazdan eve dönecek.' cümlesindeki fiilimsi türü aşağıdakilerden hangisidir?",
+      "question": "Aşağıdaki cümlelerin hangisinde adlaşmış sıfat-fiil vardır?",
       "options": [
-        "İsim-fiil",
-        "Sıfat-fiil",
-        "Zarf-fiil",
-        "Çekimli fiil",
-        "Ek-fiil"
+        "Gelenler salona alındı.",
+        "Gelen konuklar salona alındı.",
+        "Konukların gelmesi gecikti.",
+        "Konuklar gelince kalktık.",
+        "Konuklar dün akşam geldi."
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "'Oynayan' sözcüğü 'çocuklar' ismini nitelediğinden sıfat-fiildir."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "\"Gelen kişiler\" yerine \"gelenler\" denmiş, sıfat-fiil ismin yerini almıştır."
     },
     {
       "id": 7,
       "difficulty": "medium",
       "category": "Zarf-Fiil",
-      "question": "'Sınav bitince arkadaşlarıyla dışarı çıktı.' cümlesindeki 'bitince' sözcüğünün türü nedir?",
+      "question": "Aşağıdaki cümlelerin hangisinde \"-dık / -dik / -duk / -dük (-tık…)\" biçimi sıfat-fiil eki değildir?",
       "options": [
-        "İsim-fiil",
-        "Sıfat-fiil",
-        "Zarf-fiil",
-        "İsim",
-        "Çekimli fiil"
+        "Konuştuğumuz konu önemliydi.",
+        "Okuduğum kitabı beğendim.",
+        "Dün uzun uzun konuştuk.",
+        "Beklediğimiz gün geldi.",
+        "Gördüğü ev çok eskiydi."
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "'-ince' eki alan 'bitince' sözcüğü zarf-fiildir."
+      "solution": "\"Konuş-tu-k\" çekimli fiildir: görülen geçmiş zaman eki ile kişi eki yan yanadır."
     },
     {
       "id": 8,
       "difficulty": "medium",
       "category": "İsim-Fiil",
-      "question": "Aşağıdaki cümlelerin hangisinde isim-fiil özne görevindedir?",
+      "question": "Aşağıdaki cümlelerin hangisinde \"-maz / -mez\" eki sıfat-fiil eki olarak kullanılmıştır?",
       "options": [
-        "Kitap okumak beni dinlendiriyor.",
-        "Okuyan öğrenci soruyu çözdü.",
-        "Eve varınca beni ara.",
-        "Gülerek dışarı çıktı.",
-        "Yazılmış notları topladı."
+        "Bu iş bugün bitmez.",
+        "Bitmez bir yolda yürüyorduk.",
+        "O hiç susmaz.",
+        "Buraya kimse gelmez.",
+        "Bu kapı kolay açılmaz."
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "'Kitap okumak' söz grubu cümlenin öznesidir; 'okumak' isim-fiildir."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "\"Bitmez\" sözcüğü \"yol\" ismini nitelemektedir. Diğer cümlelerde sözcük çekimli fiil, yani yüklemdir."
     },
     {
       "id": 9,
       "difficulty": "medium",
       "category": "Sıfat-Fiil",
-      "question": "Aşağıdaki cümlelerin hangisinde sıfat-fiil adlaşmıştır?",
-      "options": [
-        "Yarışmaya katılan öğrenciler salona geçti.",
-        "Kazananları sahneye davet ettiler.",
-        "Yazılan mektuplar masadaydı.",
-        "Gelecek günleri umutla bekliyoruz.",
-        "Kırılmış bardakları çöpe attı."
-      ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "'Kazananları' sözcüğünde nitelenen isim düşmüş, sıfat-fiil adlaşmıştır."
-    },
-    {
-      "id": 10,
-      "difficulty": "medium",
-      "category": "Fiilimsi Sayısı",
-      "question": "'Sabah kalkıp hazırlanarak okula gitmek için evden çıktı.' cümlesinde kaç fiilimsi vardır?",
+      "question": "\"Kapıyı açan çocuk, gülümseyerek bize oturmamızı söyledi.\"\nBu cümlede kaç fiilimsi vardır?",
       "options": [
         "1",
         "2",
@@ -165,167 +149,183 @@
       ],
       "answer": 2,
       "answerLetter": "C",
-      "solution": "'Kalkıp' ve 'hazırlanarak' zarf-fiil, 'gitmek' isim-fiildir; toplam 3 fiilimsi vardır."
+      "solution": "Açan (sıfat-fiil), gülümseyerek (zarf-fiil), oturmamızı (isim-fiil)."
+    },
+    {
+      "id": 10,
+      "difficulty": "medium",
+      "category": "Fiilimsi Sayısı",
+      "question": "Aşağıdaki cümlelerin hangisinde \"-acak / -ecek\" eki sıfat-fiil eki olarak kullanılmıştır?",
+      "options": [
+        "Yarın bize her şeyi anlatacak.",
+        "Bu olayı kim anlatacak?",
+        "Size birazdan anlatacağım.",
+        "Anlatacak çok anısı vardı.",
+        "Öğretmen konuyu yeniden anlatacak."
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "\"Anlatacak\" sözcüğü \"anı\" ismini nitelemiştir. Diğerlerinde gelecek zaman ekidir."
     },
     {
       "id": 11,
       "difficulty": "medium",
       "category": "Fiilimsi Ekleri",
-      "question": "Aşağıdakilerden hangisi sıfat-fiil eki değildir?",
+      "question": "Aşağıdaki cümlelerin hangisinde zarf-fiil, eylemin nasıl yapıldığını bildirmiştir?",
       "options": [
-        "-an / -en",
-        "-ası / -esi",
-        "-mez / -maz",
-        "-dik / -dık",
-        "-ınca / -ince"
+        "İçeri girince ağladı.",
+        "İçeri girerken ağlıyordu.",
+        "İçeri girmeden ağladı.",
+        "İçeri girdiğinde ağladı.",
+        "Ağlayarak içeri girdi."
       ],
       "answer": 4,
       "answerLetter": "E",
-      "solution": "'-ınca/-ince' zarf-fiil ekidir."
+      "solution": "\"Nasıl girdi?\" sorusunun cevabı \"ağlayarak\"tır. Diğerlerinde zarf-fiiller zaman bildirir."
     },
     {
       "id": 12,
       "difficulty": "medium",
       "category": "Zarf-Fiil",
-      "question": "Aşağıdaki cümlelerin hangisinde zarf-fiil eylemin nasıl yapıldığını bildirir?",
+      "question": "(I) Yağan kar, köye (II) gitmeyi güçleştirdi. Araçtan (III) inip (IV) yürüyen yolcular bir süre sonra (V) ısınmak istedi.\nBu parçadaki numaralanmış sözcüklerden hangisi zarf-fiildir?",
       "options": [
-        "Eve gelince beni ara.",
-        "Koşarak yanımıza geldi.",
-        "Ders bitmeden sınıftan çıkma.",
-        "Seni görünce sevindim.",
-        "Akşam olunca hava serinledi."
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "'Koşarak' sözcüğü eylemin nasıl yapıldığını bildirir."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "\"-ip\" zarf-fiil ekidir. I ve IV sıfat-fiil, II ve V isim-fiildir."
     },
     {
       "id": 13,
       "difficulty": "medium",
       "category": "Fiilimsi Türleri",
-      "question": "'Yazdığı şiirleri okumayı çok seviyordu.' cümlesinde hangi fiilimsi türleri vardır?",
+      "question": "\"Görmek istediğin yerleri gezip dinlenelim.\"\nBu cümledeki fiilimsiler sırasıyla aşağıdakilerin hangisinde doğru verilmiştir?",
       "options": [
-        "Yalnız isim-fiil",
-        "Yalnız sıfat-fiil",
-        "İsim-fiil ve sıfat-fiil",
-        "Sıfat-fiil ve zarf-fiil",
-        "Üçü de"
+        "Sıfat-fiil – isim-fiil – zarf-fiil",
+        "İsim-fiil – sıfat-fiil – zarf-fiil",
+        "İsim-fiil – zarf-fiil – sıfat-fiil",
+        "Zarf-fiil – sıfat-fiil – isim-fiil",
+        "Sıfat-fiil – zarf-fiil – isim-fiil"
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "'Yazdığı' sıfat-fiil, 'okumayı' isim-fiildir."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Görmek: isim-fiil; istediğin: sıfat-fiil; gezip: zarf-fiil."
     },
     {
       "id": 14,
       "difficulty": "medium",
       "category": "Adlaşmış Sıfat-Fiil",
-      "question": "Aşağıdaki cümlelerin hangisinde adlaşmış sıfat-fiil vardır?",
+      "question": "Aşağıdaki cümlelerin hangisinde \"-ar / -er\" eki sıfat-fiil eki olarak kullanılmıştır?",
       "options": [
-        "Gelen misafirleri kapıda karşıladık.",
-        "Sınava çalışan öğrenciler başarılı oldu.",
-        "Bilenler soruyu hemen cevapladı.",
-        "Okunacak kitapları masaya koydu.",
-        "Kırılan camı değiştirdik."
+        "Kardeşim her sabah koşar.",
+        "Koşar adım yanımıza geldi.",
+        "Atlar ovada hızlı koşar.",
+        "O da bizimle koşar.",
+        "Yağmurda bile koşar."
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "'Bilenler' sözcüğünde nitelenen isim söylenmediği için sıfat-fiil adlaşmıştır."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "\"Koşar\" sözcüğü \"adım\" ismini nitelemiştir. Diğerlerinde geniş zaman ekidir."
     },
     {
       "id": 15,
       "difficulty": "hard",
       "category": "Kalıcı İsim",
-      "question": "Aşağıdaki cümlelerin hangisinde fiilimsi eki aldığı hâlde kalıcı isim olmuş bir sözcük vardır?",
+      "question": "Aşağıdaki cümlelerin hangisinde \"-mış / -miş\" eki sıfat-fiil eki olarak kullanılmıştır?",
       "options": [
-        "Bu konuyu çözmek için çok uğraştı.",
-        "Dondurma çocukların en sevdiği tatlıdır.",
-        "Gülerek arkadaşına yaklaştı.",
-        "Okuyan öğrenciler sessizdi.",
-        "Eve varınca beni aradı."
+        "Çiçekler iki günde solmuş.",
+        "Çiçekleri vazoda unutmuş.",
+        "Solmuş çiçekleri ayırdı.",
+        "Annesine çiçek almış.",
+        "Çiçekler susuz kalmış."
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "'Dondurma' sözcüğü fiilimsi eki almış olsa da burada kalıcı bir isimdir."
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "\"Solmuş\" sözcüğü \"çiçekler\" ismini nitelemiştir. Diğerlerinde öğrenilen geçmiş zaman ekidir."
     },
     {
       "id": 16,
       "difficulty": "hard",
       "category": "Fiilimsi Sayısı",
-      "question": "'Koşarak gelen çocuğun düşmemek için yavaşladığını gördüm.' cümlesinde kaç fiilimsi vardır?",
+      "question": "Aşağıdaki cümlelerin hangisinde fiilimsi yoktur?",
       "options": [
-        "2",
-        "3",
-        "4",
-        "5",
-        "6"
+        "Çay içmeyi çok sever.",
+        "Akşam çayını balkonda içtik.",
+        "Çayını içince kalktı.",
+        "Çay içen konuklar güldü.",
+        "Çayını içmeden gitti."
       ],
-      "answer": 2,
-      "answerLetter": "C",
-      "solution": "'Koşarak' zarf-fiil, 'gelen' sıfat-fiil, 'düşmemek' isim-fiil, 'yavaşladığını' isim-fiil görevli fiilimsi yapıdır; toplam 4 fiilimsi vardır."
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "İlk cümlede yalnızca çekimli fiil (içtik) vardır. Diğerlerinde \"içmeyi, içince, içen, içmeden\" fiilimsidir."
     },
     {
       "id": 17,
       "difficulty": "hard",
       "category": "Fiilimsi Görevi",
-      "question": "Aşağıdaki cümlelerin hangisinde isim-fiil nesne görevinde kullanılmıştır?",
+      "question": "Aşağıdaki cümlelerin hangisinde fiilimsinin kurduğu söz öbeği cümlenin öznesidir?",
       "options": [
-        "Yüzmek en sevdiğim spordur.",
-        "Kitap okumayı çok seviyorum.",
-        "Koşan çocuk yanıma geldi.",
-        "Eve gelince beni ara.",
-        "Gülerek dışarı çıktı."
+        "Kitap okumak insanı dinlendirir.",
+        "Kitap okumayı çok sever.",
+        "Kitap okurken uyudu.",
+        "Kitap okumaya başladı.",
+        "Kitap okuyarak dinlendi."
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "'Kitap okumayı' söz grubu 'neyi seviyorum?' sorusuna cevap verdiği için nesnedir."
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "\"İnsanı dinlendiren ne?\" sorusunun cevabı \"kitap okumak\"tır. Diğerlerinde nesne, zarf ve yer tamlayıcısıdır."
     },
     {
       "id": 18,
       "difficulty": "hard",
       "category": "Sıfat-Fiil",
-      "question": "Aşağıdaki cümlelerin hangisinde sıfat-fiil bir tamlamanın içinde yer almıştır?",
+      "question": "Aşağıdaki cümlelerin hangisinde \"-ası / -esi\" sıfat-fiil eki kullanılmıştır?",
       "options": [
-        "Okuyan çocuk soruyu çözdü.",
-        "Dün aldığım kitabın kapağı yırtılmış.",
-        "Koşarak eve geldi.",
-        "Yüzmek onu rahatlatıyor.",
-        "Eve varınca haber verdi."
+        "Kapının boyası dökülmüş.",
+        "Evin arkası bahçeydi.",
+        "Annesi onu bekliyordu.",
+        "Çocuğun kumbarası doldu.",
+        "Görülesi yerleri not aldı."
       ],
-      "answer": 1,
-      "answerLetter": "B",
-      "solution": "'Aldığım' sıfat-fiili 'kitabın' ismini nitelemekte ve isim tamlamasının içinde yer almaktadır."
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "\"Görülesi\" (görülmeye değer) sözcüğü \"yerler\" ismini niteler. Diğerlerinde ek, iyelik ekidir."
     },
     {
       "id": 19,
       "difficulty": "hard",
       "category": "Zarf-Fiil",
-      "question": "Aşağıdaki cümlelerin hangisinde zarf-fiil koşul anlamı taşır?",
+      "question": "Aşağıdaki cümlelerin hangisinde zarf-fiil, sürecin başlangıç noktasını bildirmiştir?",
       "options": [
-        "Ders çalışmadan başarılı olamazsın.",
-        "Eve gelince beni ara.",
-        "Koşarak sınıfa girdi.",
-        "Seni görünce sevindim.",
-        "Gülerek yanımıza geldi."
+        "Buraya taşınınca rahatladı.",
+        "Buraya taşınarak kurtuldu.",
+        "Buraya taşınmadan bize uğradı.",
+        "Buraya taşınalı on yıl oldu.",
+        "Buraya taşınırken yardım ettik."
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "'Çalışmadan' sözcüğü burada 'çalışmazsan' anlamıyla koşul bildirir."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "\"-alı / -eli\" eki \"-dığından beri\" anlamı katar."
     },
     {
       "id": 20,
       "difficulty": "hard",
       "category": "Fiilimsi Bilgisi",
-      "question": "Aşağıdaki cümlelerin hangisinde üç fiilimsi türü bir arada kullanılmıştır?",
+      "question": "I. Yüzmeyi yeni öğrendi.\nII. Kapıyı hızla kapatma!\nIII. Mektup yazması uzun sürdü.\nBu cümlelerin hangilerinde \"-ma / -me\" isim-fiil ekidir?",
       "options": [
-        "Okumak için aldığım kitabı bitirince sana vereceğim.",
-        "Gülen çocuk yanımıza geldi.",
-        "Eve gelince beni aradı.",
-        "Yazdığı şiirleri okumayı seviyor.",
-        "Koşarak okula gitti."
+        "Yalnız I",
+        "Yalnız III",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
       ],
-      "answer": 0,
-      "answerLetter": "A",
-      "solution": "'Okumak' isim-fiil, 'aldığım' sıfat-fiil, 'bitirince' zarf-fiildir; üç tür de vardır."
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "II. cümlede \"-ma\" olumsuzluk ekidir; \"kapatma\" emir kipinde çekimli fiildir."
     }
   ]
 }
