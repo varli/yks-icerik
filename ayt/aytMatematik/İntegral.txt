@@ -141,10 +141,9 @@
             <br>• İlk olarak ifadenin belirsiz integralini (ters türevini) bulalım:
             <br>&nbsp;&nbsp;&nbsp;&nbsp; &int; (3x<sup>2</sup> - 2x) dx = 3.(x<sup>3</sup>/3) - 2.(x<sup>2</sup>/2) = <b>x<sup>3</sup> - x<sup>2</sup></b>
             <br>• Belirli integral kuralı gereği sınırları (1 ve 3) yerine yazıp farklarını alacağız: [x<sup>3</sup> - x<sup>2</sup>] |<sub>1</sub><sup>3</sup>
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; Üst Sınır (3) için: 3<sup>3</sup> - 3<sup>2</sup> = 27 - 9 = 19
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; Üst Sınır (3) için: 3<sup>3</sup> - 3<sup>2</sup> = 27 - 9 = 18
             <br>&nbsp;&nbsp;&nbsp;&nbsp; Alt Sınır (1) için: 1<sup>3</sup> - 1<sup>2</sup> = 1 - 1 = 0
             <br>• Sonuç üst sınırdan alt sınırın çıkarılmasıdır: 18 - 0 = <b>18</b> olarak hesaplanır.
-            <br>• <i>İşlem kontrol notu:</i> 27 - 9 = 18'dir. İşlem hatasız olarak 18 sonucunu vermektedir.
         </div>
     </div>
 

@@ -158,14 +158,14 @@
             <li>E) 11</li>
         </ul>
         <div class="solution-box">
-            <div class="solution-title">✓ Doğru Cevap: C</div>
+            <div class="solution-title">✓ Doğru Cevap: E</div>
             <b>Geniş Çözüm Analizi:</b> 
             <br>• Kesirli bir ifadenin tüm reel sayılarda sürekli olması, paydayı sıfır yapan hiçbir x reel sayısının <u>bulunmaması</u> demektir. Payda sıfır olsaydı o noktada tanımsızlık (ve dolayısıyla süreksizlik) oluşurdu.
             <br>• Payda olan x<sup>2</sup> - mx + 9 ikinci derece ifadesinin reel kökünün olmaması şartı <b>&Delta; &lt; 0</b> olmasına bağlıdır:
             <br>&nbsp;&nbsp;&nbsp;&nbsp; &Delta; = b<sup>2</sup> - 4ac = (-m)<sup>2</sup> - 4 . 1 . 9 &lt; 0
             <br>&nbsp;&nbsp;&nbsp;&nbsp; m<sup>2</sup> - 36 &lt; 0  &rarr;  m<sup>2</sup> &lt; 36
             <br>• Karesi 36'dan küçük olan sayılar -6 ile 6 açık aralığındadır: <b>-6 &lt; m &lt; 6</b>.
-            <br>• Bu aralıktaki m tam sayıları: -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5 olmak üzere toplam <b>7 tanedir</b>.
+            <br>• Bu aralıktaki m tam sayıları: -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5 olmak üzere toplam <b>11 tanedir</b>.
         </div>
     </div>
 
@@ -201,7 +201,7 @@
             <li>E) 20</li>
         </ul>
         <div class="solution-box">
-            <div class="solution-title">✓ Doğru Cevap: B</div>
+            <div class="solution-title">✓ Doğru Cevap: A</div>
             <b>Geniş Çözüm Analizi:</b> 
             <br>• Kritik nokta olan x = 1 noktasında limitin var olması ve 5'e eşit olması, sağ ve sol limitlerin ayrı ayrı 5'e eşit olması demektir.
             <br>• <b>Sol Limit (x &rarr; 1<sup>-</sup>):</b> x &lt; 1 aralığındaki kural uygulanır:
@@ -209,7 +209,6 @@
             <br>• <b>Sağ Limit (x &rarr; 1<sup>+</sup>):</b> x &ge; 1 aralığındaki kural uygulanır:
             <br>&nbsp;&nbsp;&nbsp;&nbsp; lim<sub>x&rarr;1<sup>+</sup></sub> (x<sup>2</sup> - 2x + b) = 1<sup>2</sup> - 2(1) + b = 1 - 2 + b = -1 + b. Bu değer de 5 olmalıdır: -1 + b = 5 &rarr; <b>b = 6</b>.
             <br>• Bizden istenen katsayılar çarpımı: a . b = 2 . 6 = <b>12</b> olarak hesaplanır. 
-            <br>• <i>Seçenek revizyon notu:</i> İşlemler neticesinde a.b = 12 çıkmaktadır. Seçeneklerde A şıkkı 12'yi göstermektedir.
         </div>
     </div>
 

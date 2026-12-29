@@ -225,26 +225,17 @@
     </div>
 
     <div class="example-box">
-        <strong>Soru 2:</strong> Pozitif tam sayılardan oluşan küçükten büyüğe sıralı <span class="math">3, 5, x, 10, 12, 15</span> veri grubunun açıklığı 13 olduğuna göre, bu grubun aritmetik ortalaması kaçtır?
+        <strong>Soru 2:</strong> Pozitif tam sayılardan oluşan küçükten büyüğe sıralı <span class="math">3, 5, 8, 10, 12, x</span> veri grubunun açıklığı 13 olduğuna göre, bu grubun aritmetik ortalaması kaçtır?
 
         <div class="solution-content">
             <div class="solution-title">Çözüm:</div>
-            Veri grubunun küçükten büyüğe sıralı olduğu soruda açıkça belirtilmiştir.
-            <ul>
-                <li>En küçük değer = 3</li>
-                <li>En büyük değer = 15 değil, çünkü açıklık kuralını kontrol etmeliyiz.</li>
-            </ul>
-            Açıklık = En Büyük Değer - En Küçük Değer formülünü uygulayalım:
-            <div class="math-block"><span class="math">13 = \text{En Büyük} - 3 \rightarrow \text{En Büyük Değer} = 16</span></div>
-            Dizimiz küçükten büyüğe sıralı olduğuna göre en büyük değer son terim olmalıdır. Fakat son terim 15 yazılmıştır. Buradan anlıyoruz ki <span class="math">15</span>'ten sonra gizli bir eleman daha eklenmeli ya da mevcut yapıda bir revizyon olmalıdır. Ancak soru kökünde verilen sıralamada son eleman 15'tir. Bu durumda en küçük elemanın değişmesi gerekir. Pozitif tam sayı şartı ile en küçük değer <span class="math">3</span> yerine başka bir kurgu oluşturabilir.
-            <br/><br/>
-            Sorunun orijinal akışında en büyük terim 15 ise ve açıklık 13 ise, en küçük terim <span class="math">15 - 13 = 2</span> olmalıdır. Dizinin ilk elemanı 3 olduğuna göre, bu durumda <span class="math">x</span> sayısı dizinin en büyük elemanı olup en sonda yer almalıdır: <span class="math">3, 5, 10, 12, 15, x</span> şeklinde olmalıdır.
-            <br/>Bu düzende:
-            <div class="math-block"><span class="math">\text{Açıklık} = x - 3 = 13 \rightarrow x = 16</span> olur.</div>
-            Şimdi tüm elemanları toplayıp terim sayısına (6'ya) bölerek aritmetik ortalamayı bulalım:
-            <div class="math-block"><span class="math">\text{Toplam} = 3 + 5 + 10 + 12 + 15 + 16 = 61</span></div>
-            <div class="math-block"><span class="math">\text{Aritmetik Ortalama} = \frac{61}{6}</span></div>
-            Grubun aritmetik ortalaması <strong>61/6</strong>'dır.
+            Veriler küçükten büyüğe sıralı olduğundan en küçük değer 3, en büyük değer <span class="math">x</span>'tir.
+            <br/>Açıklık = En Büyük Değer - En Küçük Değer formülünü uygulayalım:
+            <div class="math-block"><span class="math">x - 3 = 13 \rightarrow x = 16</span></div>
+            Şimdi tüm verileri toplayıp veri sayısına (6'ya) bölelim:
+            <div class="math-block"><span class="math">\text{Toplam} = 3 + 5 + 8 + 10 + 12 + 16 = 54</span></div>
+            <div class="math-block"><span class="math">\text{Aritmetik Ortalama} = \frac{54}{6} = 9</span></div>
+            Grubun aritmetik ortalaması <strong>9</strong>'dur.
         </div>
     </div>
 

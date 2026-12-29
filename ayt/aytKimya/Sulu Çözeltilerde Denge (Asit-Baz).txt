@@ -73,10 +73,10 @@
             <li>B) 10⁻⁵</li>
             <li>C) 10⁻⁷</li>
             <li>D) 10⁻⁹</li>
-            <li>E) 10⁻⁹</li>
+            <li>E) 10⁻¹⁰</li>
         </ul>
         <div class="solution-box">
-            <div class="solution-title">✓ Doğru Cevap: B</div>
+            <div class="solution-title">✓ Doğru Cevap: D</div>
             <b>Geniş Çözüm Analizi:</b> 
             <br>• 25°C standart sıcaklıkta her sulu çözelti için geçerli olan sarsılmaz kuralı yazalım: pH + pOH = 14.
             <br>• Soruda bize verilen bağıntıyı da altına ekleyerek iki bilinmeyenli denklem sistemini çözelim:
@@ -84,12 +84,12 @@
             <br>&nbsp;&nbsp;&nbsp;&nbsp; pH - pOH = 4
             <br>• İki denklemi alt alta toplarsak pOH terimleri birbirini götürür:
             <br>&nbsp;&nbsp;&nbsp;&nbsp; 2 . pH = 18  &rarr;  <b>pH = 9</b> olarak bulunur.
-            <br>• pH = -log[H⁺] formülünden [H⁺] iyonu derişimini çekersek: [H⁺] = 10^(-pH) = <b>10⁻⁵ Molar</b> olarak elde edilir.
+            <br>• pH = -log[H⁺] formülünden [H⁺] iyonu derişimini çekersek: [H⁺] = 10^(-pH) = 10<sup>-9</sup> = <b>10⁻⁹ Molar</b> olarak elde edilir.
         </div>
     </div>
 
     <div class="question-block">
-        <div class="question-title"><b>Soru 2:</b> 25°C sıcaklıkta 0.1 Molar'lık sulu HF (Florür asidi) çözeltisinin pH değeri 4'tür. Buna göre zayıf bir asit olan HF'nin aynı sıcaklıktaki asitlik denge sabiti (K<sub>a</sub>) kaçtır?</div>
+        <div class="question-title"><b>Soru 2:</b> 25°C sıcaklıkta 0.1 Molar'lık sulu HA çözeltisinin pH değeri 4'tür. Buna göre zayıf bir asit olan HA'nın aynı sıcaklıktaki asitlik denge sabiti (K<sub>a</sub>) kaçtır?</div>
         <ul class="options-list">
             <li>A) 10⁻⁴</li>
             <li>B) 10⁻⁵</li>
@@ -124,7 +124,7 @@
             <br>• Tampon çözelti olabilmenin mutlak kuralı: Çözeltide <strong>zayıf bir asit ve onun konjuge tuzu</strong> ya da <strong>zayıf bir baz ve onun konjuge tuzu</strong> bir arada yer almalıdır.
             <br>&nbsp;&nbsp;&nbsp;&nbsp; - A, D, E şıklarındaki HCl, HNO₃ ve H₂SO₄ kuvvetli asitler olduklarından tampon oluşturamazlar.
             <br>&nbsp;&nbsp;&nbsp;&nbsp; - B şıkkında iki kuvvetli baz bir aradadır, tampon oluşturmaz.
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; - C şıkkını incelediğimizde; CH₃COOH (Asetik asit) sulu ortamda az çözünen <strong>zayıf bir asittir</strong>. Yanındaki CH₃COONa (Sodyum asetat) ise bu asidin kuvvetli bir bazla yaptığı <strong>konjuge anyon tuzudur</strong>. Bu iki yapı yan yana geldiğinde asidik bir tampon çözelti meydana getirirler.
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; - C şıkkını incelediğimizde; CH₃COOH (Asetik asit) sulu ortamda az iyonlaşan <strong>zayıf bir asittir</strong>. Yanındaki CH₃COONa (Sodyum asetat) ise bu asidin kuvvetli bir bazla yaptığı <strong>konjuge anyon tuzudur</strong>. Bu iki yapı yan yana geldiğinde asidik bir tampon çözelti meydana getirirler.
         </div>
     </div>
 

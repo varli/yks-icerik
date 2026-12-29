@@ -59,10 +59,10 @@
 
     <div class="highlight-box">
         <strong>💡 ARDIŞIK NOKTALARDAN GEÇİŞ SÜRELERİ (K - L - O - M - N):</strong>
-        <br>Genliği eşit 4 bölmeye ayrılmış K-N aralığında (O orta nokta) hareket eden bir cismin periyodu T olsun. Noktalar arası geçiş süreleri analitik olarak şu simetriyi izler:
-        <br>&bull; K - L arası (uç bölge): <b>T / 12</b> &nbsp; | &nbsp; L - O arası (merkez bölge): <b>T / 6</b>
-        <br>&bull; O - M arası (merkez bölge): <b>T / 6</b> &nbsp; | &nbsp; M - N arası (uç bölge): <b>T / 12</b>
-        <br>Cisim merkez yakınlarında hızlı olduğundan buraları daha kısa sürede (T/6) geçer.
+        <br>Eşit 4 bölmeye ayrılmış K-N aralığında (O orta nokta) hareket eden bir cismin periyodu T olsun. Noktalar arası geçiş süreleri analitik olarak şu simetriyi izler:
+        <br>&bull; K - L arası (uç bölge): <b>T / 6</b> &nbsp; | &nbsp; L - O arası (merkez bölge): <b>T / 12</b>
+        <br>&bull; O - M arası (merkez bölge): <b>T / 12</b> &nbsp; | &nbsp; M - N arası (uç bölge): <b>T / 6</b>
+        <br>Cisim merkez yakınlarında hızlı olduğundan buraları daha kısa sürede (T/12) geçer.
     </div>
 
     <h2>3. SARKAÇLARDA PERİYOT SİSTEMLERİ</h2>
@@ -99,7 +99,7 @@
     <h2>4. ÜNİTE PEKİŞTİRME SORULARI (DETAYLI AKADEMİK ÇÖZÜMLÜ)</h2>
 
     <div class="question-block">
-        <div class="question-title"><b>Soru 1:</b> K ve N uç noktaları arasında basit harmonik hareket yapan bir cismin periyodu T = 24 saniyedir. Yörünge eşit bölmeli K-L-O-M-N noktalarından oluştuğuna göre, denge noktası olan O'dan pozitif yönde geçen cismin ilk kez L noktasına ulaşma süresi kaç saniye sürer?</div>
+        <div class="question-title"><b>Soru 1:</b> K ve N uç noktaları arasında basit harmonik hareket yapan bir cismin periyodu T = 24 saniyedir. K, L, O, M ve N noktaları eşit aralıklı olduğuna göre, denge noktası olan O'dan L'ye doğru geçen cisim L noktasına ilk kez kaç saniyede ulaşır?</div>
         <ul class="options-list">
             <li>A) 2</li>
             <li>B) 4</li>
@@ -108,12 +108,12 @@
             <li>E) 12</li>
         </ul>
         <div class="solution-box">
-            <div class="solution-title">✓ Doğru Cevap: B</div>
+            <div class="solution-title">✓ Doğru Cevap: A</div>
             <b>Geniş Çözüm Analizi:</b> 
-            <br>• Eşit bölmeli harmonik hareket yörüngesinde, denge noktası (O) ile L noktası arasındaki iç bölgenin geçiş süresi kural gereği <strong>T / 6</strong> kadardır.
+            <br>• Eşit bölmeli harmonik hareket yörüngesinde, denge noktası (O) ile L noktası arasındaki iç bölgenin geçiş süresi <strong>T / 12</strong> kadardır. (O - L uzaklığı genliğin yarısıdır; sin30° = 1/2 olduğundan cisim bu yolu bir turun 30/360 = 1/12'sinde alır. L - K arası ise T / 6 sürer.)
             <br>• Soruda cismin periyodu T = 24 saniye olarak açıkça verilmiştir.
             <br>• O noktasından L noktasına doğru hareket eden cismin bu aralığı katetme süresi:
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; t = T / 6  &rarr;  t = 24 / 6 = <b>4 saniye</b> sürer.
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; t = T / 12  &rarr;  t = 24 / 12 = <b>2 saniye</b> sürer.
         </div>
     </div>
 
@@ -138,7 +138,7 @@
     </div>
 
     <div class="question-block">
-        <div class="question-title"><b>Soru 3:</b> İp boyu L olan basit bir sarkacın yeryüzündeki salınım periyodu T'dir. Bu sarkaç, yer çekimi ivmesinin yeryüzünün dörtte biri (g/4) olduğu Ay yüzeyine götürülürse, Ay'daki salınım periyodu kaç T olur? (Açı küçük kabul edilmektedir).</div>
+        <div class="question-title"><b>Soru 3:</b> İp boyu L olan basit bir sarkacın yeryüzündeki salınım periyodu T'dir. Bu sarkaç, yer çekimi ivmesinin yeryüzünün dörtte biri (g/4) olduğu bir gezegenin yüzeyine götürülürse, bu gezegendeki salınım periyodu kaç T olur? (Açı küçük kabul edilmektedir).</div>
         <ul class="options-list">
             <li>A) T/4</li>
             <li>B) T/2</li>
@@ -150,13 +150,13 @@
             <div class="solution-title">✓ Doğru Cevap: D</div>
             <b>Geniş Çözüm Analizi:</b> 
             <br>• İpli basit sarkacın periyot formülünü ("Tolga") yazalım: T = 2&pi; . &radic;(L / g).
-            <br>• Ay yüzeyinde ipin boyu (L) değişmezken yer çekimi ivmesi g/4 değerine düşmektedir. Ay'daki yeni periyodu (T') yazalım:
+            <br>• Bu gezegende ipin boyu (L) değişmezken yer çekimi ivmesi g/4 değerine düşmektedir. Gezegendeki yeni periyodu (T') yazalım:
             <br>&nbsp;&nbsp;&nbsp;&nbsp; T' = 2&pi; . &radic;(L / (g / 4))
             <br>• Paydadaki 4 sayısı ters çevrilerek pay kısmına çarpım olarak geçer:
             <br>&nbsp;&nbsp;&nbsp;&nbsp; T' = 2&pi; . &radic;(4 . L / g)
             <br>• 4 sayısı kök dışına 2 olarak çıkacağından formül şu hali alır:
             <br>&nbsp;&nbsp;&nbsp;&nbsp; T' = 2 . [2&pi; . &radic;(L / g)]
-            <br>• İlk periyot tanımımız T olduğuna göre, Ay yüzeyindeki yeni periyot değeri tam <b>2T</b> olur. Çekim azaldığı için sarkaç yavaşlamış ve tur süresi uzamıştır.
+            <br>• İlk periyot tanımımız T olduğuna göre, gezegendeki yeni periyot değeri tam <b>2T</b> olur. Çekim azaldığı için sarkaç yavaşlamış ve tur süresi uzamıştır.
         </div>
     </div>
 
@@ -184,7 +184,7 @@
     </div>
 
     <div class="question-block">
-        <div class="question-title"><b>Soru 4:</b> Basit harmonik hareket yapan m = 0.5 kg kütleli bir cismin maksimum ivme değeri a<sub>maks</sub> = 16 m/s<sup>2</sup>'dir. Buna göre, cismin denge noktasından (O) geçerken maruz kaldığı net geri çağırıcı kuvvet kaç Newton'dur?</div>
+        <div class="question-title"><b>Soru 5:</b> Basit harmonik hareket yapan m = 0.5 kg kütleli bir cismin maksimum ivme değeri a<sub>maks</sub> = 16 m/s<sup>2</sup>'dir. Buna göre, cismin denge noktasından (O) geçerken maruz kaldığı net geri çağırıcı kuvvet kaç Newton'dur?</div>
         <ul class="options-list">
             <li>A) 0</li>
             <li>B) 4</li>

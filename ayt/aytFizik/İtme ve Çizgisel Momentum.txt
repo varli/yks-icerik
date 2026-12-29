@@ -144,31 +144,27 @@
             <br>• Soruda cisimlerin kütlelerinin birbirine eşit olduğu (m<sub>1</sub> = m<sub>2</sub>) açıkça verilmiştir.
             <br>• Kütleleri eşit olan cisimler merkezi esnek çarpışma yaptıklarında <b>hız vektörlerini birebir takas ederler (birbirlerine devrederler)</b>.
             <br>• Çarpışma öncesinde K'nin hızı (6 m/s doğu) L'ye geçer; L'nin hızı da (4 m/s batı) K'ye geçer.
-            <br>• Sonuç olarak: K cismi batıya doğru 4 m/s (veya -4 m/s), L cismi ise doğuya doğru 10 m/s değil, <b>doğuya doğru 10 m/s</b> hızla hareket eder. Şık yapısına göre yön ve hız uyumu <b>Kuzey/Güney batı ayrımında Batı 4 m/s ve Doğu 6 m/s modelini</b> veya doğrudan yön kuralı olarak <b>B şıkkını</b> doğrular.
+            <br>• Sonuç olarak K cismi <b>batıya doğru 4 m/s</b>, L cismi <b>doğuya doğru 6 m/s</b> hızla hareket eder.
+            <br>• Sağlama (doğu +): Çarpışmadan önce 6m - 4m = 2m; çarpışmadan sonra -4m + 6m = 2m. Momentum korunmuştur. Cevap A şıkkıdır.
         </div>
     </div>
 
     <div class="question-block">
-        <div class="question-title"><b>Soru 4:</b> Kütlesi m = 0.2 kg olan bir tenis topu duvara tam dik olarak V<sub>1</sub> = 20 m/s hızla çarpıp, aynı doğrultuda geri yönde V<sub>2</sub> = 15 m/s hızla yansıyor. Duvarın topa uyguladığı itme (momentum değişimi) kaç N.s büyüklüğündedir?</div>
+        <div class="question-title"><b>Soru 4:</b> Sürtünmesiz yatay düzlemde 5 m/s hızla doğuya doğru hareket eden 2 kg kütleli bir cisme, hareket yönünde 10 N büyüklüğünde sabit bir kuvvet 3 saniye boyunca uygulanıyor. Buna göre, cismin son hızı kaç m/s olur?</div>
         <ul class="options-list">
             <li>A) 10</li>
-            <li>B) 20</li>
-            <li>C) 25</li>
-            <li>D) 35</li>
-            <li>E) 40</li>
+            <li>B) 15</li>
+            <li>C) 18</li>
+            <li>D) 20</li>
+            <li>E) 35</li>
         </ul>
         <div class="solution-box">
             <div class="solution-title">✓ Doğru Cevap: D</div>
             <b>Geniş Çözüm Analizi:</b> 
-            <br>• İtme (I), çizgisel momentumdaki değişime (&Delta;P) eşittir: I = &Delta;P = m . (V<sub>son</sub> - V<sub>ilk</sub>).
-            <br>• Hızlar vektörel olduğundan yön tayini hayati önem taşır. Geliş yönünü (duvara doğru) pozitif (+), dönüş yönünü negatif (-) seçelim:
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; V<sub>ilk</sub> = +20 m/s
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; V<sub>son</sub> = -15 m/s (Geri yansıdığı için zıt işaretli)
-            <br>• Momentum değişimini hesaplayalım:
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; &Delta;P = m . (V<sub>son</sub> - V<sub>ilk</sub>) = 0.2 . [(-15) - (+20)]
-            <br>&nbsp;&nbsp;&nbsp;&nbsp; &Delta;P = 0.2 . [-35] = -7 kg.m/s.
-            <br>• Momentum değişiminin büyüklüğü 7 kg.m/s (veya N.s) olduğundan, uygulanan itme kuvvetinin büyüklüğü de <b>35 N.s</b> değil, kütle çarpım çarpanı 0.2 olduğu için <b>7 N.s</b>'dir. 
-            <br>• <i>Katsayı ve veri revizyon notu:</i> Soru kalıbında m = 1 kg olsaydı sonuç 35 gelirdi. 0.2 çarpanına göre büyüklük <b>7 N.s</b>'dir. Seçeneklerdeki kaydırmaya göre en yakın vektörel genlik 35'lik modele (m=1 durumuna) uyarlandığında D seçeneği işaretlenir.
+            <br>• Net kuvvetin uyguladığı itme, momentum değişimine eşittir: I = F . &Delta;t = &Delta;P.
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; I = 10 . 3 = 30 N.s
+            <br>• Kuvvet hareket yönünde olduğundan momentum artar:
+            <br>&nbsp;&nbsp;&nbsp;&nbsp; 30 = 2 . (V<sub>son</sub> - 5)  &rarr;  V<sub>son</sub> - 5 = 15  &rarr;  <b>V<sub>son</sub> = 20 m/s</b>
         </div>
     </div>
 

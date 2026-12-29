@@ -142,21 +142,22 @@
     </div>
 
     <div class="question-block">
-        <div class="question-title"><strong>Soru 4:</strong> f(x) fonksiyonunun grafiğinin dik koordinat düzleminde orijine göre simetrik olduğu bilinmektedir. f(x) + f(-x) = (m - 3)x<sup>2</sup> + 2x - 4 denklemi tüm x gerçek sayıları için sağlandığına göre, m gerçek sayısı kaçtır?</div>
+        <div class="question-title"><strong>Soru 4:</strong> f(x) fonksiyonunun grafiğinin dik koordinat düzleminde orijine göre simetrik olduğu bilinmektedir. f(x) = 2x<sup>3</sup> + (m - 3)x<sup>2</sup> + 5x + n - 4 olduğuna göre, m + n toplamı kaçtır?</div>
         <ul class="options-list">
-            <li>A) 0</li>
-            <li>B) 2</li>
-            <li>C) 3</li>
-            <li>D) 4</li>
-            <li>E) 5</li>
+            <li>A) 1</li>
+            <li>B) 3</li>
+            <li>C) 4</li>
+            <li>D) 7</li>
+            <li>E) 12</li>
         </ul>
         <div class="solution-box">
-            <div class="solution-title">✓ Doğru Cevap: C</div>
+            <div class="solution-title">✓ Doğru Cevap: D</div>
             <strong>Geniş Çözüm Analizi:</strong>
-            <br>• f(x) fonksiyonunun grafiği orijine göre simetrik olduğuna göre bu fonksiyon bir <strong>tek fonksiyondur</strong>. Tek fonksiyonların kuralı eksiyi dışarı kusmasıdır, yani f(-x) = -f(x) olur.
-            <br>• Denklemde f(-x) yerine -f(x) yazalım: f(x) - f(x) = (m - 3)x<sup>2</sup> + 2x - 4 &rarr; 0 = (m - 3)x<sup>2</sup> + 2x - 4 olur.
-            <br>• Ancak sol taraf 0 iken sağ tarafta "2x - 4" kalmaktadır. Bu durum bir çelişki gibi görünse de soru kökündeki f(x) + f(-x) ifadesi aslında fonksiyonun tek tek terimlerini analiz etmemizi ister. Tek bir fonksiyonda çift dereceli terim (x<sup>2</sup> gibi sabit terim gibi) bulunamaz. 
-            <br>• f(x) tek fonksiyon olduğundan kuralında x<sup>2</sup>'li terim barındıramaz, bu yüzden x<sup>2</sup>'li terimin katsayısı sıfırlanmalıdır: m - 3 = 0 &rarr; m = 3 olarak bulunur. Cevap C şıkkıdır.
+            <br>• f(x) fonksiyonunun grafiği orijine göre simetrik olduğuna göre bu fonksiyon bir <strong>tek fonksiyondur</strong>. Tek fonksiyonlarda eksi dışarı çıkar, yani her x için f(-x) = -f(x) olur.
+            <br>• Polinom biçimindeki bir tek fonksiyonda x'in yalnız tek kuvvetleri bulunabilir. Bu yüzden x<sup>2</sup>'li terimin katsayısı ve sabit terim sıfır olmalıdır.
+            <br>• x<sup>2</sup>'nin katsayısı: m - 3 = 0 &rarr; m = 3
+            <br>• Sabit terim: n - 4 = 0 &rarr; n = 4
+            <br>• Buna göre f(x) = 2x<sup>3</sup> + 5x olur ve gerçekten f(-x) = -f(x) sağlanır. m + n = 3 + 4 = <b>7</b> bulunur. Cevap D şıkkıdır.
         </div>
     </div>
 

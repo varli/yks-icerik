@@ -262,5 +262,16 @@
             Öncelikle <span class="math">2a</span> ifadesini elde etmek için <span class="math">a</span>'nın eşitsizliğini 2 ile çarpalım (2 pozitif olduğundan yön değişmez):
             <div class="math-block"><span class="math">2 \cdot (-2) &lt; 2 \cdot a &lt; 2 \cdot 3 \rightarrow -4 &lt; 2a &lt; 6</span></div>
             
-            Şimdi <span class="math">-b</span> ifadesini elde etmek için <span class="math">b</span>'nin eşitsizliğini <span class="math">-1</span> ile çarpalım. Negatif sayıyla çarptığımız için <strong>eşitsizlik yön değiştirecektir</strong>:
-            <div class
+            Şimdi <span class="math">-b</span> ifadesini elde etmek için <span class="math">b</span>'nin eşitsizliğini <span class="math">-1</span> ile çarpalım. Negatif sayıyla çarptığımız için <strong>eşitsizlik yön değiştirecektir</strong>:<div class="math-block"><span class="math">1 &le; b &lt; 4 \rightarrow -4 &lt; -b &le; -1</span></div>
+
+            Artık iki eşitsizliği taraf tarafa toplayabiliriz:
+            <div class="math-block"><span class="math">-4 + (-4) &lt; 2a - b &lt; 6 + (-1)</span></div>
+            <div class="math-block"><span class="math">-8 &lt; 2a - b &lt; 5</span></div>
+            <strong>Uç noktalara dikkat:</strong> Toplama işleminde uçlardan en az biri dâhil değilse sonuçta da o uç dâhil olmaz. Üst uçta <span class="math">-b</span> için <span class="math">-1</span> dâhildir ama <span class="math">2a</span> için 6 dâhil değildir; bu yüzden 5 değeri alınamaz.
+            <br/><br/>
+            Buna göre <span class="math">2a - b</span> ifadesinin en geniş değer aralığı <strong>(-8, 5)</strong> açık aralığıdır.
+        </div>
+    </div>
+
+</body>
+</html>
