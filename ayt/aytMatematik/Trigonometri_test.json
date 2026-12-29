@@ -1,22 +1,330 @@
-{"id":"ayt-matematik-trigonometri-test-1","title":"Trigonometri Testi","lesson":"AYT Matematik","description":"Trigonometrik oranlar, özdeşlikler ve temel trigonometri uygulamaları konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Temel oran","question":"sin30° kaçtır?","options":["1/2","√3/2","1","0","√2/2"],"answer":0,"answerLetter":"A","solution":"Özel açılardan sin30°=1/2’dir."},
-{"id":2,"difficulty":"easy","category":"Temel oran","question":"cos60° kaçtır?","options":["1/2","√3/2","1","0","-1"],"answer":0,"answerLetter":"A","solution":"Özel açılardan cos60°=1/2’dir."},
-{"id":3,"difficulty":"easy","category":"Temel oran","question":"tan45° kaçtır?","options":["1","0","√3","1/2","Tanımsız"],"answer":0,"answerLetter":"A","solution":"sin45° ve cos45° eşit olduğundan tan45°=1’dir."},
-{"id":4,"difficulty":"medium","category":"Özdeşlik","question":"sin²x+cos²x ifadesi kaçtır?","options":["1","0","2","sin x","cos x"],"answer":0,"answerLetter":"A","solution":"Temel trigonometrik özdeşlik sin²x+cos²x=1’dir."},
-{"id":5,"difficulty":"medium","category":"Özdeşlik","question":"1+tan²x ifadesi aşağıdakilerden hangisine eşittir?","options":["sec²x","cot²x","sin²x","cos²x","1"],"answer":0,"answerLetter":"A","solution":"1+tan²x=1/cos²x=sec²x’tir."},
-{"id":6,"difficulty":"medium","category":"Bölge işareti","question":"II. bölgede sinüs ve kosinüs işaretleri nasıldır?","options":["sinüs pozitif, kosinüs negatif","İkisi de pozitif","sinüs negatif, kosinüs pozitif","İkisi de negatif","Tanımsızdır"],"answer":0,"answerLetter":"A","solution":"II. bölgede y koordinatı pozitif, x koordinatı negatiftir."},
-{"id":7,"difficulty":"easy","category":"Periyot","question":"sin x fonksiyonunun periyodu kaçtır?","options":["2π","π","π/2","1","4π"],"answer":0,"answerLetter":"A","solution":"Sinüs ve kosinüs fonksiyonlarının temel periyodu 2π’dir."},
-{"id":8,"difficulty":"medium","category":"Grafik","question":"y=2sin x fonksiyonunun genliği kaçtır?","options":["2","1","π","0","4"],"answer":0,"answerLetter":"A","solution":"y=a sin x fonksiyonunda genlik |a| olduğundan 2’dir."},
-{"id":9,"difficulty":"medium","category":"Toplam formülü","question":"sin(a+b) açılımı hangisidir?","options":["sin a cos b+cos a sin b","sin a sin b+cos a cos b","sin a cos b-cos a sin b","cos a cos b","sin a+sin b"],"answer":0,"answerLetter":"A","solution":"Toplam formülü sin(a+b)=sin a cos b+cos a sin b’dir."},
-{"id":10,"difficulty":"medium","category":"Fark formülü","question":"cos(a-b) açılımı hangisidir?","options":["cos a cos b+sin a sin b","cos a cos b-sin a sin b","sin a cos b-cos a sin b","sin a sin b","cos a+cos b"],"answer":0,"answerLetter":"A","solution":"cos(a−b)=cos a cos b+sin a sin b’dir."},
-{"id":11,"difficulty":"hard","category":"İki kat açı","question":"sin2x açılımı hangisidir?","options":["2sin x cos x","sin²x-cos²x","sin x+cos x","2sin x","cos²x"],"answer":0,"answerLetter":"A","solution":"İki kat açı formülü sin2x=2sin x cos x’tir."},
-{"id":12,"difficulty":"hard","category":"İki kat açı","question":"cos2x için doğru ifade hangisidir?","options":["cos²x-sin²x","2sin x cos x","sin²x+cos²x","cos x+sin x","1+tan²x"],"answer":0,"answerLetter":"A","solution":"cos2x=cos²x−sin²x’tir; eşdeğer biçimleri vardır."},
-{"id":13,"difficulty":"medium","category":"Denklem","question":"sin x=0 denkleminin genel çözümü hangisidir?","options":["x=kπ","x=π/2+kπ","x=2kπ+π/2","x=kπ/2","x=π+k2π"],"answer":0,"answerLetter":"A","solution":"Sinüsün sıfır olduğu açılar x=kπ biçimindedir."},
-{"id":14,"difficulty":"medium","category":"Denklem","question":"cos x=1 denkleminin genel çözümü hangisidir?","options":["x=2kπ","x=kπ","x=π/2+kπ","x=π+kπ","x=π/4+kπ"],"answer":0,"answerLetter":"A","solution":"Kosinüs 1 değerini 2kπ açılarında alır."},
-{"id":15,"difficulty":"hard","category":"Denklem","question":"0≤x<2π aralığında 2sin x=√3 denkleminin çözümleri hangileridir?","options":["π/3 ve 2π/3","π/6 ve 5π/6","π/4 ve 3π/4","π/3 ve 5π/3","π/6 ve 7π/6"],"answer":0,"answerLetter":"A","solution":"sin x=√3/2 olduğundan I ve II. bölgede x=π/3, 2π/3’tür."},
-{"id":16,"difficulty":"medium","category":"Kotanjant","question":"tan x·cot x ifadesi tanımlı olduğu durumlarda kaçtır?","options":["1","0","tan²x","cot²x","-1"],"answer":0,"answerLetter":"A","solution":"cot x=1/tan x olduğundan çarpım 1’dir."},
-{"id":17,"difficulty":"hard","category":"Dönüşüm","question":"sin(π-x) ifadesi neye eşittir?","options":["sin x","-sin x","cos x","-cos x","tan x"],"answer":0,"answerLetter":"A","solution":"π−x açısının sinüsü sin x’e eşittir."},
-{"id":18,"difficulty":"medium","category":"Üçgen uygulaması","question":"Kenarları a,b,c olan üçgende kosinüs teoremi hangisidir?","options":["c²=a²+b²-2ab cos C","c²=a²+b²+2ab cos C","c=a+b","c²=a²-b²","cos C=c²/(a+b)"],"answer":0,"answerLetter":"A","solution":"Kosinüs teoremi c²=a²+b²−2ab cos C biçimindedir."},
-{"id":19,"difficulty":"hard","category":"Özdeşlik uygulaması","question":"sin x=3/5 ve x I. bölgede ise cos x kaçtır?","options":["4/5","3/4","5/4","-4/5","1/5"],"answer":0,"answerLetter":"A","solution":"cos²x=1−9/25=16/25; I. bölgede cos x=4/5’tir."},
-{"id":20,"difficulty":"hard","category":"Trigonometrik grafik","question":"y=3cos(2x) fonksiyonunun periyodu kaçtır?","options":["π","2π","3π","π/2","6π"],"answer":0,"answerLetter":"A","solution":"cos(bx) fonksiyonunun periyodu 2π/|b| olduğundan π’dir."
-}]}
+{
+  "id": "ayt-matematik-trigonometri-test-1",
+  "title": "Trigonometri Testi",
+  "lesson": "AYT Matematik",
+  "description": "Trigonometrik oranlar, özdeşlikler ve temel trigonometri uygulamaları konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "easy",
+      "category": "Temel oran",
+      "question": "1230°lik açının esas ölçüsü kaç derecedir?",
+      "options": [
+        "150",
+        "210",
+        "330",
+        "405",
+        "480"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "1230 = 3·360 + 150."
+    },
+    {
+      "id": 2,
+      "difficulty": "easy",
+      "category": "Temel oran",
+      "question": "−17π/6 radyanlık açının esas ölçüsü aşağıdakilerden hangisidir?",
+      "options": [
+        "π/6",
+        "5π/6",
+        "11π/6",
+        "4π/3",
+        "7π/6"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "−17π/6 + 4π = 7π/6."
+    },
+    {
+      "id": 3,
+      "difficulty": "easy",
+      "category": "Temel oran",
+      "question": "sin150° + cos240° + tan225° işleminin sonucu kaçtır?",
+      "options": [
+        "0",
+        "2",
+        "1/2",
+        "−1",
+        "1"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "1/2 − 1/2 + 1 = 1."
+    },
+    {
+      "id": 4,
+      "difficulty": "medium",
+      "category": "Özdeşlik",
+      "question": "α ikinci bölgede bir açı ve sinα = 3/5 olduğuna göre tanα kaçtır?",
+      "options": [
+        "−3/4",
+        "3/4",
+        "−4/3",
+        "4/3",
+        "−4/5"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "İkinci bölgede kosinüs negatiftir: cosα = −4/5, tanα = −3/4."
+    },
+    {
+      "id": 5,
+      "difficulty": "medium",
+      "category": "Özdeşlik",
+      "question": "(1 − cos²x)/(sinx·cosx) ifadesinin en sade biçimi aşağıdakilerden hangisidir?",
+      "options": [
+        "tanx",
+        "cotx",
+        "sinx",
+        "cosx",
+        "1"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "1 − cos²x = sin²x olduğundan ifade sinx/cosx = tanx'tir."
+    },
+    {
+      "id": 6,
+      "difficulty": "medium",
+      "category": "Bölge işareti",
+      "question": "sin(π − x) + cos(π/2 + x) + tan(π + x) ifadesinin en sade biçimi aşağıdakilerden hangisidir?",
+      "options": [
+        "2sinx + tanx",
+        "−tanx",
+        "2cosx",
+        "tanx",
+        "cotx"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "sinx − sinx + tanx = tanx."
+    },
+    {
+      "id": 7,
+      "difficulty": "easy",
+      "category": "Periyot",
+      "question": "Bir ABC üçgeninde |AB| = 8 cm, |AC| = 5 cm ve m(BAC) = 60°'dir.\nBuna göre |BC| kaç santimetredir?",
+      "options": [
+        "6",
+        "7",
+        "9",
+        "10",
+        "11"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Kosinüs teoreminden |BC|² = 64 + 25 − 2·8·5·(1/2) = 49."
+    },
+    {
+      "id": 8,
+      "difficulty": "medium",
+      "category": "Grafik",
+      "question": "Bir üçgende 30°lik açının karşısındaki kenar 6 cm'dir.\nBu üçgenin çevrel çemberinin yarıçapı kaç santimetredir?",
+      "options": [
+        "3",
+        "4",
+        "6",
+        "8",
+        "12"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Sinüs teoreminden 6/sin30° = 2R, 12 = 2R, R = 6."
+    },
+    {
+      "id": 9,
+      "difficulty": "medium",
+      "category": "Toplam formülü",
+      "question": "sinx + cosx = 1/2 olduğuna göre sinx·cosx çarpımı kaçtır?",
+      "options": [
+        "3/8",
+        "−3/8",
+        "−3/4",
+        "1/8",
+        "−1/4"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Karesi alınır: 1 + 2sinx·cosx = 1/4, sinx·cosx = −3/8."
+    },
+    {
+      "id": 10,
+      "difficulty": "medium",
+      "category": "Fark formülü",
+      "question": "a = sin40°, b = cos40° ve c = tan50° olduğuna göre aşağıdaki sıralamalardan hangisi doğrudur?",
+      "options": [
+        "b < a < c",
+        "a < c < b",
+        "c < a < b",
+        "a < b < c",
+        "c < b < a"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "cos40° = sin50° > sin40°'tır. tan50° > tan45° = 1 olduğundan c en büyüktür."
+    },
+    {
+      "id": 11,
+      "difficulty": "hard",
+      "category": "İki kat açı",
+      "question": "x bir gerçel sayı olmak üzere, 3sinx − 2 ifadesinin alabileceği kaç farklı tam sayı değeri vardır?",
+      "options": [
+        "3",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "−1 ≤ sinx ≤ 1 ise −5 ≤ 3sinx − 2 ≤ 1: 7 tam sayı."
+    },
+    {
+      "id": 12,
+      "difficulty": "hard",
+      "category": "İki kat açı",
+      "question": "1/(1 − sinx) + 1/(1 + sinx) ifadesinin en sade biçimi aşağıdakilerden hangisidir?",
+      "options": [
+        "2cosec²x",
+        "2sec²x",
+        "2cos²x",
+        "sec²x",
+        "2tan²x"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Payda eşitlenince 2/(1 − sin²x) = 2/cos²x = 2sec²x bulunur."
+    },
+    {
+      "id": 13,
+      "difficulty": "medium",
+      "category": "Denklem",
+      "question": "Aynı limandan ayrılan iki gemiden biri 3 km, diğeri 5 km doğrusal yol almıştır. Gemilerin rotaları arasındaki açı 120°'dir.\nGemiler arasındaki uzaklık kaç kilometredir?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6",
+        "7"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "d² = 9 + 25 − 2·3·5·(−1/2) = 49, d = 7."
+    },
+    {
+      "id": 14,
+      "difficulty": "medium",
+      "category": "Denklem",
+      "question": "Birim çember üzerinde ve üçüncü bölgede bulunan bir noktanın apsisi −√3/2'dir.\nBu noktanın ordinatı kaçtır?",
+      "options": [
+        "−1/2",
+        "1/2",
+        "−√3/2",
+        "−√2/2",
+        "√3/2"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "x² + y² = 1 ise y² = 1/4; üçüncü bölgede y < 0 olduğundan y = −1/2."
+    },
+    {
+      "id": 15,
+      "difficulty": "hard",
+      "category": "Denklem",
+      "question": "İki kenarının uzunluğu 6 cm ve 8 cm, bu kenarlar arasındaki açısı 150° olan üçgenin alanı kaç santimetrekaredir?",
+      "options": [
+        "6",
+        "10",
+        "12",
+        "18",
+        "24"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Alan = (1/2)·6·8·sin150° = 24·(1/2) = 12."
+    },
+    {
+      "id": 16,
+      "difficulty": "medium",
+      "category": "Kotanjant",
+      "question": "tanx = 2 olduğuna göre (sinx + cosx)/(sinx − cosx) ifadesinin değeri kaçtır?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Pay ve payda cosx'e bölünür: (2 + 1)/(2 − 1) = 3."
+    },
+    {
+      "id": 17,
+      "difficulty": "hard",
+      "category": "Dönüşüm",
+      "question": "sin²10° + sin²20° + sin²70° + sin²80° toplamı kaçtır?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "sin80° = cos10°, sin70° = cos20° olduğundan toplam 1 + 1 = 2."
+    },
+    {
+      "id": 18,
+      "difficulty": "medium",
+      "category": "Üçgen uygulaması",
+      "question": "Bir dönme dolaptaki kabinin t. dakikadaki yerden yüksekliği h(t) = 25 − 20cos(πt/6) metredir.\nKabin yere en yakın konumdan başlayarak kaç dakikada bir tur tamamlar?",
+      "options": [
+        "3",
+        "6",
+        "12",
+        "18",
+        "24"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Periyot 2π/(π/6) = 12 dakikadır."
+    },
+    {
+      "id": 19,
+      "difficulty": "hard",
+      "category": "Özdeşlik uygulaması",
+      "question": "sin160°, cos200° ve tan250° değerlerinin işaretleri sırasıyla aşağıdakilerden hangisidir?",
+      "options": [
+        "+, +, −",
+        "−, −, +",
+        "+, −, −",
+        "−, +, +",
+        "+, −, +"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "160° ikinci bölgededir (sin +); 200° ve 250° üçüncü bölgededir (cos −, tan +)."
+    },
+    {
+      "id": 20,
+      "difficulty": "hard",
+      "category": "Trigonometrik grafik",
+      "question": "Kenar uzunlukları 5 cm, 6 cm ve 7 cm olan bir üçgende 7 cm'lik kenarın karşısındaki açının kosinüsü kaçtır?",
+      "options": [
+        "2/5",
+        "3/5",
+        "1/7",
+        "1/5",
+        "5/7"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "49 = 25 + 36 − 60cosA ise cosA = 12/60 = 1/5."
+    }
+  ]
+}

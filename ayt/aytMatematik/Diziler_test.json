@@ -1,22 +1,330 @@
-{"id":"ayt-matematik-diziler-test-1","title":"Diziler Testi","lesson":"AYT Matematik","description":"Dizilerin genel terimi, aritmetik ve geometrik diziler konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Dizi tanımı","question":"Bir dizinin terimleri aşağıdakilerden hangisiyle gösterilebilir?","options":["a_n","a+n yalnızca","n/a","a^n her zaman","f(x) yalnızca"],"answer":0,"answerLetter":"A","solution":"Dizinin n’inci terimi genellikle a_n veya a(n) ile gösterilir."},
-{"id":2,"difficulty":"easy","category":"Genel terim","question":"a_n=2n+1 dizisinin ilk üç terimi hangileridir?","options":["3,5,7","1,2,3","2,4,6","1,3,5","4,6,8"],"answer":0,"answerLetter":"A","solution":"n=1,2,3 için terimler 3,5,7’dir."},
-{"id":3,"difficulty":"easy","category":"Aritmetik dizi","question":"Ardışık terimleri arasındaki fark sabit olan diziye ne ad verilir?","options":["Aritmetik dizi","Geometrik dizi","Sabit olmayan dizi","Karmaşık dizi","Harmonik olmayan dizi"],"answer":0,"answerLetter":"A","solution":"Ardışık terimler arasındaki fark sabitse dizi aritmetiktir."},
-{"id":4,"difficulty":"medium","category":"Aritmetik dizi","question":"İlk terimi 4, ortak farkı 3 olan aritmetik dizinin 5. terimi kaçtır?","options":["16","15","13","19","12"],"answer":0,"answerLetter":"A","solution":"a5=a1+4d=4+4·3=16."},
-{"id":5,"difficulty":"medium","category":"Aritmetik dizi","question":"Aritmetik dizinin n’inci terimi için hangi bağıntı doğrudur?","options":["a_n=a_1+(n-1)d","a_n=a_1+nd²","a_n=a_1d^n","a_n=nd/a_1","a_n=a_1-n+d"],"answer":0,"answerLetter":"A","solution":"Aritmetik dizide a_n=a_1+(n−1)d’dir."},
-{"id":6,"difficulty":"medium","category":"Aritmetik toplam","question":"Aritmetik dizinin ilk n terim toplamı hangi bağıntıdır?","options":["S_n=n(a_1+a_n)/2","S_n=a_1+a_n","S_n=na_1a_n","S_n=n/d","S_n=a_n-n"],"answer":0,"answerLetter":"A","solution":"İlk n terim toplamı S_n=n(a_1+a_n)/2’dir."},
-{"id":7,"difficulty":"easy","category":"Geometrik dizi","question":"Ardışık terimlerinin oranı sabit olan diziye ne ad verilir?","options":["Geometrik dizi","Aritmetik dizi","Sabit dizi yalnızca","Tek dizi","Çift dizi"],"answer":0,"answerLetter":"A","solution":"Ardışık terim oranı sabit olan dizi geometrik dizidir."},
-{"id":8,"difficulty":"medium","category":"Geometrik dizi","question":"İlk terimi 3, ortak çarpanı 2 olan geometrik dizinin 4. terimi kaçtır?","options":["24","12","18","48","6"],"answer":0,"answerLetter":"A","solution":"a4=3·2³=24."},
-{"id":9,"difficulty":"medium","category":"Geometrik dizi","question":"Geometrik dizinin n’inci terimi hangi bağıntıyla bulunur?","options":["a_n=a_1·r^(n-1)","a_n=a_1+(n-1)r","a_n=nr/a_1","a_n=a_1r^n+n","a_n=a_1/r^n"],"answer":0,"answerLetter":"A","solution":"Geometrik dizide a_n=a_1r^(n−1)’dir."},
-{"id":10,"difficulty":"hard","category":"Geometrik toplam","question":"|r|<1 olan geometrik dizinin sonsuz terimler toplamı nedir?","options":["S=a_1/(1-r)","S=a_1/(1+r)","S=a_1r","S=a_1(1-r)","S=∞ her zaman"],"answer":0,"answerLetter":"A","solution":"Sonsuz geometrik toplam S=a_1/(1−r) bağıntısıyla bulunur."},
-{"id":11,"difficulty":"medium","category":"Dizi değeri","question":"a_n=n²-1 dizisinin 4. terimi kaçtır?","options":["15","16","8","7","12"],"answer":0,"answerLetter":"A","solution":"a4=4²−1=15."},
-{"id":12,"difficulty":"hard","category":"Dizi denklemi","question":"a_n=3n-2 dizisinin 20’ye eşit olan teriminin sıra numarası kaçtır?","options":["22/3","6","7","8","18"],"answer":0,"answerLetter":"A","solution":"3n−2=20 ⇒ 3n=22 ⇒ n=22/3; doğal sayı olmadığı için dizide 20 değerini alan terim yoktur. Doğru seçenek 22/3’tür."},
-{"id":13,"difficulty":"medium","category":"Aritmetik orta","question":"Aritmetik dizide ardışık üç terim a, b, c ise b için hangi ilişki geçerlidir?","options":["2b=a+c","b=a+c","b=ac","b²=a+c","a+b=c"],"answer":0,"answerLetter":"A","solution":"Aritmetik dizide orta terim, komşu terimlerin aritmetik ortalamasıdır."},
-{"id":14,"difficulty":"hard","category":"Geometrik orta","question":"Pozitif geometrik dizide ardışık üç terim a, b, c ise b için hangi ilişki geçerlidir?","options":["b²=ac","2b=a+c","b=a+c","b²=a+c","b=ac"],"answer":0,"answerLetter":"A","solution":"Geometrik dizide ortak oranlardan b²=ac elde edilir."},
-{"id":15,"difficulty":"medium","category":"Dizi toplamı","question":"1’den 10’a kadar doğal sayıların toplamı kaçtır?","options":["55","45","50","60","100"],"answer":0,"answerLetter":"A","solution":"S=10·(1+10)/2=55."},
-{"id":16,"difficulty":"hard","category":"Tek terimler","question":"a_n=2n-1 dizisinin ilk n terim toplamı hangi ifadeye eşittir?","options":["n²","n(n+1)","2n²","n²-1","n/2"],"answer":0,"answerLetter":"A","solution":"İlk n tek doğal sayının toplamı n²’dir."},
-{"id":17,"difficulty":"medium","category":"Öteleme","question":"Bir dizinin her terimine aynı sayı eklenirse hangi özellik korunur?","options":["Ardışık terim farklarının sabitliği","Ortak çarpanın sabitliği kesinlikle","İlk terim","Son terim","Terim sayısı her zaman"],"answer":0,"answerLetter":"A","solution":"Tüm terimlere aynı sayı eklemek ardışık farkları değiştirmez."},
-{"id":18,"difficulty":"hard","category":"Monotonluk","question":"a_n=2n+5 dizisi için hangisi doğrudur?","options":["Artandır","Azalandır","Sabit dizidir","Önce artar sonra azalır","İşareti değişkendir"],"answer":0,"answerLetter":"A","solution":"n arttıkça 2n+5 arttığı için dizi artandır."},
-{"id":19,"difficulty":"medium","category":"Sabit dizi","question":"a_n=7 dizisinin ortak farkı ve ortak çarpanı için hangisi doğrudur?","options":["Farkı 0, çarpanı 1’dir","Farkı 7, çarpanı 0’dır","Farkı 1, çarpanı 7’dir","İkisi de 7’dir","Tanımsızdır"],"answer":0,"answerLetter":"A","solution":"Sabit dizide ardışık fark 0, sıfır olmayan terimler için oran 1’dir."},
-{"id":20,"difficulty":"hard","category":"Dizi analizi","question":"Bir dizinin genel terimi biliniyorsa aşağıdakilerden hangisi doğrudan bulunabilir?","options":["Herhangi bir sıra numarasındaki terim","Dizinin tüm limitleri her zaman","Katsayılar toplamı zorunlu olarak","Polinom derecesi","Tüm kökler"],"answer":0,"answerLetter":"A","solution":"Genel terimde n yerine istenen sıra numarası yazılarak ilgili terim bulunur."
-}]}
+{
+  "id": "ayt-matematik-diziler-test-1",
+  "title": "Diziler Testi",
+  "lesson": "AYT Matematik",
+  "description": "Dizilerin genel terimi, aritmetik ve geometrik diziler konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "easy",
+      "category": "Dizi tanımı",
+      "question": "Genel terimi aₙ = n² − 2n olan dizinin beşinci terimi kaçtır?",
+      "options": [
+        "15",
+        "20",
+        "24",
+        "28",
+        "32"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "a₅ = 25 − 10 = 15."
+    },
+    {
+      "id": 2,
+      "difficulty": "easy",
+      "category": "Genel terim",
+      "question": "Bir aritmetik dizide a₃ = 11 ve a₇ = 27 olduğuna göre a₁₀ kaçtır?",
+      "options": [
+        "35",
+        "39",
+        "43",
+        "47",
+        "51"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Ortak fark (27 − 11)/4 = 4'tür. a₁₀ = 27 + 3·4 = 39."
+    },
+    {
+      "id": 3,
+      "difficulty": "easy",
+      "category": "Aritmetik dizi",
+      "question": "İlk terimi 5, ortak farkı 3 olan aritmetik dizinin ilk 10 teriminin toplamı kaçtır?",
+      "options": [
+        "155",
+        "170",
+        "185",
+        "200",
+        "215"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "a₁₀ = 5 + 27 = 32. S₁₀ = 10·(5 + 32)/2 = 185."
+    },
+    {
+      "id": 4,
+      "difficulty": "medium",
+      "category": "Aritmetik dizi",
+      "question": "Pozitif terimli bir geometrik dizide a₂ = 6 ve a₅ = 48 olduğuna göre a₇ kaçtır?",
+      "options": [
+        "47",
+        "48",
+        "96",
+        "144",
+        "192"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "r³ = 8 ise r = 2. a₇ = 48·2² = 192."
+    },
+    {
+      "id": 5,
+      "difficulty": "medium",
+      "category": "Aritmetik dizi",
+      "question": "İlk terimi 2, ortak çarpanı 3 olan geometrik dizinin ilk 5 teriminin toplamı kaçtır?",
+      "options": [
+        "80",
+        "162",
+        "240",
+        "242",
+        "486"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "S₅ = 2·(3⁵ − 1)/(3 − 1) = 242."
+    },
+    {
+      "id": 6,
+      "difficulty": "medium",
+      "category": "Aritmetik toplam",
+      "question": "x − 2, x + 1 ve 3x − 6 bir aritmetik dizinin ardışık üç terimi olduğuna göre x kaçtır?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "2(x + 1) = (x − 2) + (3x − 6) ise 2x + 2 = 4x − 8, x = 5."
+    },
+    {
+      "id": 7,
+      "difficulty": "easy",
+      "category": "Geometrik dizi",
+      "question": "4, x ve 25 pozitif terimli bir geometrik dizinin ardışık üç terimi olduğuna göre x kaçtır?",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "15",
+        "20"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "x² = 4·25 = 100, x = 10."
+    },
+    {
+      "id": 8,
+      "difficulty": "medium",
+      "category": "Geometrik dizi",
+      "question": "Genel terimi aₙ = (6n + a)/(2n + 3) olan dizi sabit dizi olduğuna göre a kaçtır?",
+      "options": [
+        "9",
+        "12",
+        "18",
+        "21",
+        "24"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "6/2 = a/3 olmalıdır: a = 9."
+    },
+    {
+      "id": 9,
+      "difficulty": "medium",
+      "category": "Geometrik dizi",
+      "question": "a₁ = 3 ve aₙ₊₁ = aₙ + 2n olduğuna göre a₅ kaçtır?",
+      "options": [
+        "13",
+        "15",
+        "19",
+        "23",
+        "33"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "a₅ = 3 + 2(1 + 2 + 3 + 4) = 23."
+    },
+    {
+      "id": 10,
+      "difficulty": "hard",
+      "category": "Geometrik toplam",
+      "question": "Bir konser salonunun ilk sırasında 20 koltuk vardır ve her sırada bir öncekinden 2 fazla koltuk bulunmaktadır.\nSalonda 15 sıra olduğuna göre toplam kaç koltuk vardır?",
+      "options": [
+        "495",
+        "510",
+        "525",
+        "540",
+        "555"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "S₁₅ = 15·(2·20 + 14·2)/2 = 510."
+    },
+    {
+      "id": 11,
+      "difficulty": "medium",
+      "category": "Dizi değeri",
+      "question": "81 metre yükseklikten bırakılan bir top, her sıçrayışında bir önceki yüksekliğinin 2/3'ü kadar yükselmektedir.\nTop dördüncü sıçrayışında kaç metre yükselir?",
+      "options": [
+        "16",
+        "24",
+        "36",
+        "48",
+        "54"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "81·(2/3)⁴ = 81·16/81 = 16."
+    },
+    {
+      "id": 12,
+      "difficulty": "hard",
+      "category": "Dizi denklemi",
+      "question": "n pozitif tam sayı olmak üzere,\nI. 1/(n − 3),\nII. √(n − 1),\nIII. (n + 1)/(2n − 5)\nifadelerinden hangileri bir dizinin genel terimi olabilir?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "II ve III"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "I, n = 3 için tanımsızdır. II her n için tanımlıdır. III'te payda 0 olsaydı n = 5/2 olurdu; bu bir pozitif tam sayı değildir."
+    },
+    {
+      "id": 13,
+      "difficulty": "medium",
+      "category": "Aritmetik orta",
+      "question": "İlk n teriminin toplamı Sₙ = n² + 3n olan bir dizinin altıncı terimi kaçtır?",
+      "options": [
+        "14",
+        "16",
+        "54",
+        "56",
+        "58"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "a₆ = S₆ − S₅ = 54 − 40 = 14."
+    },
+    {
+      "id": 14,
+      "difficulty": "hard",
+      "category": "Geometrik orta",
+      "question": "Genel terimi aₙ = (n + 12)/n olan dizinin kaç terimi tam sayıdır?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "aₙ = 1 + 12/n olduğundan n, 12'nin pozitif böleni olmalıdır: 1, 2, 3, 4, 6, 12."
+    },
+    {
+      "id": 15,
+      "difficulty": "medium",
+      "category": "Dizi toplamı",
+      "question": "Bir aritmetik dizide a₄ + a₈ = 30 olduğuna göre a₆ kaçtır?",
+      "options": [
+        "10",
+        "12",
+        "15",
+        "20",
+        "30"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "a₆, a₄ ile a₈'in aritmetik ortalamasıdır: 30/2 = 15."
+    },
+    {
+      "id": 16,
+      "difficulty": "hard",
+      "category": "Tek terimler",
+      "question": "Pozitif terimli bir geometrik dizide a₃·a₉ = 64 olduğuna göre a₆ kaçtır?",
+      "options": [
+        "4",
+        "8",
+        "16",
+        "24",
+        "32"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "a₆² = a₃·a₉ = 64 olduğundan a₆ = 8."
+    },
+    {
+      "id": 17,
+      "difficulty": "medium",
+      "category": "Öteleme",
+      "question": "a₁ = 2, a₂ = 5 ve aₙ₊₂ = aₙ₊₁ + aₙ olduğuna göre a₆ kaçtır?",
+      "options": [
+        "19",
+        "24",
+        "29",
+        "31",
+        "50"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "a₃ = 7, a₄ = 12, a₅ = 19, a₆ = 31."
+    },
+    {
+      "id": 18,
+      "difficulty": "hard",
+      "category": "Monotonluk",
+      "question": "Genel terimi aₙ = 20 − 3n olan dizinin kaç terimi pozitiftir?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "20 − 3n > 0 ise n < 20/3: n en çok 6 olabilir."
+    },
+    {
+      "id": 19,
+      "difficulty": "medium",
+      "category": "Sabit dizi",
+      "question": "Artan bir aritmetik dizinin ardışık üç teriminin toplamı 21, çarpımı 231'dir.\nBu terimlerin en büyüğü kaçtır?",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "9",
+        "11"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Terimler 7 − r, 7, 7 + r'dir. 7(49 − r²) = 231 ise r = 4; terimler 3, 7, 11."
+    },
+    {
+      "id": 20,
+      "difficulty": "hard",
+      "category": "Dizi analizi",
+      "question": "Bir öğrenci ilk gün 3 soru, sonraki her gün bir önceki günün 2 katı kadar soru çözmüştür.\nÖğrenci 6 günde toplam kaç soru çözmüştür?",
+      "options": [
+        "93",
+        "96",
+        "186",
+        "189",
+        "192"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "S₆ = 3·(2⁶ − 1) = 189."
+    }
+  ]
+}

@@ -42,8 +42,8 @@
     <h2>1. YAKLAŞIM KAVRAMI, SAĞDAN VE SOLDAN LİMİT</h2>
     <p>Bir x değişkeni bir a gerçel sayısına, a'dan küçük değerlerle (soldan) veya a'dan büyük değerlerle (sağdan) sonsuz küçük adımlarla yaklaşıyorsa bu duruma <b>yaklaşım</b> denir. f(x) fonksiyonunun bu esnada yöneldiği değer ise limittir.</p>
     <ul>
-        <li><b>Soldan Limit:</b> x değişkeni a sayısına azalan değerlerle sol taraftan yaklaşırken f(x)'in yaklaştığı değerdir ve <b>lim<sub>x&rarr;a<sup>-</sup></sub>f(x) = L<sub>1</sub></b> şeklinde gösterilir.</li>
-        <li><b>Sağdan Limit:</b> x değişkeni a sayısına artan değerlerle sağ taraftan yaklaşırken f(x)'in yaklaştığı değerdir ve <b>lim<sub>x&rarr;a<sup>+</sup></sub>f(x) = L<sub>2</sub></b> şeklinde gösterilir.</li>
+        <li><b>Soldan Limit:</b> x değişkeni a sayısına a'dan küçük ve giderek artan değerlerle (sol taraftan) yaklaşırken f(x)'in yaklaştığı değerdir ve <b>lim<sub>x&rarr;a<sup>-</sup></sub>f(x) = L<sub>1</sub></b> şeklinde gösterilir.</li>
+        <li><b>Sağdan Limit:</b> x değişkeni a sayısına a'dan büyük ve giderek azalan değerlerle (sağ taraftan) yaklaşırken f(x)'in yaklaştığı değerdir ve <b>lim<sub>x&rarr;a<sup>+</sup></sub>f(x) = L<sub>2</sub></b> şeklinde gösterilir.</li>
     </ul>
     <div class="highlight-box">
         <strong>⚠️ LİMİTİN VARLIK ŞARTI:</strong>
@@ -99,7 +99,7 @@
     </table>
     <div class="tip-box">
         <strong>💡 GRAFİKSEL SÜREKLİLİK YORUMU:</strong>
-        <br>Bir fonksiyonun grafiğini çizerken elinizi kağıttan hiç kaldırmadan devam edebiliyorsanız fonksiyon o aralıkta süreklidir. Grafik üzerindeki <b>boşluklar (tanımsızlık), içi boş halkalar (limitsiz veya farklı görüntülü yerler) ve sıçramalar (sağ/sol limit farkı)</b> sürekliliği bozar.
+        <br>Bir fonksiyonun grafiğini çizerken elinizi kağıttan hiç kaldırmadan devam edebiliyorsanız fonksiyon o aralıkta süreklidir. Grafik üzerindeki <b>boşluklar (tanımsızlık), içi boş halkalar (fonksiyonun tanımsız olduğu veya görüntüsünün limitten farklı olduğu yerler) ve sıçramalar (sağ/sol limit farkı)</b> sürekliliği bozar.
     </div>
 
     <h2>5. ÜNİTE PEKİŞTİRME SORULARI (DETAYLI AKADEMİK ÇÖZÜMLÜ)</h2>

@@ -1,22 +1,332 @@
-{"id":"ayt-matematik-turev-test-1","title":"Türev Testi","lesson":"AYT Matematik","description":"Türev tanımı, temel türev kuralları ve türevin geometrik yorumu konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Türev tanımı","question":"f(x) fonksiyonunun x=a noktasındaki türevi neyi ifade eder?","options":["Grafiğe çizilen teğetin eğimini","Fonksiyonun alanını","Kökler toplamını","Y ekseni kesişimini","Fonksiyonun değerini her zaman"],"answer":0,"answerLetter":"A","solution":"Türev, o noktadaki anlık değişim oranı ve teğet doğrunun eğimidir."},
-{"id":2,"difficulty":"easy","category":"Sabit türev","question":"Sabit bir fonksiyonun türevi kaçtır?","options":["0","1","Fonksiyonun kendisi","Sonsuz","Tanımsız"],"answer":0,"answerLetter":"A","solution":"Sabit fonksiyonun değişim oranı sıfırdır."},
-{"id":3,"difficulty":"easy","category":"Kuvvet kuralı","question":"f(x)=x^n fonksiyonunun türevi hangisidir?","options":["nx^(n-1)","x^(n+1)/(n+1)","n+x","x^n/n","nx^n"],"answer":0,"answerLetter":"A","solution":"Kuvvet kuralına göre (x^n)'=nx^(n−1)’dir."},
-{"id":4,"difficulty":"easy","category":"Polinom türevi","question":"f(x)=3x²-4x+5 fonksiyonunun türevi nedir?","options":["6x-4","3x-4","6x+5","x²-4","6x"],"answer":0,"answerLetter":"A","solution":"Terim terim türev alınır: 6x−4."},
-{"id":5,"difficulty":"medium","category":"Çarpım kuralı","question":"(f·g)' türevi hangi bağıntıdır?","options":["f'g+fg'","f'g'","f'+g'","fg/(f'g')","f/g"],"answer":0,"answerLetter":"A","solution":"Çarpım kuralı (fg)'=f'g+fg’ biçimindedir."},
-{"id":6,"difficulty":"medium","category":"Bölüm kuralı","question":"(f/g)' türevi hangisidir?","options":["(f'g-fg')/g²","f'/g'","f'g'","(f'+g')/g","f/g²"],"answer":0,"answerLetter":"A","solution":"Bölüm kuralı payda g² olacak şekilde uygulanır."},
-{"id":7,"difficulty":"medium","category":"Zincir kuralı","question":"(f(g(x)))' türevi hangisidir?","options":["f'(g(x))·g'(x)","f'(x)+g'(x)","f'(x)g(x)","f(x)g(x)","f'(g'(x))"],"answer":0,"answerLetter":"A","solution":"Bileşke fonksiyonun türevi zincir kuralıyla dış türev çarpı iç türevdir."},
-{"id":8,"difficulty":"medium","category":"Üstel türev","question":"(e^x)' kaçtır?","options":["e^x","xe^(x-1)","1/e^x","x e^x","0"],"answer":0,"answerLetter":"A","solution":"e^x fonksiyonu kendi türevine eşittir."},
-{"id":9,"difficulty":"medium","category":"Logaritma türevi","question":"(ln x)' kaçtır?","options":["1/x","ln x","x","e^x","0"],"answer":0,"answerLetter":"A","solution":"Doğal logaritmanın türevi 1/x’tir."},
-{"id":10,"difficulty":"medium","category":"Trigonometrik türev","question":"(sin x)' kaçtır?","options":["cos x","-cos x","sin x","-sin x","tan x"],"answer":0,"answerLetter":"A","solution":"Sinüsün türevi kosinüstür."},
-{"id":11,"difficulty":"medium","category":"Trigonometrik türev","question":"(cos x)' kaçtır?","options":["-sin x","sin x","cos x","-cos x","tan x"],"answer":0,"answerLetter":"A","solution":"Kosinüsün türevi -sinüstür."},
-{"id":12,"difficulty":"hard","category":"Türevde nokta","question":"f(x)=x³-2x fonksiyonunun x=1 noktasındaki türevi kaçtır?","options":["1","3","-1","0","5"],"answer":0,"answerLetter":"A","solution":"f'(x)=3x²−2; f'(1)=3−2=1."},
-{"id":13,"difficulty":"medium","category":"Teğet eğimi","question":"f(x)=x² eğrisinin x=2 noktasındaki teğet eğimi kaçtır?","options":["4","2","1","0","8"],"answer":0,"answerLetter":"A","solution":"f'(x)=2x olduğundan f'(2)=4’tür."},
-{"id":14,"difficulty":"hard","category":"Teğet denklemi","question":"f(x)=x² eğrisinin x=1 noktasındaki teğetinin eğimi kaçtır?","options":["2","1","0","3","-2"],"answer":0,"answerLetter":"A","solution":"f'(x)=2x; x=1 için eğim 2’dir."},
-{"id":15,"difficulty":"easy","category":"Kritik nokta","question":"Bir fonksiyonun kritik noktası için hangi koşul sağlanabilir?","options":["f'(x)=0 veya türevin tanımsız olması","f(x)=0 olması zorunluluğu","f'(x)=1 olması","Fonksiyonun sabit olması","Limitin sonsuz olması"],"answer":0,"answerLetter":"A","solution":"Kritik noktalar türevin sıfır veya tanımsız olduğu tanım kümesi noktalarıdır."},
-{"id":16,"difficulty":"medium","category":"Türev işareti","question":"Bir aralıkta f'(x)>0 ise fonksiyon için hangisi doğrudur?","options":["Artandır","Azalandır","Sabit olmak zorundadır","Kökü yoktur","Tanımsızdır"],"answer":0,"answerLetter":"A","solution":"Türev pozitifse fonksiyon o aralıkta artandır."},
-{"id":17,"difficulty":"medium","category":"Türev işareti","question":"Bir aralıkta f'(x)<0 ise fonksiyon için hangisi doğrudur?","options":["Azalandır","Artandır","Sabit olmak zorundadır","Maksimumdur","Kökü kesin vardır"],"answer":0,"answerLetter":"A","solution":"Türev negatifse fonksiyon o aralıkta azalır."},
-{"id":18,"difficulty":"hard","category":"Parametre","question":"f(x)=x²+ax+3 fonksiyonunun x=2’de yatay teğeti varsa a kaçtır?","options":["-4","4","-2","2","3"],"answer":0,"answerLetter":"A","solution":"f'(x)=2x+a; f'(2)=4+a=0 ⇒ a=-4."},
-{"id":19,"difficulty":"hard","category":"İkinci türev","question":"Bir fonksiyonun ikinci türevi ne hakkında bilgi verir?","options":["Konkavlık ve eğriliği hakkında","Yalnızca kökleri hakkında","Tanım kümesi hakkında","Sabit terimi hakkında","İlk değerini"],"answer":0,"answerLetter":"A","solution":"İkinci türevin işareti grafiğin konkavlığını belirler."},
-{"id":20,"difficulty":"hard","category":"Genel yorum","question":"Türevlenebilir bir fonksiyonun bir noktada yerel ekstremumu varsa ve nokta iç noktaysa genellikle hangi koşul sağlanır?","options":["f'(a)=0","f(a)=0","f'(a)=1","f''(a)=0 zorunlu","Limit yoktur"],"answer":0,"answerLetter":"A","solution":"Fermat teoremine göre iç noktadaki türevlenebilir yerel ekstremumda türev sıfırdır."
-}]}
+{
+  "id": "ayt-matematik-turev-test-1",
+  "title": "Türev Testi",
+  "lesson": "AYT Matematik",
+  "description": "Türev tanımı, temel türev kuralları ve türevin geometrik yorumu konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "easy",
+      "category": "Türev tanımı",
+      "question": "f(x) = x³ − 4x² + 5 olduğuna göre f'(2) kaçtır?",
+      "options": [
+        "−4",
+        "4",
+        "−3",
+        "−8",
+        "28"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "f'(x) = 3x² − 8x; 12 − 16 = −4."
+    },
+    {
+      "id": 2,
+      "difficulty": "easy",
+      "category": "Sabit türev",
+      "question": "f(x) = (2x − 1)·(x² + 3) olduğuna göre f'(1) kaçtır?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "f'(x) = 2(x² + 3) + (2x − 1)·2x; 8 + 2 = 10."
+    },
+    {
+      "id": 3,
+      "difficulty": "easy",
+      "category": "Kuvvet kuralı",
+      "question": "f(x) = (3x − 1)/(x + 1) olduğuna göre f'(1) kaçtır?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "[3(x + 1) − (3x − 1)]/(x + 1)² = 4/(x + 1)²; x = 1 için 1."
+    },
+    {
+      "id": 4,
+      "difficulty": "easy",
+      "category": "Polinom türevi",
+      "question": "f(x) = (x² − 3)⁴ olduğuna göre f'(2) kaçtır?",
+      "options": [
+        "3",
+        "4",
+        "8",
+        "12",
+        "16"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "f'(x) = 4(x² − 3)³·2x; 4·1·4 = 16."
+    },
+    {
+      "id": 5,
+      "difficulty": "medium",
+      "category": "Çarpım kuralı",
+      "question": "f(x) = x² + 3x olduğuna göre, h sıfıra yaklaşırken [f(2 + h) − f(2)]/h ifadesinin limiti kaçtır?",
+      "options": [
+        "4",
+        "5",
+        "7",
+        "10",
+        "14"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "İfade f'(2)'dir: 2·2 + 3 = 7."
+    },
+    {
+      "id": 6,
+      "difficulty": "medium",
+      "category": "Bölüm kuralı",
+      "question": "y = x² − 3x + 4 eğrisinin x = 3 noktasındaki teğetinin denklemi aşağıdakilerden hangisidir?",
+      "options": [
+        "y = 3x + 4",
+        "y = 3x − 9",
+        "y = 4x − 8",
+        "y = −3x + 13",
+        "y = 3x − 5"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Değme noktası (3, 4), eğim 2·3 − 3 = 3: y − 4 = 3(x − 3)."
+    },
+    {
+      "id": 7,
+      "difficulty": "medium",
+      "category": "Zincir kuralı",
+      "question": "y = x² − 4x eğrisine x = 3 noktasında çizilen normalin eğimi kaçtır?",
+      "options": [
+        "1/2",
+        "−1/2",
+        "2",
+        "−2",
+        "−1/3"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Teğetin eğimi 2·3 − 4 = 2'dir; normalin eğimi −1/2'dir."
+    },
+    {
+      "id": 8,
+      "difficulty": "medium",
+      "category": "Üstel türev",
+      "question": "f(x) = √(2x + 1) olduğuna göre f'(4) kaçtır?",
+      "options": [
+        "1/3",
+        "1/6",
+        "2/3",
+        "3",
+        "1/9"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "f'(x) = 1/√(2x + 1); x = 4 için 1/3."
+    },
+    {
+      "id": 9,
+      "difficulty": "medium",
+      "category": "Logaritma türevi",
+      "question": "Doğrusal bir yolda hareket eden bir cismin t. saniyedeki konumu x(t) = t³ − 6t² + 9t metredir.\nCismin t = 4 anındaki hızı saniyede kaç metredir?",
+      "options": [
+        "4",
+        "6",
+        "9",
+        "12",
+        "21"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "v(t) = 3t² − 12t + 9; 48 − 48 + 9 = 9."
+    },
+    {
+      "id": 10,
+      "difficulty": "medium",
+      "category": "Trigonometrik türev",
+      "question": "Bir f fonksiyonunun grafiğine x = 2 noktasında çizilen teğet (0, 1) ve (2, 5) noktalarından geçmektedir.\ng(x) = x·f(x) olduğuna göre g'(2) kaçtır?",
+      "options": [
+        "7",
+        "9",
+        "10",
+        "12",
+        "14"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Teğetin eğimi f'(2) = (5 − 1)/2 = 2, f(2) = 5'tir. g'(2) = f(2) + 2f'(2) = 5 + 4 = 9.",
+      "image": "gorseller/ayt/aytMatematik/turev-10.png",
+      "imageQuestion": "Şekilde d doğrusu, f fonksiyonunun grafiğine x = 2 noktasında teğettir. g(x) = x·f(x) olduğuna göre g'(2) kaçtır?"
+    },
+    {
+      "id": 11,
+      "difficulty": "medium",
+      "category": "Trigonometrik türev",
+      "question": "f(x) = |x − 3| + x² fonksiyonunun türevinin olmadığı x değeri kaçtır?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "6"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Mutlak değerin içini sıfır yapan x = 3'te sağdan ve soldan türevler 7 ve 5 olur; eşit değildir."
+    },
+    {
+      "id": 12,
+      "difficulty": "hard",
+      "category": "Türevde nokta",
+      "question": "f'(5) = 3 ve g(x) = f(x² + 1) olduğuna göre g'(2) kaçtır?",
+      "options": [
+        "3",
+        "6",
+        "12",
+        "15",
+        "20"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "g'(x) = f'(x² + 1)·2x; g'(2) = f'(5)·4 = 12."
+    },
+    {
+      "id": 13,
+      "difficulty": "medium",
+      "category": "Teğet eğimi",
+      "question": "f'(1) = 8 olduğuna göre, x, 1'e yaklaşırken [f(x) − f(1)]/(x² − 1) ifadesinin limiti kaçtır?",
+      "options": [
+        "2",
+        "4",
+        "8",
+        "12",
+        "16"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "İfade [f(x) − f(1)]/(x − 1)·1/(x + 1) biçiminde yazılır: 8·(1/2) = 4."
+    },
+    {
+      "id": 14,
+      "difficulty": "hard",
+      "category": "Teğet denklemi",
+      "question": "y = x² + ax + b eğrisinin x = 1 noktasındaki teğeti y = 5x − 2 doğrusudur.\nBuna göre a·b çarpımı kaçtır?",
+      "options": [
+        "3",
+        "−3",
+        "−2",
+        "2",
+        "−6"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Eğim 2 + a = 5, a = 3. Değme noktası (1, 3): 1 + 3 + b = 3, b = −1."
+    },
+    {
+      "id": 15,
+      "difficulty": "easy",
+      "category": "Kritik nokta",
+      "question": "f fonksiyonu x < 1 için x², x ≥ 1 için ax + b olarak tanımlanmıştır.\nf, x = 1'de türevli olduğuna göre a − b kaçtır?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Süreklilikten a + b = 1, türevden a = 2; b = −1. a − b = 3."
+    },
+    {
+      "id": 16,
+      "difficulty": "medium",
+      "category": "Türev işareti",
+      "question": "f(x) = 1/x olduğuna göre f'(2) kaçtır?",
+      "options": [
+        "1/4",
+        "−1/2",
+        "1/2",
+        "−4",
+        "−1/4"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "f'(x) = −1/x²; x = 2 için −1/4."
+    },
+    {
+      "id": 17,
+      "difficulty": "medium",
+      "category": "Türev işareti",
+      "question": "y = x² − 6x + 1 eğrisinin hangi apsisli noktasındaki teğeti y = 2x + 7 doğrusuna paraleldir?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "2x − 6 = 2 ise x = 4."
+    },
+    {
+      "id": 18,
+      "difficulty": "hard",
+      "category": "Parametre",
+      "question": "Bir f fonksiyonu için,\nI. f, x = a'da sürekli değilse bu noktada türevi yoktur.\nII. f, x = a'da sürekliyse bu noktada türevi vardır.\nIII. Grafiğin x = a'da sivri ucu varsa bu noktada türevi yoktur.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız III",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Türevlilik sürekliliği gerektirir, tersi doğru değildir: |x|, 0'da süreklidir ama türevsizdir."
+    },
+    {
+      "id": 19,
+      "difficulty": "hard",
+      "category": "İkinci türev",
+      "question": "Bir küpün ayrıtı büyürken hacminin ayrıta göre anlık değişim oranı ayrıt 5 cm iken kaçtır (cm³/cm)?",
+      "options": [
+        "14",
+        "15",
+        "25",
+        "50",
+        "75"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "V = a³ ise V' = 3a²; 3·25 = 75."
+    },
+    {
+      "id": 20,
+      "difficulty": "hard",
+      "category": "Genel yorum",
+      "question": "f(1) = 2, f'(1) = 3, g(1) = 4 ve g'(1) = −1 olduğuna göre (f/g)'(1) kaçtır?",
+      "options": [
+        "7/8",
+        "5/8",
+        "−3",
+        "3/4",
+        "7/4"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "[f'g − fg']/g² = (12 + 2)/16 = 7/8."
+    }
+  ]
+}

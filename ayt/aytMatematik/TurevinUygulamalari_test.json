@@ -1,22 +1,332 @@
-{"id":"ayt-matematik-turevin-uygulamalari-test-1","title":"Türevin Uygulamaları Testi","lesson":"AYT Matematik","description":"Ekstremum, artan-azalan aralıklar, konkavlık ve grafik analizi konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Artanlık","question":"Bir aralıkta f'(x)>0 ise f fonksiyonu nasıldır?","options":["Artandır","Azalandır","Sabit olmak zorundadır","Tanımsızdır","Kökü yoktur"],"answer":0,"answerLetter":"A","solution":"Türev pozitifse fonksiyon o aralıkta artar."},
-{"id":2,"difficulty":"easy","category":"Azalanlık","question":"Bir aralıkta f'(x)<0 ise f fonksiyonu nasıldır?","options":["Azalandır","Artandır","Sabit olmak zorundadır","Maksimumdur","Tanımsızdır"],"answer":0,"answerLetter":"A","solution":"Türev negatifse fonksiyon o aralıkta azalır."},
-{"id":3,"difficulty":"medium","category":"Kritik nokta","question":"f(x)=x²-4x+1 fonksiyonunun kritik noktası kaçtır?","options":["2","1","4","-2","0"],"answer":0,"answerLetter":"A","solution":"f'(x)=2x−4=0 ⇒ x=2."},
-{"id":4,"difficulty":"medium","category":"Minimum","question":"f(x)=x²-4x+1 fonksiyonunun minimum değeri kaçtır?","options":["-3","1","3","-4","0"],"answer":0,"answerLetter":"A","solution":"f(2)=4−8+1=-3; yukarı açılan parabolün minimumudur."},
-{"id":5,"difficulty":"medium","category":"Maksimum","question":"f(x)=-x²+6x-2 fonksiyonunun maksimum değeri kaçtır?","options":["7","-2","6","9","4"],"answer":0,"answerLetter":"A","solution":"Tepe noktası x=3’tür; f(3)=-9+18-2=7."},
-{"id":6,"difficulty":"hard","category":"Ekstremum testi","question":"f'(x) işareti +’dan -’ye dönüyorsa kritik noktada ne vardır?","options":["Yerel maksimum","Yerel minimum","Kök yoktur","Süreksizlik zorunlu","Sabitlik"],"answer":0,"answerLetter":"A","solution":"Fonksiyon artandan azalana geçtiği için yerel maksimum oluşur."},
-{"id":7,"difficulty":"hard","category":"Ekstremum testi","question":"f'(x) işareti -’den +’ya dönüyorsa kritik noktada ne vardır?","options":["Yerel minimum","Yerel maksimum","Sabit fonksiyon","Asimptot","Kök yoktur"],"answer":0,"answerLetter":"A","solution":"Fonksiyon azalandan artana geçtiği için yerel minimum oluşur."},
-{"id":8,"difficulty":"medium","category":"İkinci türev testi","question":"f'(a)=0 ve f''(a)>0 ise x=a noktası için hangisi doğrudur?","options":["Yerel minimumdur","Yerel maksimumdur","Ekstremum değildir","Süreksizdir","Asimptottur"],"answer":0,"answerLetter":"A","solution":"İkinci türev pozitifse grafik yukarı konkavdır ve minimum oluşur."},
-{"id":9,"difficulty":"medium","category":"İkinci türev testi","question":"f'(a)=0 ve f''(a)<0 ise x=a noktası için hangisi doğrudur?","options":["Yerel maksimumdur","Yerel minimumdur","Kök yoktur","Sabit noktadır","Türev tanımsızdır"],"answer":0,"answerLetter":"A","solution":"İkinci türev negatifse grafik aşağı konkavdır ve maksimum oluşur."},
-{"id":10,"difficulty":"hard","category":"Konkavlık","question":"Bir aralıkta f''(x)>0 ise grafik nasıl kavislidir?","options":["Yukarı konkav","Aşağı konkav","Doğrusaldır","Kırınıktır","Konkavlık yoktur"],"answer":0,"answerLetter":"A","solution":"İkinci türevin pozitif olması yukarı konkavlığı gösterir."},
-{"id":11,"difficulty":"hard","category":"Konkavlık","question":"Bir aralıkta f''(x)<0 ise grafik nasıl kavislidir?","options":["Aşağı konkav","Yukarı konkav","Sabit","Dikey doğru","Konkavlık yoktur"],"answer":0,"answerLetter":"A","solution":"İkinci türevin negatif olması aşağı konkavlığı gösterir."},
-{"id":12,"difficulty":"medium","category":"Büküm noktası","question":"Büküm noktasında genellikle hangi değişim gerçekleşir?","options":["Konkavlık yönü değişir","Fonksiyon kesin sıfır olur","Birinci türev yok olur","Tanım kümesi değişir","Kökler eşit olur"],"answer":0,"answerLetter":"A","solution":"Büküm noktası, grafiğin konkavlığının değiştiği noktadır."},
-{"id":13,"difficulty":"medium","category":"Teğet yataylığı","question":"Grafiğin yatay teğete sahip olduğu noktada hangi koşul sağlanır?","options":["f'(x)=0","f(x)=0","f''(x)=1","f'(x)=1","x=0"],"answer":0,"answerLetter":"A","solution":"Yatay doğrunun eğimi sıfır olduğundan türev sıfırdır."},
-{"id":14,"difficulty":"hard","category":"Optimizasyon","question":"Bir dikdörtgenin sabit çevre altında alanının maksimum olması için hangi şekil oluşur?","options":["Kare","Çok uzun dikdörtgen","Çok dar dikdörtgen","Üçgen","Çember"],"answer":0,"answerLetter":"A","solution":"Sabit çevrede alanı maksimum yapan dikdörtgen karedir."},
-{"id":15,"difficulty":"medium","category":"Ortalama değişim","question":"f fonksiyonunun [a,b] aralığındaki ortalama değişim hızı nedir?","options":["(f(b)-f(a))/(b-a)","f(b)-f(a)","f(a)+f(b)","f'(a)f'(b)","(b-a)/(f(b)-f(a))"],"answer":0,"answerLetter":"A","solution":"Sekant doğrusunun eğimi ortalama değişim hızıdır."},
-{"id":16,"difficulty":"hard","category":"Ortalama değer teoremi","question":"Ortalama Değer Teoremi hangi sonucu garanti eder?","options":["Bir iç noktada türevin sekant eğimine eşit olması","Her noktada türevin sıfır olması","Fonksiyonun sabit olması","Kök bulunması","Maksimumun varlığı"],"answer":0,"answerLetter":"A","solution" :"Uygun koşullarda f'(c)=(f(b)-f(a))/(b-a) olacak en az bir c vardır."},
-{"id":17,"difficulty":"medium","category":"Grafik analizi","question":"Bir fonksiyonun grafiği önce artıp sonra azalıyorsa geçiş noktasında ne bulunur?","options":["Yerel maksimum","Yerel minimum","Büküm noktası zorunlu","Dikey asimptot","Kök zorunlu"],"answer":0,"answerLetter":"A","solution":"Artıştan azalışa geçiş yerel maksimumu gösterir."},
-{"id":18,"difficulty":"hard","category":"Parametre","question":"f(x)=x³-3x²+mx fonksiyonunun x=1’de kritik olması için m kaçtır?","options":["3","-3","1","0","6"],"answer":0,"answerLetter":"A","solution":"f'(x)=3x²−6x+m; f'(1)=3−6+m=0 ⇒ m=3."},
-{"id":19,"difficulty":"medium","category":"Grafik eğimi","question":"Bir noktada türevin değeri büyük pozitifse grafik için hangisi söylenebilir?","options":["Grafik o noktada daha dik ve artan eğimlidir","Grafik kesin yataydır","Fonksiyon azalandır","Grafik maksimumdadır","Fonksiyon tanımsızdır"],"answer":0,"answerLetter":"A","solution":"Pozitif ve büyük türev, o noktadaki artış eğiminin büyük olduğunu gösterir."},
-{"id":20,"difficulty":"hard","category":"Genel uygulama","question":"Türev kullanılarak aşağıdakilerden hangisi incelenebilir?","options":["Ekstremumlar, monotonluk ve grafik eğriliği","Yalnızca sabit terim","Sadece tanım kümesi","Karmaşık sayıların eşleniği","Matriks determinantı zorunlu olarak"],"answer":0,"answerLetter":"A","solution":"Birinci ve ikinci türev grafik davranışı, ekstremum ve konkavlık hakkında bilgi verir."
-}]}
+{
+  "id": "ayt-matematik-turevin-uygulamalari-test-1",
+  "title": "Türevin Uygulamaları Testi",
+  "lesson": "AYT Matematik",
+  "description": "Ekstremum, artan-azalan aralıklar, konkavlık ve grafik analizi konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "easy",
+      "category": "Artanlık",
+      "question": "f(x) = x³ − 12x fonksiyonunun azalan olduğu en geniş açık aralık aşağıdakilerden hangisidir?",
+      "options": [
+        "(−∞, −2)",
+        "(2, ∞)",
+        "(−4, 4)",
+        "(0, 2)",
+        "(−2, 2)"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "f'(x) = 3x² − 12 < 0 ise −2 < x < 2."
+    },
+    {
+      "id": 2,
+      "difficulty": "easy",
+      "category": "Azalanlık",
+      "question": "f(x) = x³ − 3x² − 9x + 5 fonksiyonunun yerel maksimum değeri kaçtır?",
+      "options": [
+        "1",
+        "3",
+        "5",
+        "7",
+        "10"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "f'(x) = 3(x − 3)(x + 1). Türev x = −1'de artıdan eksiye geçer: f(−1) = −1 − 3 + 9 + 5 = 10."
+    },
+    {
+      "id": 3,
+      "difficulty": "medium",
+      "category": "Kritik nokta",
+      "question": "Bir f fonksiyonunun türevi olan f' fonksiyonunun grafiği, kolları yukarı doğru ve x eksenini −1 ve 3 apsisli noktalarda kesen bir paraboldür.\nBuna göre f fonksiyonunun yerel minimum noktasının apsisi kaçtır?",
+      "options": [
+        "−1",
+        "3",
+        "0",
+        "1",
+        "2"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "f', x = 3'te eksiden artıya geçer; f bu noktada azalanlıktan artanlığa geçer. x = −1'de ise yerel maksimum vardır.",
+      "image": "gorseller/ayt/aytMatematik/tuyg-03.png",
+      "imageQuestion": "Şekilde f fonksiyonunun türevi olan f' fonksiyonunun grafiği verilmiştir. f'nin yerel minimum noktasının apsisi kaçtır?"
+    },
+    {
+      "id": 4,
+      "difficulty": "medium",
+      "category": "Minimum",
+      "question": "Toplamı 12 olan x ve y pozitif sayıları için x²·y çarpımı en çok kaç olabilir?",
+      "options": [
+        "99",
+        "128",
+        "216",
+        "243",
+        "256"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "g(x) = x²(12 − x), g'(x) = 24x − 3x² = 0 ise x = 8, y = 4: 64·4 = 256."
+    },
+    {
+      "id": 5,
+      "difficulty": "medium",
+      "category": "Maksimum",
+      "question": "Kenarı 12 cm olan kare biçimindeki bir kartonun köşelerinden kenarı x cm olan kareler kesilip kalan kısım katlanarak üstü açık bir kutu yapılıyor.\nKutunun hacminin en büyük olması için x kaç olmalıdır?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "V = x(12 − 2x)², V' = (12 − 2x)(12 − 6x) = 0; x = 2 (x = 6 hacmi sıfır yapar)."
+    },
+    {
+      "id": 6,
+      "difficulty": "hard",
+      "category": "Ekstremum testi",
+      "question": "Bir dikdörtgenin iki köşesi x ekseninde, diğer iki köşesi y = 12 − x² parabolünün x ekseni üstünde kalan kısmındadır.\nBu dikdörtgenin alanı en çok kaç birimkaredir?",
+      "options": [
+        "16",
+        "24",
+        "32",
+        "36",
+        "48"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "A(x) = 2x(12 − x²), A' = 24 − 6x² = 0 ise x = 2: 4·8 = 32."
+    },
+    {
+      "id": 7,
+      "difficulty": "hard",
+      "category": "Ekstremum testi",
+      "question": "f(x) = x³ + ax² + bx fonksiyonunun x = 1 ve x = 3'te yerel ekstremumları olduğuna göre a + b toplamı kaçtır?",
+      "options": [
+        "3",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "f'(x) = 3(x − 1)(x − 3) = 3x² − 12x + 9 olduğundan 2a = −12, b = 9; a + b = 3."
+    },
+    {
+      "id": 8,
+      "difficulty": "medium",
+      "category": "İkinci türev testi",
+      "question": "f(x) = x³ + mx² + 12x fonksiyonu bütün gerçel sayılarda artan olduğuna göre m'nin alabileceği kaç farklı tam sayı değeri vardır?",
+      "options": [
+        "7",
+        "11",
+        "12",
+        "13",
+        "15"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "f'(x) = 3x² + 2mx + 12 ≥ 0 için 4m² − 144 ≤ 0, −6 ≤ m ≤ 6. (m = ±6'da türev yalnız bir noktada sıfır olur, f yine artandır.)"
+    },
+    {
+      "id": 9,
+      "difficulty": "medium",
+      "category": "İkinci türev testi",
+      "question": "[0, 3] aralığında tanımlı f(x) = x³ − 3x + 2 fonksiyonunun en büyük ve en küçük değerlerinin toplamı kaçtır?",
+      "options": [
+        "2",
+        "18",
+        "20",
+        "22",
+        "24"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "f'(x) = 0 ise x = 1. f(0) = 2, f(1) = 0, f(3) = 20: toplam 20."
+    },
+    {
+      "id": 10,
+      "difficulty": "hard",
+      "category": "Konkavlık",
+      "question": "x > 0 olmak üzere, x + 16/x ifadesinin alabileceği en küçük değer kaçtır?",
+      "options": [
+        "8",
+        "10",
+        "16",
+        "18",
+        "20"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "1 − 16/x² = 0 ise x = 4: 4 + 4 = 8."
+    },
+    {
+      "id": 11,
+      "difficulty": "hard",
+      "category": "Konkavlık",
+      "question": "Bir fabrikanın x bin adet üretimden kârı K(x) = −x³ + 9x² + 48x (bin TL) ile modellenmektedir (x > 0).\nKârın en fazla olması için kaç bin adet üretim yapılmalıdır?",
+      "options": [
+        "6",
+        "8",
+        "9",
+        "12",
+        "14"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "K'(x) = −3(x² − 6x − 16) = −3(x − 8)(x + 2) = 0; x = 8."
+    },
+    {
+      "id": 12,
+      "difficulty": "medium",
+      "category": "Büküm noktası",
+      "question": "f fonksiyonunun türevi f'(x) = (x − 2)²·(x + 1) olduğuna göre,\nI. x = 2'de f'nin yerel ekstremumu vardır.\nII. x = −1'de f'nin yerel minimumu vardır.\nIII. f, (−1, ∞) aralığında artandır.\nyargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "II ve III"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "x = 2 çift katlı kök olduğundan türev işaret değiştirmez. x = −1'de türev eksiden artıya geçer."
+    },
+    {
+      "id": 13,
+      "difficulty": "medium",
+      "category": "Teğet yataylığı",
+      "question": "y = √x eğrisi üzerinde, A(9/2, 0) noktasına en yakın noktanın apsisi kaçtır?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Uzaklığın karesi (x − 9/2)² + x'tir; 2x − 9 + 1 = 0 ise x = 4."
+    },
+    {
+      "id": 14,
+      "difficulty": "hard",
+      "category": "Optimizasyon",
+      "question": "Bir kenarı duvar olan dikdörtgen biçimindeki 72 m²'lik bir alanın diğer üç kenarı çitle çevrilecektir.\nEn az kaç metre çit gerekir?",
+      "options": [
+        "24",
+        "28",
+        "36",
+        "40",
+        "44"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Duvara dik kenar y ise uzunluk 72/y + 2y'dir. −72/y² + 2 = 0, y = 6: 12 + 12 = 24."
+    },
+    {
+      "id": 15,
+      "difficulty": "medium",
+      "category": "Ortalama değişim",
+      "question": "x > 0 olmak üzere, f(x) = x² + a/x fonksiyonunun x = 2'de yerel minimumu olduğuna göre a kaçtır?",
+      "options": [
+        "4",
+        "8",
+        "12",
+        "16",
+        "32"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "f'(x) = 2x − a/x²; 4 − a/4 = 0, a = 16."
+    },
+    {
+      "id": 16,
+      "difficulty": "hard",
+      "category": "Ortalama değer teoremi",
+      "question": "Bir hareketlinin t. saniyedeki konumu x(t) = t³ − 9t² + 24t metredir (t ≥ 0).\nHareketlinin hızının sıfır olduğu iki an arasında kaç saniye vardır?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "v(t) = 3(t − 2)(t − 4) = 0 ise t = 2 ve t = 4; fark 2 saniye."
+    },
+    {
+      "id": 17,
+      "difficulty": "medium",
+      "category": "Grafik analizi",
+      "question": "f(x) = x⁴ − 2x² fonksiyonunun kaç tane yerel ekstremum noktası vardır?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "f'(x) = 4x(x − 1)(x + 1); −1, 0 ve 1 tek katlı köklerdir, türev her birinde işaret değiştirir."
+    },
+    {
+      "id": 18,
+      "difficulty": "hard",
+      "category": "Parametre",
+      "question": "f(x) = 2x³ − 3x² + k fonksiyonunun yerel maksimum değeri 7 olduğuna göre yerel minimum değeri kaçtır?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "f'(x) = 6x(x − 1). Yerel maksimum f(0) = k = 7, yerel minimum f(1) = 2 − 3 + 7 = 6."
+    },
+    {
+      "id": 19,
+      "difficulty": "medium",
+      "category": "Grafik eğimi",
+      "question": "y = x³ − 6x² eğrisine çizilen teğetlerden eğimi en küçük olanın eğimi kaçtır?",
+      "options": [
+        "−12",
+        "−6",
+        "0",
+        "−9",
+        "−24"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "y' = 3x² − 12x ifadesi x = 2'de en küçük değerini alır: 12 − 24 = −12."
+    },
+    {
+      "id": 20,
+      "difficulty": "hard",
+      "category": "Genel uygulama",
+      "question": "f(x) = |x² − 4| fonksiyonunun kaç tane yerel ekstremum noktası vardır?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "x = 0'da yerel maksimum (4), x = ±2'de yerel minimum (0) vardır. ±2'de türev yoktur ama fonksiyon azalanlıktan artanlığa geçer."
+    }
+  ]
+}

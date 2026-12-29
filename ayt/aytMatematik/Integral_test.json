@@ -1,22 +1,336 @@
-{"id":"ayt-matematik-integral-test-1","title":"İntegral Testi","lesson":"AYT Matematik","description":"Belirsiz integral, belirli integral, temel integral kuralları ve alan uygulamaları konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"İntegral tanımı","question":"İntegral, türev açısından neyi ifade eder?","options":["Türevin ters işlemini","Fonksiyonun kökünü","Grafiğin eğimini her zaman","Sabit terimi","Limitin tersini her zaman"],"answer":0,"answerLetter":"A","solution":"Belirsiz integral, türevi verilen fonksiyonu bulma işlemidir."},
-{"id":2,"difficulty":"easy","category":"Sabit integral","question":"∫0 dx kaçtır?","options":["C","0","1","x","∞"],"answer":0,"answerLetter":"A","solution":"Sıfır fonksiyonunun belirsiz integrali sabit C’dir."},
-{"id":3,"difficulty":"easy","category":"Kuvvet integrali","question":"∫x^n dx, n≠-1 için hangisidir?","options":["x^(n+1)/(n+1)+C","nx^(n-1)+C","x^n/n+C","ln x+C","(n+1)x^n+C"],"answer":0,"answerLetter":"A","solution":"Kuvvet integrali ∫x^n dx=x^(n+1)/(n+1)+C’dir."},
-{"id":4,"difficulty":"medium","category":"Polinom integrali","question":"∫(3x²-4x)dx işleminin sonucu nedir?","options":["x³-2x²+C","6x-4+C","x³-4x²+C","3x³-2x²+C","x³-2x+C"],"answer":0,"answerLetter":"A","solution":"Terim terim integral alınır: x³−2x²+C."},
-{"id":5,"difficulty":"easy","category":"Belirsiz integral","question":"Belirsiz integral sonucuna neden +C eklenir?","options":["Türevi sıfır olan sabitlerin tamamını göstermek için","İntegrali sıfırlamak için","Alanı negatif yapmak için","Kök eklemek için","Limit almak için"],"answer":0,"answerLetter":"A","solution":"Her sabitin türevi sıfır olduğundan genel ilkel fonksiyon +C ile yazılır."},
-{"id":6,"difficulty":"medium","category":"Üstel integral","question":"∫e^x dx kaçtır?","options":["e^x+C","xe^x+C","ln x+C","e^(x+1)+C","0"],"answer":0,"answerLetter":"A","solution":"e^x’in türevi yine e^x olduğundan integrali e^x+C’dir."},
-{"id":7,"difficulty":"medium","category":"Logaritmik integral","question":"∫1/x dx, x>0 için hangisidir?","options":["ln x+C","1/x²+C","x+C","e^x+C","x ln x+C"],"answer":0,"answerLetter":"A","solution":"1/x’in integrali ln x+C’dir."},
-{"id":8,"difficulty":"medium","category":"Trigonometrik integral","question":"∫cos x dx kaçtır?","options":["sin x+C","-sin x+C","cos x+C","tan x+C","-cos x+C"],"answer":0,"answerLetter":"A","solution":"Sinüsün türevi kosinüs olduğundan integral sin x+C’dir."},
-{"id":9,"difficulty":"medium","category":"Trigonometrik integral","question":"∫sin x dx kaçtır?","options":["-cos x+C","cos x+C","sin x+C","tan x+C","-sin x+C"],"answer":0,"answerLetter":"A","solution":"(-cos x)’in türevi sin x olduğundan sonuç -cos x+C’dir."},
-{"id":10,"difficulty":"medium","category":"Belirli integral","question":"∫_a^b f(x)dx ifadesinde a ve b neyi belirtir?","options":["İntegral sınırlarını","Fonksiyon katsayılarını","Kökleri","Türev derecesini","Sabit terimi"],"answer":0,"answerLetter":"A","solution":"a alt, b üst sınırdır ve integralin alındığı aralığı belirtir."},
-{"id":11,"difficulty":"easy","category":"Temel Teorem","question":"∫_a^b f(x)dx, F'(x)=f(x) ise nasıl hesaplanır?","options":["F(b)-F(a)","F(a)+F(b)","f(b)-f(a)","F(a)/F(b)","0 her zaman"],"answer":0,"answerLetter":"A","solution":"Newton-Leibniz teoremine göre belirli integral F(b)−F(a)’dır."},
-{"id":12,"difficulty":"medium","category":"Belirli integral hesabı","question":"∫_0^2 x dx kaçtır?","options":["2","1","4","0","3"],"answer":0,"answerLetter":"A","solution":"[x²/2]_0^2=2 olur."},
-{"id":13,"difficulty":"medium","category":"Alan","question":"f(x)≥0 ise ∫_a^b f(x)dx geometrik olarak neyi verir?","options":["Grafik ile x ekseni arasındaki alanı","Grafiğin eğimini","Köklerin toplamını","Teğet uzunluğunu","Çevreyi"],"answer":0,"answerLetter":"A","solution":"Fonksiyon negatif değilse belirli integral eğri altındaki alanı verir."},
-{"id":14,"difficulty":"hard","category":"Alan işareti","question":"Fonksiyon x ekseninin altında ise belirli integralin değeri için hangisi doğrudur?","options":["Negatiftir","Pozitiftir","Sıfırdır her zaman","Tanımsızdır","Maksimumdur"],"answer":0,"answerLetter":"A","solution":"Belirli integral işaretli alan verdiğinden x ekseni altında negatif değer alır."},
-{"id":15,"difficulty":"medium","category":"İntegral özellikleri","question":"∫_a^b f(x)dx ile ∫_b^a f(x)dx arasındaki ilişki nedir?","options":["Birbirlerinin negatifidir","Eşittir","Çarpımları 1’dir","İkisi de pozitiftir","İkisi de sıfırdır"],"answer":0,"answerLetter":"A","solution":"Sınırlar yer değiştirirse integralin işareti değişir."},
-{"id":16,"difficulty":"hard","category":"Simetri","question":"Tek fonksiyonun [-a,a] aralığındaki integrali kaçtır?","options":["0","2∫_0^a f(x)dx","∫_0^a f(x)dx","a","Sonsuz"],"answer":0,"answerLetter":"A","solution":"Tek fonksiyonun simetrik aralıktaki integrali sıfırdır."},
-{"id":17,"difficulty":"hard","category":"Simetri","question":"Çift fonksiyon için ∫_-a^a f(x)dx hangi ifadeye eşittir?","options":["2∫_0^a f(x)dx","0","∫_0^a f(x)dx/2","a²","f(a)"],"answer":0,"answerLetter":"A","solution":"Çift fonksiyonun iki yarıdaki alanları eşit olduğundan integral iki katıdır."},
-{"id":18,"difficulty":"medium","category":"Değişken dönüşümü","question":"∫f(ax+b)dx işleminde u=ax+b seçilirse dx ne olur?","options":["du/a","a du","du+b","dx/a","a+b"],"answer":0,"answerLetter":"A","solution":"u=ax+b ⇒ du=a dx ⇒ dx=du/a."},
-{"id":19,"difficulty":"hard","category":"Alan hesabı","question":"y=x ve y=x² eğrileri arasındaki 0≤x≤1 alanı hangi integral ile bulunur?","options":["∫_0^1(x-x²)dx","∫_0^1(x²-x)dx","∫_0^1(x+x²)dx","∫_0^1 x dx","∫_0^1 x²dx"],"answer":0,"answerLetter":"A","solution":"[0,1] aralığında x, x²’nin üstünde olduğundan üst-alt farkı x−x²’dir."},
-{"id":20,"difficulty":"hard","category":"Genel uygulama","question":"Bir fonksiyonun türevi biliniyorsa fonksiyonun kendisini bulmak için hangi işlem yapılır?","options":["İntegrali alınır","Karesi alınır","Limitte sıfırlanır","Kökü alınır","Logaritması alınır"],"answer":0,"answerLetter":"A","solution":"Türev alma işleminin tersi integral alma işlemidir."
-}]}
+{
+  "id": "ayt-matematik-integral-test-1",
+  "title": "İntegral Testi",
+  "lesson": "AYT Matematik",
+  "description": "Belirsiz integral, belirli integral, temel integral kuralları ve alan uygulamaları konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "easy",
+      "category": "İntegral tanımı",
+      "question": "∫(3x² − 4x + 1) dx integrali aşağıdakilerden hangisine eşittir?",
+      "options": [
+        "x³ − 2x² + x + c",
+        "3x³ − 4x² + x + c",
+        "6x − 4 + c",
+        "x³ − 4x² + x + c",
+        "x³ − 2x² + c"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Her terimin üssü bir artırılıp yeni üsse bölünür."
+    },
+    {
+      "id": 2,
+      "difficulty": "easy",
+      "category": "Sabit integral",
+      "question": "∫₁³ (2x + 1) dx integralinin değeri kaçtır?",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "x² + x ifadesinde 12 − 2 = 10."
+    },
+    {
+      "id": 3,
+      "difficulty": "easy",
+      "category": "Kuvvet integrali",
+      "question": "f'(x) = 6x − 2 ve f(1) = 4 olduğuna göre f(2) kaçtır?",
+      "options": [
+        "7",
+        "8",
+        "10",
+        "11",
+        "12"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "f(x) = 3x² − 2x + c; 1 + c = 4, c = 3. f(2) = 12 − 4 + 3 = 11."
+    },
+    {
+      "id": 4,
+      "difficulty": "medium",
+      "category": "Polinom integrali",
+      "question": "∫₀¹ 2x(x² + 1)³ dx integralinin değeri kaçtır?",
+      "options": [
+        "7/4",
+        "4",
+        "15/2",
+        "17/4",
+        "15/4"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "u = x² + 1 dönüşümüyle ∫₁² u³ du = (16 − 1)/4 = 15/4."
+    },
+    {
+      "id": 5,
+      "difficulty": "easy",
+      "category": "Belirsiz integral",
+      "question": "y = 4 − x² parabolü ile x ekseni arasında kalan bölgenin alanı kaç birimkaredir?",
+      "options": [
+        "32/3",
+        "16/3",
+        "8",
+        "16",
+        "64/3"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "∫₋₂² (4 − x²) dx = 16 − 16/3 = 32/3.",
+      "image": "gorseller/ayt/aytMatematik/integral-05.png",
+      "imageQuestion": "Şekilde y = 4 − x² parabolü verilmiştir. Taralı bölgenin alanı kaç birimkaredir?"
+    },
+    {
+      "id": 6,
+      "difficulty": "medium",
+      "category": "Üstel integral",
+      "question": "y = x² parabolü ile y = 2x doğrusu arasında kalan bölgenin alanı kaç birimkaredir?",
+      "options": [
+        "2/3",
+        "1",
+        "8/3",
+        "4/3",
+        "2"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "Kesişim apsisleri 0 ve 2'dir. ∫₀² (2x − x²) dx = 4 − 8/3 = 4/3."
+    },
+    {
+      "id": 7,
+      "difficulty": "medium",
+      "category": "Logaritmik integral",
+      "question": "f fonksiyonunun grafiği ile x ekseni arasında, [0, 2] aralığında eksenin üstünde 7 birimkarelik, [2, 5] aralığında eksenin altında 3 birimkarelik bölge oluşmaktadır.\nBuna göre ∫₀⁵ f(x) dx integralinin değeri kaçtır?",
+      "options": [
+        "3",
+        "4",
+        "7",
+        "8",
+        "10"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Eksenin altındaki alan integrale eksi işaretle katılır: 7 − 3 = 4.",
+      "image": "gorseller/ayt/aytMatematik/integral-07.png",
+      "imageQuestion": "Şekilde taralı A ve B bölgelerinin alanları sırasıyla 7 ve 3 birimkaredir. ∫₀⁵ f(x) dx integralinin değeri kaçtır?"
+    },
+    {
+      "id": 8,
+      "difficulty": "medium",
+      "category": "Trigonometrik integral",
+      "question": "∫₁⁵ f(x) dx = 12 ve ∫₃⁵ f(x) dx = 5 olduğuna göre ∫₁³ f(x) dx kaçtır?",
+      "options": [
+        "5",
+        "7",
+        "8",
+        "12",
+        "17"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Aralık parçalanır: 12 = ∫₁³ f(x) dx + 5, sonuç 7."
+    },
+    {
+      "id": 9,
+      "difficulty": "medium",
+      "category": "Trigonometrik integral",
+      "question": "∫₀³ |x − 1| dx integralinin değeri kaçtır?",
+      "options": [
+        "3/2",
+        "2",
+        "3",
+        "1/2",
+        "5/2"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "İki üçgenin alanı: 1·1/2 + 2·2/2 = 5/2."
+    },
+    {
+      "id": 10,
+      "difficulty": "medium",
+      "category": "Belirli integral",
+      "question": "∫₋₂² (x³ + 3x²) dx integralinin değeri kaçtır?",
+      "options": [
+        "0",
+        "8",
+        "12",
+        "16",
+        "24"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "x³ tek fonksiyon olduğundan integrali 0'dır; 3x²'nin integrali 8 − (−8) = 16."
+    },
+    {
+      "id": 11,
+      "difficulty": "easy",
+      "category": "Temel Teorem",
+      "question": "Doğrusal bir yolda hareket eden bir aracın hızı v(t) = 3t² + 2t (m/s) olarak veriliyor.\nAraç ilk 3 saniyede kaç metre yol alır?",
+      "options": [
+        "27",
+        "30",
+        "33",
+        "36",
+        "45"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "∫₀³ (3t² + 2t) dt = 27 + 9 = 36."
+    },
+    {
+      "id": 12,
+      "difficulty": "medium",
+      "category": "Belirli integral hesabı",
+      "question": "∫₀⁴ √x dx integralinin değeri kaçtır?",
+      "options": [
+        "8/3",
+        "4",
+        "8",
+        "32/3",
+        "16/3"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "(2/3)·x^(3/2) ifadesinde (2/3)·8 = 16/3."
+    },
+    {
+      "id": 13,
+      "difficulty": "medium",
+      "category": "Alan",
+      "question": "∫₀⁴ f(x) dx = 10 olduğuna göre ∫₀² f(2x) dx kaçtır?",
+      "options": [
+        "2",
+        "5",
+        "10",
+        "15",
+        "20"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "u = 2x, dx = du/2: (1/2)·∫₀⁴ f(u) du = 5."
+    },
+    {
+      "id": 14,
+      "difficulty": "hard",
+      "category": "Alan işareti",
+      "question": "a > 0 olmak üzere, ∫₀ᵃ (2x − 1) dx = 6 olduğuna göre a kaçtır?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "a² − a = 6 ise (a − 3)(a + 2) = 0; a = 3."
+    },
+    {
+      "id": 15,
+      "difficulty": "medium",
+      "category": "İntegral özellikleri",
+      "question": "f fonksiyonu x < 1 için 2x, x ≥ 1 için 3 olarak tanımlanmıştır.\n∫₀³ f(x) dx integralinin değeri kaçtır?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "∫₀¹ 2x dx + ∫₁³ 3 dx = 1 + 6 = 7."
+    },
+    {
+      "id": 16,
+      "difficulty": "hard",
+      "category": "Simetri",
+      "question": "f fonksiyonunun grafiği (0, 0), (2, 4) ve (6, 0) noktalarını sırayla birleştiren doğru parçalarından oluşmaktadır.\nBuna göre ∫₀⁶ f(x) dx integralinin değeri kaçtır?",
+      "options": [
+        "12",
+        "16",
+        "24",
+        "27",
+        "30"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "İntegral, tabanı 6 ve yüksekliği 4 olan üçgenin alanıdır: 6·4/2 = 12.",
+      "image": "gorseller/ayt/aytMatematik/integral-16.png",
+      "imageQuestion": "Şekilde f fonksiyonunun grafiği verilmiştir. ∫₀⁶ f(x) dx integralinin değeri kaçtır?"
+    },
+    {
+      "id": 17,
+      "difficulty": "hard",
+      "category": "Simetri",
+      "question": "f(1) = 2 ve f(3) = 9 olduğuna göre ∫₁³ f'(x) dx integralinin değeri kaçtır?",
+      "options": [
+        "2",
+        "7",
+        "9",
+        "11",
+        "18"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Türevin integrali fonksiyonun değerleri farkıdır: f(3) − f(1) = 7."
+    },
+    {
+      "id": 18,
+      "difficulty": "medium",
+      "category": "Değişken dönüşümü",
+      "question": "∫₁² (x² + 1)/x² dx integralinin değeri kaçtır?",
+      "options": [
+        "3/2",
+        "1/2",
+        "2",
+        "5/2",
+        "1"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "(1 + x⁻²)'nin ters türevi x − 1/x'tir: (2 − 1/2) − (1 − 1) = 3/2."
+    },
+    {
+      "id": 19,
+      "difficulty": "hard",
+      "category": "Alan hesabı",
+      "question": "y = √x eğrisi ile y = x doğrusu arasında kalan bölgenin alanı kaç birimkaredir?",
+      "options": [
+        "1/3",
+        "1/2",
+        "1/4",
+        "2/3",
+        "1/6"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Kesişim apsisleri 0 ve 1'dir. ∫₀¹ (√x − x) dx = 2/3 − 1/2 = 1/6."
+    },
+    {
+      "id": 20,
+      "difficulty": "hard",
+      "category": "Genel uygulama",
+      "question": "Bir musluktan t. dakikada akan suyun hızı v(t) = 20 − 2t (litre/dakika) olarak azalmakta ve sıfır olunca musluk kapanmaktadır.\nMusluktan toplam kaç litre su akar?",
+      "options": [
+        "50",
+        "80",
+        "100",
+        "120",
+        "200"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Hız t = 10'da sıfır olur: ∫₀¹⁰ (20 − 2t) dt = 200 − 100 = 100."
+    }
+  ]
+}

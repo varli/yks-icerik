@@ -1,22 +1,330 @@
-{"id":"ayt-matematik-karmasik-sayilar-test-1","title":"Karmaşık Sayılar Testi","lesson":"AYT Matematik","description":"Karmaşık sayıların temel işlemleri, eşlenik, modül ve düzlem gösterimi konusunda 20 özgün AYT sorusu.","questionCount":20,"version":1,"questions":[
-{"id":1,"difficulty":"easy","category":"Sanal birim","question":"Karmaşık sayılarda i² kaçtır?","options":["-1","0","1","i","-i"],"answer":0,"answerLetter":"A","solution":"Sanal birim i’nin karesi -1 olarak tanımlanır."},
-{"id":2,"difficulty":"easy","category":"Karmaşık sayı biçimi","question":"Bir karmaşık sayı genel olarak hangi biçimde yazılır?","options":["a+bi","a/b","ab+i","a²+b²","a-i/b"],"answer":0,"answerLetter":"A","solution":"Karmaşık sayı z=a+bi biçimindedir; a ve b gerçel sayılardır."},
-{"id":3,"difficulty":"easy","category":"Gerçel kısım","question":"z=4-3i karmaşık sayısının gerçel kısmı kaçtır?","options":["4","-3","3","-4","i"],"answer":0,"answerLetter":"A","solution":"a+bi biçiminde gerçel kısım a olduğundan 4’tür."},
-{"id":4,"difficulty":"easy","category":"Sanal kısım","question":"z=4-3i karmaşık sayısının sanal kısmı kaçtır?","options":["-3","4","3","-4","i"],"answer":0,"answerLetter":"A","solution":"Sanal kısım bi’nin katsayısıdır; burada -3’tür."},
-{"id":5,"difficulty":"medium","category":"Kuvvetler","question":"i³ kaçtır?","options":["-i","i","1","-1","0"],"answer":0,"answerLetter":"A","solution":"i³=i²·i=-1·i=-i."},
-{"id":6,"difficulty":"medium","category":"Kuvvetler","question":"i⁴ kaçtır?","options":["1","-1","i","-i","0"],"answer":0,"answerLetter":"A","solution":"i⁴=(i²)²=(-1)²=1."},
-{"id":7,"difficulty":"medium","category":"Toplama","question":"(3+2i)+(1-5i) işleminin sonucu nedir?","options":["4-3i","2+7i","4+7i","3-5i","2-3i"],"answer":0,"answerLetter":"A","solution":"Gerçel ve sanal kısımlar ayrı toplanır: 4-3i."},
-{"id":8,"difficulty":"medium","category":"Çarpma","question":"(2+i)(3-i) işleminin sonucu nedir?","options":["7+i","5+i","6-i","7-i","5-i"],"answer":0,"answerLetter":"A","solution":"6-2i+3i-i²=7+i."},
-{"id":9,"difficulty":"medium","category":"Eşlenik","question":"z=3-4i sayısının eşleniği hangisidir?","options":["3+4i","-3+4i","-3-4i","4+3i","3-4"],"answer":0,"answerLetter":"A","solution":"Eşlenik, sanal kısmın işaretinin değiştirilmesiyle bulunur."},
-{"id":10,"difficulty":"hard","category":"Modül","question":"z=3+4i karmaşık sayısının modülü kaçtır?","options":["5","7","1","25","√7"],"answer":0,"answerLetter":"A","solution":"|z|=√(3²+4²)=5."},
-{"id":11,"difficulty":"medium","category":"Modül özelliği","question":"z·z̄ çarpımı neye eşittir?","options":["|z|²","z²","z̄²","0 her zaman","|z|"],"answer":0,"answerLetter":"A","solution":"Bir karmaşık sayının eşleniğiyle çarpımı modülünün karesidir."},
-{"id":12,"difficulty":"hard","category":"Bölme","question":"(1+i)/(1-i) işleminin sonucu nedir?","options":["i","1","-i","-1","1+i"],"answer":0,"answerLetter":"A","solution":"Eşlenikle genişletilirse (1+i)²/2=2i/2=i."},
-{"id":13,"difficulty":"easy","category":"Karmaşık düzlem","question":"Karmaşık düzlemde yatay eksen neyi gösterir?","options":["Gerçel kısmı","Sanal kısmı","Modülü","Argümanı","Eşleniği"],"answer":0,"answerLetter":"A","solution":"Yatay eksen gerçel, düşey eksen sanal kısmı gösterir."},
-{"id":14,"difficulty":"easy","category":"Karmaşık düzlem","question":"z=2+3i sayısının karmaşık düzlemde koordinatı nedir?","options":["(2,3)","(3,2)","(-2,3)","(2,-3)","(5,0)"],"answer":0,"answerLetter":"A","solution":"Gerçel kısım x=2, sanal kısım y=3’tür."},
-{"id":15,"difficulty":"hard","category":"Gerçel sayı koşulu","question":"z=a+bi sayısının gerçel olması için hangi koşul gerekir?","options":["b=0","a=0","a=b","a+b=0","b=1"],"answer":0,"answerLetter":"A","solution":"Sanal kısmın sıfır olması gerekir."},
-{"id":16,"difficulty":"hard","category":"Sanal sayı koşulu","question":"z=a+bi sayısının saf sanal olması için hangi koşul gerekir?","options":["a=0","b=0","a=b","a+b=1","b=1 zorunlu"],"answer":0,"answerLetter":"A","solution":"Gerçel kısım sıfır olursa sayı saf sanaldır."},
-{"id":17,"difficulty":"medium","category":"Denklem","question":"x²+4=0 denkleminin karmaşık kökleri hangileridir?","options":["2i ve -2i","2 ve -2","4i ve -4i","i ve -i","Kökü yoktur"],"answer":0,"answerLetter":"A","solution":"x²=-4 olduğundan x=±2i bulunur."},
-{"id":18,"difficulty":"hard","category":"Kökler","question":"Gerçel katsayılı bir polinomun karmaşık kökü 2+i ise diğer eşlenik kök hangisidir?","options":["2-i","-2+i","-2-i","1+2i","i-2"],"answer":0,"answerLetter":"A","solution":"Gerçel katsayılı polinomlarda karmaşık kökler eşlenik çiftler hâlinde bulunur."},
-{"id":19,"difficulty":"medium","category":"Polar biçim","question":"Karmaşık sayının kutupsal gösteriminde r neyi ifade eder?","options":["Modülünü","Gerçel kısmını","Sanal kısmını","Argümanının karesini","Eşleniğini"],"answer":0,"answerLetter":"A","solution":"z=r(cosθ+i sinθ) gösteriminde r=|z|’dir."},
-{"id":20,"difficulty":"hard","category":"Genel işlem","question":"z=1+i için z² kaçtır?","options":["2i","2","1+i","-2i","0"],"answer":0,"answerLetter":"A","solution":"(1+i)²=1+2i+i²=2i."
-}]}
+{
+  "id": "ayt-matematik-karmasik-sayilar-test-1",
+  "title": "Karmaşık Sayılar Testi",
+  "lesson": "AYT Matematik",
+  "description": "Karmaşık sayıların temel işlemleri, eşlenik, modül ve düzlem gösterimi konusunda 20 özgün AYT sorusu.",
+  "questionCount": 20,
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "easy",
+      "category": "Sanal birim",
+      "question": "i² = −1 olmak üzere, i²⁰²⁶ + i²⁰²⁷ toplamı aşağıdakilerden hangisine eşittir?",
+      "options": [
+        "−1 − i",
+        "−1 + i",
+        "1 − i",
+        "1 + i",
+        "0"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "2026'nın 4 ile bölümünden kalan 2, 2027'ninki 3'tür: −1 + (−i)."
+    },
+    {
+      "id": 2,
+      "difficulty": "easy",
+      "category": "Karmaşık sayı biçimi",
+      "question": "√(−9)·√(−4) işleminin sonucu kaçtır?",
+      "options": [
+        "6",
+        "6i",
+        "−6i",
+        "−6",
+        "36"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "3i·2i = 6i² = −6."
+    },
+    {
+      "id": 3,
+      "difficulty": "easy",
+      "category": "Gerçel kısım",
+      "question": "(3 + 2i)·(1 − i) işleminin sonucu aşağıdakilerden hangisidir?",
+      "options": [
+        "1 − i",
+        "5 + i",
+        "3 − 2i",
+        "5 − i",
+        "1 + 5i"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "3 − 3i + 2i − 2i² = 5 − i."
+    },
+    {
+      "id": 4,
+      "difficulty": "easy",
+      "category": "Sanal kısım",
+      "question": "z = 4 − 3i olduğuna göre z ile eşleniğinin çarpımı kaçtır?",
+      "options": [
+        "5",
+        "7",
+        "16",
+        "24",
+        "25"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "a² + b² = 16 + 9 = 25."
+    },
+    {
+      "id": 5,
+      "difficulty": "medium",
+      "category": "Kuvvetler",
+      "question": "(1 + i)⁸ işleminin sonucu kaçtır?",
+      "options": [
+        "2",
+        "4",
+        "8",
+        "16",
+        "32"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "(1 + i)² = 2i, (2i)⁴ = 16."
+    },
+    {
+      "id": 6,
+      "difficulty": "medium",
+      "category": "Kuvvetler",
+      "question": "z = (2 + i)/(1 − i) karmaşık sayısının sanal kısmı kaçtır?",
+      "options": [
+        "1/2",
+        "3/2",
+        "−1/2",
+        "1",
+        "3"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Eşlenikle genişletilir: (2 + i)(1 + i)/2 = (1 + 3i)/2; Im(z) = 3/2."
+    },
+    {
+      "id": 7,
+      "difficulty": "medium",
+      "category": "Toplama",
+      "question": "z karmaşık sayısının eşleniği z̄ olmak üzere, z + 2z̄ = 9 − 4i olduğuna göre z aşağıdakilerden hangisidir?",
+      "options": [
+        "3 − 4i",
+        "9 + 4i",
+        "4 + 3i",
+        "3 + 4i",
+        "−3 + 4i"
+      ],
+      "answer": 3,
+      "answerLetter": "D",
+      "solution": "z = a + bi ise 3a − bi = 9 − 4i; a = 3, b = 4."
+    },
+    {
+      "id": 8,
+      "difficulty": "medium",
+      "category": "Çarpma",
+      "question": "x² − 4x + 13 = 0 denkleminin kökleri aşağıdakilerden hangisidir?",
+      "options": [
+        "2 ± 3i",
+        "4 ± 3i",
+        "2 ± 9i",
+        "−2 ± 3i",
+        "3 ± 2i"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Δ = 16 − 52 = −36; x = (4 ± 6i)/2 = 2 ± 3i."
+    },
+    {
+      "id": 9,
+      "difficulty": "medium",
+      "category": "Eşlenik",
+      "question": "a ve b gerçel sayılar olmak üzere, (a − 2) + (b + 3)i = 5 − i olduğuna göre a + b kaçtır?",
+      "options": [
+        "1",
+        "3",
+        "7",
+        "9",
+        "11"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "a = 7, b = −4 olduğundan a + b = 3."
+    },
+    {
+      "id": 10,
+      "difficulty": "hard",
+      "category": "Modül",
+      "question": "i + i² + i³ + … + i⁵⁰ toplamı aşağıdakilerden hangisine eşittir?",
+      "options": [
+        "−1 + i",
+        "−1 − i",
+        "1 + i",
+        "0",
+        "i"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "Ardışık dört kuvvetin toplamı 0'dır. 50 = 4·12 + 2 olduğundan i + i² = −1 + i kalır."
+    },
+    {
+      "id": 11,
+      "difficulty": "medium",
+      "category": "Modül özelliği",
+      "question": "Bir kökü 3 − 2i olan gerçel katsayılı ikinci dereceden denklem aşağıdakilerden hangisidir?",
+      "options": [
+        "x² + 6x + 13 = 0",
+        "x² − 6x + 5 = 0",
+        "x² − 6x + 13 = 0",
+        "x² − 4x + 13 = 0",
+        "x² − 6x − 13 = 0"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "Diğer kök 3 + 2i'dir. Toplam 6, çarpım 9 + 4 = 13."
+    },
+    {
+      "id": 12,
+      "difficulty": "hard",
+      "category": "Bölme",
+      "question": "x gerçel sayı olmak üzere, (x + 2i)·(3 − i) çarpımı bir gerçel sayıdır.\nBuna göre x kaçtır?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "Sanal kısım −x + 6 = 0 ise x = 6."
+    },
+    {
+      "id": 13,
+      "difficulty": "easy",
+      "category": "Karmaşık düzlem",
+      "question": "z = (1 − i)² + 3i olduğuna göre z³ aşağıdakilerden hangisine eşittir?",
+      "options": [
+        "i",
+        "1",
+        "−i",
+        "−1",
+        "3i"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "(1 − i)² = −2i olduğundan z = i ve z³ = −i."
+    },
+    {
+      "id": 14,
+      "difficulty": "easy",
+      "category": "Karmaşık düzlem",
+      "question": "z = a + bi (a, b ≠ 0) karmaşık sayısının eşleniği z̄ olmak üzere,\nI. z + z̄,\nII. z·z̄,\nIII. z − z̄\nifadelerinden hangileri gerçel sayıdır?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "z + z̄ = 2a, z·z̄ = a² + b² gerçeldir. z − z̄ = 2bi sanaldır."
+    },
+    {
+      "id": 15,
+      "difficulty": "hard",
+      "category": "Gerçel sayı koşulu",
+      "question": "1/i + 1/i² + 1/i³ işleminin sonucu kaçtır?",
+      "options": [
+        "1",
+        "−1",
+        "0",
+        "−i",
+        "i"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "1/i = −i, 1/i² = −1, 1/i³ = i olduğundan toplam −1'dir."
+    },
+    {
+      "id": 16,
+      "difficulty": "hard",
+      "category": "Sanal sayı koşulu",
+      "question": "[(1 + i)/(1 − i)]²⁰²⁷ işleminin sonucu aşağıdakilerden hangisidir?",
+      "options": [
+        "−i",
+        "i",
+        "1",
+        "−1",
+        "2i"
+      ],
+      "answer": 0,
+      "answerLetter": "A",
+      "solution": "(1 + i)/(1 − i) = i'dir. 2027 = 4·506 + 3 olduğundan sonuç i³ = −i."
+    },
+    {
+      "id": 17,
+      "difficulty": "medium",
+      "category": "Denklem",
+      "question": "z·(1 + i) = 4 + 2i olduğuna göre z aşağıdakilerden hangisidir?",
+      "options": [
+        "3 + i",
+        "1 − 3i",
+        "6 − 2i",
+        "2 − i",
+        "3 − i"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "z = (4 + 2i)(1 − i)/2 = (6 − 2i)/2 = 3 − i."
+    },
+    {
+      "id": 18,
+      "difficulty": "hard",
+      "category": "Kökler",
+      "question": "a ve b pozitif gerçel sayılar olmak üzere, (a + bi)² = 3 + 4i olduğuna göre a + b kaçtır?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "answerLetter": "C",
+      "solution": "a² − b² = 3 ve 2ab = 4 ise a = 2, b = 1."
+    },
+    {
+      "id": 19,
+      "difficulty": "medium",
+      "category": "Polar biçim",
+      "question": "k bir gerçel sayı olmak üzere, x² + kx + 10 = 0 denkleminin bir kökü 1 + 3i olduğuna göre k kaçtır?",
+      "options": [
+        "2",
+        "−2",
+        "−6",
+        "6",
+        "−10"
+      ],
+      "answer": 1,
+      "answerLetter": "B",
+      "solution": "Diğer kök 1 − 3i'dir. Kökler toplamı 2 = −k, k = −2."
+    },
+    {
+      "id": 20,
+      "difficulty": "hard",
+      "category": "Genel işlem",
+      "question": "P(x) = x³ − 2x + 1 olduğuna göre P(i) aşağıdakilerden hangisidir?",
+      "options": [
+        "1 + i",
+        "1 − i",
+        "1 + 3i",
+        "−3i",
+        "1 − 3i"
+      ],
+      "answer": 4,
+      "answerLetter": "E",
+      "solution": "i³ − 2i + 1 = −i − 2i + 1 = 1 − 3i."
+    }
+  ]
+}
